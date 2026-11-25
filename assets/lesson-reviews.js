@@ -1181,6 +1181,179 @@ const LESSON_REVIEWS = [
         'Really? Are you sure …? / Do you honestly think that …?'
       ]
     }
+  },
+  {
+    level: 'B2',
+    lesson: '3D',
+    title: 'B2 · 3D Music lover?',
+    rules: [
+      {
+        title: 'do / does / did для підсилення',
+        text: 'У **стверджувальному** реченні ставимо **do / does / did** перед основним дієсловом (в інфінітиві без to), щоб підкреслити, що це **справді так**, особливо коли це суперечить чужій думці або протиставляється чомусь. Наголос у мовленні падає саме на do / does / did.',
+        examples: [
+          '*I **do** want to go to the concert.* (а ти, мабуть, думав, що не хочу)',
+          '*I **did** enjoy their last album.* (я не думав, що сподобається)',
+          '*He **does** enjoy playing the drums.* (а гітару ненавидить)',
+          'Після do / does / did — **інфінітив без -s і без -ed**: ❌ *She does likes* ❌ *I did called* → ✅ *She **does like*** / *I **did call***.'
+        ]
+      },
+      {
+        title: 'Протиставлення: don\'t …, but I do …',
+        text: 'Найчастіше так протиставляємо дві речі: одне **ні**, а інше **так**.',
+        examples: [
+          '*I can\'t stand opera, but I **do** like classical music.*',
+          '*A: He doesn\'t like jazz, does he? — B: No, he **does** like jazz, but he doesn\'t like R&B.*',
+          '*A: You said you would call them. — B: I **did** call them, but they didn\'t answer.*'
+        ]
+      },
+      {
+        title: 'Сильні почуття',
+        text: 'Так само підкреслюємо, що щось нам **дуже** подобається чи вражає.',
+        examples: [
+          '*I **do** love eating out in expensive restaurants.*',
+          '*He **does** look amazing in that new suit.*',
+          '*Oh, I **did** love this song when I was younger!*'
+        ]
+      },
+      {
+        title: 'Підтвердити здогадку: + question tag',
+        text: 'Коли ми майже впевнені й хочемо, щоб співрозмовник погодився, додаємо розділове питання з протилежною формою.',
+        examples: [
+          '*You **do** like spicy food, **don\'t you**?*',
+          '*You **did** remember the passports, **didn\'t you**?*',
+          '*He doesn\'t still work there, **does he**?*'
+        ]
+      },
+      {
+        title: 'Наказовий спосіб',
+        text: '**Do** перед наказом робить запрошення чи прохання теплішим і наполегливішим.',
+        examples: [
+          '***Do** come over after the concert if you have time!*',
+          '***Do** sit down.*'
+        ]
+      }
+    ],
+    sections: [
+      {
+        title: 'Граматика: обери правильний варіант',
+        intro: 'Подумай: підсилюємо ствердження чи заперечуємо?',
+        items: [
+          { type:'choice', q:'I ___ like rock, but I\'m not a big fan of heavy metal.', options:['do','don\'t','did'], answer:0, explain:'Протиставлення: рок подобається, а метал ні → **do like**.' },
+          { type:'choice', q:'A: You forgot to buy the tickets, didn\'t you? B: No, I ___ buy them! They\'re in my bag.', options:['didn\'t','did','do'], answer:1, explain:'Заперечуємо чужу думку про минуле → **did buy**.' },
+          { type:'choice', q:'She ___ play the piano, but she doesn\'t play it very often.', options:['do','does','did'], answer:1, explain:'She → **does play**.' },
+          { type:'choice', q:'___ come to our gig on Saturday if you\'re free!', options:['Do','Does','Did'], answer:0, explain:'Тепле запрошення в наказовому способі → **Do come**.' },
+          { type:'choice', q:'I ___ use to sing in a choir, but I stopped when I went to university.', options:['do','did','didn\'t'], answer:1, explain:'Минуле + used to → **did use to**.' },
+          { type:'choice', q:'You ___ know the lyrics to this song, don\'t you?', options:['do','don\'t','did'], answer:0, explain:'Підтверджуємо здогадку: **do** know …, **don\'t you**?' },
+          { type:'choice', q:'He ___ look happy on stage tonight!', options:['do','does','is'], answer:1, explain:'Сильне враження → **does look**.' },
+          { type:'choice', q:'I wasn\'t sure about the film at first, but I ___ enjoy it in the end.', options:['do','did','was'], answer:1, explain:'Протиставлення очікуванню в минулому → **did enjoy**.' }
+        ]
+      },
+      {
+        title: 'Граматика: do, don\'t, does, doesn\'t чи did?',
+        intro: 'Впиши одне слово.',
+        items: [
+          { type:'gap', q:'I ___ want to go to the festival, but the tickets are too expensive.', hint:'1 слово', answer:['do'], explain:'Хочу, але не можу → **do want**.' },
+          { type:'gap', q:'My sister ___ like pop music, but she does like rap.', hint:'1 слово', answer:['doesn\'t','doesnt','does not'], explain:'Протиставлення: **doesn\'t** like … but **does** like.' },
+          { type:'gap', q:'I ___ call the venue, but nobody answered.', hint:'1 слово', answer:['did'], explain:'**did call** — я справді дзвонив.' },
+          { type:'gap', q:'Max ___ play the guitar really well — you should hear him!', hint:'1 слово', answer:['does'], explain:'Max → **does play**.' },
+          { type:'gap', q:'I ___ listen to jazz much now, but I did listen to it a lot at university.', hint:'1 слово', answer:['don\'t','dont','do not'], explain:'Зараз ні → **don\'t**, а тоді так → **did**.' },
+          { type:'gap', q:'You ___ remember to bring the headphones, didn\'t you?', hint:'1 слово', answer:['did'], explain:'**did** remember …, **didn\'t you**?' },
+          { type:'gap', q:'Liv ___ have much free time, but she does still play the odd gig.', hint:'1 слово', answer:['doesn\'t','doesnt','does not'], explain:'**doesn\'t have** … but **does play**.' },
+          { type:'gap', q:'Are you still OK to drive us to the concert? You ___ offer the other day.', hint:'1 слово', answer:['did'], explain:'Нагадуємо, що це справді було → **did offer**.' }
+        ]
+      },
+      {
+        title: 'Граматика: зроби речення емфатичним',
+        intro: 'Перепиши виділену частину з do / does / did. Напиши тільки два слова: допоміжне + дієслово.',
+        items: [
+          { type:'gap', q:'I don\'t like opera, but I **like** musicals. → but I ___ musicals.', hint:'2 слова', answer:['do like'], explain:'**do like**.' },
+          { type:'gap', q:'She **enjoyed** the concert, even though it rained. → She ___ the concert …', hint:'2 слова', answer:['did enjoy'], explain:'Минуле: **did** + інфінітив → **did enjoy**.' },
+          { type:'gap', q:'He **sings** well, but he\'s very shy. → He ___ well …', hint:'2 слова', answer:['does sing'], explain:'He → **does sing** (без -s у дієслові).' },
+          { type:'gap', q:'I **told** you about the gig — you just forgot! → I ___ you …', hint:'2 слова', answer:['did tell'], explain:'**did tell**, а не did told.' },
+          { type:'gap', q:'They **practise** a lot before every show. → They ___ a lot …', hint:'2 слова', answer:['do practise','do practice'], explain:'**do practise**.' },
+          { type:'gap', q:'This song **brings** back memories! → This song ___ back memories!', hint:'2 слова', answer:['does bring'], explain:'**does bring**.' }
+        ]
+      },
+      {
+        title: 'Граматика: знайди правильне речення',
+        intro: 'Тільки один варіант без помилки.',
+        items: [
+          { type:'choice', q:'Which is correct?', options:['She does likes jazz.','She does like jazz.','She do like jazz.'], answer:1, explain:'**does + like** (без -s).' },
+          { type:'choice', q:'Which is correct?', options:['I did called you yesterday!','I did call you yesterday!','I did calling you yesterday!'], answer:1, explain:'**did + call** (без -ed).' },
+          { type:'choice', q:'Which is correct?', options:['You do like folk music, don\'t you?','You do like folk music, do you?','You like do folk music, don\'t you?'], answer:0, explain:'Ствердження + заперечний tag: **do like …, don\'t you?**' },
+          { type:'choice', q:'Which is correct?', options:['I don\'t play an instrument, but I do think music is important.','I don\'t play an instrument, but I think do music is important.','I don\'t play an instrument, but I does think music is important.'], answer:0, explain:'**I do think** — do стоїть перед дієсловом.' },
+          { type:'choice', q:'Which is correct?', options:['He did went to the gig.','He does went to the gig.','He did go to the gig.'], answer:2, explain:'**did go**, а не did went.' }
+        ]
+      },
+      {
+        title: 'Лексика: музика й концерти',
+        intro: 'Обери правильне слово.',
+        items: [
+          { type:'choice', q:'We saw a great ___ in a tiny bar last night — only fifty people were there.', options:['gig','venue','beat'], answer:0, explain:'**gig** — концерт (неформально).' },
+          { type:'choice', q:'The ___ was an old factory with amazing sound.', options:['act','venue','tune'], answer:1, explain:'**venue** — місце проведення.' },
+          { type:'choice', q:'I don\'t understand the ___, but I love the melody.', options:['lyrics','scores','acts'], answer:0, explain:'**lyrics** — слова пісні.' },
+          { type:'choice', q:'Jazz musicians often ___ — they make up the music as they play.', options:['sing along','improvise','compose'], answer:1, explain:'**improvise** — імпровізувати.' },
+          { type:'choice', q:'Hans Zimmer is famous for his film ___.', options:['scores','lyrics','gigs'], answer:0, explain:'**film scores** — музика до фільмів.' },
+          { type:'choice', q:'I always ___ in the car — my family hates it!', options:['sing along','play along','listen along'], answer:0, explain:'**sing along** — підспівувати.' },
+          { type:'choice', q:'For me, music is the ___ to my life — it\'s always there.', options:['soundtrack','background','beat'], answer:0, explain:'**the soundtrack to my life**.' },
+          { type:'choice', q:'Who was the last ___ you saw live?', options:['act','gig','venue'], answer:0, explain:'**act** — виконавець чи гурт на сцені.' }
+        ]
+      },
+      {
+        title: 'Лексика: як сказати, що подобається',
+        intro: 'Обери фразу, що підходить за змістом.',
+        items: [
+          { type:'choice', q:'I listen to it every single day. I ___ it!', options:['couldn\'t live without','\'m not very keen on','can\'t stand'], answer:0, explain:'Дуже потрібне → **couldn\'t live without**.' },
+          { type:'choice', q:'Rap? Ugh, I ___ it. It gives me a headache.', options:['\'m really into','can\'t stand','\'m a big fan of'], answer:1, explain:'Дуже не подобається → **can\'t stand**.' },
+          { type:'choice', q:'It\'s OK, but I\'m not very ___ on it.', options:['keen','fan','into'], answer:0, explain:'**not very keen on** — не дуже люблю.' },
+          { type:'choice', q:'I\'m really ___ folk music at the moment.', options:['into','on','about'], answer:0, explain:'**be really into** — захоплюватися.' },
+          { type:'choice', q:'I\'m a big ___ of Jamala — I\'ve seen her live three times.', options:['fan','lover','keen'], answer:0, explain:'**a big fan of**.' },
+          { type:'choice', q:'One thing is for ___, music brings us enjoyment.', options:['certain','sure','true'], answer:0, explain:'**One thing is for certain**.' }
+        ]
+      },
+      {
+        title: 'Лексика: впиши слово',
+        intro: 'Слова: tastes, absolutely, background, beat, essential, mood.',
+        items: [
+          { type:'gap', q:'My music ___ have changed a lot since I was a teenager.', hint:'1 слово', answer:['tastes'], explain:'**music tastes**.' },
+          { type:'gap', q:'I ___ love this band — I know all their songs!', hint:'1 слово', answer:['absolutely'], explain:'**I absolutely love**.' },
+          { type:'gap', q:'I need some ___ music when I study — silence is too boring.', hint:'1 слово', answer:['background'], explain:'**background music**.' },
+          { type:'gap', q:'This song has a great ___ — you can\'t stop dancing.', hint:'1 слово', answer:['beat'], explain:'**beat** — ритм.' },
+          { type:'gap', q:'I\'d say music is ___ for society, not a luxury.', hint:'1 слово', answer:['essential'], explain:'**essential** — необхідний.' },
+          { type:'gap', q:'When I\'m feeling down, music can improve my ___.', hint:'1 слово', answer:['mood'], explain:'**improve my mood**.' }
+        ]
+      }
+    ],
+    speaking: {
+      intro: 'Відповідай уголос, 1–2 хвилини на питання. Вживай do / did для підсилення (*I don\'t …, but I do …*) і ключові фрази.',
+      questions: [
+        'Have your music tastes changed since you were younger? How?',
+        'Can you play an instrument? If not, which instrument would you most like to learn?',
+        'Have you ever sung karaoke? What did you think of the experience?',
+        'Do you listen to music to motivate yourself or to help you concentrate? What type of music?',
+        'Which genres do you love, and which can\'t you stand? Why?',
+        'Do you ever go to gigs or concerts? Who was the last act you saw live?',
+        'Who is the most famous musician from your country? What do you think of them?',
+        'What does it mean when someone says music is "the soundtrack to my life"? Is that true for you?',
+        'How important do you think music is to society in general? Is it essential or a luxury?',
+        'What is the first song you ever remember?'
+      ],
+      phrases: [
+        'I absolutely love …',
+        'I\'m really into …',
+        'I\'m a big fan of …',
+        'I couldn\'t live without …',
+        'I\'m not very keen on …',
+        'I can\'t stand …',
+        'I don\'t like …, but I do like …',
+        'I did use to …, but now I …',
+        'One thing I know is that …',
+        'One thing is for certain, …',
+        'I\'d say it\'s …',
+        'It\'s definitely not …',
+        'You do like …, don\'t you?'
+      ]
+    }
   }
 ];
 

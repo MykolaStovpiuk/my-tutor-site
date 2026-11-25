@@ -497,6 +497,70 @@ const WORD_SETS = [
         ]
       }
     ]
+  },
+  {
+    level: 'B2',
+    lesson: '3D',
+    title: 'B2 · 3D Music lover?',
+    parts: [
+      {
+        title: 'Музичні жанри (types of music)',
+        words: [
+          { en: 'classical', ua: 'класична (музика)', example: 'My grandad listens to classical music every evening.' },
+          { en: 'contemporary R&B', ua: 'сучасний R&B, ритм-енд-блюз', example: 'She sings contemporary R&B with a lot of soul.' },
+          { en: 'film scores', ua: 'музика до фільмів, саундтреки', example: 'I love film scores — they make me feel like I\'m in a movie.' },
+          { en: 'folk', ua: 'фолк, народна музика', example: 'In the Carpathians you can hear traditional folk music.' },
+          { en: 'hip hop', ua: 'хіп-хоп', example: 'My younger brother only listens to hip hop.' },
+          { en: 'jazz', ua: 'джаз', example: 'Some people find jazz confusing because there are no clear tunes.' },
+          { en: 'opera', ua: 'опера', example: 'I can\'t stand opera, but I do like classical music.' },
+          { en: 'rap', ua: 'реп', example: 'I listen to rap while I\'m doing exercise.' },
+          { en: 'rock', ua: 'рок', example: 'I like rock because of the guitars and drums.' },
+          { en: 'soul', ua: 'соул', example: 'Soul music always puts me in a good mood.' }
+        ]
+      },
+      {
+        title: 'Музика й концерти (music and gigs)',
+        words: [
+          { en: 'gig', ua: 'концерт, виступ (неформально)', example: 'We went to a small gig in a bar last Friday.' },
+          { en: 'act', ua: 'виконавець, гурт (на концерті)', example: 'Who was the last act you saw live?' },
+          { en: 'live', ua: 'наживо', example: 'I\'d love to see Okean Elzy live one day.' },
+          { en: 'venue', ua: 'місце проведення (концерту)', example: 'The venue was too small for so many people.' },
+          { en: 'lyrics', ua: 'слова пісні, текст', example: 'I like the lyrics and the beat behind the music.' },
+          { en: 'beat', ua: 'ритм, біт', example: 'This song has a great beat for dancing.' },
+          { en: 'tune', ua: 'мелодія', example: 'I can\'t stop humming this tune.' },
+          { en: 'improvise', ua: 'імпровізувати', example: 'Jazz musicians often improvise while they are playing.' },
+          { en: 'sing along', ua: 'підспівувати', example: 'I always sing along when I\'m listening in the car.' },
+          { en: 'soundtrack to my life', ua: 'саундтрек мого життя (музика супроводжує все життя)', example: 'Music is the soundtrack to my life.' },
+          { en: 'background music', ua: 'фонова музика', example: 'I put on some background music when I\'m cooking.' },
+          { en: 'music tastes', ua: 'музичні смаки', example: 'My music tastes have changed a lot since I was a teenager.' },
+          { en: 'play an instrument', ua: 'грати на музичному інструменті', example: 'Can you play an instrument?' }
+        ]
+      },
+      {
+        title: 'Як сказати, що подобається (key phrases)',
+        words: [
+          { en: 'I absolutely love', ua: 'я просто обожнюю', example: 'I absolutely love old rock songs from the 70s.' },
+          { en: 'I\'m really into', ua: 'я дуже захоплююся', example: 'I\'m really into hip hop at the moment.' },
+          { en: 'I\'m a big fan of', ua: 'я великий шанувальник', example: 'I\'m a big fan of Jamala.' },
+          { en: 'I couldn\'t live without', ua: 'я не зміг(-ла) би жити без', example: 'I couldn\'t live without music in the morning.' },
+          { en: 'I\'m not very keen on', ua: 'я не дуже люблю, мені не дуже до вподоби', example: 'I\'m not very keen on opera.' },
+          { en: 'I can\'t stand', ua: 'я терпіти не можу', example: 'I can\'t stand loud music in cafés.' },
+          { en: 'I do like', ua: 'а от … мені таки подобається (з наголосом)', example: 'I don\'t like rap, but I do like hip hop.' }
+        ]
+      },
+      {
+        title: 'Думка на форумі (forum comment)',
+        words: [
+          { en: 'One thing I know is that', ua: 'одне я знаю точно', example: 'One thing I know is that music connects people.' },
+          { en: 'One thing is for certain', ua: 'одне можна сказати напевно', example: 'One thing is for certain, music brings us enjoyment.' },
+          { en: 'I\'d say', ua: 'я б сказав(-ла)', example: 'I\'d say it\'s a luxury, not a necessity.' },
+          { en: 'it\'s definitely not', ua: 'це точно не', example: 'Music is nice, but it\'s definitely not as important as food.' },
+          { en: 'I do think', ua: 'я таки вважаю, я справді думаю', example: 'I don\'t play an instrument, but I do think music is important.' },
+          { en: 'essential', ua: 'необхідний, дуже важливий', example: 'Music is essential for society.' },
+          { en: 'improve our mood', ua: 'покращувати настрій', example: 'Music can improve our mood when we feel down.' }
+        ]
+      }
+    ]
   }
 ];
 
