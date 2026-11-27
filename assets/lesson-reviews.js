@@ -1787,6 +1787,135 @@ const LESSON_REVIEWS = [
       ]
     }
   }
+  ,
+  {
+    level: 'B1',
+    lesson: '1D',
+    title: 'B1 · 1D Lifestyle',
+    rules: [
+      {
+        title: 'Модифікатори: quite, pretty, fairly, relatively',
+        text: 'Показують, **наскільки** щось правдиве. **quite** слабше, ніж *very*. **pretty, fairly, relatively, reasonably** мають схоже значення.',
+        examples: [
+          '*My lifestyle is **quite normal**.* (але не дуже)',
+          '*My life is **pretty good** at the moment.*',
+          '*He is **fairly happy** with his lifestyle.*',
+          '*This area is **relatively cheap** to live in.*'
+        ]
+      },
+      {
+        title: 'quite a / an + прикметник + іменник',
+        text: '**quite** стоїть перед артиклем: **quite a / an** + adjective + noun. А **pretty / fairly / relatively** — після артикля.',
+        examples: [
+          '*I have **quite a normal** lifestyle.* (не *a quite normal*)',
+          '*She\'s **quite an easy-going** person.*',
+          '*I do **quite a lot of** studying.*',
+          '*We have **a fairly comfortable** life.*'
+        ]
+      },
+      {
+        title: 'a bit more / a lot more',
+        text: '**a bit (more / less)** — трохи більше / менше. **a lot (more / less)** — набагато більше / менше.',
+        examples: [
+          '*I\'d like to travel **a bit more**.*',
+          '*She\'d like to be **a bit more** healthy.*',
+          '*He\'d like to see his friends **a lot more**.*',
+          '*She\'d like to spend **a lot less**.*'
+        ]
+      }
+    ],
+    sections: [
+      {
+        title: 'Граматика: обери правильне слово',
+        intro: 'Як у Grammar Bank: обери правильний модифікатор.',
+        items: [
+          { type:'choice', q:'I think I have ___ interesting job.', options:['quite','quite an','pretty'], answer:1, explain:'Перед прикметником з іменником: **quite an** interesting job.' },
+          { type:'choice', q:'My lifestyle is ___ busy.', options:['quite','a lot','reasonable'], answer:0, explain:'**quite** + прикметник.' },
+          { type:'choice', q:'I live ___ near to my work.', options:['a lot','more','fairly'], answer:2, explain:'**fairly near** = досить близько.' },
+          { type:'choice', q:'I would say I\'m ___ happy at the moment.', options:['pretty','relative','fair'], answer:0, explain:'**pretty happy**. *relative* і *fair* — не модифікатори.' },
+          { type:'choice', q:'I would like to go out with friends ___.', options:['quite more','a bit more','bit'], answer:1, explain:'**a bit more** = трохи більше.' },
+          { type:'choice', q:'She reduced her hours at work, so now she works ___.', options:['a bit more','a lot more','a bit less'], answer:2, explain:'Менше годин → **a bit less**.' },
+          { type:'choice', q:'He wants to travel ___ and see the country.', options:['relatively','a bit more','fairly'], answer:1, explain:'З дієсловом: travel **a bit more**.' },
+          { type:'choice', q:'For the lifestyle I would like, I need to earn ___ money.', options:['fairly','a lot more','a bit'], answer:1, explain:'**a lot more** money = набагато більше грошей.' },
+          { type:'choice', q:'I\'ve got ___ big family.', options:['a quite','quite a','quite'], answer:1, explain:'**quite a** big family (не *a quite*).' },
+          { type:'choice', q:'I live in a ___ cheap flat close to here.', options:['bit more','quite a','relatively'], answer:2, explain:'**a relatively cheap** flat.' }
+        ]
+      },
+      {
+        title: 'Граматика: розстав слова в правильному порядку',
+        intro: 'Напиши речення повністю. Розділові знаки можна не ставити.',
+        items: [
+          { type:'gap', q:'a / got / family / I\'ve / big / quite', hint:'(родина)', answer:['I\'ve got quite a big family.','I\'ve / got / quite / a / big / family'], explain:'**I\'ve / got / quite / a / big / family.**' },
+          { type:'gap', q:'time / my friends / spend / I / less / now / lot / a / with', hint:'(друзі)', answer:['I spend a lot less time with my friends now.','I / spend / a / lot / less / time / with / my friends / now'], explain:'**I / spend / a / lot / less / time / with / my friends / now.**' },
+          { type:'gap', q:'I\'d / relaxed / bit / like / a / to / be / more', hint:'(бажання)', answer:['I\'d like to be a bit more relaxed.','I\'d / like / to / be / a / bit / more / relaxed'], explain:'**I\'d / like / to / be / a / bit / more / relaxed.**' },
+          { type:'gap', q:'alternative / quite / We / an / lifestyle / have', hint:'(спосіб життя)', answer:['We have quite an alternative lifestyle.','We / have / quite / an / alternative / lifestyle'], explain:'**We / have / quite / an / alternative / lifestyle.**' },
+          { type:'gap', q:'lot / to do / I / these days / more / have / a / work', hint:'(робота)', answer:['I have a lot more work to do these days.','I / have / a / lot / more / work / to do / these days'], explain:'**I / have / a / lot / more / work / to do / these days.**' },
+          { type:'gap', q:'with / want / a house / more / lot / We / space / a', hint:'(житло)', answer:['We want a house with a lot more space.','We / want / a house / with / a / lot / more / space'], explain:'**We / want / a house / with / a / lot / more / space.**' }
+        ]
+      },
+      {
+        title: 'Граматика: додай модифікатор',
+        intro: 'Перепиши речення і постав слово в дужках у правильне місце.',
+        items: [
+          { type:'gap', q:'I live in a small flat. ___', hint:'(quite)', answer:['I live in quite a small flat.'], explain:'**quite a** small flat.' },
+          { type:'gap', q:'We have a comfortable life. ___', hint:'(relatively)', answer:['We have a relatively comfortable life.'], explain:'**a relatively** comfortable life.' },
+          { type:'gap', q:'I work more these days. ___', hint:'(a lot)', answer:['I work a lot more these days.'], explain:'work **a lot more**.' },
+          { type:'gap', q:'I have an easy job at the moment. ___', hint:'(quite)', answer:['I have quite an easy job at the moment.'], explain:'**quite an** easy job.' },
+          { type:'gap', q:'My life is boring most of the time! ___', hint:'(pretty)', answer:['My life is pretty boring most of the time!','My life is pretty boring most of the time.'], explain:'**pretty** boring.' },
+          { type:'gap', q:'I\'d like to exercise more. ___', hint:'(a bit)', answer:['I\'d like to exercise a bit more.','I would like to exercise a bit more.'], explain:'exercise **a bit more**.' }
+        ]
+      },
+      {
+        title: 'Повторення уроку: фрази з тексту',
+        intro: 'Встав фразу: a bit more healthily, a bit more productive, a bit more time, fairly healthy, pretty bored, quite a creative, quite an alternative, work a bit less.',
+        items: [
+          { type:'gap', q:'I\'m ___ person. I love to paint and write my own music.', hint:'3 слова', answer:['quite a creative'], explain:'**quite a creative** person.' },
+          { type:'gap', q:'I think I live ___ lifestyle because I don\'t have a traditional job.', hint:'3 слова', answer:['quite an alternative'], explain:'**quite an alternative** lifestyle.' },
+          { type:'gap', q:'I wish I could be ___ with my days. I\'m always wasting time.', hint:'4 слова', answer:['a bit more productive'], explain:'**a bit more productive**.' },
+          { type:'gap', q:'I think I\'m ___ at the moment. I eat well and exercise every day.', hint:'2 слова', answer:['fairly healthy'], explain:'**fairly healthy**.' },
+          { type:'gap', q:'I\'d like to get a part-time job so that I could ___.', hint:'4 слова', answer:['work a bit less'], explain:'**work a bit less**.' },
+          { type:'gap', q:'I\'d like to have a more exciting job. I\'m ___ with my work at the moment.', hint:'2 слова', answer:['pretty bored'], explain:'**pretty bored**.' },
+          { type:'gap', q:'We should try to eat ___ because we eat too many takeaways.', hint:'4 слова', answer:['a bit more healthily'], explain:'eat **a bit more healthily**.' },
+          { type:'gap', q:'I look after my family a lot, so it would be nice to have ___ to myself.', hint:'4 слова', answer:['a bit more time'], explain:'**a bit more time** to myself.' }
+        ]
+      },
+      {
+        title: 'Лексика: спосіб життя',
+        intro: 'Обери прикметник, який описує людину.',
+        items: [
+          { type:'choice', q:'Olga meets friends or goes to parties almost every evening. Her life is ___.', options:['quiet','social','conservative'], answer:1, explain:'**social** — багато спілкування.' },
+          { type:'choice', q:'Mia lives in a tiny house on wheels and doesn\'t have a traditional job. Her lifestyle is ___.', options:['alternative','normal','conservative'], answer:0, explain:'**alternative** — нетиповий.' },
+          { type:'choice', q:'Ben works two jobs and studies at the weekend. His life is ___.', options:['relaxed','busy','quiet'], answer:1, explain:'**busy** — насичений.' },
+          { type:'choice', q:'Dan eats fast food every day and never does sport. His lifestyle is ___.', options:['healthy','productive','unhealthy'], answer:2, explain:'**unhealthy** — нездоровий.' },
+          { type:'choice', q:'Tom never gets angry and is happy to change plans. He\'s ___.', options:['easy-going','conservative','busy'], answer:0, explain:'**easy-going** — невимушений.' },
+          { type:'choice', q:'My alarm ___ at 6 a.m.', options:['goes on','goes off','goes out'], answer:1, explain:'my alarm **goes off** = дзвонить будильник.' },
+          { type:'choice', q:'After work I like to meet ___ with friends.', options:['up','on','out'], answer:0, explain:'**meet up with** friends.' },
+          { type:'choice', q:'I\'d like a bit more time to ___.', options:['me','myself','my'], answer:1, explain:'**time to myself** = час для себе.' }
+        ]
+      }
+    ],
+    speaking: {
+      intro: 'Відповідай уголос повними реченнями. Використовуй quite, pretty, fairly, a bit more, a lot less.',
+      questions: [
+        'How would you describe your lifestyle: busy or relaxed, quiet or social, normal or alternative, healthy or unhealthy? Why?',
+        'Is there anything you would like to change about your lifestyle?',
+        'Do you spend your free time with friends or with family?',
+        'What does your social media tell us about your lifestyle?',
+        'Describe a typical day: what time does your alarm go off? How do you get to work or college? What do you have for lunch?',
+        'What do you enjoy doing in the evenings?',
+        'Would you like to live in a tiny house? Why / why not?',
+        'Would you prefer to work less and earn less, or work more and earn more?'
+      ],
+      phrases: [
+        'I think I\'m quite / relatively / fairly healthy because …',
+        'My lifestyle is quite normal / alternative because …',
+        'I spend quite a lot of time …',
+        'I\'d like to … a bit more.',
+        'Something I\'d like to do is travel more / work less / be a bit more healthy.',
+        'On a typical day, my alarm goes off at …'
+      ]
+    }
+  }
 ];
 
 /* Знайти повторення за назвою уроку: «B2 Lesson 1B», «B2 1B», «1B». */

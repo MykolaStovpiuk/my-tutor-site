@@ -722,6 +722,59 @@ const WORD_SETS = [
       }
     ]
   }
+  ,
+  {
+    level: 'B1',
+    lesson: '1D',
+    title: 'B1 · 1D Lifestyle',
+    parts: [
+      {
+        title: 'Прикметники про спосіб життя',
+        words: [
+          { en: 'lifestyle', ua: 'спосіб життя', example: 'How would you describe your lifestyle?' },
+          { en: 'busy', ua: 'зайнятий, насичений', example: 'My lifestyle is pretty busy — I work and study.' },
+          { en: 'relaxed', ua: 'спокійний, розслаблений', example: 'I have a relaxed lifestyle because I work from home.' },
+          { en: 'quiet', ua: 'тихий, спокійний', example: 'I live a quiet life in a small village.' },
+          { en: 'social', ua: 'компанійський, соціальний', example: 'My life is very social — I see friends every evening.' },
+          { en: 'normal', ua: 'звичайний', example: 'I would describe my lifestyle as quite normal.' },
+          { en: 'alternative', ua: 'альтернативний, нетиповий', example: 'They live an alternative lifestyle in a tiny house.' },
+          { en: 'healthy', ua: 'здоровий', example: 'I have a fairly healthy breakfast.' },
+          { en: 'unhealthy', ua: 'нездоровий', example: 'Eating takeaways every day is unhealthy.' },
+          { en: 'comfortable', ua: 'комфортний, заможний', example: 'I guess my life is fairly comfortable.' },
+          { en: 'conservative', ua: 'консервативний, традиційний', example: 'My lifestyle is relatively normal and conservative.' },
+          { en: 'productive', ua: 'продуктивний', example: 'I\'d like to be a bit more productive with my days.' },
+          { en: 'easy-going', ua: 'невимушений, легкий у спілкуванні', example: 'She\'s quite an easy-going person.' }
+        ]
+      },
+      {
+        title: 'Модифікатори',
+        words: [
+          { en: 'quite', ua: 'досить, доволі', example: 'My flat is quite small.' },
+          { en: 'pretty', ua: 'досить, доволі (розмовне)', example: 'My life is pretty good at the moment.' },
+          { en: 'fairly', ua: 'досить, порівняно', example: 'He is fairly happy with his lifestyle.' },
+          { en: 'relatively', ua: 'відносно', example: 'This area is relatively cheap to live in.' },
+          { en: 'reasonably', ua: 'достатньо, помірно', example: 'It\'s reasonably cheap to live in an area like this.' },
+          { en: 'a bit more', ua: 'трохи більше', example: 'I\'d like to travel a bit more.' },
+          { en: 'a lot less', ua: 'набагато менше', example: 'She\'d like to spend a lot less.' }
+        ]
+      },
+      {
+        title: 'Звичайний день',
+        words: [
+          { en: 'goes off', ua: 'дзвонить (про будильник)', example: 'On a typical day, my alarm goes off at 6 a.m.' },
+          { en: 'cycle to work', ua: 'їздити на роботу велосипедом', example: 'I cycle to work — it takes about twenty minutes.' },
+          { en: 'switch on', ua: 'вмикати', example: 'At work, the first thing I do is switch on my computer.' },
+          { en: 'meet up with', ua: 'зустрічатися з', example: 'After work I like to meet up with friends for dinner.' },
+          { en: 'go out', ua: 'кудись піти, розважитися', example: 'On Friday evenings we usually go out.' },
+          { en: 'time to myself', ua: 'час для себе', example: 'I\'d like to have a bit more time to myself.' },
+          { en: 'looking after', ua: 'доглядати', example: 'I spend a lot of time looking after my family.' },
+          { en: 'part-time', ua: 'неповний робочий день', example: 'I\'d like to get a part-time job.' },
+          { en: 'explore', ua: 'досліджувати', example: 'I would like to explore the country a bit more.' },
+          { en: 'takeaways', ua: 'їжа на винос', example: 'We eat too many takeaways.' }
+        ]
+      }
+    ]
+  }
 ];
 
 /* Ключ набору: «A2 6B» */
