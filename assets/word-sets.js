@@ -613,6 +613,61 @@ const WORD_SETS = [
       }
     ]
   }
+  ,
+  {
+    level: 'A2',
+    lesson: '4B',
+    title: 'A2 · 4B What\'s in a number?',
+    parts: [
+      {
+        title: 'Кількість (amounts)',
+        words: [
+          { en: 'exactly', ua: 'рівно, точно', example: 'There were exactly twelve people in class.' },
+          { en: 'about', ua: 'приблизно, близько', example: 'It\'s about one kilometre from here to my home.' },
+          { en: 'nearly', ua: 'майже', example: 'I have nearly 200 Instagram followers.' },
+          { en: 'almost', ua: 'майже', example: 'My phone is almost two years old.' },
+          { en: 'just under', ua: 'трохи менше ніж', example: '99 is just under a hundred.' },
+          { en: 'just over', ua: 'трохи більше ніж', example: 'I know just over 100 English words.' },
+          { en: 'under', ua: 'менше ніж', example: 'A five-minute shower uses under 100 litres of water.' },
+          { en: 'over', ua: 'понад, більше ніж', example: 'Today over 5 billion people have a phone.' },
+          { en: 'average', ua: 'середній, пересічний', example: 'The average person takes about 7,500 steps a day.' },
+          { en: 'per', ua: 'на (кожен), за', example: 'They eat 350 slices of pizza per second!' }
+        ]
+      },
+      {
+        title: 'Числа (numbers)',
+        words: [
+          { en: 'a hundred', ua: 'сто', example: 'A bath uses about a hundred litres of water.' },
+          { en: 'a thousand', ua: 'тисяча', example: '998 is just under a thousand.' },
+          { en: 'a million', ua: 'мільйон', example: 'Over a million people live in this city.' },
+          { en: 'a billion', ua: 'мільярд', example: 'There are about a billion bicycles in the world.' },
+          { en: 'point', ua: 'кома (у десяткових числах)', example: 'Americans eat ten point four kilograms of pizza a year.' },
+          { en: 'a quarter', ua: 'чверть', example: 'The Sahara Desert covers over a quarter of Africa.' },
+          { en: 'half', ua: 'половина', example: 'I walked for an hour and a half.' },
+          { en: 'litre', ua: 'літр', example: 'To make a car uses 148,000 litres of water.' },
+          { en: 'kilogram', ua: 'кілограм', example: 'She eats about one kilogram of fruit a week.' },
+          { en: 'kilometre', ua: 'кілометр', example: 'It\'s ten kilometres from the city centre to the airport.' },
+          { en: 'steps', ua: 'кроки', example: 'I usually take about 7,500 steps a day.' },
+          { en: 'lifetime', ua: '(усе) життя', example: 'An average person drinks 75,900 cups of tea in their lifetime!' }
+        ]
+      },
+      {
+        title: 'Питання з How (how + adjective)',
+        words: [
+          { en: 'How much', ua: 'Скільки (незлічуване; ціна)?', example: 'How much water do we use to make a pair of jeans?' },
+          { en: 'How many', ua: 'Скільки (злічуване)?', example: 'How many hours do you usually sleep?' },
+          { en: 'How old', ua: 'Скільки років?', example: 'How old is your son now?' },
+          { en: 'How tall', ua: 'Якого зросту? Яка висота?', example: 'How tall is the Eiffel Tower?' },
+          { en: 'How far', ua: 'Як далеко?', example: 'How far is it from the station to your house?' },
+          { en: 'How long', ua: 'Як довго? Скільки часу?', example: 'How long do you wait at a traffic light?' },
+          { en: 'How big', ua: 'Наскільки великий?', example: 'How big is your car?' },
+          { en: 'How high', ua: 'Яка висота?', example: 'How high is that building?' },
+          { en: 'Not much', ua: 'Небагато (незлічуване)', example: 'How much money do we need? Not much.' },
+          { en: 'Not many', ua: 'Небагато (злічуване)', example: 'How many people were there? Not many.' }
+        ]
+      }
+    ]
+  }
 ];
 
 /* Ключ набору: «A2 6B» */

@@ -1495,6 +1495,166 @@ const LESSON_REVIEWS = [
       ]
     }
   }
+  ,
+  {
+    level: 'A2',
+    lesson: '4B',
+    title: 'A2 · 4B What\'s in a number?',
+    rules: [
+      {
+        title: 'How much чи How many?',
+        text: '**How much** + незлічуване (water, money, time, coffee). **How many** + злічуване у множині (cars, hours, people).',
+        examples: [
+          '*How **much** water is there in the human body?*',
+          '*How **many** countries are there in Europe?*',
+          '**How much** без іменника — ціна або вага: *How much is that phone? — It\'s sixty euros.*',
+          'Короткі відповіді: *Not much. / Not many. / A lot!*'
+        ]
+      },
+      {
+        title: 'How + прикметник',
+        text: 'Питаємо про вік, розмір, відстань, час: **How old / tall / big / high / far / long …?**',
+        examples: [
+          '*How **old** are your children?*',
+          '*How **tall** is the Eiffel Tower?*',
+          '*How **far** is your home from the station?* — *Not far.*',
+          '*How **long** do elephants live?* ❌ *How long time*'
+        ]
+      },
+      {
+        title: 'Перепитати (check understanding)',
+        text: 'Не почув число? Коротке питання: **Sorry, how …?**',
+        examples: [
+          '*The class is fifteen euros an hour.* — *Sorry, **how much**?*',
+          '*About seven.* — *Sorry, **how many**?*',
+          '*The lake is 300 metres deep.* — *Sorry, **how deep**?*'
+        ]
+      },
+      {
+        title: 'Кількість і числа',
+        text: '**just under** (98) · **nearly / almost** (98) · **about** (98–102) · **exactly** (100) · **just over** (102) · **over** (140) · **under** (70).',
+        examples: [
+          '**272** = two hundred **and** seventy-two',
+          '**4,490** = four thousand four hundred **and** ninety (кома — для тисяч)',
+          '**2.46** = two **point** four six (крапка — для десяткових)',
+          '**three million**, **a billion** — без -s: ❌ *three millions*'
+        ]
+      }
+    ],
+    sections: [
+      {
+        title: 'Граматика: How much чи How many?',
+        intro: 'Злічуване чи незлічуване?',
+        items: [
+          { type:'choice', q:'How ___ water do we use to make a pair of jeans?', options:['much','many'], answer:0, explain:'water — незлічуване → **much**.' },
+          { type:'choice', q:'How ___ slices of pizza do they eat a day?', options:['much','many'], answer:1, explain:'slices — злічуване → **many**.' },
+          { type:'choice', q:'How ___ coffee do you drink every day?', options:['much','many'], answer:0, explain:'coffee → **much**.' },
+          { type:'choice', q:'How ___ text messages do you send?', options:['much','many'], answer:1, explain:'messages → **many**.' },
+          { type:'choice', q:'How ___ time do you study English?', options:['much','many'], answer:0, explain:'time → **much**.' },
+          { type:'choice', q:'How ___ brothers and sisters have you got?', options:['much','many'], answer:1, explain:'brothers → **many**.' },
+          { type:'choice', q:'How ___ traffic was there this morning?', options:['much','many'], answer:0, explain:'traffic — незлічуване → **much**.' },
+          { type:'choice', q:'How ___ is this watch? — It\'s £350.', options:['much','many'], answer:0, explain:'Ціна → **How much**.' }
+        ]
+      },
+      {
+        title: 'Граматика: How + прикметник',
+        intro: 'Обери слово, яке підходить до відповіді.',
+        items: [
+          { type:'choice', q:'How ___ is that building? — 150 metres.', options:['high','far','many'], answer:0, explain:'**How high**.' },
+          { type:'choice', q:'How ___ children does she have? — Three.', options:['old','tall','many'], answer:2, explain:'**How many children**.' },
+          { type:'choice', q:'How ___ is your car? Can all five of us get in?', options:['big','much','old'], answer:0, explain:'Розмір → **How big**.' },
+          { type:'choice', q:'How ___ is it from the station to your house?', options:['much','far','tall'], answer:1, explain:'Відстань → **How far**.' },
+          { type:'choice', q:'How ___ is your son now? — He\'s seven.', options:['many','long','old'], answer:2, explain:'Вік → **How old**.' },
+          { type:'choice', q:'How ___ was the meeting? — Four hours.', options:['long','far','much'], answer:0, explain:'Час → **How long**.' },
+          { type:'choice', q:'How ___ is your brother? — He\'s two metres.', options:['high','tall','big'], answer:1, explain:'Зріст людини → **How tall**.' },
+          { type:'choice', q:'Which is correct?', options:['How long time do you wait?','How long do you wait?','How many time do you wait?'], answer:1, explain:'**How long** — без time.' }
+        ]
+      },
+      {
+        title: 'Граматика: доповни розмову',
+        intro: 'Одне слово в кожен пропуск.',
+        items: [
+          { type:'gap', q:'A: I\'m at the station. How ___ is it to your house? B: About ten minutes by bus.', hint:'1 слово', answer:['far'], explain:'**How far is it …?**' },
+          { type:'gap', q:'A: And how ___ does it take to walk? B: About half an hour.', hint:'1 слово', answer:['long'], explain:'**How long does it take?**' },
+          { type:'gap', q:'A: The bus, then. How ___ is the ticket?', hint:'1 слово', answer:['much'], explain:'Ціна → **How much**.' },
+          { type:'gap', q:'B: Not ___. It\'s only a pound, I think.', hint:'1 слово', answer:['much'], explain:'**Not much.**' },
+          { type:'gap', q:'A: And how ___ stops before I get off? B: Four or five.', hint:'1 слово', answer:['many'], explain:'stops → **How many**.' },
+          { type:'gap', q:'A: The lake is 300 metres deep. B: Sorry, how ___?', hint:'1 слово', answer:['deep'], explain:'Перепитуємо: **Sorry, how deep?**' }
+        ]
+      },
+      {
+        title: 'Граматика: склади питання',
+        intro: 'Напиши питання з цих слів (слова розділені «/»). Знак питання можна не ставити.',
+        items: [
+          { type:'gap', q:'How / coffee / you / drink / every day? — A lot!', hint:'питання', answer:['How much coffee do you drink every day'], explain:'**How much coffee do you drink every day?**' },
+          { type:'gap', q:'How / states / be / there / the USA? — Fifty, I think.', hint:'питання', answer:['How many states are there in the USA'], explain:'**How many states are there in the USA?**' },
+          { type:'gap', q:'How / be / your parents? — Sixty and fifty-six.', hint:'питання', answer:['How old are your parents'], explain:'**How old are your parents?**' },
+          { type:'gap', q:'How / be / you? — 1.7 metres.', hint:'питання', answer:['How tall are you'], explain:'**How tall are you?**' },
+          { type:'gap', q:'How / money / you / got? — Ten euros.', hint:'питання', answer:['How much money have you got','How much money have you'], explain:'**How much money have you got?**' },
+          { type:'gap', q:'How / be / your / last holiday? — It was two weeks.', hint:'питання', answer:['How long was your last holiday'], explain:'**How long was your last holiday?**' }
+        ]
+      },
+      {
+        title: 'Лексика: кількість',
+        intro: 'Обери правильне слово.',
+        items: [
+          { type:'choice', q:'49 is ___ fifty.', options:['under','over','exactly'], answer:0, explain:'49 < 50 → **under**.' },
+          { type:'choice', q:'998–1002 is ___ a thousand.', options:['exactly','about','over'], answer:1, explain:'Приблизно → **about**.' },
+          { type:'choice', q:'300 is ___ three hundred.', options:['nearly','exactly','just over'], answer:1, explain:'Рівно → **exactly**.' },
+          { type:'choice', q:'712 is ___ seven hundred.', options:['over','under','nearly'], answer:0, explain:'712 > 700 → **over**.' },
+          { type:'choice', q:'99 is just ___ a hundred.', options:['over','under','about'], answer:1, explain:'**just under**.' },
+          { type:'choice', q:'We check our phones 96 times a day — ___ 100 times.', options:['nearly','just over','exactly'], answer:0, explain:'96 → **nearly** 100.' },
+          { type:'choice', q:'We spend 171 minutes on the phone — ___ 170 minutes.', options:['nearly','just over','under'], answer:1, explain:'171 → **just over** 170.' },
+          { type:'choice', q:'One billion is ___ 1,000,000,000.', options:['about','exactly','nearly'], answer:1, explain:'**exactly**.' }
+        ]
+      },
+      {
+        title: 'Лексика: як читати числа',
+        intro: 'Обери правильний варіант.',
+        items: [
+          { type:'choice', q:'272', options:['two hundred seventy-two','two hundred and seventy-two','two hundreds and seventy-two'], answer:1, explain:'Після hundred — **and**.' },
+          { type:'choice', q:'1.4', options:['one point four','one comma four','one and four'], answer:0, explain:'Десяткові — **point**.' },
+          { type:'choice', q:'3,000,000', options:['three millions','three million','three of million'], answer:1, explain:'**million** без -s.' },
+          { type:'choice', q:'In 2018, three ___ five seven two billion viewers watched the World Cup.', options:['and','point','a'], answer:1, explain:'3.572 → **three point five seven two**.' },
+          { type:'choice', q:'What was life like ___ hundred years ago?', options:['—','and','a'], answer:2, explain:'**a hundred**.' },
+          { type:'choice', q:'Over seventy-five and ___ half million people visit Paris every year.', options:['—','a','point'], answer:1, explain:'**and a half**.' },
+          { type:'choice', q:'Which is correct in English?', options:['3.776 metres','3,776 metres'], answer:1, explain:'Кома — для тисяч: **3,776**.' }
+        ]
+      },
+      {
+        title: 'Читання: як ми проводимо життя',
+        intro: 'У Великій Британії пересічна людина живе ~81 рік, спить 26 років і 7 місяців, дивиться ТБ 8 років і 6 місяців, читає 540 книжок, п\'є 75,900 чашок чаю, сміється 3 місяці і каже понад 4,200 слів на день.',
+        items: [
+          { type:'choice', q:'The average person in the UK lives until they\'re ___ 80.', options:['just over','just under','exactly'], answer:0, explain:'81 → **just over** 80.' },
+          { type:'choice', q:'How many books do people read?', options:['nearly 500','540','over 1,000'], answer:1, explain:'**540 books**.' },
+          { type:'choice', q:'How long do people laugh?', options:['three weeks','three months','three years'], answer:1, explain:'**three months**.' },
+          { type:'choice', q:'How many words does an average person say a day?', options:['about 420','over 4,200','exactly 42,000'], answer:1, explain:'**over 4,200 words a day**.' }
+        ]
+      }
+    ],
+    speaking: {
+      intro: 'Відповідай уголос (можна записати на телефон). Використовуй about, nearly, just over, exactly. Попроси когось поставити тобі ці питання й потренуйся перепитувати: Sorry, how many?',
+      questions: [
+        'How many hours do you usually sleep?',
+        'How much coffee or tea do you drink a day?',
+        'How much time do you study English every week?',
+        'How far do you walk every day? How many steps?',
+        'How many text messages do you send a day?',
+        'How far is it from your home to your work or school? How long does it take?',
+        'Find three interesting numbers or statistics on the internet and say them out loud.'
+      ],
+      phrases: [
+        'About seven. / Nearly eight. / Just over two hours.',
+        'Exactly three.',
+        'Not much. / Not many. / Not far. / Not long.',
+        'A lot!',
+        'Sorry, how many? / Sorry, how much? / Sorry, how far?',
+        'Sorry, could you say that again?',
+        'It takes about twenty minutes.',
+        'I think it\'s about …'
+      ]
+    }
+  }
 ];
 
 /* Знайти повторення за назвою уроку: «B2 Lesson 1B», «B2 1B», «1B». */
