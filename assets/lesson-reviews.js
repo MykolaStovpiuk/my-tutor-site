@@ -1355,6 +1355,146 @@ const LESSON_REVIEWS = [
       ]
     }
   }
+  ,
+  {
+    level: 'A2',
+    lesson: '5D',
+    title: 'A2 · 5D How was your weekend?',
+    rules: [
+      {
+        title: 'Де стоїть прикметник',
+        text: 'Прикметник стоїть **перед іменником** або **після be, look, feel**.',
+        examples: [
+          '*Berlin is a **large city**.* ❌ *a city large*',
+          '*The film **was great**.* · *Those jeans **look nice**.* · *I **feel hungry**.*',
+          'Між прикметниками **and не ставимо**: *a fantastic new car* ❌ *a fantastic and new car*',
+          'Прикметник **не має множини**: *black shoes* ❌ *blacks shoes*'
+        ]
+      },
+      {
+        title: 'Модифікатори: сильніше чи слабше',
+        text: '**so, really, very** — підсилюють. **quite** (досить), **a bit** (трохи) — послаблюють.',
+        examples: [
+          '*This city is **so / really / very** busy.*',
+          '*Sam is **quite** angry.* · *Sam is **a bit** tired.*',
+          '**a bit** — лише з негативними прикметниками: *It\'s **a bit** boring.* ❌ *a bit good*',
+          '❌ *so much tired* → ✅ ***so** tired*'
+        ]
+      },
+      {
+        title: 'too — занадто (це проблема)',
+        text: '**too** + прикметник = більше, ніж треба. Не плутай з very.',
+        examples: [
+          '*This city is **too** noisy. I can\'t sleep.*',
+          '*This bed is **too** hard for me.*',
+          '❌ *This food is too delicious.* → ✅ *This food is **really** delicious.*'
+        ]
+      },
+      {
+        title: 'Як говорити про вихідні',
+        text: 'Питання і відповіді з уроку.',
+        examples: [
+          '*How was your weekend?* — *It was a really great weekend. / It was a bit boring.*',
+          '*What did you do?* — *Nothing special. / I went for a walk. / I stayed at home.*',
+          '*Who did you go with?* — *With some friends / my family.*',
+          '*When did you get home?* — *Really late, after midnight, I think.*'
+        ]
+      }
+    ],
+    sections: [
+      {
+        title: 'Граматика: виправ помилку',
+        intro: 'Обери правильний варіант.',
+        items: [
+          { type:'choice', q:'That\'s a watch very beautiful. → That\'s ___.', options:['a very beautiful watch','beautiful very watch','very watch beautiful'], answer:0, explain:'Прикметник перед іменником: **a very beautiful watch**.' },
+          { type:'choice', q:'I\'m so much tired after that long walk. → I\'m ___ after that long walk.', options:['so really tired','much so tired','so tired'], answer:2, explain:'**so tired** — без much.' },
+          { type:'choice', q:'This film is a bit interesting. → This film is ___ interesting.', options:['bit','quite','too'], answer:1, explain:'a bit — лише з негативним; тут **quite**.' },
+          { type:'choice', q:'Ben\'s got two new and black phones. → Ben\'s got two ___ phones.', options:['new black','a new and a black','news and blacks'], answer:0, explain:'Без and і без множини: **new black**.' },
+          { type:'choice', q:'It\'s a street very long. → It\'s ___.', options:['a very long street','a long very street','a street long very'], answer:0, explain:'**a very long street**.' },
+          { type:'choice', q:'Could we have two coffees small, please? → two ___, please.', options:['small coffees','smalls coffees','coffees smalls'], answer:0, explain:'**two small coffees**.' },
+          { type:'choice', q:'These questions are too difficults. → These questions are too ___.', options:['difficult','difficults','much difficult'], answer:0, explain:'Прикметник без -s: **difficult**.' }
+        ]
+      },
+      {
+        title: 'Граматика: обери модифікатор',
+        intro: 'very, really, so, quite, a bit чи too? Іноді підходить лише один.',
+        items: [
+          { type:'choice', q:'I feel ___ relaxed today!', options:['really','too'], answer:0, explain:'Позитивне → **really**.' },
+          { type:'choice', q:'You look ___ well.', options:['very','too'], answer:0, explain:'**very well**; too — це проблема.' },
+          { type:'choice', q:'That party wasn\'t ___ good. The food was bad.', options:['very','quite'], answer:0, explain:'**wasn\'t very good** — не дуже добра.' },
+          { type:'choice', q:'I thought the food was ___ good.', options:['a bit','really'], answer:1, explain:'a bit не вживаємо з позитивним → **really good**.' },
+          { type:'choice', q:'The music was ___ loud. I couldn\'t talk to anyone.', options:['too','very much'], answer:0, explain:'Проблема → **too loud**.' },
+          { type:'choice', q:'Look at this phone. It\'s ___ nice.', options:['quite','a bit'], answer:0, explain:'Позитивне → **quite nice**.' },
+          { type:'choice', q:'It\'s ___ expensive. I can\'t buy it.', options:['too','quite'], answer:0, explain:'Не можу купити — проблема → **too**.' },
+          { type:'choice', q:'Dan\'s ___ bored with his job.', options:['a bit','too much'], answer:0, explain:'Негативне → **a bit bored**.' },
+          { type:'choice', q:'The menu is ___ boring!', options:['so','so much'], answer:0, explain:'**so boring** — без much.' },
+          { type:'choice', q:'The service is ___ slow, but the food is good.', options:['a bit','bit'], answer:0, explain:'Завжди **a bit**.' }
+        ]
+      },
+      {
+        title: 'Граматика: порядок слів',
+        intro: 'Напиши речення з цих слів у правильному порядку (крапку можна не ставити).',
+        items: [
+          { type:'gap', q:'restaurant / noisy / this / too / is', hint:'речення', answer:['This restaurant is too noisy'], explain:'**This restaurant is too noisy.**' },
+          { type:'gap', q:'was / boring / that / bit / book / a', hint:'речення', answer:['That book was a bit boring'], explain:'**That book was a bit boring.**' },
+          { type:'gap', q:'nice / looks / shirt / your', hint:'речення', answer:['Your shirt looks nice'], explain:'**Your shirt looks nice.**' },
+          { type:'gap', q:'a / Paris / beautiful / city / is', hint:'речення', answer:['Paris is a beautiful city'], explain:'**Paris is a beautiful city.**' },
+          { type:'gap', q:'really / the / was / good / party', hint:'речення', answer:['The party was really good'], explain:'**The party was really good.**' },
+          { type:'gap', q:'bed / hard / me / for / this / is / too', hint:'речення', answer:['This bed is too hard for me'], explain:'**This bed is too hard for me.**' },
+          { type:'gap', q:'evening / you / great / thank / a / for', hint:'речення', answer:['Thank you for a great evening'], explain:'**Thank you for a great evening.**' }
+        ]
+      },
+      {
+        title: 'Лист Іена: доповни',
+        intro: 'Слова: crowded, loud, too, amazing, excellent, best, really, enjoyed.',
+        items: [
+          { type:'gap', q:'The place was a bit ___ and very loud.', hint:'багато людей', answer:['crowded'], explain:'**a bit crowded**.' },
+          { type:'gap', q:'…a bit crowded and very ___.', hint:'гучний', answer:['loud'], explain:'**very loud**.' },
+          { type:'gap', q:'For me it was ___ much — too much noise, too many people.', hint:'занадто', answer:['too'], explain:'**too much**.' },
+          { type:'gap', q:'The band was really ___ and I\'m glad that I went.', hint:'неймовірний', answer:['amazing'], explain:'**really amazing**.' },
+          { type:'gap', q:'You missed an ___ concert, but we missed you too!', hint:'відмінний, на голосну', answer:['excellent'], explain:'**an excellent concert**.' },
+          { type:'gap', q:'Their hamburgers are the ___!', hint:'найкращі', answer:['best'], explain:'**the best**.' },
+          { type:'gap', q:'We played some online games. I ___ enjoyed that.', hint:'дуже', answer:['really'], explain:'**I really enjoyed that.**' }
+        ]
+      },
+      {
+        title: 'Лексика: вихідні',
+        intro: 'Обери правильне слово.',
+        items: [
+          { type:'choice', q:'On Saturday I went for a ___ in the park.', options:['walk','museum','fun'], answer:0, explain:'**go for a walk**.' },
+          { type:'choice', q:'I spent ___ with my family and my two children.', options:['money','time','fun'], answer:1, explain:'**spend time with**.' },
+          { type:'choice', q:'I took my dog for a ___.', options:['walk','party','home'], answer:0, explain:'**take the dog for a walk**.' },
+          { type:'choice', q:'On Sunday I had ___ with my friends.', options:['fun','funny','time'], answer:0, explain:'**have fun**.' },
+          { type:'choice', q:'How was your weekend? — ___. I stayed at home.', options:['Nothing special','Too special','Very nothing'], answer:0, explain:'**Nothing special.**' },
+          { type:'choice', q:'When did you get home? — Really late, ___ midnight.', options:['after','at','on'], answer:0, explain:'**after midnight**.' },
+          { type:'choice', q:'Who did you go ___?', options:['with','to','for'], answer:0, explain:'**Who did you go with?**' },
+          { type:'choice', q:'I ___ to a party on Saturday.', options:['went','go','did'], answer:0, explain:'Минулий час: **went**.' }
+        ]
+      }
+    ],
+    speaking: {
+      intro: 'Розкажи вголос про свої минулі вихідні (можна записати на телефон). Використовуй модифікатори: really, quite, a bit, too.',
+      questions: [
+        'How was your weekend?',
+        'What did you do on Saturday? And on Sunday?',
+        'Who did you go with?',
+        'When did you get home?',
+        'What was the best part of your weekend? Was anything a bit boring or too crowded?',
+        'Describe a perfect weekend for you.',
+        'Think of a restaurant or café in your town. Is it good? Why? Use at least three modifiers.'
+      ],
+      phrases: [
+        'It was a really great / fun / interesting weekend.',
+        'It was a bit boring / cold / hot.',
+        'Nothing special / much.',
+        'I stayed at home / spent time with my family / met a friend for coffee.',
+        'I went to the gym / for a walk / to a party / shopping.',
+        'With some friends / my family / my colleagues.',
+        'Really early / late, before nine / after midnight, I think.',
+        'The place was too crowded / too loud for me.'
+      ]
+    }
+  }
 ];
 
 /* Знайти повторення за назвою уроку: «B2 Lesson 1B», «B2 1B», «1B». */

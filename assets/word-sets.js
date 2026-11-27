@@ -562,6 +562,57 @@ const WORD_SETS = [
       }
     ]
   }
+  ,
+  {
+    level: 'A2',
+    lesson: '5D',
+    title: 'A2 · 5D How was your weekend?',
+    parts: [
+      {
+        title: 'Прикметники (adjectives)',
+        words: [
+          { en: 'all right', ua: 'нормальний, нормально', example: 'My weekend was all right, thanks.' },
+          { en: 'boring', ua: 'нудний', example: 'Saturdays are great, but Sundays are boring.' },
+          { en: 'busy', ua: 'зайнятий; людний', example: 'It was very nice, a bit busy but good.' },
+          { en: 'fun', ua: 'веселий, веселощі', example: 'It was a really fun weekend.' },
+          { en: 'lovely', ua: 'чудовий, приємний', example: 'We had a lovely day at the beach.' },
+          { en: 'crowded', ua: 'переповнений (людьми)', example: 'The place was a bit crowded and very loud.' },
+          { en: 'loud', ua: 'гучний', example: 'The music was too loud.' },
+          { en: 'amazing', ua: 'неймовірний', example: 'The band was really amazing.' },
+          { en: 'excellent', ua: 'відмінний', example: 'You missed an excellent concert!' },
+          { en: 'delicious', ua: 'смачний', example: 'The food at the Greek place is delicious.' },
+          { en: 'tired', ua: 'втомлений', example: 'I\'m so tired after that long walk.' },
+          { en: 'relaxed', ua: 'розслаблений', example: 'I feel really relaxed today.' }
+        ]
+      },
+      {
+        title: 'Модифікатори (modifiers)',
+        words: [
+          { en: 'very', ua: 'дуже', example: 'My weekend was very nice.' },
+          { en: 'really', ua: 'справді, дуже', example: 'It was a really great weekend.' },
+          { en: 'so', ua: 'такий, так (дуже)', example: 'I\'m so happy!' },
+          { en: 'quite', ua: 'досить', example: 'It was quite good.' },
+          { en: 'a bit', ua: 'трохи (з негативним)', example: 'It was a bit boring.' },
+          { en: 'too', ua: 'занадто (проблема)', example: 'This city is too noisy. I can\'t sleep.' }
+        ]
+      },
+      {
+        title: 'Що ми робимо на вихідних (weekend activities)',
+        words: [
+          { en: 'go for a walk', ua: 'піти на прогулянку', example: 'On Saturday I want to go for a walk in the park.' },
+          { en: 'spend time with', ua: 'проводити час з', example: 'I spend time with my family at the weekend.' },
+          { en: 'take the dog for a walk', ua: 'вигулювати собаку', example: 'Every morning I take the dog for a walk.' },
+          { en: 'go to a museum', ua: 'піти в музей', example: 'Let\'s go to a museum on Saturday.' },
+          { en: 'stay at home', ua: 'залишатися вдома', example: 'I usually stay at home on Sundays.' },
+          { en: 'meet a friend for coffee', ua: 'зустрітися з другом на каву', example: 'I want to meet a friend for coffee tomorrow.' },
+          { en: 'go to a party', ua: 'піти на вечірку', example: 'I want to go to a party on Saturday.' },
+          { en: 'have fun', ua: 'веселитися, гарно провести час', example: 'I always have fun with my cousins.' },
+          { en: 'Nothing special', ua: 'Нічого особливого', example: 'What did you do? Nothing special.' },
+          { en: 'after midnight', ua: 'після півночі', example: 'We got home after midnight.' }
+        ]
+      }
+    ]
+  }
 ];
 
 /* Ключ набору: «A2 6B» */
