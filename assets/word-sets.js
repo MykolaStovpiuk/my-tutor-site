@@ -668,6 +668,60 @@ const WORD_SETS = [
       }
     ]
   }
+  ,
+  {
+    level: 'A2',
+    lesson: '7C',
+    title: 'A2 · 7C Phone for information',
+    parts: [
+      {
+        title: 'Телефонуємо (phoning)',
+        words: [
+          { en: 'call', ua: 'дзвонити, телефонувати', example: 'I need to call the leisure centre.' },
+          { en: 'phone', ua: 'телефонувати', example: 'I need to phone the bank, but I can\'t find the number.' },
+          { en: 'ring', ua: 'дзвонити (брит.)', example: 'I\'ll ring you tomorrow.' },
+          { en: 'call back', ua: 'передзвонити', example: 'She\'s busy now. Can you call back later?' },
+          { en: 'mobile', ua: 'мобільний телефон', example: 'Call me on my mobile.' },
+          { en: 'smartphone', ua: 'смартфон', example: 'I bought a new smartphone because my other one stopped working.' },
+          { en: 'landline', ua: 'стаціонарний телефон', example: 'The sound is really bad. Can you call me on the landline?' },
+          { en: 'hold on', ua: 'зачекати (на лінії)', example: 'Could you hold on a minute?' },
+          { en: 'leave a message', ua: 'залишити повідомлення', example: 'Please leave a message after the tone.' },
+          { en: 'send', ua: 'надіслати', example: 'Just send a message to 9813 for more information.' },
+          { en: 'delete', ua: 'видалити', example: 'Sorry, I deleted your last message by mistake.' },
+          { en: 'voicemail', ua: 'голосова пошта', example: 'I almost never leave messages on voicemail.' },
+          { en: 'double', ua: 'дві однакові цифри поспіль', example: 'My number is six nine three oh double two.' },
+          { en: 'oh', ua: 'нуль (у номері телефону)', example: 'It\'s oh nine seven, four five six.' }
+        ]
+      },
+      {
+        title: 'Місця (places)',
+        words: [
+          { en: 'leisure centre', ua: 'спортивно-розважальний центр', example: 'The leisure centre opens at 7 a.m.' },
+          { en: 'ticket office', ua: 'каса', example: 'You can buy tickets online or at the ticket office.' },
+          { en: 'hairdresser\'s', ua: 'перукарня', example: 'I need to call the hairdresser\'s to book a time.' },
+          { en: 'spa', ua: 'спа', example: 'Do I need to book the spa before I come?' },
+          { en: 'gym', ua: 'спортзал', example: 'The gym is open from six in the morning.' },
+          { en: 'repair company', ua: 'ремонтна компанія', example: 'My washing machine stopped working, so I phoned a repair company.' }
+        ]
+      },
+      {
+        title: 'Фрази для дзвінка',
+        words: [
+          { en: 'How can I help', ua: 'Чим можу допомогти?', example: 'Hello, this is the leisure centre. How can I help you?' },
+          { en: 'You\'re speaking to', ua: 'З вами говорить…', example: 'You\'re speaking to Simon.' },
+          { en: 'I\'m calling about', ua: 'Я телефоную щодо…', example: 'I\'m calling about the swimming classes.' },
+          { en: 'Could you tell me', ua: 'Чи не могли б ви сказати…', example: 'Could you tell me the opening times?' },
+          { en: 'Just a moment', ua: 'Хвилинку', example: 'Just a moment, please.' },
+          { en: 'Let me check', ua: 'Дайте перевірю', example: 'Three and six. Let me check.' },
+          { en: 'Did you say', ua: 'Ви сказали…?', example: 'Did you say 9.30?' },
+          { en: 'Sorry about that', ua: 'Вибачте за це', example: 'Sorry about that. Yes, we have some tickets.' },
+          { en: 'Thank you for waiting', ua: 'Дякую, що зачекали', example: 'Hello? Thank you for waiting.' },
+          { en: 'anything else', ua: 'ще щось', example: 'Can I help you with anything else?' },
+          { en: 'that\'s all', ua: 'це все', example: 'No, that\'s all. Thank you for your help.' }
+        ]
+      }
+    ]
+  }
 ];
 
 /* Ключ набору: «A2 6B» */

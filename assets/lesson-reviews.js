@@ -1655,6 +1655,138 @@ const LESSON_REVIEWS = [
       ]
     }
   }
+  ,
+  {
+    level: 'A2',
+    lesson: '7C',
+    title: 'A2 · 7C Phone for information',
+    rules: [
+      {
+        title: 'Якщо ти телефонуєш (caller)',
+        text: 'Скажи, чому дзвониш, попроси інформацію, перепитай і подякуй.',
+        examples: [
+          '*I\'m **calling about** swimming lessons.* · *I\'m **calling to ask** about tickets.*',
+          '***Could you tell me** the opening and closing times?*',
+          '*I **have another** question.* · *I\'ve got **some more** questions.*',
+          '*Let me check. **Did you say** 9.30?* · *Sorry, **could you say that again**?*',
+          '*No, **that\'s all**, thank you.* · *I think **that\'s everything**.* · ***Thank you for your help.***'
+        ]
+      },
+      {
+        title: 'Якщо ти відповідаєш (receptionist)',
+        text: 'Привітайся, попроси зачекати, перепроси і заверши розмову.',
+        examples: [
+          '*Hello, **this is** Mills Leisure Centre.* (не *here is*)',
+          '***You\'re speaking to** Simon. **How can I help** (you)?*',
+          '***What would you like to know?***',
+          '*Sorry, could you **hold on** a minute? / **Just a moment**.* → ***Thank you for waiting.***',
+          '*(I\'m) **sorry about that**.*',
+          '*Can I help you with **anything else**? / Is there anything else?* → ***Thank you for calling.***'
+        ]
+      },
+      {
+        title: 'Номери телефону',
+        text: 'Цифри кажемо по одній. **0** = **oh**, дві однакові поспіль = **double**.',
+        examples: [
+          '*693022* = *six nine three **oh double** two*',
+          '*Call me on my **mobile** / **landline**.*',
+          '*Please **leave** a message* (не *send*) *… so we can **call you back**.*'
+        ]
+      }
+    ],
+    sections: [
+      {
+        title: 'Фрази: хто це каже і навіщо?',
+        intro: 'Обери, для чого кажуть цю фразу.',
+        items: [
+          { type:'choice', q:'Hello, this is the spa.', options:['to start the call','to ask the caller to wait','to end the call'], answer:0, explain:'Початок розмови.' },
+          { type:'choice', q:'Sorry, could you hold on a minute?', options:['to apologise','to ask the caller to wait','to start the call'], answer:1, explain:'**hold on** — зачекати.' },
+          { type:'choice', q:'Thank you for calling.', options:['to end the call','to start the call','to apologise'], answer:0, explain:'Кінець розмови.' },
+          { type:'choice', q:'(I\'m) sorry about that.', options:['to apologise','to end the call','to ask the caller to wait'], answer:0, explain:'Вибачення.' },
+          { type:'choice', q:'Just a moment.', options:['to ask the caller to wait','to end the call','to apologise'], answer:0, explain:'Попросити зачекати.' },
+          { type:'choice', q:'Is there anything else?', options:['to start the call','to end the call','to apologise'], answer:1, explain:'Перед завершенням.' },
+          { type:'choice', q:'You\'re speaking to Simon.', options:['to start the call','to ask the caller to wait','to end the call'], answer:0, explain:'Представляємося на початку.' }
+        ]
+      },
+      {
+        title: 'Граматика розмови: обери правильно',
+        intro: 'Розмова з Tickets GXQ.',
+        items: [
+          { type:'choice', q:'Hello, ___ is Tickets GXQ.', options:['this','here'], answer:0, explain:'**This is …**' },
+          { type:'choice', q:'You ___ to Sheila.', options:['speak','\'re speaking'], answer:1, explain:'**You\'re speaking to …**' },
+          { type:'choice', q:'Hi. I\'m calling ___ about tickets for the festival.', options:['to ask','ask'], answer:0, explain:'**calling to ask**.' },
+          { type:'choice', q:'What ___ you like to know?', options:['do','would'], answer:1, explain:'**What would you like to know?**' },
+          { type:'choice', q:'Let me ___. Hold on a minute.', options:['check','to check'], answer:0, explain:'**Let me check** — без to.' },
+          { type:'choice', q:'Sorry about ___. Yes, we have some tickets.', options:['that','it'], answer:0, explain:'**Sorry about that.**' },
+          { type:'choice', q:'How much? ___ you say eighteen?', options:['Do','Did'], answer:1, explain:'**Did you say …?**' },
+          { type:'choice', q:'I think I\'ll leave it. ___ you for your help.', options:['Thanks','Thank'], answer:1, explain:'**Thank you for your help.**' },
+          { type:'choice', q:'Is there anything ___?', options:['else','extra'], answer:0, explain:'**anything else**.' },
+          { type:'choice', q:'No, I think that\'s ___.', options:['everything','all things'], answer:0, explain:'**that\'s everything**.' }
+        ]
+      },
+      {
+        title: 'Виправ помилку',
+        intro: 'Напиши правильну фразу (крапку чи знак питання можна не ставити).',
+        items: [
+          { type:'gap', q:'How I can help you?', hint:'фраза', answer:['How can I help you'], explain:'**How can I help you?**' },
+          { type:'gap', q:'I call about the two-for-one offer.', hint:'фраза', answer:['I\'m calling about the two-for-one offer','I am calling about the two-for-one offer','I\'m calling about the two for one offer'], explain:'**I\'m calling about …**' },
+          { type:'gap', q:'What do you like to know?', hint:'фраза', answer:['What would you like to know'], explain:'**What would you like to know?**' },
+          { type:'gap', q:'You could hold on a minute?', hint:'фраза', answer:['Could you hold on a minute'], explain:'**Could you hold on a minute?**' },
+          { type:'gap', q:'Thank you for wait.', hint:'фраза', answer:['Thank you for waiting'], explain:'**Thank you for waiting.**' },
+          { type:'gap', q:'I have other question.', hint:'фраза', answer:['I have another question'], explain:'**I have another question.**' },
+          { type:'gap', q:'No, that all, thank you.', hint:'фраза', answer:['No, that\'s all, thank you','No that\'s all thank you','No, that is all, thank you'], explain:'**No, that\'s all, thank you.**' },
+          { type:'gap', q:'Thank you calling.', hint:'фраза', answer:['Thank you for calling'], explain:'**Thank you for calling.**' }
+        ]
+      },
+      {
+        title: 'Розмова в leisure centre: доповни',
+        intro: 'Слова: I\'m phoning, tell me, another, that\'s all, your help.',
+        items: [
+          { type:'gap', q:'A: Hello, this is the leisure centre. How can I help you? B: Hi. ___ to ask about the swimming pool.', hint:'2 слова', answer:['I\'m phoning','I am phoning'], explain:'**I\'m phoning to ask about …**' },
+          { type:'gap', q:'B: Could you ___ the opening times?', hint:'2 слова', answer:['tell me'], explain:'**Could you tell me …?**' },
+          { type:'gap', q:'B: Yes, I have ___ question. How much does it cost to swim there?', hint:'1 слово', answer:['another'], explain:'**another question**.' },
+          { type:'gap', q:'A: Is there anything else? B: No, ___.', hint:'2 слова', answer:['that\'s all','that is all'], explain:'**No, that\'s all.**' },
+          { type:'gap', q:'B: Thank you for ___.', hint:'2 слова', answer:['your help'], explain:'**Thank you for your help.**' }
+        ]
+      },
+      {
+        title: 'Лексика: телефон',
+        intro: 'Обери правильне слово.',
+        items: [
+          { type:'choice', q:'The sound is really bad. Can you call me on the ___?', options:['moment','second','landline'], answer:2, explain:'**landline** — стаціонарний.' },
+          { type:'choice', q:'Please ___ a message after the tone.', options:['leave','call','ring'], answer:0, explain:'**leave a message**.' },
+          { type:'choice', q:'Can you ___ a moment, please?', options:['call','hold','delete'], answer:1, explain:'**hold (on) a moment**.' },
+          { type:'choice', q:'Can you call Gina ___ as soon as possible?', options:['landline','mobile','back'], answer:2, explain:'**call back** — передзвонити.' },
+          { type:'choice', q:'To ___ this message, press three.', options:['ring','delete','phone'], answer:1, explain:'**delete** — видалити.' },
+          { type:'choice', q:'I need to ___ the bank, but I can\'t find the number.', options:['phone','delete','send'], answer:0, explain:'**phone** — зателефонувати.' },
+          { type:'choice', q:'Just ___ a message to 9813 for more information.', options:['send','leave','ring'], answer:0, explain:'SMS → **send a message**.' },
+          { type:'choice', q:'How do we say 0644 on the phone?', options:['zero six double four','oh six double four','oh six four double'], answer:1, explain:'0 = **oh**, 44 = **double four**.' }
+        ]
+      }
+    ],
+    speaking: {
+      intro: 'Розіграй телефонні розмови вголос (можна з кимось або сам за двох). Використовуй дружню інтонацію.',
+      questions: [
+        'How do you usually contact a gym, a hairdresser\'s or a cinema: personally, on the phone, online or by text?',
+        'When was the last time you phoned a company? Why did you call?',
+        'Do you like automated messages when you call a company? Why / Why not?',
+        'You are the caller. Phone a leisure centre and ask about swimming classes today: times, price, do you need to book?',
+        'You are the receptionist. Answer the call, ask the caller to wait, and end the call politely.',
+        'Phone a cinema. Ask about film times and ticket prices. Check one number: "Did you say …?"',
+        'Say your phone number (or an invented one) in English, using "oh" and "double".'
+      ],
+      phrases: [
+        'Hello, this is … You\'re speaking to …',
+        'How can I help you?',
+        'I\'m calling about … / I\'m phoning to ask about …',
+        'Could you tell me the opening times?',
+        'Let me check. Did you say …?',
+        'Sorry, could you hold on a minute? / Thank you for waiting.',
+        'I have another question.',
+        'No, that\'s all. Thank you for your help. / Thank you for calling.'
+      ]
+    }
+  }
 ];
 
 /* Знайти повторення за назвою уроку: «B2 Lesson 1B», «B2 1B», «1B». */
