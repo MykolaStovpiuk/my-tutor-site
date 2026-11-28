@@ -2221,6 +2221,157 @@ const LESSON_REVIEWS = [
       ]
     }
   }
+  ,
+  {
+    level: 'B1',
+    lesson: '4A',
+    title: 'B1 · 4A Rules for success',
+    rules: [
+      {
+        title: 'have to / need to / must',
+        text: 'Правила і те, що **необхідно**: вибору немає або це дуже сильна порада. У стверджувальних реченнях мають майже однакове значення.',
+        examples: [
+          '*You **must** talk to your manager about the problem.*',
+          '*We **have to** pay tax on the money we earn.*',
+          '*I **need to** get up early to catch my flight.*',
+          '*Минуле: We **had to** leave early yesterday.* (не *musted*)'
+        ]
+      },
+      {
+        title: 'don\'t have to / needn\'t ≠ mustn\'t',
+        text: '**don\'t have to / needn\'t / don\'t need to** — **не обов\'язково**, але можна, якщо хочеш. **mustn\'t** — **не можна**, заборонено.',
+        examples: [
+          '*You **don\'t have to** finish that report today. Tomorrow will be fine.*',
+          '*You **needn\'t** worry too much about that.*',
+          '*You **mustn\'t** use your mobile phone on the plane.* (заборонено)'
+        ]
+      },
+      {
+        title: 'should / shouldn\'t',
+        text: 'Порада: **should** — це гарна ідея, **shouldn\'t** — погана ідея.',
+        examples: [
+          '*You **should** come to work in smart clothes.*',
+          '*You **shouldn\'t** arrive late to meetings.*',
+          '***Should** I wear a tie?*'
+        ]
+      },
+      {
+        title: 'Форма дієслова',
+        text: 'Після **must, should, needn\'t, mustn\'t** — дієслово **без to**. Після **have to, need to** — з to.',
+        examples: [
+          '*We **must get** there on time.* (не *must to get*)',
+          '*You **should ask** Helen.* (не *should to ask*)',
+          '*You **have to know** what you want.*'
+        ]
+      },
+      {
+        title: 'Лист із порадою (неформальний)',
+        text: 'Порядок порад: **Firstly, … Next, … Lastly, …** Сильна порада: **you need to / you have to / make sure**. Пропозиція: **Try to…, Why not try…?, How about…?, Maybe you can…**',
+        examples: [
+          '*Firstly, you **need to** work out what you really want to do.*',
+          '*Why not **try** talking to people? How about **doing** some work experience?*',
+          '*Lastly, **make sure** you think carefully. Don\'t be afraid **of** change.*'
+        ]
+      }
+    ],
+    sections: [
+      {
+        title: 'Граматика: обери правильне слово',
+        intro: 'Як у Grammar Bank: обери правильний варіант.',
+        items: [
+          { type:'choice', q:'You ___ go running if that\'s not your style.', options:['don\'t have to','need to'], answer:0, explain:'Не обов\'язково → **don\'t have to**.' },
+          { type:'choice', q:'But you ___ try to do at least an hour of moderate exercise.', options:['should','don\'t have'], answer:0, explain:'Порада → **should**.' },
+          { type:'choice', q:'You ___ eat healthily.', options:['should to','need to'], answer:1, explain:'**need to** eat. Після should — без to.' },
+          { type:'choice', q:'You ___ try to plan your meals.', options:['mustn\'t','should'], answer:1, explain:'Порада → **should**.' },
+          { type:'choice', q:'You ___ eat lots of sweet snacks. Try fruit instead.', options:['mustn\'t','don\'t have to'], answer:0, explain:'Не варто / не можна → **mustn\'t**.' },
+          { type:'choice', q:'You ___ eat more calories than you will use in the day.', options:['shouldn\'t','have to'], answer:0, explain:'Погана ідея → **shouldn\'t**.' },
+          { type:'choice', q:'You ___ go to bed early every day, but most of us need 6–8 hours of sleep.', options:['don\'t need to','should'], answer:0, explain:'Не обов\'язково → **don\'t need to**.' },
+          { type:'choice', q:'If you want to make changes in your life, you ___ stay positive.', options:['must','don\'t have to'], answer:0, explain:'Необхідно → **must**.' }
+        ]
+      },
+      {
+        title: 'Граматика: що це означає?',
+        intro: 'Обери значення речення.',
+        items: [
+          { type:'choice', q:'I have to finish this report by 5 p.m.', options:['It\'s necessary.','It\'s not necessary.'], answer:0, explain:'**have to** = необхідно.' },
+          { type:'choice', q:'We needn\'t do this by the end of the day.', options:['It\'s necessary.','It\'s not necessary.'], answer:1, explain:'**needn\'t** = не потрібно.' },
+          { type:'choice', q:'You shouldn\'t go out without a coat.', options:['It\'s not necessary.','It\'s not a good idea.'], answer:1, explain:'**shouldn\'t** = погана ідея.' },
+          { type:'choice', q:'We don\'t need to go out later.', options:['It\'s not necessary.','It\'s not a good idea.'], answer:0, explain:'**don\'t need to** = не обов\'язково.' },
+          { type:'choice', q:'You mustn\'t put your foot on the seat.', options:['It\'s not allowed.','It\'s not necessary.'], answer:0, explain:'**mustn\'t** = не можна.' },
+          { type:'choice', q:'You don\'t have to sit there.', options:['It\'s not allowed.','It\'s not necessary.'], answer:1, explain:'**don\'t have to** = не обов\'язково.' }
+        ]
+      },
+      {
+        title: 'Граматика: виправ помилку',
+        intro: 'Обери слово, яке має бути замість виділеного.',
+        items: [
+          { type:'choice', q:'You **don\'t have to** go into that room while the paint is drying or you\'ll get paint on you.', options:['needn\'t','mustn\'t','should'], answer:1, explain:'Заборона → **mustn\'t**.' },
+          { type:'choice', q:'You **must to** see a doctor if you\'re not feeling well.', options:['should','mustn\'t','don\'t have to'], answer:0, explain:'**should** see — без to.' },
+          { type:'choice', q:'It\'s a public holiday tomorrow, so we **mustn\'t** go to work.', options:['don\'t need to','have to','must'], answer:0, explain:'Не обов\'язково → **don\'t need to**.' },
+          { type:'choice', q:'You **shouldn\'t** wear a suit if you don\'t want to.', options:['mustn\'t','needn\'t','must'], answer:1, explain:'Не обов\'язково → **needn\'t**.' }
+        ]
+      },
+      {
+        title: 'Граматика: порада для вивчення мови',
+        intro: 'Допиши модальне дієслово: should, shouldn\'t, have to, don\'t have to, need to, needn\'t, must.',
+        items: [
+          { type:'gap', q:'It\'s a good idea to practise speaking. → You ___ practise speaking as much as you can.', hint:'порада', answer:['should'], explain:'**should**' },
+          { type:'gap', q:'It isn\'t necessary to be 100% correct. → You ___ be 100% correct all the time.', hint:'не обов\'язково', answer:['don\'t have to','don\'t need to','needn\'t','do not have to'], explain:'**don\'t have to / needn\'t**' },
+          { type:'gap', q:'It\'s not a good idea to study without a break. → You ___ spend hours studying without a break.', hint:'погана ідея', answer:['shouldn\'t','should not'], explain:'**shouldn\'t**' },
+          { type:'gap', q:'It\'s a good idea to study every day. → You ___ study for a short time every day.', hint:'порада', answer:['should'], explain:'**should**' },
+          { type:'gap', q:'It\'s necessary to understand how you learn best. → You ___ understand how you learn best.', hint:'необхідно', answer:['need to','have to','must'], explain:'**need to / have to / must**' },
+          { type:'gap', q:'It isn\'t necessary to look up every word. → You ___ look up every word in a dictionary.', hint:'не обов\'язково', answer:['don\'t have to','don\'t need to','needn\'t','do not have to'], explain:'**don\'t have to / needn\'t**' }
+        ]
+      },
+      {
+        title: 'Лексика: успіх',
+        intro: 'Впиши слово: bad loser, carry on, competitive, failure, give up, talented.',
+        items: [
+          { type:'gap', q:'A project that does not succeed is a f___.', hint:'', answer:['failure'], explain:'**failure**' },
+          { type:'gap', q:'If we stop trying, we g___ u___.', hint:'2 слова', answer:['give up'], explain:'**give up**' },
+          { type:'gap', q:'When something becomes hard but we don\'t stop, we c___ o___.', hint:'2 слова', answer:['carry on'], explain:'**carry on**' },
+          { type:'gap', q:'A person who always tries to win is c___.', hint:'', answer:['competitive'], explain:'**competitive**' },
+          { type:'gap', q:'A person who gets angry if they don\'t win is a b___ l___.', hint:'2 слова', answer:['bad loser'], explain:'a **bad loser**' },
+          { type:'gap', q:'If you have a natural ability, you are t___.', hint:'', answer:['talented'], explain:'**talented**' }
+        ]
+      },
+      {
+        title: 'Лексика: обери слово',
+        intro: 'Як у воркбуку: обери правильне слово.',
+        items: [
+          { type:'choice', q:'I\'m ___ about finishing work on time, so I never work later than 6 p.m.', options:['talented','competitive','strict'], answer:2, explain:'**strict** — суворий до себе.' },
+          { type:'choice', q:'I used to take piano lessons, but I ___ them up when I was fourteen.', options:['gave','carried','worked'], answer:0, explain:'**gave up** — кинув.' },
+          { type:'choice', q:'I\'m a very bad ___ when I play any kind of game.', options:['failure','loser','success'], answer:1, explain:'a bad **loser**.' },
+          { type:'choice', q:'We always work ___, but our manager never thanks us.', options:['hard','talented','competitive'], answer:0, explain:'work **hard**.' },
+          { type:'choice', q:'I didn\'t ___ very well in my vocabulary test.', options:['give','carry','do'], answer:2, explain:'**do well** — мати добрий результат.' },
+          { type:'choice', q:'If we ___ on working hard, we\'ll get a pay rise.', options:['carry','give','work'], answer:0, explain:'**carry on** — продовжувати.' },
+          { type:'choice', q:'Firstly, you need to work ___ what you really want to do.', options:['out','up','on'], answer:0, explain:'**work out** — з\'ясувати.' },
+          { type:'choice', q:'How about ___ some work experience?', options:['do','doing','to do'], answer:1, explain:'**How about + -ing**.' }
+        ]
+      }
+    ],
+    speaking: {
+      intro: 'Відповідай уголос повними реченнями. Використовуй have to, need to, must, mustn\'t, should, don\'t have to.',
+      questions: [
+        'Are you stricter in some areas of your life than others? Can you give examples?',
+        'What things do you think you are most talented at?',
+        'Were you competitive when you were a child? Are you competitive now?',
+        'What successes are you proud of in your life so far?',
+        'Give three rules for success: run a marathon / start a business / learn a language fluently / be an online influencer.',
+        'A friend has joined a new company and wants a senior job in ten years. What advice would you give her?',
+        'What goals do you have for the next ten years? What do you need to do to achieve them?',
+        'Your friend is fed up with their job and wants to change careers. Give three pieces of advice (Firstly… Next… Lastly…).'
+      ],
+      phrases: [
+        'If you want to …, you have to / need to …',
+        'You mustn\'t give up.',
+        'You don\'t have to be the most talented, but you should …',
+        'I think the best advice is that she should …',
+        'I\'m not sure about that. You needn\'t …',
+        'Why not try …? / How about …-ing?'
+      ]
+    }
+  }
 ];
 
 /* Знайти повторення за назвою уроку: «B2 Lesson 1B», «B2 1B», «1B». */

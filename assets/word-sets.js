@@ -862,6 +862,59 @@ const WORD_SETS = [
       }
     ]
   }
+  ,
+  {
+    level: 'B1',
+    lesson: '4A',
+    title: 'B1 · 4A Rules for success',
+    parts: [
+      {
+        title: 'Успіх (success)',
+        words: [
+          { en: 'success', ua: 'успіх', example: 'You can\'t have success in life without working hard.' },
+          { en: 'successful', ua: 'успішний', example: 'She\'s working hard, so I\'m sure she\'ll be successful.' },
+          { en: 'working hard', ua: 'наполегливо працювати', example: 'You can\'t do well without working hard.' },
+          { en: 'talented', ua: 'талановитий', example: 'She\'s a really talented dancer — she\'s so good!' },
+          { en: 'lucky', ua: 'щасливий, везучий', example: 'You can\'t have success in life without being lucky.' },
+          { en: 'do well', ua: 'досягати успіху, мати добрі результати', example: 'You need to work hard to do well at school.' },
+          { en: 'strict', ua: 'суворий, вимогливий', example: 'He works from home, so he needs to be strict about when he starts work.' },
+          { en: 'bad loser', ua: 'той, хто не вміє програвати', example: 'He hates it when his team doesn\'t win. He\'s a bad loser.' },
+          { en: 'failure', ua: 'невдача, провал', example: 'When you lose, do you accept failure?' },
+          { en: 'competitive', ua: 'який прагне перемагати, азартний', example: 'The brothers are very competitive. They always want to win.' },
+          { en: 'give up', ua: 'здаватися, кидати', example: 'You mustn\'t give up.' },
+          { en: 'carry on', ua: 'продовжувати', example: 'Carry on playing and don\'t stop until you win.' },
+          { en: 'achieve', ua: 'досягати', example: 'You have to know what you want to achieve.' },
+          { en: 'set goals', ua: 'ставити цілі', example: 'You need to set goals.' },
+          { en: 'make an effort', ua: 'докладати зусиль', example: 'You have to make an effort every day.' }
+        ]
+      },
+      {
+        title: 'Модальні дієслова',
+        words: [
+          { en: 'have to', ua: 'мусити, треба (немає вибору)', example: 'We have to pay tax on the money we earn.' },
+          { en: 'need to', ua: 'потрібно', example: 'I need to get up early to catch my flight tomorrow.' },
+          { en: 'must', ua: 'мусити, обов\'язково', example: 'You must talk to your manager about the problem.' },
+          { en: 'mustn\'t', ua: 'не можна, заборонено', example: 'You mustn\'t use your mobile phone on the plane.' },
+          { en: 'don\'t have to', ua: 'не обов\'язково', example: 'You don\'t have to finish that report today.' },
+          { en: 'needn\'t', ua: 'не потрібно', example: 'You needn\'t worry too much about that.' },
+          { en: 'should', ua: 'варто, слід (порада)', example: 'You should ask Helen for some advice.' },
+          { en: 'shouldn\'t', ua: 'не варто (порада)', example: 'You shouldn\'t arrive late to meetings.' }
+        ]
+      },
+      {
+        title: 'Фрази для порад (лист)',
+        words: [
+          { en: 'Firstly', ua: 'по-перше', example: 'Firstly, you need to work out what you really want to do.' },
+          { en: 'work out', ua: 'з\'ясувати, зрозуміти', example: 'You need to work out what it is you really want to do.' },
+          { en: 'why not try', ua: 'чому б не спробувати', example: 'Why not try talking to people doing the job?' },
+          { en: 'How about', ua: 'як щодо', example: 'How about doing some work experience?' },
+          { en: 'make sure', ua: 'переконайся, обов\'язково', example: 'Make sure you think carefully before making a big change.' },
+          { en: 'Don\'t be afraid of', ua: 'не бійся', example: 'Don\'t be afraid of change.' },
+          { en: 'get in touch', ua: 'зв\'язатися', example: 'If you want to talk about it, just get in touch.' }
+        ]
+      }
+    ]
+  }
 ];
 
 /* Ключ набору: «A2 6B» */
