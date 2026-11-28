@@ -775,6 +775,55 @@ const WORD_SETS = [
       }
     ]
   }
+  ,
+  {
+    level: 'B1',
+    lesson: '3A',
+    title: 'B1 · 3A Facts and figures',
+    parts: [
+      {
+        title: 'Знання (knowledge)',
+        words: [
+          { en: 'general knowledge', ua: 'загальні знання, ерудиція', example: 'My general knowledge is fine, although I don\'t know much about sport.' },
+          { en: 'memory', ua: 'пам\'ять', example: 'I have a good memory, so I remember what I\'ve read about.' },
+          { en: 'mind', ua: 'розум', example: 'I love to solve problems. I think my mind works that way.' },
+          { en: 'data', ua: 'дані', example: 'At work, I need to understand data.' },
+          { en: 'solve', ua: 'розв\'язати, вирішити', example: 'I love to do quizzes and solve problems.' },
+          { en: 'note down', ua: 'записати', example: 'I note down new information.' },
+          { en: 'revise', ua: 'повторювати (перед іспитом)', example: 'I use my notes to revise for exams.' },
+          { en: 'option', ua: 'варіант', example: 'With multiple-choice exams, I try to choose the best option.' },
+          { en: 'guess', ua: 'вгадувати, відповідати навмання', example: 'If I don\'t know the answer, I just guess!' },
+          { en: 'score', ua: 'рахунок, бали', example: 'Even if I get a good score, I forget everything afterwards.' },
+          { en: 'quiz', ua: 'вікторина', example: 'Do you enjoy watching quiz shows?' }
+        ]
+      },
+      {
+        title: 'Дієслова та іменники',
+        words: [
+          { en: 'knowledge', ua: 'знання (know — знати)', example: 'My knowledge of geography is terrible.' },
+          { en: 'revision', ua: 'повторення (revise — повторювати)', example: 'I\'ve got an exam tomorrow, so I need to do some revision tonight.' },
+          { en: 'inform', ua: 'повідомляти, інформувати (information — інформація)', example: 'We are sorry to inform you that this flight has been cancelled.' },
+          { en: 'preparation', ua: 'підготовка (prepare — готувати)', example: 'This is a lovely dish, but it takes a lot of preparation!' },
+          { en: 'solution', ua: 'рішення (solve — вирішити)', example: 'I\'m not sure how we can find a solution to this problem.' },
+          { en: 'understanding', ua: 'розуміння (understand — розуміти)', example: 'Thank you for your patience and understanding.' },
+          { en: 'memorise', ua: 'запам\'ятовувати, вивчити напам\'ять (memory — пам\'ять)', example: 'It took me ages to memorise the whole poem.' }
+        ]
+      },
+      {
+        title: 'Фрази для розмови та листа',
+        words: [
+          { en: 'By the way', ua: 'до речі', example: 'By the way, there are about fifty types of fish that can live out of water.' },
+          { en: 'Moving on', ua: 'переходимо далі', example: 'Moving on to the next one…' },
+          { en: 'That reminds me', ua: 'це мені нагадало', example: 'That reminds me: I think I have a Sherlock Holmes book at home.' },
+          { en: 'off-topic', ua: 'не по темі', example: 'This is completely off-topic, but have you seen Tom?' },
+          { en: 'I am writing to', ua: 'я пишу, щоб… (офіційно)', example: 'I am writing to ask for some information about the course.' },
+          { en: 'Could you tell me', ua: 'Чи не могли б ви сказати…', example: 'Could you tell me how much the course costs?' },
+          { en: 'I would like to know', ua: 'Я хотів би дізнатися', example: 'I would like to know the type of work involved.' },
+          { en: 'Yours faithfully', ua: 'З повагою (кінець офіційного листа)', example: 'Thank you for your attention. Yours faithfully, Andrea Boesman' }
+        ]
+      }
+    ]
+  }
 ];
 
 /* Ключ набору: «A2 6B» */

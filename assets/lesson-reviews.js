@@ -1916,6 +1916,167 @@ const LESSON_REVIEWS = [
       ]
     }
   }
+  ,
+  {
+    level: 'B1',
+    lesson: '3A',
+    title: 'B1 · 3A Facts and figures',
+    rules: [
+      {
+        title: 'Порядок слів у питаннях',
+        text: '**питальне слово + допоміжне дієслово + підмет + дієслово**. У Yes/No питаннях питального слова немає.',
+        examples: [
+          '***Where do you** live?*',
+          '***What did he** want?*',
+          '***Where have you** been?*',
+          '***Did you** enjoy the film?* — Yes, I did.'
+        ]
+      },
+      {
+        title: 'Subject questions (питання до підмета)',
+        text: 'Коли питаємо **хто / що зробив** (підмет), допоміжне дієслово **не потрібне**: питальне слово + дієслово.',
+        examples: [
+          '***Who invited** you to the party?* — John invited me.',
+          '***Who wrote** the Sherlock Holmes stories?*',
+          '***What happened**?*',
+          '***Who wants** a drink?* (не *Who want*)'
+        ]
+      },
+      {
+        title: 'Object questions (питання до додатка)',
+        text: 'Коли питаємо **кого / що** (додаток), потрібне **do / does / did** або інше допоміжне дієслово.',
+        examples: [
+          '***Who did you invite** to the party?* — I invited all my friends.',
+          '***What did** Tim Berners-Lee **invent**?* — The World Wide Web.',
+          'Порівняй: ***Who wrote** it?* і ***What did** he **write**?*'
+        ]
+      },
+      {
+        title: 'Питання з прийменниками',
+        text: 'Дієслово і прийменник (look for, write about, listen to) тримаємо разом, **прийменник — у кінці питання**.',
+        examples: [
+          '*What did you talk **about**?*',
+          '*Who are you looking **for**?*',
+          '*What music do you listen **to**?*'
+        ]
+      },
+      {
+        title: 'Лист із проханням про інформацію',
+        text: 'Офіційний лист: повні форми (I am), ввічливі фрази, без скорочень. Неофіційний: коротко, скорочення, Hi / Thanks!',
+        examples: [
+          '*Formal: **Dear Sir/Madam**, **I am writing to** ask… **Could you tell me** …? **I would like to know** … **Thank you for your attention.** **Yours faithfully**,*',
+          '*Informal: **Hi Liz**, **Can you send me** some info…? **Thanks!** **All the best / See you soon.***'
+        ]
+      }
+    ],
+    sections: [
+      {
+        title: 'Граматика: постав слова на місце',
+        intro: 'Як у Grammar Bank: додай слова в дужках і напиши питання повністю.',
+        items: [
+          { type:'gap', q:'the competition? (won / who)', hint:'subject question', answer:['Who won the competition?'], explain:'**Who won** the competition? — без did.' },
+          { type:'gap', q:'were you thinking? (what / about)', hint:'прийменник у кінці', answer:['What were you thinking about?'], explain:'**What** were you thinking **about**?' },
+          { type:'gap', q:'to the old theatre? (happened / what)', hint:'subject question', answer:['What happened to the old theatre?'], explain:'**What happened** to the old theatre?' },
+          { type:'gap', q:'Where your great-grandparents come? (from / did)', hint:'прийменник у кінці', answer:['Where did your great-grandparents come from?','Where did your great grandparents come from?'], explain:'Where **did** your great-grandparents come **from**?' },
+          { type:'gap', q:'your parents here? (live / did)', hint:'Yes/No', answer:['Did your parents live here?'], explain:'**Did** your parents **live** here?' },
+          { type:'gap', q:'she here for a long time? (worked / has)', hint:'Yes/No', answer:['Has she worked here for a long time?'], explain:'**Has** she **worked** here for a long time?' },
+          { type:'gap', q:'is all that noise? (who / making)', hint:'subject question', answer:['Who is making all that noise?'], explain:'**Who is making** all that noise?' },
+          { type:'gap', q:'house you looking for? (are / which)', hint:'прийменник у кінці', answer:['Which house are you looking for?'], explain:'**Which** house **are** you looking for?' }
+        ]
+      },
+      {
+        title: 'Граматика: питання до відповіді',
+        intro: 'Напиши питання. Відповідь подано після тире.',
+        items: [
+          { type:'gap', q:'Where ___? — I live in Madrid.', hint:'', answer:['Where do you live?','do you live'], explain:'Where **do you live**?' },
+          { type:'gap', q:'___ the game? — Nick won the game.', hint:'subject question', answer:['Who won the game?','Who won'], explain:'**Who won** the game?' },
+          { type:'gap', q:'___ meat? — No, he doesn\'t eat meat.', hint:'Yes/No', answer:['Does he eat meat?','Does he eat'], explain:'**Does he eat** meat?' },
+          { type:'gap', q:'What ___? — I\'m writing about my first holiday.', hint:'прийменник у кінці', answer:['What are you writing about?','are you writing about'], explain:'What **are you writing about**?' },
+          { type:'gap', q:'When ___ home? — We got home yesterday.', hint:'Past Simple', answer:['When did you get home?','did you get'], explain:'When **did you get** home?' },
+          { type:'gap', q:'What ___? — We ate the chocolate.', hint:'object question', answer:['What did you eat?','did you eat'], explain:'What **did you eat**?' },
+          { type:'gap', q:'___ the film? — Yes, we liked the film.', hint:'Yes/No', answer:['Did you like the film?','Did you like'], explain:'**Did you like** the film?' },
+          { type:'gap', q:'Who ___? — Tim Berners-Lee invented the World Wide Web.', hint:'subject question', answer:['Who invented the World Wide Web?','invented the World Wide Web'], explain:'**Who invented** the World Wide Web?' }
+        ]
+      },
+      {
+        title: 'Subject чи object question?',
+        intro: 'Обери правильне питання.',
+        items: [
+          { type:'choice', q:'Who ___ the Sherlock Holmes stories?', options:['wrote','did write'], answer:0, explain:'Підмет → **Who wrote**…?' },
+          { type:'choice', q:'What ___ Tim Berners-Lee invent?', options:['—','did'], answer:1, explain:'Додаток → **What did** he invent?' },
+          { type:'choice', q:'Who ___ next door?', options:['lives','does live'], answer:0, explain:'**Who lives** next door?' },
+          { type:'choice', q:'Who ___ at the party?', options:['you met','did you meet'], answer:1, explain:'Кого? → **Who did you meet**?' },
+          { type:'choice', q:'What ___ yesterday?', options:['happened','did happen'], answer:0, explain:'**What happened**? — без did.' },
+          { type:'choice', q:'What music ___?', options:['do you listen to','do you listen'], answer:0, explain:'listen **to** — прийменник у кінці.' }
+        ]
+      },
+      {
+        title: 'Лексика: знання',
+        intro: 'Впиши слово: data, general knowledge, guess, memory, mind, note down, option, revise, score, solve.',
+        items: [
+          { type:'gap', q:'information on many different subjects', hint:'2 слова', answer:['general knowledge'], explain:'**general knowledge**' },
+          { type:'gap', q:'your ability to remember things and not forget them', hint:'', answer:['memory'], explain:'**memory**' },
+          { type:'gap', q:'the part of you that thinks and understands things', hint:'', answer:['mind'], explain:'**mind**' },
+          { type:'gap', q:'to write something to help you remember it', hint:'2 слова', answer:['note down'], explain:'**note down**' },
+          { type:'gap', q:'to prepare for a test by studying books and notes', hint:'', answer:['revise'], explain:'**revise**' },
+          { type:'gap', q:'a thing you can choose', hint:'', answer:['option'], explain:'**option**' },
+          { type:'gap', q:'to find the correct answer to a problem', hint:'', answer:['solve'], explain:'**solve**' },
+          { type:'gap', q:'to answer a question without knowing if you are right', hint:'', answer:['guess'], explain:'**guess**' },
+          { type:'gap', q:'the number of points you get during a game or test', hint:'', answer:['score'], explain:'**score**' },
+          { type:'gap', q:'information, especially numbers or facts', hint:'', answer:['data'], explain:'**data**' }
+        ]
+      },
+      {
+        title: 'Лексика: дієслово чи іменник?',
+        intro: 'Як у Vocabulary Bank: впиши правильну форму слова.',
+        items: [
+          { type:'gap', q:'This is a lovely dish, but it takes a lot of ___!', hint:'prepare', answer:['preparation'], explain:'**preparation**' },
+          { type:'gap', q:'If you don\'t know the answer, have a ___!', hint:'guess', answer:['guess'], explain:'have a **guess**' },
+          { type:'gap', q:'I\'m not sure how we can find a ___ to this problem.', hint:'solve', answer:['solution'], explain:'**solution**' },
+          { type:'gap', q:'It took me ages to ___ the whole poem, so I knew every word!', hint:'memory', answer:['memorise','memorize'], explain:'**memorise**' },
+          { type:'gap', q:'I\'ve got an exam tomorrow, so I need to do some ___ tonight.', hint:'revise', answer:['revision'], explain:'**revision**' },
+          { type:'gap', q:'We are sorry to ___ you that this flight has been cancelled.', hint:'information', answer:['inform'], explain:'**inform**' },
+          { type:'gap', q:'Thank you for your patience and ___.', hint:'understand', answer:['understanding'], explain:'**understanding**' },
+          { type:'gap', q:'My ___ of geography is terrible!', hint:'know', answer:['knowledge'], explain:'**knowledge**' }
+        ]
+      },
+      {
+        title: 'Повторення уроку: фрази і лист',
+        intro: 'Обери правильний варіант.',
+        items: [
+          { type:'choice', q:'By the ___, there are about fifty types of fish that can live out of water.', options:['way','time'], answer:0, explain:'**By the way** = до речі.' },
+          { type:'choice', q:'Moving ___ to the next one…', options:['off','on'], answer:1, explain:'**Moving on** = переходимо далі.' },
+          { type:'choice', q:'That ___ me: I think I have a Sherlock Holmes book at home.', options:['reminds','remembers'], answer:0, explain:'**That reminds me** = це мені нагадало.' },
+          { type:'choice', q:'This is completely ___, but have you seen Tom?', options:['the topic','off-topic'], answer:1, explain:'**off-topic** = не по темі.' },
+          { type:'choice', q:'Formal email greeting:', options:['Hi Liz,','Dear Sir/Madam,'], answer:1, explain:'Офіційно: **Dear Sir/Madam,**' },
+          { type:'choice', q:'Formal request:', options:['Could you tell me …?','Can you send me some info?'], answer:0, explain:'Офіційно: **Could you tell me …?**' },
+          { type:'choice', q:'Formal sign-off:', options:['All the best,','Yours faithfully,'], answer:1, explain:'Офіційно: **Yours faithfully,**' },
+          { type:'choice', q:'Which is formal?', options:['I am writing to ask about the course.','Hope to see you soon!'], answer:0, explain:'**I am writing to …** — повна форма, офіційно.' }
+        ]
+      }
+    ],
+    speaking: {
+      intro: 'Відповідай уголос повними реченнями. Потім постав ці питання другу й додай уточнюючі питання (When…? Who…? Why…?).',
+      questions: [
+        'Do you enjoy watching quiz shows? Are they popular in your country?',
+        'What do you think you know a lot about? What don\'t you know much about?',
+        'Do you have a good memory for names?',
+        'Did you always revise for tests at school? How do you revise now?',
+        'Do you note down new English words? Where?',
+        'What do you do in a test if you don\'t know the answer?',
+        'My personal quiz: think of one person, one object, one date and one place that are important to you. Your partner asks questions to find out why.',
+        'Write three general knowledge questions (one with Who…? without did, one with What did…?, one with a preposition at the end) and test a friend.'
+      ],
+      phrases: [
+        'By the way, …',
+        'Moving on to the next one, …',
+        'That reminds me: …',
+        'This is completely off-topic, but …',
+        'I\'m pretty sure it\'s … / I\'m not sure, I\'ll guess!',
+        'Really? When was that? / Why is it important to you?'
+      ]
+    }
+  }
 ];
 
 /* Знайти повторення за назвою уроку: «B2 Lesson 1B», «B2 1B», «1B». */
