@@ -824,6 +824,44 @@ const WORD_SETS = [
       }
     ]
   }
+  ,
+  {
+    level: 'B1',
+    lesson: '5A',
+    title: 'B1 · 5A Fake news',
+    parts: [
+      {
+        title: 'Новини та соцмережі',
+        words: [
+          { en: 'publishes', ua: 'публікує', example: 'He invents news stories and publishes them online.' },
+          { en: 'journalist', ua: 'журналіст', example: 'He isn\'t a journalist who writes articles for a newspaper.' },
+          { en: 'find out', ua: 'дізнатися, з\'ясувати', example: 'Schenk is a man who likes to find out the truth.' },
+          { en: 'posts', ua: 'викладає, публікує (в інтернеті)', example: 'He posts his story online and watches the likes begin.' },
+          { en: 'headline', ua: 'заголовок', example: 'First, he writes a headline which will get attention.' },
+          { en: 'fake news', ua: 'фейкові новини', example: 'The story is completely invented. It\'s fake news.' },
+          { en: 'details', ua: 'подробиці, деталі', example: 'Then, he adds a few details.' },
+          { en: 'blog post', ua: 'допис у блозі', example: 'Before long, he has written a blog post.' },
+          { en: 'content', ua: 'контент, вміст', example: 'They were writing content that people wanted to read.' },
+          { en: 'online', ua: 'в інтернеті, онлайн', example: 'I sometimes post my own ideas online.' },
+          { en: 'going viral', ua: 'швидко поширюватися в мережі', example: 'The story that\'s currently going viral is completely invented.' },
+          { en: 'shared', ua: 'поширений (share — ділитися, поширювати)', example: 'There\'s a news story which is being shared by lots of people.' },
+          { en: 'fact-checking', ua: 'перевірка фактів', example: 'He does some fact-checking and goes to his website.' },
+          { en: 'spreading', ua: 'поширення (spread — поширювати)', example: 'Schenk is often unable to stop a fake story from spreading.' }
+        ]
+      },
+      {
+        title: 'Відносні займенники',
+        words: [
+          { en: 'who', ua: 'який, яка (про людей)', example: 'He\'s the man who took my bag.' },
+          { en: 'which', ua: 'який, що (про речі)', example: 'This is the bank card which she was looking for.' },
+          { en: 'where', ua: 'де (про місця)', example: 'This is the building where we got married.' },
+          { en: 'when', ua: 'коли (про час)', example: 'That was the day when I graduated from university.' },
+          { en: 'whose', ua: 'чий, чия (про належність)', example: 'Is that the man whose phone you picked up?' },
+          { en: 'that', ua: 'який, що (замість who / which)', example: 'This is the bank card that she was looking for.' }
+        ]
+      }
+    ]
+  }
 ];
 
 /* Ключ набору: «A2 6B» */

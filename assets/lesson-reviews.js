@@ -2077,6 +2077,150 @@ const LESSON_REVIEWS = [
       ]
     }
   }
+  ,
+  {
+    level: 'B1',
+    lesson: '5A',
+    title: 'B1 · 5A Fake news',
+    rules: [
+      {
+        title: 'Defining relative clauses',
+        text: 'Підрядне речення дає **важливу інформацію** про людину, місце, річ чи час. Займенник обираємо так: **who** — люди, **which** — речі, **where** — місця, **when** — час, **whose** — належність (чий).',
+        examples: [
+          '*He\'s the man **who** took my bag.*',
+          '*This is the bank card **which** she was looking for.*',
+          '*This is the building **where** we got married.*',
+          '*That was the day **when** I graduated from university.*',
+          '*Is that the man **whose** phone you picked up?*'
+        ]
+      },
+      {
+        title: 'that замість who / which',
+        text: 'Замість **who** або **which** можна вжити **that**. Іноді **that** замінює і **when**. Але **не** замінює **where** і **whose**.',
+        examples: [
+          '*He\'s the man **that** took my bag.*',
+          '*This is the bank card **that** she was looking for.*',
+          '*2011 was the year **that** we first met.*'
+        ]
+      },
+      {
+        title: 'Коли займенник можна пропустити',
+        text: '**who / which / that** можна пропустити, якщо в підрядному реченні **інший підмет** (I, you, she…). Якщо займенник сам є підметом — пропускати не можна. **when** теж іноді пропускаємо.',
+        examples: [
+          '*He\'s the man (who) **I** told you about.* — можна пропустити',
+          '*He\'s the man **who took** my bag.* — не можна пропустити',
+          '*2011 was the year (when) we first met.*'
+        ]
+      },
+      {
+        title: 'Описати річ без назви',
+        text: 'Relative clauses допомагають пояснити слово, яке ти забув.',
+        examples: [
+          '*It\'s the thing **which** you use to hang up the washing.*',
+          '*Someone **who** writes for a newspaper.* — a journalist'
+        ]
+      }
+    ],
+    sections: [
+      {
+        title: 'Граматика: who, which, where, when чи whose?',
+        intro: 'Як у Grammar Bank: обери правильний займенник.',
+        items: [
+          { type:'choice', q:'That\'s the office ___ I did my work experience.', options:['where','which','when'], answer:0, explain:'Місце → **where**.' },
+          { type:'choice', q:'She\'s the woman ___ I was telling you about.', options:['which','who','whose'], answer:1, explain:'Людина → **who**.' },
+          { type:'choice', q:'That\'s the article ___ he wrote for the magazine.', options:['who','where','which'], answer:2, explain:'Річ → **which**.' },
+          { type:'choice', q:'That was the moment ___ I realised my mistake!', options:['when','where','which'], answer:0, explain:'Час → **when**.' },
+          { type:'choice', q:'This is the man ___ laptop I borrowed.', options:['who','whose','which'], answer:1, explain:'Чий ноутбук → **whose**.' },
+          { type:'choice', q:'She\'s the girl ___ left the birthday party early.', options:['who','which','where'], answer:0, explain:'Людина → **who**.' },
+          { type:'choice', q:'Eva married the man ___ she met online.', options:['which','who','where'], answer:1, explain:'Людина → **who**.' },
+          { type:'choice', q:'This is the man ___ blog I was talking about.', options:['who','whose','that'], answer:1, explain:'Чий блог → **whose**.' },
+          { type:'choice', q:'This is the beach ___ I walk every morning.', options:['which','when','where'], answer:2, explain:'Місце → **where**.' },
+          { type:'choice', q:'I can\'t remember the time ___ I last spoke to them.', options:['when','where','who'], answer:0, explain:'Час → **when**.' }
+        ]
+      },
+      {
+        title: 'Граматика: виправ помилку',
+        intro: 'У кожному реченні неправильний займенник. Обери правильний.',
+        items: [
+          { type:'choice', q:'That\'s the café which I met Mia.', options:['when','that','where'], answer:2, explain:'Місце → the café **where** I met Mia.' },
+          { type:'choice', q:'Jill is the journalist who\'s husband you met earlier.', options:['who','whose','that'], answer:1, explain:'Чий чоловік → **whose** husband.' },
+          { type:'choice', q:'I\'ve just read a story who can\'t possibly be real.', options:['when','where','which'], answer:2, explain:'Річ → a story **which**…' },
+          { type:'choice', q:'Do you remember the day which we got really wet in the rain?', options:['when','where','who'], answer:0, explain:'Час → the day **when**…' }
+        ]
+      },
+      {
+        title: 'Граматика: поєднай два речення',
+        intro: 'Напиши одне речення з who, which, where, when або whose.',
+        items: [
+          { type:'gap', q:'I have a friend. His job is really unusual.', hint:'whose', answer:['I have a friend whose job is really unusual.'], explain:'I have a friend **whose** job is really unusual.' },
+          { type:'gap', q:'I like going to places. I know they will be quiet.', hint:'which / that / –', answer:['I like going to places which I know will be quiet.','I like going to places that I know will be quiet.','I like going to places I know will be quiet.'], explain:'I like going to places **(which/that)** I know will be quiet.' },
+          { type:'gap', q:'I remember that day. We first met online then.', hint:'when', answer:['I remember the day when we first met online.','I remember the day we first met online.','I remember that day when we first met online.'], explain:'I remember the day **when** we first met online.' },
+          { type:'gap', q:'I have a neighbour. She shares everything about her life online.', hint:'who / that', answer:['I have a neighbour who shares everything about her life online.','I have a neighbour that shares everything about her life online.'], explain:'I have a neighbour **who** shares everything about her life online.' },
+          { type:'gap', q:'There\'s a page on this website. You can find really strange news stories there.', hint:'where', answer:['There\'s a page on this website where you can find really strange news stories.','There is a page on this website where you can find really strange news stories.'], explain:'There\'s a page on this website **where** you can find really strange news stories.' }
+        ]
+      },
+      {
+        title: 'Граматика: що це?',
+        intro: 'Обери займенник, а потім подумай, яке це слово.',
+        items: [
+          { type:'choice', q:'Someone ___ writes for a newspaper. (journalist)', options:['who','when','which'], answer:0, explain:'Someone **who** writes for a newspaper → **journalist**.' },
+          { type:'choice', q:'The day each year ___ you become a year older. (birthday)', options:['who','which','when'], answer:2, explain:'The day **when** … → **birthday**.' },
+          { type:'choice', q:'An animal ___ has eight legs. (spider)', options:['who','which','where'], answer:1, explain:'An animal **which** has eight legs → **spider**.' },
+          { type:'choice', q:'A personal webpage ___ people can write their own articles. (blog)', options:['who','which','where'], answer:2, explain:'A webpage **where** people write → **blog**.' },
+          { type:'choice', q:'The time of year ___ people like to go to the beach. (summer)', options:['which','when','where'], answer:1, explain:'The time **when** … → **summer**.' },
+          { type:'choice', q:'Someone ___ works in politics. (politician)', options:['which','where','who'], answer:2, explain:'Someone **who** works in politics → **politician**.' }
+        ]
+      },
+      {
+        title: 'Лексика: новини та соцмережі',
+        intro: 'Впиши слово: blog post, details, fake news, find out, headline, journalist, posts, publishes.',
+        items: [
+          { type:'gap', q:'makes a story available for other people to read, in print or online', hint:'-s', answer:['publishes'], explain:'**publishes**' },
+          { type:'gap', q:'someone who writes about the news for a newspaper, radio, TV, etc.', hint:'', answer:['journalist'], explain:'**journalist**' },
+          { type:'gap', q:'to discover information', hint:'2 слова', answer:['find out'], explain:'**find out**' },
+          { type:'gap', q:'uploads a story on the internet', hint:'-s', answer:['posts'], explain:'**posts**' },
+          { type:'gap', q:'the title of a story in the news, usually printed in large letters', hint:'', answer:['headline'], explain:'**headline**' },
+          { type:'gap', q:'news that is invented and not true', hint:'2 слова', answer:['fake news'], explain:'**fake news**' },
+          { type:'gap', q:'the main information in the news story', hint:'', answer:['details'], explain:'**details**' },
+          { type:'gap', q:'an article on someone\'s personal webpage', hint:'2 слова', answer:['blog post'], explain:'**blog post**' }
+        ]
+      },
+      {
+        title: 'Лексика: обери слово',
+        intro: 'Як у воркбуку: обери правильне слово.',
+        items: [
+          { type:'choice', q:'The magazine ___ my article yesterday.', options:['made','produced','published'], answer:2, explain:'**published** my article.' },
+          { type:'choice', q:'Have you seen the ___ on the front page of the newspaper?', options:['headline','sign','title'], answer:0, explain:'**headline** — заголовок новини.' },
+          { type:'choice', q:'A ___ wants to interview me for the local newspaper.', options:['journalist','mechanic','plumber'], answer:0, explain:'**journalist**' },
+          { type:'choice', q:'I\'m going to ___ this photo online later.', options:['place','post','set'], answer:1, explain:'**post** a photo online.' },
+          { type:'choice', q:'We ___ out about the history of the town on a local website.', options:['brought','filled','found'], answer:2, explain:'**found out** = дізналися.' },
+          { type:'choice', q:'You need to write some more ___ for our new blog.', options:['content','knowledge','subjects'], answer:0, explain:'**content** для блогу.' },
+          { type:'choice', q:'The story is ___ viral — millions of people have shared it.', options:['going','doing','making'], answer:0, explain:'**go viral** — швидко поширюватися.' }
+        ]
+      }
+    ],
+    speaking: {
+      intro: 'Відповідай уголос повними реченнями. Спробуй використати relative clauses (who, which, where, when, whose).',
+      questions: [
+        'What was the last news story you discussed with someone? Where did you read or hear it?',
+        'How do you decide if something you see online is real or fake?',
+        'In what ways can fake news be dangerous?',
+        'How do you think social media sites should deal with fake news?',
+        'Would you prefer to be a fake news writer or a fact checker? Why?',
+        'Do you read whole articles or only the headlines?',
+        'Finish the sentences: I know someone who … / I\'d like to go to a place where … / I remember a time when … / I am someone whose …',
+        'Retell a strange news story you know. Is it true or fake? Use: This story is about a man who …'
+      ],
+      phrases: [
+        'I read a story which …',
+        'It\'s about a man who …',
+        'It happened in a town where …',
+        'I usually read the headlines first, but …',
+        'I think it\'s fake news because …',
+        'Before I share a story, I check …'
+      ]
+    }
+  }
 ];
 
 /* Знайти повторення за назвою уроку: «B2 Lesson 1B», «B2 1B», «1B». */
