@@ -10,14 +10,14 @@
 --   4) кого не знайшлося — додає новим записом з 1 грудня.
 --  Нічого не видаляє. Скрипт можна запускати повторно.
 -- =====================================================================
-begin;
-
 create table if not exists public.crm_students_backup_20261130 as
   select * from public.crm_students;
 alter table public.crm_students_backup_20261130 enable row level security;
 
-create temp table roster (k int, name text, legacy text, pats text[], slots jsonb, price numeric, note text) on commit drop;
-insert into roster values
+drop table if exists public.tmp_roster;
+drop table if exists public.tmp_cand;
+create table public.tmp_roster (k int, name text, legacy text, pats text[], slots jsonb, price numeric, note text);
+insert into public.tmp_roster values
   (1, 'Valeria Hracheva', 'svaleria', array['valeria%', 'lera%', '%hrachev%'], '[{"wd": 2, "time": "21:30"}, {"wd": 4, "time": "21:30"}]'::jsonb, 450, ''),
   (2, 'Nazar Kucher', 'snazar', array['nazar%', '%kucher%'], '[{"wd": 1, "time": "19:00"}, {"wd": 5, "time": "19:00"}]'::jsonb, 450, ''),
   (3, 'Anna Sotruta', 'sannasoruta', array['%sotruta%', '%soruta%'], '[{"wd": 3, "time": "21:30"}, {"wd": 5, "time": "21:30"}]'::jsonb, 450, ''),
@@ -37,11 +37,11 @@ insert into roster values
   (17, 'Maria Mezhenova', 'smasha', array['masha%', 'maria', 'maria %', '%mezhen%'], '[{"wd": 3, "time": "08:50"}, {"wd": 5, "time": "08:50"}]'::jsonb, 600, 'Пара: 2 × 300 грн'),
   (18, 'Anna Zhueva', 'sanna', array['%zhueva%'], '[{"wd": 5, "time": "10:00"}]'::jsonb, 450, '');
 
-create temp table cand on commit drop as
+create table public.tmp_cand as
 select k, id, row_number() over (partition by k order by has_prof desc, is_legacy desc, upd desc) as rn
 from (
   select distinct on (s.id) r.k, s.id, (s.data ? 'profileId') as has_prof, (s.id = r.legacy) as is_legacy, s.updated_at as upd
-  from roster r
+  from public.tmp_roster r
   join public.crm_students s
     on s.id = r.legacy or lower(trim(s.data->>'name')) like any (r.pats)
   order by s.id, r.k
@@ -54,7 +54,7 @@ set data = s.data
              'prices', jsonb_build_array(jsonb_build_object('from', '2026-12-01', 'price', r.price)))
         || case when r.note <> '' then jsonb_build_object('note', r.note) else '{}'::jsonb end,
     updated_at = now()
-from cand c join roster r on r.k = c.k
+from public.tmp_cand c join public.tmp_roster r on r.k = c.k
 where c.rn = 1 and s.id = c.id;
 
 -- 4) нові студенти, яких ще немає в базі
@@ -62,18 +62,19 @@ insert into public.crm_students (id, data)
 select 's' || substr(md5(r.name), 1, 12),
        jsonb_build_object('name', r.name, 'price', r.price, 'currency', 'UAH', 'slots', r.slots,
                           'start', '2026-12-01', 'end', '', 'note', r.note)
-from roster r
-where not exists (select 1 from cand c where c.k = r.k)
+from public.tmp_roster r
+where not exists (select 1 from public.tmp_cand c where c.k = r.k)
 on conflict (id) do nothing;
 
 -- 3) усі інші записи (немає у списку або дубль) — завершити 30.11.2026
 update public.crm_students s
 set data = s.data || '{"end": "2026-11-30"}'::jsonb, updated_at = now()
-where s.id not in (select id from cand where rn = 1)
-  and s.id not in (select 's' || substr(md5(name), 1, 12) from roster)
+where s.id not in (select id from public.tmp_cand where rn = 1)
+  and s.id not in (select 's' || substr(md5(name), 1, 12) from public.tmp_roster)
   and (coalesce(s.data->>'end', '') = '' or s.data->>'end' > '2026-11-30');
 
-commit;
+drop table public.tmp_cand;
+drop table public.tmp_roster;
 
 -- Перевірка: хто займається з грудня
 select data->>'name' as "Студент",
