@@ -2372,6 +2372,178 @@ const LESSON_REVIEWS = [
       ]
     }
   }
+  ,
+  {
+    level: 'B1+',
+    lesson: '2B',
+    title: 'B1+ · 2B People pleaser',
+    rules: [
+      {
+        title: 'Defining relative clauses — підрядні означальні',
+        text: 'Дають **важливу інформацію** про людину, річ, місце чи час. Без них речення незрозуміле.',
+        examples: [
+          '**who** — люди: *A people pleaser is someone **who** never says no.*',
+          '**which** — речі: *I avoid films **which** are too long.*',
+          '**where** — місця: *That\'s the café **where** we first met.*',
+          '**when** — час: *I remember the day **when** I got my first job.*',
+          '**whose** — чий: *I have a friend **whose** dad is a pilot.*'
+        ]
+      },
+      {
+        title: 'that замість who / which / when',
+        text: 'У defining clauses **that** може замінити **who, which** або **when** (але не whose і зазвичай не where).',
+        examples: [
+          '*The man **that** lives next door is a chef.*',
+          '*Swimming is something **that** always relaxes me.*',
+          '❌ *a friend that dad is a pilot* → ✅ *a friend **whose** dad …*'
+        ]
+      },
+      {
+        title: 'Коли займенник можна пропустити',
+        text: 'Якщо після who / which / that є **свій підмет** (I, you, she…) — займенник можна опустити. Якщо займенник сам є підметом — не можна.',
+        examples: [
+          '*Tom is a friend **(that)** I met at university.* — є підмет **I** → можна опустити.',
+          '*Tom is the friend **who** helped me.* — who = підмет → не можна.',
+          '*The restaurant we went to was great.* ✅'
+        ]
+      },
+      {
+        title: '-ing і to + інфінітив замість relative clause',
+        text: 'Можна скоротити речення.',
+        examples: [
+          '*We didn\'t see the woman **driving** the car.* = *who was driving*',
+          '*The winner is the person **ending up** with the most points.*',
+          'Після **the first, the last, the only** і найвищого ступеня — **to + V**:',
+          '*He isn\'t the first person **to tell** me that.* = *who has told*',
+          '*Cho was the only one **to stay** up late.*'
+        ]
+      },
+      {
+        title: 'Як ввічливо відмовити в листі',
+        text: 'Порядок: тема як у запрошенні → відмова → причина → альтернатива → ввічливе завершення.',
+        examples: [
+          '**Відмова:** *I\'m sorry, but I can\'t make Thursday. / I\'m afraid Thursday isn\'t convenient for me.*',
+          '**Причина:** *I\'m out of the office all day. / I have something else on.*',
+          '**Альтернатива:** *I wonder if we could arrange it for Monday instead? / Would you mind if we put it off until next week?*',
+          '**Кінець:** *Best wishes, / Regards,*'
+        ]
+      }
+    ],
+    sections: [
+      {
+        title: 'Граматика: обери займенник',
+        intro: 'who, which, where, when чи whose?',
+        items: [
+          { type:'choice', q:'This is the street ___ I grew up.', options:['which','where','when'], answer:1, explain:'Місце → **where**.' },
+          { type:'choice', q:'I have a neighbour ___ dog barks all night.', options:['who','whose','that'], answer:1, explain:'Чий собака → **whose**.' },
+          { type:'choice', q:'Do you remember the summer ___ we went to Odesa?', options:['which','who','when'], answer:2, explain:'Час → **when**.' },
+          { type:'choice', q:'Marta is someone ___ always avoids arguments.', options:['which','who','whose'], answer:1, explain:'Людина → **who**.' },
+          { type:'choice', q:'I always put off jobs ___ I find boring.', options:['who','which','where'], answer:1, explain:'Речі → **which** (або that).' },
+          { type:'choice', q:'People ___ say yes to everything often feel tired.', options:['which','that','whose'], answer:1, explain:'**that** = who для людей.' },
+          { type:'choice', q:'That\'s the shop ___ sells really good coffee.', options:['where','which','who'], answer:1, explain:'Магазин **продає** → підмет-річ → **which**. (where — якщо далі свій підмет: the shop where I buy coffee)' },
+          { type:'choice', q:'He\'s the teacher ___ classes are always fun.', options:['who\'s','whose','who'], answer:1, explain:'Чиї уроки → **whose** (не who\'s = who is).' }
+        ]
+      },
+      {
+        title: 'Граматика: що можна пропустити?',
+        intro: 'Обери речення, де займенник можна опустити.',
+        items: [
+          { type:'choice', q:'Де займенник можна пропустити?', options:['The film that we saw was great.','The film that won the prize was great.'], answer:0, explain:'Є підмет **we** → *The film we saw was great.*' },
+          { type:'choice', q:'Де займенник можна пропустити?', options:['She\'s the girl who called me.','She\'s the girl who I called.'], answer:1, explain:'Є підмет **I** → *She\'s the girl I called.*' },
+          { type:'choice', q:'Де займенник можна пропустити?', options:['The book which I lent you is mine.','The book which is on the table is mine.'], answer:0, explain:'*The book I lent you …*' },
+          { type:'choice', q:'Яке речення правильне?', options:['The restaurant we went to was fantastic.','The restaurant when we went to was fantastic.'], answer:0, explain:'Займенник пропущено, бо є підмет **we**.' },
+          { type:'choice', q:'Яке речення правильне?', options:['The park that I go running is beautiful.','The park where I go running is beautiful.'], answer:1, explain:'Місце, де щось роблю → **where**.' }
+        ]
+      },
+      {
+        title: 'Граматика: -ing чи to + V',
+        intro: 'Скороти relative clause.',
+        items: [
+          { type:'choice', q:'She was the first person ___ the room.', options:['leaving','to leave','left'], answer:1, explain:'Після **the first** → **to + V**.' },
+          { type:'choice', q:'Who\'s the man ___ to your mum?', options:['talking','to talk','talks'], answer:0, explain:'= who is talking → **-ing**.' },
+          { type:'choice', q:'You\'re not the only one ___ that mistake.', options:['making','to make','made'], answer:1, explain:'Після **the only** → **to + V**.' },
+          { type:'choice', q:'Students ___ lots of practice usually do well.', options:['doing','to do','do'], answer:0, explain:'= who do → **doing**.' },
+          { type:'choice', q:'Anna was the last person ___ John that night.', options:['seeing','to see','saw'], answer:1, explain:'Після **the last** → **to see**.' }
+        ]
+      },
+      {
+        title: 'Граматика: з\'єднай речення',
+        intro: 'Напиши пропущений займенник: who, which, where, when або whose.',
+        items: [
+          { type:'gap', q:'This is the app. It helps me learn Italian. → This is the app ___ helps me learn Italian.', hint:'1 слово', answer:['which','that'], explain:'**which / that**.' },
+          { type:'gap', q:'Yusuf is the man. You like his dog. → Yusuf is the man ___ dog you like.', hint:'1 слово', answer:['whose'], explain:'**whose**.' },
+          { type:'gap', q:'The woman lives next door. She is an actress. → The woman ___ lives next door is an actress.', hint:'1 слово', answer:['who','that'], explain:'**who / that**.' },
+          { type:'gap', q:'Monday is the day. I start my new job then. → Monday is the day ___ I start my new job.', hint:'1 слово', answer:['when','that'], explain:'**when**.' },
+          { type:'gap', q:'That\'s the town. I was born there. → That\'s the town ___ I was born.', hint:'1 слово', answer:['where'], explain:'**where**.' },
+          { type:'gap', q:'Kateryna is the student. Her essay won a prize. → Kateryna is the student ___ essay won a prize.', hint:'1 слово', answer:['whose'], explain:'**whose**.' }
+        ]
+      },
+      {
+        title: 'Лексика: почуття й поведінка',
+        intro: 'Обери правильне слово.',
+        items: [
+          { type:'choice', q:'Oleh was in a really ___ mood. Nobody knew what was wrong.', options:['bad','upset','guilty'], answer:0, explain:'**in a bad mood**.' },
+          { type:'choice', q:'It\'s my ___ we\'re late. I forgot the tickets.', options:['guilty','fault','comment'], answer:1, explain:'**It\'s my fault**.' },
+          { type:'choice', q:'I don\'t feel ___ at big parties. I prefer small groups.', options:['guilty','comfortable','upset'], answer:1, explain:'**feel comfortable**.' },
+          { type:'choice', q:'He didn\'t go out because he didn\'t feel ___ it.', options:['guilty','in a bad mood','like'], answer:2, explain:'**feel like** — мати бажання.' },
+          { type:'choice', q:'Can I ask you to ___ me a favour?', options:['make','do','get'], answer:1, explain:'**do a favour**.' },
+          { type:'choice', q:'She never ___ negative comments about other people.', options:['makes','says','does'], answer:0, explain:'**make a comment**.' },
+          { type:'choice', q:'I ___ upset when my friends forget my birthday.', options:['get','do','make'], answer:0, explain:'**get upset**.' },
+          { type:'choice', q:'I feel ___ when I say no to my mum.', options:['guilty','fault','favour'], answer:0, explain:'**feel guilty**.' }
+        ]
+      },
+      {
+        title: 'Лексика: впиши слово',
+        intro: 'Слова: argument, comment, fault, favour, feel, guilty, mood, upset.',
+        items: [
+          { type:'gap', q:'If someone makes a negative ___ on my post, I just ignore it.', hint:'1 слово', answer:['comment'], explain:'**make a comment**.' },
+          { type:'gap', q:'I don\'t get ___ about small things.', hint:'1 слово', answer:['upset'], explain:'**get upset**.' },
+          { type:'gap', q:'Maybe they\'re just in a bad ___ today.', hint:'1 слово', answer:['mood'], explain:'**in a bad mood**.' },
+          { type:'gap', q:'If I don\'t ___ like doing something, I don\'t do it.', hint:'1 слово', answer:['feel'], explain:'**feel like**.' },
+          { type:'gap', q:'I\'d do anything to avoid an ___!', hint:'1 слово', answer:['argument'], explain:'**avoid an argument**.' },
+          { type:'gap', q:'Whenever something goes wrong, I always think it\'s my ___.', hint:'1 слово', answer:['fault'], explain:'**my fault**.' },
+          { type:'gap', q:'I always say yes when someone asks me to do them a ___.', hint:'1 слово', answer:['favour'], explain:'**do someone a favour**.' },
+          { type:'gap', q:'I don\'t feel ___ saying no — it\'s my time!', hint:'1 слово', answer:['guilty'], explain:'**feel guilty**.' }
+        ]
+      },
+      {
+        title: 'Лист-відмова: доповни',
+        intro: 'Слова: arrange, convenient, have, make, office, put.',
+        items: [
+          { type:'gap', q:'I\'m afraid that Tuesday isn\'t ___ for me.', hint:'1 слово', answer:['convenient'], explain:'**isn\'t convenient for me**.' },
+          { type:'gap', q:'I\'m out of the ___ all day.', hint:'1 слово', answer:['office'], explain:'**out of the office**.' },
+          { type:'gap', q:'I wonder if we could ___ it for Friday instead?', hint:'1 слово', answer:['arrange'], explain:'**arrange it for …**' },
+          { type:'gap', q:'Sorry, I can\'t ___ the meeting on Monday.', hint:'1 слово', answer:['make'], explain:'**can\'t make** — не встигну.' },
+          { type:'gap', q:'There\'s another meeting which I ___ to go to.', hint:'1 слово', answer:['have'], explain:'**have to go to**.' },
+          { type:'gap', q:'Would you mind if we ___ it off until next week?', hint:'1 слово', answer:['put'], explain:'**put off** — перенести.' }
+        ]
+      }
+    ],
+    speaking: {
+      intro: 'Відповідай уголос, 1–2 хвилини на питання. Вживай relative clauses (who, which, where, when, whose) і колокації з уроку.',
+      questions: [
+        'What is a "people pleaser"? Are you one? Give examples.',
+        'When you get dressed, do you think about the comments people will make?',
+        'Do you get upset when your posts on social media don\'t get many likes?',
+        'Do you avoid arguments? What do you do when you disagree with everyone in a group?',
+        'Is it easy for you to say no when a friend asks you to do them a favour?',
+        'Do you feel guilty when someone near you is in a bad mood?',
+        'Finish the sentences about you: "I try to avoid people who …", "I love places where …", "I remember a time when …".',
+        'Which tips for saying no would work for you? Which wouldn\'t? Why?',
+        'A friend invites you to a party you don\'t want to go to. Say no politely: reason + alternative.'
+      ],
+      phrases: [
+        'I\'m (not) someone who …',
+        'I try to avoid people who …',
+        'I don\'t feel comfortable …ing …',
+        'I feel guilty when …',
+        'I\'m happy to … , but …',
+        'I\'m sorry, but I can\'t make …',
+        'I have something else on.',
+        'I wonder if we could … instead?'
+      ]
+    }
+  }
 ];
 
 /* Знайти повторення за назвою уроку: «B2 Lesson 1B», «B2 1B», «1B». */

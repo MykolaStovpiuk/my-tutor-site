@@ -915,6 +915,51 @@ const WORD_SETS = [
       }
     ]
   }
+  ,
+  {
+    level: 'B1+',
+    lesson: '2B',
+    title: 'B1+ · 2B People pleaser',
+    parts: [
+      {
+        title: 'Колокації: почуття й поведінка',
+        words: [
+          { en: 'people pleaser', ua: 'людина, яка завжди намагається всім догодити', example: 'I\'m a real people pleaser — I never say no.' },
+          { en: 'make a comment', ua: 'зробити зауваження, прокоментувати', example: 'My aunt always has to make a comment about my hair.' },
+          { en: 'get upset', ua: 'засмутитися, образитися', example: 'Don\'t get upset — it was only a joke.' },
+          { en: 'avoid an argument', ua: 'уникнути суперечки', example: 'I changed the subject to avoid an argument.' },
+          { en: 'do a favour', ua: 'зробити послугу', example: 'Could you do a favour for me and feed my cat?' },
+          { en: 'in a bad mood', ua: 'у поганому настрої', example: 'Leave him alone — he\'s in a bad mood today.' },
+          { en: 'in a good mood', ua: 'у гарному настрої', example: 'The boss is in a good mood, so ask her now!' },
+          { en: 'feel guilty', ua: 'почуватися винним', example: 'I feel guilty when I eat a whole pizza alone.' },
+          { en: 'my fault', ua: 'моя провина', example: 'Sorry, it\'s my fault that we missed the train.' },
+          { en: 'feel comfortable', ua: 'почуватися комфортно', example: 'I don\'t feel comfortable speaking in front of big groups.' },
+          { en: 'feel like', ua: 'хотіти, мати настрій (+ -ing)', example: 'I don\'t feel like going out tonight.' },
+          { en: 'happy to', ua: 'охоче, з радістю (зробити)', example: 'I\'m happy to help you with your homework.' },
+          { en: 'say no', ua: 'відмовити, сказати «ні»', example: 'It\'s hard for me to say no to my friends.' },
+          { en: 'give a lift', ua: 'підвезти (когось)', example: 'She offered to give a lift to everyone after the party.' },
+          { en: 'lend', ua: 'позичити (комусь)', example: 'Could you lend me some money for lunch?' }
+        ]
+      },
+      {
+        title: 'Як сказати «ні» (saying no)',
+        words: [
+          { en: 'decline', ua: 'відхилити (запрошення)', example: 'I had to decline the invitation to the wedding.' },
+          { en: 'invitation', ua: 'запрошення', example: 'Thanks for the invitation — it sounds fun!' },
+          { en: 'in advance', ua: 'заздалегідь', example: 'Plan what you want to say in advance.' },
+          { en: 'alternative', ua: 'альтернатива, інший варіант', example: 'If you say no, suggest an alternative.' },
+          { en: 'gentle but firm', ua: 'м\'яко, але твердо', example: 'Be gentle but firm when you refuse.' },
+          { en: 'take no for an answer', ua: 'приймати відмову', example: 'My brother won\'t take no for an answer.' },
+          { en: 'convenient', ua: 'зручний', example: 'Is Friday convenient for you?' },
+          { en: 'make', ua: 'встигнути, змогти прийти', example: 'Sorry, I can\'t make Wednesday evening.' },
+          { en: 'something else on', ua: 'інші плани', example: 'I\'m afraid I have something else on that day.' },
+          { en: 'put off', ua: 'перенести, відкласти', example: 'Could we put off the meeting until next week?' },
+          { en: 'arrange', ua: 'домовитися, організувати', example: 'Let\'s arrange it for Monday instead.' },
+          { en: 'out of the office', ua: 'не в офісі', example: 'I\'m out of the office all day tomorrow.' }
+        ]
+      }
+    ]
+  }
 ];
 
 /* Ключ набору: «A2 6B» */
