@@ -2544,6 +2544,151 @@ const LESSON_REVIEWS = [
       ]
     }
   }
+  ,
+  {
+    level: 'B1',
+    lesson: '5B',
+    title: 'B1 · 5B Social issues',
+    rules: [
+      {
+        title: 'Reported speech: час «відступає» назад',
+        text: 'Після **said / told** дієслово з прямої мови зазвичай переходить **на один час назад**.',
+        examples: [
+          '*present simple → past simple: \'I always recycle.\' → He said that he always **recycled**.*',
+          '*present continuous → past continuous: \'I\'m feeling stressed.\' → He said he **was feeling** stressed.*',
+          '*present perfect → past perfect: \'I\'ve passed my exams.\' → She said she **had passed** her exams.*',
+          '*past simple → past perfect: \'We saw her.\' → They said they **had seen** her.*',
+          '*am / is / are going to → was / were going to · will → would · can → could · have to → had to*'
+        ]
+      },
+      {
+        title: 'Займенники теж змінюються',
+        text: 'Змінюємо **I / my / we / our** відповідно до того, хто розповідає.',
+        examples: [
+          '*\'I\'ll go.\' → She said that **she** would go.*',
+          '*\'It\'s **my** car.\' → He said that it was **his** car.*',
+          '*\'We haven\'t received **your** application.\' → They told her that **they** hadn\'t received **her** application.*'
+        ]
+      },
+      {
+        title: 'say чи tell?',
+        text: '**tell + кому** (told me / told us / told Matt), без to. **say** — без особи, або **say to + кому**.',
+        examples: [
+          '*He **told me** that he\'d be late.* (не *told to me*)',
+          '*She **said** that she wanted to stay.*',
+          '*She **said to me** that she wanted to stay.*'
+        ]
+      },
+      {
+        title: 'Онлайн-коментар: проблема і рішення',
+        text: 'Проблема: **The problem is that…, The issue is that…, Unfortunately,…** Рішення: **One idea is to…, Another suggestion is to…, It would also be good to…, We could…**',
+        examples: [
+          '*The problem is that the beach has become polluted.*',
+          '*One idea is to organise clean-up projects. We could ask for more rubbish bins.*'
+        ]
+      }
+    ],
+    sections: [
+      {
+        title: 'Граматика: допиши reported speech',
+        intro: 'Як у Grammar Bank: зміни час і займенники.',
+        items: [
+          { type:'gap', q:'\'We\'re going to clean the beach.\' → He said that ___ going to clean the beach.', hint:'2 слова', answer:['they were'], explain:'They **were** going to…' },
+          { type:'gap', q:'\'I go to the recycling centre every week.\' → He said that ___ to the recycling centre every week.', hint:'2 слова', answer:['he went'], explain:'go → **went**' },
+          { type:'gap', q:'\'We\'ve never donated to a charity before.\' → They said that ___ never donated to a charity before.', hint:'2 слова', answer:['they had','they\'d'], explain:'have donated → **had** donated' },
+          { type:'gap', q:'\'I\'ve lost my passport.\' → She said that she had lost ___ passport.', hint:'1 слово', answer:['her'], explain:'my → **her**' },
+          { type:'gap', q:'\'I\'m feeling a bit stressed.\' → He told me that he ___ feeling a bit stressed.', hint:'1 слово', answer:['was'], explain:'am feeling → **was** feeling' },
+          { type:'gap', q:'\'We grew these carrots in our garden.\' → They told us that they had grown the carrots in ___ garden.', hint:'1 слово', answer:['their'], explain:'our → **their**' },
+          { type:'gap', q:'\'I can\'t stay long.\' → She said that she ___ stay long.', hint:'1 слово', answer:['couldn\'t','could not'], explain:'can\'t → **couldn\'t**' },
+          { type:'gap', q:'\'I have to go to a meeting.\' → She said that she ___ to go to a meeting.', hint:'1 слово', answer:['had'], explain:'have to → **had to**' }
+        ]
+      },
+      {
+        title: 'Граматика: обери правильне',
+        intro: 'Обери правильний варіант.',
+        items: [
+          { type:'choice', q:'The organisers said they ___ need our help, so we went home.', options:['don\'t','hadn\'t','didn\'t'], answer:2, explain:'don\'t need → **didn\'t** need.' },
+          { type:'choice', q:'Matthew said he ___ to a concert later that evening.', options:['was going','go','is going'], answer:0, explain:'is going → **was going**.' },
+          { type:'choice', q:'Annie ___ us that she\'d had a great time.', options:['replied','told','said'], answer:1, explain:'**told us** — tell + особа.' },
+          { type:'choice', q:'It\'s 5 p.m. now and Liam said that he ___ at work until 7 p.m.', options:['is','\'s being','\'d be'], answer:2, explain:'will be → **would be**.' },
+          { type:'choice', q:'When I called Ben, he said he ___ football in the park.', options:['played','was playing','is playing'], answer:1, explain:'am playing → **was playing**.' },
+          { type:'choice', q:'Last year, Lisa said that she ___ to over twenty different countries.', options:['have been','go','had been'], answer:2, explain:'have been → **had been**.' }
+        ]
+      },
+      {
+        title: 'Граматика: виправ помилку',
+        intro: 'Напиши правильне речення в reported speech.',
+        items: [
+          { type:'gap', q:'\'Recycling waste is very important to me.\' → She told to me that recycling waste was very important to her.', hint:'told …', answer:['She told me that recycling waste was very important to her.'], explain:'**told me** — без to.' },
+          { type:'gap', q:'\'I\'m going to meet a group of activists.\' → He told me that he met a group of activists.', hint:'going to', answer:['He told me that he was going to meet a group of activists.'], explain:'**was going to meet**' },
+          { type:'gap', q:'\'Maja called me.\' → He said that Maja has called him.', hint:'past perfect', answer:['He said that Maja had called him.'], explain:'**had called**' },
+          { type:'gap', q:'\'We\'ll meet you.\' → They told us that they will meet us.', hint:'would', answer:['They told us that they would meet us.'], explain:'**would meet**' },
+          { type:'gap', q:'\'I\'ll see you at the party, Matt.\' → She told Matt that she will see him at the party.', hint:'would', answer:['She told Matt that she would see him at the party.'], explain:'**would see**' },
+          { type:'gap', q:'\'I can collect the documents.\' → She told to her manager that she could collect the documents.', hint:'told …', answer:['She told her manager that she could collect the documents.'], explain:'**told her manager** — без to.' }
+        ]
+      },
+      {
+        title: 'Лексика: соціальні проблеми',
+        intro: 'Впиши слово: activists, campaign, charity, collect, donate, levels, pollution, recycle, waste.',
+        items: [
+          { type:'gap', q:'Big companies should ___ money to protect the environment.', hint:'', answer:['donate'], explain:'**donate** money' },
+          { type:'gap', q:'It\'s important that ___ campaign for social change.', hint:'', answer:['activists'], explain:'**activists**' },
+          { type:'gap', q:'I admire people who ___ money for charity.', hint:'', answer:['collect'], explain:'**collect** money' },
+          { type:'gap', q:'There should be a law that makes people ___ their waste.', hint:'', answer:['recycle'], explain:'**recycle** their waste' },
+          { type:'gap', q:'There are high levels of ___ because we buy too many things.', hint:'', answer:['pollution'], explain:'levels of **pollution**' },
+          { type:'gap', q:'We need to organise a ___ to stop people dropping rubbish.', hint:'', answer:['campaign'], explain:'a **campaign**' },
+          { type:'gap', q:'I give £10 to a local ___ each month.', hint:'', answer:['charity'], explain:'**charity**' },
+          { type:'gap', q:'Schoolchildren removed ___ from the beach.', hint:'', answer:['waste','rubbish'], explain:'**waste**' }
+        ]
+      },
+      {
+        title: 'Лексика: довкілля',
+        intro: 'Як у Vocabulary Bank: обери правильне.',
+        items: [
+          { type:'choice', q:'By 2070, there will probably be no oil, but there will be other ___.', options:['climate change','factory smoke','natural resources'], answer:2, explain:'**natural resources**' },
+          { type:'choice', q:'The terrible forest fires in California are an example of a ___.', options:['natural resource','natural disaster','rainforest'], answer:1, explain:'**natural disaster**' },
+          { type:'choice', q:'Many natural disasters are happening because of ___.', options:['rubbish','public transport','climate change'], answer:2, explain:'**climate change**' },
+          { type:'choice', q:'One example of air pollution is ___.', options:['natural resources','factory smoke','rainforests'], answer:1, explain:'**factory smoke**' },
+          { type:'choice', q:'The environment is cleaner when people pick up their ___.', options:['factory smoke','public transport','rubbish'], answer:2, explain:'**rubbish**' },
+          { type:'choice', q:'I was late because I spent half an hour in a ___.', options:['traffic jam','climate change','public transport'], answer:0, explain:'**traffic jam**' },
+          { type:'choice', q:'Let\'s take public ___ rather than drive.', options:['transport','traffic','smoke'], answer:0, explain:'**public transport**' }
+        ]
+      },
+      {
+        title: 'Повторення уроку: онлайн-коментар',
+        intro: 'Проблема чи рішення? Обери правильну фразу.',
+        items: [
+          { type:'choice', q:'___ the beach has become polluted.', options:['The problem is that','One idea is to'], answer:0, explain:'Проблема: **The problem is that…**' },
+          { type:'choice', q:'___ organise groups of young people to clean the beach.', options:['Unfortunately,','One idea is to'], answer:1, explain:'Рішення: **One idea is to…**' },
+          { type:'choice', q:'Another suggestion ___ ask the local government for more rubbish bins.', options:['is to','is that'], answer:0, explain:'**Another suggestion is to** + дієслово.' },
+          { type:'choice', q:'It would also be good ___ a recycling project.', options:['to start','starting'], answer:0, explain:'**It would also be good to** + дієслово.' },
+          { type:'choice', q:'___, people leave a lot of plastic and cans.', options:['Unfortunately','We could'], answer:0, explain:'**Unfortunately** — вводить проблему.' },
+          { type:'choice', q:'___ build a skatepark for teenagers.', options:['We could','The issue is'], answer:0, explain:'**We could** + дієслово — рішення.' }
+        ]
+      }
+    ],
+    speaking: {
+      intro: 'Відповідай уголос повними реченнями. Для переказу використовуй said / told me that…',
+      questions: [
+        'What problems are there in your town or city? What changes could improve them?',
+        'Do you have problems with rubbish, traffic jams or pollution where you live?',
+        'Do you recycle? What do you recycle?',
+        'Have you ever donated money or collected money for charity?',
+        'Do you know any young activists or campaigns in the news?',
+        'What community projects happen where you live? What projects are needed?',
+        'Plan a campaign: what is the issue, what is your goal, who will help you?',
+        'Report a conversation you had this week: My friend told me that … / She said that …'
+      ],
+      phrases: [
+        'The problem is that …',
+        'Unfortunately, …',
+        'One idea is to …',
+        'It would also be good to …',
+        'I agree that big companies should …',
+        'My friend told me that he was going to …'
+      ]
+    }
+  }
 ];
 
 /* Знайти повторення за назвою уроку: «B2 Lesson 1B», «B2 1B», «1B». */

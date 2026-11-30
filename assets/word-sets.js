@@ -960,6 +960,55 @@ const WORD_SETS = [
       }
     ]
   }
+  ,
+  {
+    level: 'B1',
+    lesson: '5B',
+    title: 'B1 · 5B Social issues',
+    parts: [
+      {
+        title: 'Соціальні проблеми',
+        words: [
+          { en: 'levels of pollution', ua: 'рівень забруднення', example: 'Scientists report high levels of pollution in many cities.' },
+          { en: 'protect the environment', ua: 'захищати довкілля', example: 'Children removed waste from a beach to protect the environment.' },
+          { en: 'activists', ua: 'активісти', example: 'Activists start a campaign against the killing of elephants.' },
+          { en: 'campaign', ua: 'кампанія', example: 'They started a campaign to ban plastic bags.' },
+          { en: 'collect', ua: 'збирати', example: 'Teenagers collect coins for charity.' },
+          { en: 'charity', ua: 'благодійна організація', example: 'They raised over €2,500 for a charity that helps children.' },
+          { en: 'donate', ua: 'жертвувати', example: 'Big companies should donate money to protect the environment.' },
+          { en: 'recycle', ua: 'переробляти', example: 'There should be a law that makes people recycle their waste.' },
+          { en: 'waste', ua: 'відходи, сміття', example: 'Schoolchildren remove waste from a beach.' },
+          { en: 'raise money', ua: 'збирати кошти', example: 'They raise money for children in need.' }
+        ]
+      },
+      {
+        title: 'Довкілля',
+        words: [
+          { en: 'rubbish', ua: 'сміття', example: 'People leave their rubbish on the beach.' },
+          { en: 'traffic jams', ua: 'затори', example: 'Traffic jams block the roads and cause pollution.' },
+          { en: 'public transport', ua: 'громадський транспорт', example: 'Let\'s take public transport rather than drive.' },
+          { en: 'climate change', ua: 'зміна клімату', example: 'Climate change means the world is getting hotter.' },
+          { en: 'natural disasters', ua: 'стихійні лиха', example: 'There are more natural disasters like fires and hurricanes now.' },
+          { en: 'rainforest', ua: 'тропічний ліс', example: 'The Amazon rainforest in Brazil is disappearing.' },
+          { en: 'factory smoke', ua: 'дим від заводів', example: 'Factory smoke pollutes the air.' },
+          { en: 'natural resources', ua: 'природні ресурси', example: 'We need to stop using natural resources like oil.' },
+          { en: 'pollutes', ua: 'забруднює', example: 'Factory smoke pollutes the air.' }
+        ]
+      },
+      {
+        title: 'Фрази: проблема і рішення',
+        words: [
+          { en: 'The problem is that', ua: 'Проблема в тому, що', example: 'The problem is that the beach has become polluted.' },
+          { en: 'The issue is that', ua: 'Справа в тому, що', example: 'The issue is that our town has very little for young people to do.' },
+          { en: 'Unfortunately', ua: 'На жаль', example: 'Unfortunately, people leave a lot of plastic on the beach.' },
+          { en: 'One idea is to', ua: 'Одна з ідей — …', example: 'One idea is to organise clean-up projects.' },
+          { en: 'Another suggestion is to', ua: 'Ще одна пропозиція — …', example: 'Another suggestion is to ask for more rubbish bins.' },
+          { en: 'It would also be good to', ua: 'Також було б добре …', example: 'It would also be good to start a recycling project.' },
+          { en: 'We could', ua: 'Ми могли б', example: 'We could organise a group to clean the beach.' }
+        ]
+      }
+    ]
+  }
 ];
 
 /* Ключ набору: «A2 6B» */
