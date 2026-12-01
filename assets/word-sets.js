@@ -119,6 +119,940 @@ const WORD_SETS = [
         ]
       }
     ]
+  },
+  {
+    level: 'B1',
+    lesson: '3D',
+    title: 'B1 · 3D What matters most?',
+    parts: [
+      {
+        title: 'Фразові дієслова (phrasal verbs)',
+        words: [
+          { en: 'get up', ua: 'вставати (з ліжка)', example: 'I usually get up at 6.15 on weekdays.' },
+          { en: 'go off', ua: 'спрацювати (про будильник)', example: 'My alarm didn\'t go off this morning, so I was late.' },
+          { en: 'put on', ua: 'вдягнути; увімкнути (пісню)', example: 'When I feel sad, I put on my favourite song.' },
+          { en: 'take off', ua: 'зняти (одяг); злетіти (про літак)', example: 'Please take off your shoes before you come in.' },
+          { en: 'pick up', ua: 'підняти, взяти в руки', example: 'Can you pick up that pen for me, please?' },
+          { en: 'put away', ua: 'прибрати на місце', example: 'Put away your toys before dinner!' },
+          { en: 'throw away', ua: 'викинути', example: 'Don\'t throw away old photos — they\'re memories.' },
+          { en: 'switch off', ua: 'вимкнути', example: 'Don\'t forget to switch off the lights.' },
+          { en: 'write down', ua: 'записати', example: 'Let me write down your phone number.' },
+          { en: 'look up', ua: 'знайти (слово в словнику)', example: 'I don\'t know this word, so I need to look up the meaning.' },
+          { en: 'try on', ua: 'приміряти', example: 'Can I try on these jeans, please?' },
+          { en: 'shut down', ua: 'вимкнути (комп\'ютер)', example: 'Shut down your laptop before you leave the office.' },
+          { en: 'look after', ua: 'доглядати, піклуватися', example: 'I look after my friend\'s son on Saturdays.' },
+          { en: 'look out for', ua: 'підтримувати, оберігати (одне одного)', example: 'It\'s important to look out for each other.' },
+          { en: 'come across', ua: 'випадково знайти, натрапити', example: 'You sometimes come across old letters when you clean the house.' },
+          { en: 'stick with', ua: 'не кидати, продовжувати', example: 'I\'m enjoying my Spanish lessons, so I\'m going to stick with them.' },
+          { en: 'log onto', ua: 'увійти (в систему, акаунт)', example: 'I need to log onto the computer first.' },
+          { en: 'break into', ua: 'вломитися, проникнути', example: 'Someone tried to break into our house last week.' },
+          { en: 'get on', ua: 'сісти (в автобус, потяг)', example: 'We get on the bus outside the school.' },
+          { en: 'break down', ua: 'зламатися (про техніку, авто)', example: 'Our old car can break down at any moment.' },
+          { en: 'go out', ua: 'піти кудись (розважитися)', example: 'We go out with friends every Friday.' },
+          { en: 'go away', ua: 'піти геть; поїхати', example: 'Please go away, I\'m busy!' }
+        ]
+      },
+      {
+        title: 'Що для нас важливо (what matters)',
+        words: [
+          { en: 'creative activities', ua: 'творчі заняття', example: 'Painting and singing are my favourite creative activities.' },
+          { en: 'socialise', ua: 'спілкуватися, проводити час з людьми', example: 'I love to socialise with my friends at the weekend.' },
+          { en: 'trends', ua: 'тренди, модні тенденції', example: 'I don\'t care about new trends that much.' },
+          { en: 'brands', ua: 'бренди', example: 'I\'m not really into brands at all.' },
+          { en: 'current events', ua: 'поточні події, новини', example: 'I\'m more interested in current events.' },
+          { en: 'opinions', ua: 'думки', example: 'Other people\'s opinions are not very important to me.' },
+          { en: 'mood', ua: 'настрій', example: 'Natalia sings to change her mood.' },
+          { en: 'uplift', ua: 'підбадьорити, підняти настрій', example: 'Putting on a certain song can uplift you.' },
+          { en: 'balance', ua: 'баланс, рівновага', example: 'I need a good balance between my work and my free time.' },
+          { en: 'structure', ua: 'структура, чіткий розпорядок', example: 'Structure is really important to me.' },
+          { en: 'relaxed', ua: 'розслаблений, спокійний', example: 'Good friends make us feel more relaxed.' },
+          { en: 'annoyed', ua: 'роздратований', example: 'When we\'re very tired, we get annoyed more often.' },
+          { en: 'jealous', ua: 'заздрісний; ревнивий', example: 'I feel a bit jealous when my sister travels without me.' },
+          { en: 'be into', ua: 'захоплюватися (чимось)', example: 'My kids seem to be into computer games.' },
+          { en: 'care about', ua: 'дбати про; хвилювати (когось)', example: 'I really care about my family.' },
+          { en: 'make the right choices', ua: 'робити правильний вибір', example: 'Learning helps us make the right choices.' },
+          { en: 'a reason to get out of bed', ua: 'причина вставати зранку', example: 'My dog gives me a reason to get out of bed.' },
+          { en: 'local ingredients', ua: 'місцеві продукти', example: 'I try to buy local ingredients at the market.' },
+          { en: 'experiment with', ua: 'експериментувати з', example: 'I like to experiment with new dishes.' },
+          { en: 'worth it', ua: 'варте того', example: 'Some dishes take two hours, but it\'s worth it!' }
+        ]
+      }
+    ]
+  }
+  ,
+  {
+    level: 'B1+',
+    lesson: '1A',
+    title: 'B1+ · 1A The story of me',
+    parts: [
+      {
+        title: 'Описуємо речі (describing possessions)',
+        words: [
+          { en: 'belong to', ua: 'належати (комусь)', example: 'This old watch used to belong to my grandfather.' },
+          { en: 'inherit', ua: 'успадкувати', example: 'She will inherit the house from her aunt.' },
+          { en: 'not worth a lot', ua: 'не дуже цінний, коштує небагато', example: 'It\'s not worth a lot, but it\'s very special to me.' },
+          { en: 'valuable', ua: 'цінний, коштовний', example: 'The painting is very valuable — keep it safe.' },
+          { en: 'special', ua: 'особливий, дорогий (для когось)', example: 'This old photo is really special to me.' },
+          { en: 'leather', ua: 'шкіряний; шкіра', example: 'He always wears a black leather jacket.' },
+          { en: 'genuine', ua: 'справжній, оригінальний', example: 'It\'s a genuine 1980s jacket, not a copy.' },
+          { en: 'damaged', ua: 'пошкоджений', example: 'The suitcase is a bit damaged now, but I still use it.' },
+          { en: 'cool', ua: 'класний, стильний', example: 'I always thought that jacket looked really cool.' },
+          { en: 'possessions', ua: 'речі, особисте майно', example: 'Our possessions remind us of people and places.' },
+          { en: 'throw away', ua: 'викинути', example: 'I would never throw away my first guitar.' },
+          { en: 'remind', ua: 'нагадувати', example: 'These boots remind me of my trip to New Zealand.' }
+        ]
+      },
+      {
+        title: 'Матеріали (materials) — It\'s made of …',
+        words: [
+          { en: 'stone', ua: 'камінь', example: 'The statue in the garden is made of stone.' },
+          { en: 'rubber', ua: 'гума', example: 'Car tyres are made of rubber.' },
+          { en: 'diamond', ua: 'діамант', example: 'Her engagement ring has a huge diamond in it.' },
+          { en: 'iron', ua: 'залізо', example: 'The old gates are made of iron.' },
+          { en: 'cotton', ua: 'бавовна', example: 'I love sleeping in clean cotton sheets.' },
+          { en: 'silver', ua: 'срібло, срібний', example: 'I\'ve worn silver rings all my life.' },
+          { en: 'denim', ua: 'джинсова тканина, денім', example: 'She was wearing a light blue denim jacket.' },
+          { en: 'wood', ua: 'дерево (матеріал)', example: 'Our kitchen table is made of wood.' },
+          { en: 'steel', ua: 'сталь', example: 'These steel knives are really sharp.' },
+          { en: 'plastic', ua: 'пластик, пластиковий', example: 'I always recycle my plastic bottles.' },
+          { en: 'gold', ua: 'золото, золотий', example: 'She finished first and won a gold medal.' },
+          { en: 'glass', ua: 'скло, скляний', example: 'I dropped a glass bottle and it smashed.' }
+        ]
+      },
+      {
+        title: 'Оголошення про продаж (an advert to sell an item)',
+        words: [
+          { en: 'brand new', ua: 'абсолютно новий', example: 'Brand new bike, never used.' },
+          { en: 'used', ua: 'вживаний; використаний', example: 'Bought last year but never used.' },
+          { en: 'in perfect condition', ua: 'в ідеальному стані', example: 'Vintage denim jacket in perfect condition.' },
+          { en: 'as new', ua: 'як новий', example: 'Condition: as new.' },
+          { en: 'slightly damaged', ua: 'трохи пошкоджений', example: 'Spanish guitar, back slightly damaged.' },
+          { en: 'includes', ua: 'включає', example: 'Price includes front and back lights.' },
+          { en: 'in good condition', ua: 'в доброму стані', example: 'Leather sofa in good condition.' },
+          { en: 'original box', ua: 'оригінальна коробка', example: 'New walking boots in original box.' },
+          { en: 'collection only', ua: 'лише самовивіз', example: 'Free piano. Collection only.' }
+        ]
+      }
+    ]
+  }
+  ,
+  {
+    level: 'B1+',
+    lesson: '1B',
+    title: 'B1+ · 1B Less is more?',
+    parts: [
+      {
+        title: 'Особисті вподобання (personal preferences)',
+        words: [
+          { en: 'ideal', ua: 'ідеальний, саме те, що треба', example: 'A small flat is ideal for a student.' },
+          { en: 'dream job', ua: 'робота мрії', example: 'Being a travel writer would be my dream job.' },
+          { en: 'appreciate', ua: 'цінувати, бути вдячним за', example: 'I really appreciate quiet mornings with a cup of coffee.' },
+          { en: 'do without', ua: 'обходитися без', example: 'I could easily do without a TV, but not without my books.' },
+          { en: 'give pleasure', ua: 'приносити задоволення, радувати', example: 'Old photos always give pleasure to my grandparents.' },
+          { en: 'tastes', ua: 'смаки, вподобання', example: 'My sister and I have very different tastes in music.' },
+          { en: 'not for me', ua: 'не для мене, мені не підходить', example: 'Camping in the rain? Sorry, it\'s not for me.' },
+          { en: 'not a big fan of', ua: 'не великий шанувальник, не дуже люблю', example: 'I\'m not a big fan of crowded shopping centres.' }
+        ]
+      },
+      {
+        title: 'Мінімалізм vs. максималізм (зі статті)',
+        words: [
+          { en: 'minimalism', ua: 'мінімалізм', example: 'For Zuleya, minimalism is a way of life.' },
+          { en: 'maximalism', ua: 'максималізм (багато кольорів і речей)', example: 'Richard\'s love of maximalism started on a trip to Mozambique.' },
+          { en: 'possessions', ua: 'речі, майно', example: 'We moved to a smaller flat, so we sold half of our possessions.' },
+          { en: 'stuff', ua: 'речі, мотлох (розм.)', example: 'My garage is full of old stuff I never use.' },
+          { en: 'useless', ua: 'непотрібний, марний', example: 'Stop buying useless things just because they\'re cheap!' },
+          { en: 'treasures', ua: 'скарби, дорогі серцю речі', example: 'Her shelves are full of little treasures from her travels.' },
+          { en: 'elegant', ua: 'елегантний, витончений', example: 'The hotel room was simple but elegant.' },
+          { en: 'crowded', ua: 'переповнений, тісний', example: 'The living room felt crowded with all that furniture.' },
+          { en: 'store', ua: 'зберігати', example: 'Where do you store your winter clothes in summer?' },
+          { en: 'shelves', ua: 'полиці', example: 'We put up shelves to make the room look bigger.' },
+          { en: 'patterns', ua: 'візерунки', example: 'I love bright colours and bold patterns on cushions.' },
+          { en: 'bring back memories', ua: 'навівати спогади', example: 'These shells bring back memories of our holiday in Greece.' }
+        ]
+      },
+      {
+        title: 'Дієслова з прийменниками + -ing (verb patterns)',
+        words: [
+          { en: 'succeed in', ua: 'досягти успіху в, зуміти', example: 'I hope you succeed in finding a good job.' },
+          { en: 'believe in', ua: 'вірити в', example: 'I believe in giving everyone a second chance.' },
+          { en: 'look forward to', ua: 'з нетерпінням чекати', example: 'I look forward to seeing you next week!' },
+          { en: 'concentrate on', ua: 'зосередитися на', example: 'Turn off your phone and concentrate on finishing your homework.' },
+          { en: 'dream about', ua: 'мріяти про', example: 'I often dream about living by the sea.' },
+          { en: 'care about', ua: 'дбати про, перейматися', example: 'Young people really care about protecting the planet.' },
+          { en: 'apologise for', ua: 'вибачатися за', example: 'He didn\'t even apologise for breaking my cup.' },
+          { en: 'think about', ua: 'думати про (щоб зробити)', example: 'I sometimes think about moving abroad.' },
+          { en: 'struggle with', ua: 'мати труднощі з', example: 'Many students struggle with getting up early.' },
+          { en: 'give up', ua: 'кинути (звичку), припинити', example: 'My dad decided to give up smoking last year.' },
+          { en: 'put off', ua: 'відкладати (на потім)', example: 'Don\'t put off cleaning your room until the weekend.' },
+          { en: 'carry on', ua: 'продовжувати', example: 'They decided to carry on walking even though it was raining.' },
+          { en: 'turn out', ua: 'виявитися', example: 'Cheap hotels sometimes turn out to be really nice.' },
+          { en: 'go on to', ua: 'згодом (досягти, стати)', example: 'Many child actors go on to become directors.' },
+          { en: 'grow up', ua: 'вирости, дорослішати', example: 'Kids who grow up reading books usually write well.' }
+        ]
+      }
+    ]
+  },
+  {
+    level: 'B1',
+    lesson: '1C',
+    title: 'B1 · 1C Let\'s talk!',
+    parts: [
+      {
+        title: 'Теми для розмови (conversation topics)',
+        words: [
+          { en: 'small talk', ua: 'світська бесіда, легка розмова', example: 'It isn\'t always easy to make small talk with people you don\'t know.' },
+          { en: 'stranger', ua: 'незнайомець, незнайома людина', example: 'Talking to a stranger can make you feel happier.' },
+          { en: 'the weather', ua: 'погода', example: 'One thing we all have in common is the weather.' },
+          { en: 'the news', ua: 'новини', example: 'You might want to avoid talking about the news because it is often sad.' },
+          { en: 'politics', ua: 'політика', example: 'It\'s best not to discuss politics with someone you\'ve just met.' },
+          { en: 'clothes and fashion', ua: 'одяг і мода', example: 'She loves talking about clothes and fashion.' },
+          { en: 'food and eating out', ua: 'їжа і походи в ресторани', example: 'Food and eating out is a great topic — everyone has an opinion.' },
+          { en: 'free-time activities', ua: 'заняття у вільний час', example: 'What free-time activities do you enjoy?' },
+          { en: 'hobbies', ua: 'хобі, захоплення', example: 'Astrid tells me your hobbies are painting and reading.' },
+          { en: 'holiday experiences', ua: 'враження з відпустки, подорожі', example: 'He told me about his holiday experiences in Corfu.' },
+          { en: 'event', ua: 'подія, захід', example: 'It\'s a big music event — are you going?' },
+          { en: 'work or studies', ua: 'робота або навчання', example: 'Ask people about their work or studies — most of us have a lot to say.' },
+          { en: 'have in common', ua: 'мати спільне', example: 'Strangers often have in common more than they think.' },
+          { en: 'start an argument', ua: 'почати сварку, суперечку', example: 'Talking about politics might start an argument.' },
+          { en: 'bring in', ua: 'додати (тему) в розмову', example: 'You can bring in a new topic if the conversation stops.' }
+        ]
+      },
+      {
+        title: 'Фрази: почати, підтримати, закінчити розмову',
+        words: [
+          { en: 'Is anyone sitting here?', ua: 'Тут хтось сидить?', example: 'Excuse me, is anyone sitting here?' },
+          { en: 'Do you mind if', ua: 'Ви не проти, якщо…', example: 'Do you mind if I charge my phone here?' },
+          { en: 'Is this your first time', ua: 'Ви тут уперше?', example: 'Is this your first time at this festival?' },
+          { en: 'by the way', ua: 'до речі', example: 'I\'m Matt, by the way.' },
+          { en: 'isn\'t it', ua: 'чи не так? (розділове питання)', example: 'It\'s a lovely morning, isn\'t it?' },
+          { en: 'Did you hear about', ua: 'Ти чув(ла) про…?', example: 'Did you hear about the fire in town?' },
+          { en: 'Go ahead', ua: 'Будь ласка, прошу (дозвіл)', example: 'No, go ahead — nobody is sitting here.' },
+          { en: 'Not at all', ua: 'Зовсім ні, анітрохи (не проти)', example: 'Do you mind if I open the window? — Not at all.' },
+          { en: 'Help yourself', ua: 'Пригощайтеся, беріть', example: 'There\'s coffee in the kitchen. Help yourself.' },
+          { en: 'Be my guest', ua: 'Будь ласка, прошу (будь моїм гостем)', example: 'Can I use this chair? — Sure, be my guest.' },
+          { en: 'No problem', ua: 'Без проблем', example: 'Thanks for your help! — No problem.' },
+          { en: 'How about you', ua: 'А ви? А ти?', example: 'I go every year. How about you?' },
+          { en: 'I\'ve got to go', ua: 'Мені треба йти', example: 'Sorry, but I\'ve got to go. My bus is here.' },
+          { en: 'Nice talking to you', ua: 'Приємно було поговорити', example: 'Oh, that\'s my train. Nice talking to you!' },
+          { en: 'Have fun', ua: 'Гарно провести час!', example: 'Are you going to the concert tonight? Have fun!' },
+          { en: 'Safe journey home', ua: 'Щасливої дороги додому', example: 'Bye, and safe journey home!' }
+        ]
+      }
+    ]
+  }
+  ,
+  {
+    level: 'B1+',
+    lesson: '1C',
+    title: 'B1+ · 1C Don\'t forget to …',
+    parts: [
+      {
+        title: 'Фразові дієслова: хатні справи (housework)',
+        words: [
+          { en: 'throw out', ua: 'викинути', example: 'Can you throw out the old milk? It smells bad.' },
+          { en: 'take out', ua: 'винести (сміття)', example: 'It\'s your turn to take out the rubbish.' },
+          { en: 'tidy up', ua: 'прибрати, навести лад', example: 'Let\'s tidy up the kitchen before Mum gets home.' },
+          { en: 'hang up', ua: 'повісити (одяг); покласти слухавку', example: 'Please hang up your coat in the hall.' },
+          { en: 'pick up', ua: 'забрати; купити дорогою', example: 'Could you pick up some bread on your way home?' },
+          { en: 'turn up', ua: 'зробити гучніше/сильніше (опалення, музику)', example: 'It\'s freezing! Can I turn up the heating?' },
+          { en: 'turn down', ua: 'зробити тихіше/слабше', example: 'Please turn down the music — the baby is sleeping.' },
+          { en: 'go over', ua: 'пояснити ще раз, переглянути', example: 'Let\'s go over the instructions one more time.' },
+          { en: 'lock up', ua: 'замкнути (все, перед виходом)', example: 'Don\'t forget to lock up when you leave.' },
+          { en: 'clear up', ua: 'прибрати (після чогось)', example: 'Can you stay behind and help me clear up after the party?' },
+          { en: 'put away', ua: 'покласти на місце, прибрати', example: 'Put away your toys before dinner, please.' },
+          { en: 'sweep the floor', ua: 'підмітати підлогу', example: 'I need to sweep the floor — there are crumbs everywhere.' },
+          { en: 'set the alarm', ua: 'поставити сигналізацію / будильник', example: 'Remember to set the alarm before you go to bed.' },
+          { en: 'pack', ua: 'пакувати (речі)', example: 'I always pack my suitcase the night before a trip.' },
+          { en: 'rubbish', ua: 'сміття', example: 'The bin is full of rubbish again.' }
+        ]
+      },
+      {
+        title: 'Телефонне повідомлення (phone messages)',
+        words: [
+          { en: 'you\'ve reached', ua: 'ви зателефонували до …', example: 'Hi, you\'ve reached Olena. Please leave a message.' },
+          { en: 'leave a message', ua: 'залишити повідомлення', example: 'She didn\'t answer, so I decided to leave a message.' },
+          { en: 'take your call', ua: 'відповісти на ваш дзвінок', example: 'Sorry, I can\'t take your call right now.' },
+          { en: 'get back to', ua: 'передзвонити, відповісти пізніше', example: 'I\'ll get back to you as soon as I can.' },
+          { en: 'call back', ua: 'передзвонити', example: 'Could you call back after six?' },
+          { en: 'reach', ua: 'зв\'язатися (з кимось)', example: 'You can reach me on this number all day.' },
+          { en: 'calling about', ua: 'телефоную щодо …', example: 'Hi, this is Max. I\'m calling about the flat.' },
+          { en: 'ringing to', ua: 'телефоную, щоб …', example: 'I was ringing to find out if you\'re free on Friday.' },
+          { en: 'do me a favour', ua: 'зробити мені послугу', example: 'Could you do me a favour and feed my cat?' }
+        ]
+      },
+      {
+        title: 'Ввічливі прохання (polite requests)',
+        words: [
+          { en: 'Could you', ua: 'Чи могли б ви …?', example: 'Could you send me the address, please?' },
+          { en: 'Would you', ua: 'Чи не могли б ви …? (прохання)', example: 'Would you close the window, please?' },
+          { en: 'Do you think you could', ua: 'Як думаєш, ти б міг …?', example: 'Do you think you could help me with my bags?' },
+          { en: 'I wonder if you could', ua: 'Цікаво, чи не могли б ви …', example: 'I wonder if you could check my essay.' },
+          { en: 'would mind', ua: 'чи не заперечували б ви … (+ -ing)', example: 'I wonder if you would mind waiting a few minutes.' }
+        ]
+      }
+    ]
+  }
+  ,
+  {
+    level: 'A2',
+    lesson: '7D',
+    title: 'A2 · 7D Skills',
+    parts: [
+      {
+        title: 'Вміння (skills)',
+        words: [
+          { en: 'cook', ua: 'готувати (їжу)', example: 'Can you cook? Yes, I can, but not very well.' },
+          { en: 'dance salsa', ua: 'танцювати сальсу', example: 'My sister can dance salsa really well.' },
+          { en: 'drive', ua: 'водити машину', example: 'I learnt to drive when I was seventeen.' },
+          { en: 'paint', ua: 'малювати фарбами', example: 'Three people want to learn to draw and paint.' },
+          { en: 'draw', ua: 'малювати (олівцем)', example: 'My son can draw animals very well.' },
+          { en: 'make good videos', ua: 'знімати гарні відео', example: 'Two people said they can make good videos.' },
+          { en: 'play chess', ua: 'грати в шахи', example: 'One person wants to learn to play chess.' },
+          { en: 'speak another language', ua: 'розмовляти іншою мовою', example: 'Can you speak another language?' },
+          { en: 'play the guitar', ua: 'грати на гітарі', example: 'I\'m trying to learn to play the guitar as a hobby.' },
+          { en: 'sing', ua: 'співати', example: 'Two people can sing and they often act in the local theatre.' },
+          { en: 'photography', ua: 'фотографія (вміння фотографувати)', example: 'I would like to learn more about photography.' },
+          { en: 'music production', ua: 'створення музики, музичний продакшн', example: 'I plan to do a course in music production.' }
+        ]
+      },
+      {
+        title: 'Дієслова + to (verbs + to infinitive)',
+        words: [
+          { en: 'want to', ua: 'хотіти (щось зробити)', example: 'Do you want to come shopping with me?' },
+          { en: 'need to', ua: 'треба, потрібно (щось зробити)', example: 'Can you wait a minute? I need to call Sam.' },
+          { en: 'decide to', ua: 'вирішити (щось зробити)', example: 'When did Joe decide to become a pilot?' },
+          { en: 'plan to', ua: 'планувати (щось зробити)', example: 'I plan to use English at work.' },
+          { en: 'learn to', ua: 'навчитися (щось робити)', example: 'I want to learn to cook Thai food.' },
+          { en: 'would like to', ua: 'хотів би, хотіла б', example: 'One person would like to learn to cook Thai food.' },
+          { en: 'would love to', ua: 'дуже хотів би, з радістю', example: 'One person would love to learn to dance the tango!' },
+          { en: 'would hate to', ua: 'дуже не хотів би', example: 'I would hate to be a doctor.' }
+        ]
+      },
+      {
+        title: 'Слова з уроку (study and work)',
+        words: [
+          { en: 'skill', ua: 'вміння, навичка', example: 'What skills would you like to learn?' },
+          { en: 'hobby', ua: 'хобі', example: 'I am trying to learn the guitar as a hobby.' },
+          { en: 'course', ua: 'курс (навчання)', example: 'I plan to do a course in music production.' },
+          { en: 'future', ua: 'майбутнє', example: 'It\'s really important for the future of my business.' },
+          { en: 'designer', ua: 'дизайнер', example: 'I work for a website as a designer.' },
+          { en: 'survey', ua: 'опитування', example: 'We did a survey about skills in our class.' },
+          { en: 'summary', ua: 'короткий підсумок', example: 'Write a summary of the answers.' },
+          { en: 'surprising', ua: 'дивовижний, несподіваний', example: 'Their answers were surprising.' },
+          { en: 'foreign language', ua: 'іноземна мова', example: 'I\'d like to learn a foreign language.' },
+          { en: 'give presentations', ua: 'робити презентації', example: 'I often give presentations in English at work.' }
+        ]
+      }
+    ]
+  }
+  ,
+  {
+    level: 'B1+',
+    lesson: '1D',
+    title: 'B1+ · 1D Your gadgets',
+    parts: [
+      {
+        title: 'Гаджети (gadgets)',
+        words: [
+          { en: 'gadget', ua: 'гаджет, пристрій', example: 'My favourite gadget is my e-book reader.' },
+          { en: 'coffee maker', ua: 'кавоварка', example: 'The first thing I use in the morning is my coffee maker.' },
+          { en: 'gaming console', ua: 'ігрова приставка', example: 'My brother spends every evening on his gaming console.' },
+          { en: 'smart speaker', ua: 'розумна колонка', example: 'I ask my smart speaker about the weather every morning.' },
+          { en: 'smartwatch', ua: 'смарт-годинник', example: 'My smartwatch counts my steps.' },
+          { en: 'VR headset', ua: 'VR-окуляри, шолом віртуальної реальності', example: 'I tried a VR headset and felt a bit sick.' },
+          { en: 'headphones', ua: 'навушники', example: 'I can\'t go to the gym without my headphones.' },
+          { en: 'laptop', ua: 'ноутбук', example: 'I do all my work on my laptop.' },
+          { en: 'invented', ua: 'винайдений; винайшли', example: 'The first smartphone was invented in the 1990s.' },
+          { en: 'at the push of a button', ua: 'одним натисканням кнопки', example: 'You can order food at the push of a button.' }
+        ]
+      },
+      {
+        title: 'Технології та екранний час',
+        words: [
+          { en: 'technophile', ua: 'технофіл, любитель технологій', example: 'He\'s a real technophile — he buys every new phone.' },
+          { en: 'technophobe', ua: 'технофоб, той, хто не любить технології', example: 'My grandad is a technophobe and still uses an old radio.' },
+          { en: 'up-to-date', ua: 'сучасний, в курсі новинок', example: 'I try to keep my apps up-to-date.' },
+          { en: 'a waste of money', ua: 'марна трата грошей', example: 'I think a smartwatch is a waste of money.' },
+          { en: 'screen time', ua: 'час перед екраном', example: 'Children\'s screen time should be limited.' },
+          { en: 'face-to-face', ua: 'наживо, віч-на-віч', example: 'I prefer talking face-to-face, not by text.' },
+          { en: 'addicted to', ua: 'залежний від', example: 'Some teenagers are addicted to social media.' },
+          { en: 'rely on', ua: 'покладатися на, залежати від', example: 'We rely on technology far too much these days.' },
+          { en: 'live without', ua: 'жити без', example: 'I couldn\'t live without my phone.' },
+          { en: 'digital detox', ua: 'цифровий детокс (перерва від гаджетів)', example: 'I did a digital detox for a whole weekend.' },
+          { en: 'distracted', ua: 'відволікається, неуважний', example: 'I get distracted by notifications when I study.' },
+          { en: 'anxious', ua: 'тривожний, неспокійний', example: 'I feel anxious when my phone battery is low.' }
+        ]
+      },
+      {
+        title: 'Граматика й ключові фрази',
+        words: [
+          { en: 'except for', ua: 'крім, за винятком', example: 'I could live without all my gadgets except for my laptop.' },
+          { en: 'apart from', ua: 'окрім, крім', example: 'Apart from my phone, I don\'t really need any gadgets.' },
+          { en: 'even', ua: 'навіть', example: 'I use my phone all the time — I even use it in the shower!' },
+          { en: 'not even', ua: 'навіть не', example: 'Not even my dad knows how to fix it.' },
+          { en: 'I could easily live without', ua: 'я легко прожив би без', example: 'I could easily live without a TV.' },
+          { en: 'In my honest opinion', ua: 'чесно кажучи, на мою думку', example: 'In my honest opinion, VR headsets are a bit boring.' },
+          { en: 'Are you sure', ua: 'Ти впевнений?', example: 'Really? Are you sure that\'s a good idea?' }
+        ]
+      }
+    ]
+  },
+  {
+    level: 'B2',
+    lesson: '3D',
+    title: 'B2 · 3D Music lover?',
+    parts: [
+      {
+        title: 'Музичні жанри (types of music)',
+        words: [
+          { en: 'classical', ua: 'класична (музика)', example: 'My grandad listens to classical music every evening.' },
+          { en: 'contemporary R&B', ua: 'сучасний R&B, ритм-енд-блюз', example: 'She sings contemporary R&B with a lot of soul.' },
+          { en: 'film scores', ua: 'музика до фільмів, саундтреки', example: 'I love film scores — they make me feel like I\'m in a movie.' },
+          { en: 'folk', ua: 'фолк, народна музика', example: 'In the Carpathians you can hear traditional folk music.' },
+          { en: 'hip hop', ua: 'хіп-хоп', example: 'My younger brother only listens to hip hop.' },
+          { en: 'jazz', ua: 'джаз', example: 'Some people find jazz confusing because there are no clear tunes.' },
+          { en: 'opera', ua: 'опера', example: 'I can\'t stand opera, but I do like classical music.' },
+          { en: 'rap', ua: 'реп', example: 'I listen to rap while I\'m doing exercise.' },
+          { en: 'rock', ua: 'рок', example: 'I like rock because of the guitars and drums.' },
+          { en: 'soul', ua: 'соул', example: 'Soul music always puts me in a good mood.' }
+        ]
+      },
+      {
+        title: 'Музика й концерти (music and gigs)',
+        words: [
+          { en: 'gig', ua: 'концерт, виступ (неформально)', example: 'We went to a small gig in a bar last Friday.' },
+          { en: 'act', ua: 'виконавець, гурт (на концерті)', example: 'Who was the last act you saw live?' },
+          { en: 'live', ua: 'наживо', example: 'I\'d love to see Okean Elzy live one day.' },
+          { en: 'venue', ua: 'місце проведення (концерту)', example: 'The venue was too small for so many people.' },
+          { en: 'lyrics', ua: 'слова пісні, текст', example: 'I like the lyrics and the beat behind the music.' },
+          { en: 'beat', ua: 'ритм, біт', example: 'This song has a great beat for dancing.' },
+          { en: 'tune', ua: 'мелодія', example: 'I can\'t stop humming this tune.' },
+          { en: 'improvise', ua: 'імпровізувати', example: 'Jazz musicians often improvise while they are playing.' },
+          { en: 'sing along', ua: 'підспівувати', example: 'I always sing along when I\'m listening in the car.' },
+          { en: 'soundtrack to my life', ua: 'саундтрек мого життя (музика супроводжує все життя)', example: 'Music is the soundtrack to my life.' },
+          { en: 'background music', ua: 'фонова музика', example: 'I put on some background music when I\'m cooking.' },
+          { en: 'music tastes', ua: 'музичні смаки', example: 'My music tastes have changed a lot since I was a teenager.' },
+          { en: 'play an instrument', ua: 'грати на музичному інструменті', example: 'Can you play an instrument?' }
+        ]
+      },
+      {
+        title: 'Як сказати, що подобається (key phrases)',
+        words: [
+          { en: 'I absolutely love', ua: 'я просто обожнюю', example: 'I absolutely love old rock songs from the 70s.' },
+          { en: 'I\'m really into', ua: 'я дуже захоплююся', example: 'I\'m really into hip hop at the moment.' },
+          { en: 'I\'m a big fan of', ua: 'я великий шанувальник', example: 'I\'m a big fan of Jamala.' },
+          { en: 'I couldn\'t live without', ua: 'я не зміг(-ла) би жити без', example: 'I couldn\'t live without music in the morning.' },
+          { en: 'I\'m not very keen on', ua: 'я не дуже люблю, мені не дуже до вподоби', example: 'I\'m not very keen on opera.' },
+          { en: 'I can\'t stand', ua: 'я терпіти не можу', example: 'I can\'t stand loud music in cafés.' },
+          { en: 'I do like', ua: 'а от … мені таки подобається (з наголосом)', example: 'I don\'t like rap, but I do like hip hop.' }
+        ]
+      },
+      {
+        title: 'Думка на форумі (forum comment)',
+        words: [
+          { en: 'One thing I know is that', ua: 'одне я знаю точно', example: 'One thing I know is that music connects people.' },
+          { en: 'One thing is for certain', ua: 'одне можна сказати напевно', example: 'One thing is for certain, music brings us enjoyment.' },
+          { en: 'I\'d say', ua: 'я б сказав(-ла)', example: 'I\'d say it\'s a luxury, not a necessity.' },
+          { en: 'it\'s definitely not', ua: 'це точно не', example: 'Music is nice, but it\'s definitely not as important as food.' },
+          { en: 'I do think', ua: 'я таки вважаю, я справді думаю', example: 'I don\'t play an instrument, but I do think music is important.' },
+          { en: 'essential', ua: 'необхідний, дуже важливий', example: 'Music is essential for society.' },
+          { en: 'improve our mood', ua: 'покращувати настрій', example: 'Music can improve our mood when we feel down.' }
+        ]
+      }
+    ]
+  }
+  ,
+  {
+    level: 'A2',
+    lesson: '5D',
+    title: 'A2 · 5D How was your weekend?',
+    parts: [
+      {
+        title: 'Прикметники (adjectives)',
+        words: [
+          { en: 'all right', ua: 'нормальний, нормально', example: 'My weekend was all right, thanks.' },
+          { en: 'boring', ua: 'нудний', example: 'Saturdays are great, but Sundays are boring.' },
+          { en: 'busy', ua: 'зайнятий; людний', example: 'It was very nice, a bit busy but good.' },
+          { en: 'fun', ua: 'веселий, веселощі', example: 'It was a really fun weekend.' },
+          { en: 'lovely', ua: 'чудовий, приємний', example: 'We had a lovely day at the beach.' },
+          { en: 'crowded', ua: 'переповнений (людьми)', example: 'The place was a bit crowded and very loud.' },
+          { en: 'loud', ua: 'гучний', example: 'The music was too loud.' },
+          { en: 'amazing', ua: 'неймовірний', example: 'The band was really amazing.' },
+          { en: 'excellent', ua: 'відмінний', example: 'You missed an excellent concert!' },
+          { en: 'delicious', ua: 'смачний', example: 'The food at the Greek place is delicious.' },
+          { en: 'tired', ua: 'втомлений', example: 'I\'m so tired after that long walk.' },
+          { en: 'relaxed', ua: 'розслаблений', example: 'I feel really relaxed today.' }
+        ]
+      },
+      {
+        title: 'Модифікатори (modifiers)',
+        words: [
+          { en: 'very', ua: 'дуже', example: 'My weekend was very nice.' },
+          { en: 'really', ua: 'справді, дуже', example: 'It was a really great weekend.' },
+          { en: 'so', ua: 'такий, так (дуже)', example: 'I\'m so happy!' },
+          { en: 'quite', ua: 'досить', example: 'It was quite good.' },
+          { en: 'a bit', ua: 'трохи (з негативним)', example: 'It was a bit boring.' },
+          { en: 'too', ua: 'занадто (проблема)', example: 'This city is too noisy. I can\'t sleep.' }
+        ]
+      },
+      {
+        title: 'Що ми робимо на вихідних (weekend activities)',
+        words: [
+          { en: 'go for a walk', ua: 'піти на прогулянку', example: 'On Saturday I want to go for a walk in the park.' },
+          { en: 'spend time with', ua: 'проводити час з', example: 'I spend time with my family at the weekend.' },
+          { en: 'take the dog for a walk', ua: 'вигулювати собаку', example: 'Every morning I take the dog for a walk.' },
+          { en: 'go to a museum', ua: 'піти в музей', example: 'Let\'s go to a museum on Saturday.' },
+          { en: 'stay at home', ua: 'залишатися вдома', example: 'I usually stay at home on Sundays.' },
+          { en: 'meet a friend for coffee', ua: 'зустрітися з другом на каву', example: 'I want to meet a friend for coffee tomorrow.' },
+          { en: 'go to a party', ua: 'піти на вечірку', example: 'I want to go to a party on Saturday.' },
+          { en: 'have fun', ua: 'веселитися, гарно провести час', example: 'I always have fun with my cousins.' },
+          { en: 'Nothing special', ua: 'Нічого особливого', example: 'What did you do? Nothing special.' },
+          { en: 'after midnight', ua: 'після півночі', example: 'We got home after midnight.' }
+        ]
+      }
+    ]
+  }
+  ,
+  {
+    level: 'A2',
+    lesson: '4B',
+    title: 'A2 · 4B What\'s in a number?',
+    parts: [
+      {
+        title: 'Кількість (amounts)',
+        words: [
+          { en: 'exactly', ua: 'рівно, точно', example: 'There were exactly twelve people in class.' },
+          { en: 'about', ua: 'приблизно, близько', example: 'It\'s about one kilometre from here to my home.' },
+          { en: 'nearly', ua: 'майже', example: 'I have nearly 200 Instagram followers.' },
+          { en: 'almost', ua: 'майже', example: 'My phone is almost two years old.' },
+          { en: 'just under', ua: 'трохи менше ніж', example: '99 is just under a hundred.' },
+          { en: 'just over', ua: 'трохи більше ніж', example: 'I know just over 100 English words.' },
+          { en: 'under', ua: 'менше ніж', example: 'A five-minute shower uses under 100 litres of water.' },
+          { en: 'over', ua: 'понад, більше ніж', example: 'Today over 5 billion people have a phone.' },
+          { en: 'average', ua: 'середній, пересічний', example: 'The average person takes about 7,500 steps a day.' },
+          { en: 'per', ua: 'на (кожен), за', example: 'They eat 350 slices of pizza per second!' }
+        ]
+      },
+      {
+        title: 'Числа (numbers)',
+        words: [
+          { en: 'a hundred', ua: 'сто', example: 'A bath uses about a hundred litres of water.' },
+          { en: 'a thousand', ua: 'тисяча', example: '998 is just under a thousand.' },
+          { en: 'a million', ua: 'мільйон', example: 'Over a million people live in this city.' },
+          { en: 'a billion', ua: 'мільярд', example: 'There are about a billion bicycles in the world.' },
+          { en: 'point', ua: 'кома (у десяткових числах)', example: 'Americans eat ten point four kilograms of pizza a year.' },
+          { en: 'a quarter', ua: 'чверть', example: 'The Sahara Desert covers over a quarter of Africa.' },
+          { en: 'half', ua: 'половина', example: 'I walked for an hour and a half.' },
+          { en: 'litre', ua: 'літр', example: 'To make a car uses 148,000 litres of water.' },
+          { en: 'kilogram', ua: 'кілограм', example: 'She eats about one kilogram of fruit a week.' },
+          { en: 'kilometre', ua: 'кілометр', example: 'It\'s ten kilometres from the city centre to the airport.' },
+          { en: 'steps', ua: 'кроки', example: 'I usually take about 7,500 steps a day.' },
+          { en: 'lifetime', ua: '(усе) життя', example: 'An average person drinks 75,900 cups of tea in their lifetime!' }
+        ]
+      },
+      {
+        title: 'Питання з How (how + adjective)',
+        words: [
+          { en: 'How much', ua: 'Скільки (незлічуване; ціна)?', example: 'How much water do we use to make a pair of jeans?' },
+          { en: 'How many', ua: 'Скільки (злічуване)?', example: 'How many hours do you usually sleep?' },
+          { en: 'How old', ua: 'Скільки років?', example: 'How old is your son now?' },
+          { en: 'How tall', ua: 'Якого зросту? Яка висота?', example: 'How tall is the Eiffel Tower?' },
+          { en: 'How far', ua: 'Як далеко?', example: 'How far is it from the station to your house?' },
+          { en: 'How long', ua: 'Як довго? Скільки часу?', example: 'How long do you wait at a traffic light?' },
+          { en: 'How big', ua: 'Наскільки великий?', example: 'How big is your car?' },
+          { en: 'How high', ua: 'Яка висота?', example: 'How high is that building?' },
+          { en: 'Not much', ua: 'Небагато (незлічуване)', example: 'How much money do we need? Not much.' },
+          { en: 'Not many', ua: 'Небагато (злічуване)', example: 'How many people were there? Not many.' }
+        ]
+      }
+    ]
+  }
+  ,
+  {
+    level: 'A2',
+    lesson: '7C',
+    title: 'A2 · 7C Phone for information',
+    parts: [
+      {
+        title: 'Телефонуємо (phoning)',
+        words: [
+          { en: 'call', ua: 'дзвонити, телефонувати', example: 'I need to call the leisure centre.' },
+          { en: 'phone', ua: 'телефонувати', example: 'I need to phone the bank, but I can\'t find the number.' },
+          { en: 'ring', ua: 'дзвонити (брит.)', example: 'I\'ll ring you tomorrow.' },
+          { en: 'call back', ua: 'передзвонити', example: 'She\'s busy now. Can you call back later?' },
+          { en: 'mobile', ua: 'мобільний телефон', example: 'Call me on my mobile.' },
+          { en: 'smartphone', ua: 'смартфон', example: 'I bought a new smartphone because my other one stopped working.' },
+          { en: 'landline', ua: 'стаціонарний телефон', example: 'The sound is really bad. Can you call me on the landline?' },
+          { en: 'hold on', ua: 'зачекати (на лінії)', example: 'Could you hold on a minute?' },
+          { en: 'leave a message', ua: 'залишити повідомлення', example: 'Please leave a message after the tone.' },
+          { en: 'send', ua: 'надіслати', example: 'Just send a message to 9813 for more information.' },
+          { en: 'delete', ua: 'видалити', example: 'Sorry, I deleted your last message by mistake.' },
+          { en: 'voicemail', ua: 'голосова пошта', example: 'I almost never leave messages on voicemail.' },
+          { en: 'double', ua: 'дві однакові цифри поспіль', example: 'My number is six nine three oh double two.' },
+          { en: 'oh', ua: 'нуль (у номері телефону)', example: 'It\'s oh nine seven, four five six.' }
+        ]
+      },
+      {
+        title: 'Місця (places)',
+        words: [
+          { en: 'leisure centre', ua: 'спортивно-розважальний центр', example: 'The leisure centre opens at 7 a.m.' },
+          { en: 'ticket office', ua: 'каса', example: 'You can buy tickets online or at the ticket office.' },
+          { en: 'hairdresser\'s', ua: 'перукарня', example: 'I need to call the hairdresser\'s to book a time.' },
+          { en: 'spa', ua: 'спа', example: 'Do I need to book the spa before I come?' },
+          { en: 'gym', ua: 'спортзал', example: 'The gym is open from six in the morning.' },
+          { en: 'repair company', ua: 'ремонтна компанія', example: 'My washing machine stopped working, so I phoned a repair company.' }
+        ]
+      },
+      {
+        title: 'Фрази для дзвінка',
+        words: [
+          { en: 'How can I help', ua: 'Чим можу допомогти?', example: 'Hello, this is the leisure centre. How can I help you?' },
+          { en: 'You\'re speaking to', ua: 'З вами говорить…', example: 'You\'re speaking to Simon.' },
+          { en: 'I\'m calling about', ua: 'Я телефоную щодо…', example: 'I\'m calling about the swimming classes.' },
+          { en: 'Could you tell me', ua: 'Чи не могли б ви сказати…', example: 'Could you tell me the opening times?' },
+          { en: 'Just a moment', ua: 'Хвилинку', example: 'Just a moment, please.' },
+          { en: 'Let me check', ua: 'Дайте перевірю', example: 'Three and six. Let me check.' },
+          { en: 'Did you say', ua: 'Ви сказали…?', example: 'Did you say 9.30?' },
+          { en: 'Sorry about that', ua: 'Вибачте за це', example: 'Sorry about that. Yes, we have some tickets.' },
+          { en: 'Thank you for waiting', ua: 'Дякую, що зачекали', example: 'Hello? Thank you for waiting.' },
+          { en: 'anything else', ua: 'ще щось', example: 'Can I help you with anything else?' },
+          { en: 'that\'s all', ua: 'це все', example: 'No, that\'s all. Thank you for your help.' }
+        ]
+      }
+    ]
+  }
+  ,
+  {
+    level: 'B1',
+    lesson: '1D',
+    title: 'B1 · 1D Lifestyle',
+    parts: [
+      {
+        title: 'Прикметники про спосіб життя',
+        words: [
+          { en: 'lifestyle', ua: 'спосіб життя', example: 'How would you describe your lifestyle?' },
+          { en: 'busy', ua: 'зайнятий, насичений', example: 'My lifestyle is pretty busy — I work and study.' },
+          { en: 'relaxed', ua: 'спокійний, розслаблений', example: 'I have a relaxed lifestyle because I work from home.' },
+          { en: 'quiet', ua: 'тихий, спокійний', example: 'I live a quiet life in a small village.' },
+          { en: 'social', ua: 'компанійський, соціальний', example: 'My life is very social — I see friends every evening.' },
+          { en: 'normal', ua: 'звичайний', example: 'I would describe my lifestyle as quite normal.' },
+          { en: 'alternative', ua: 'альтернативний, нетиповий', example: 'They live an alternative lifestyle in a tiny house.' },
+          { en: 'healthy', ua: 'здоровий', example: 'I have a fairly healthy breakfast.' },
+          { en: 'unhealthy', ua: 'нездоровий', example: 'Eating takeaways every day is unhealthy.' },
+          { en: 'comfortable', ua: 'комфортний, заможний', example: 'I guess my life is fairly comfortable.' },
+          { en: 'conservative', ua: 'консервативний, традиційний', example: 'My lifestyle is relatively normal and conservative.' },
+          { en: 'productive', ua: 'продуктивний', example: 'I\'d like to be a bit more productive with my days.' },
+          { en: 'easy-going', ua: 'невимушений, легкий у спілкуванні', example: 'She\'s quite an easy-going person.' }
+        ]
+      },
+      {
+        title: 'Модифікатори',
+        words: [
+          { en: 'quite', ua: 'досить, доволі', example: 'My flat is quite small.' },
+          { en: 'pretty', ua: 'досить, доволі (розмовне)', example: 'My life is pretty good at the moment.' },
+          { en: 'fairly', ua: 'досить, порівняно', example: 'He is fairly happy with his lifestyle.' },
+          { en: 'relatively', ua: 'відносно', example: 'This area is relatively cheap to live in.' },
+          { en: 'reasonably', ua: 'достатньо, помірно', example: 'It\'s reasonably cheap to live in an area like this.' },
+          { en: 'a bit more', ua: 'трохи більше', example: 'I\'d like to travel a bit more.' },
+          { en: 'a lot less', ua: 'набагато менше', example: 'She\'d like to spend a lot less.' }
+        ]
+      },
+      {
+        title: 'Звичайний день',
+        words: [
+          { en: 'goes off', ua: 'дзвонить (про будильник)', example: 'On a typical day, my alarm goes off at 6 a.m.' },
+          { en: 'cycle to work', ua: 'їздити на роботу велосипедом', example: 'I cycle to work — it takes about twenty minutes.' },
+          { en: 'switch on', ua: 'вмикати', example: 'At work, the first thing I do is switch on my computer.' },
+          { en: 'meet up with', ua: 'зустрічатися з', example: 'After work I like to meet up with friends for dinner.' },
+          { en: 'go out', ua: 'кудись піти, розважитися', example: 'On Friday evenings we usually go out.' },
+          { en: 'time to myself', ua: 'час для себе', example: 'I\'d like to have a bit more time to myself.' },
+          { en: 'looking after', ua: 'доглядати', example: 'I spend a lot of time looking after my family.' },
+          { en: 'part-time', ua: 'неповний робочий день', example: 'I\'d like to get a part-time job.' },
+          { en: 'explore', ua: 'досліджувати', example: 'I would like to explore the country a bit more.' },
+          { en: 'takeaways', ua: 'їжа на винос', example: 'We eat too many takeaways.' }
+        ]
+      }
+    ]
+  }
+  ,
+  {
+    level: 'B1',
+    lesson: '3A',
+    title: 'B1 · 3A Facts and figures',
+    parts: [
+      {
+        title: 'Знання (knowledge)',
+        words: [
+          { en: 'general knowledge', ua: 'загальні знання, ерудиція', example: 'My general knowledge is fine, although I don\'t know much about sport.' },
+          { en: 'memory', ua: 'пам\'ять', example: 'I have a good memory, so I remember what I\'ve read about.' },
+          { en: 'mind', ua: 'розум', example: 'I love to solve problems. I think my mind works that way.' },
+          { en: 'data', ua: 'дані', example: 'At work, I need to understand data.' },
+          { en: 'solve', ua: 'розв\'язати, вирішити', example: 'I love to do quizzes and solve problems.' },
+          { en: 'note down', ua: 'записати', example: 'I note down new information.' },
+          { en: 'revise', ua: 'повторювати (перед іспитом)', example: 'I use my notes to revise for exams.' },
+          { en: 'option', ua: 'варіант', example: 'With multiple-choice exams, I try to choose the best option.' },
+          { en: 'guess', ua: 'вгадувати, відповідати навмання', example: 'If I don\'t know the answer, I just guess!' },
+          { en: 'score', ua: 'рахунок, бали', example: 'Even if I get a good score, I forget everything afterwards.' },
+          { en: 'quiz', ua: 'вікторина', example: 'Do you enjoy watching quiz shows?' }
+        ]
+      },
+      {
+        title: 'Дієслова та іменники',
+        words: [
+          { en: 'knowledge', ua: 'знання (know — знати)', example: 'My knowledge of geography is terrible.' },
+          { en: 'revision', ua: 'повторення (revise — повторювати)', example: 'I\'ve got an exam tomorrow, so I need to do some revision tonight.' },
+          { en: 'inform', ua: 'повідомляти, інформувати (information — інформація)', example: 'We are sorry to inform you that this flight has been cancelled.' },
+          { en: 'preparation', ua: 'підготовка (prepare — готувати)', example: 'This is a lovely dish, but it takes a lot of preparation!' },
+          { en: 'solution', ua: 'рішення (solve — вирішити)', example: 'I\'m not sure how we can find a solution to this problem.' },
+          { en: 'understanding', ua: 'розуміння (understand — розуміти)', example: 'Thank you for your patience and understanding.' },
+          { en: 'memorise', ua: 'запам\'ятовувати, вивчити напам\'ять (memory — пам\'ять)', example: 'It took me ages to memorise the whole poem.' }
+        ]
+      },
+      {
+        title: 'Фрази для розмови та листа',
+        words: [
+          { en: 'By the way', ua: 'до речі', example: 'By the way, there are about fifty types of fish that can live out of water.' },
+          { en: 'Moving on', ua: 'переходимо далі', example: 'Moving on to the next one…' },
+          { en: 'That reminds me', ua: 'це мені нагадало', example: 'That reminds me: I think I have a Sherlock Holmes book at home.' },
+          { en: 'off-topic', ua: 'не по темі', example: 'This is completely off-topic, but have you seen Tom?' },
+          { en: 'I am writing to', ua: 'я пишу, щоб… (офіційно)', example: 'I am writing to ask for some information about the course.' },
+          { en: 'Could you tell me', ua: 'Чи не могли б ви сказати…', example: 'Could you tell me how much the course costs?' },
+          { en: 'I would like to know', ua: 'Я хотів би дізнатися', example: 'I would like to know the type of work involved.' },
+          { en: 'Yours faithfully', ua: 'З повагою (кінець офіційного листа)', example: 'Thank you for your attention. Yours faithfully, Andrea Boesman' }
+        ]
+      }
+    ]
+  }
+  ,
+  {
+    level: 'B1',
+    lesson: '5A',
+    title: 'B1 · 5A Fake news',
+    parts: [
+      {
+        title: 'Новини та соцмережі',
+        words: [
+          { en: 'publishes', ua: 'публікує', example: 'He invents news stories and publishes them online.' },
+          { en: 'journalist', ua: 'журналіст', example: 'He isn\'t a journalist who writes articles for a newspaper.' },
+          { en: 'find out', ua: 'дізнатися, з\'ясувати', example: 'Schenk is a man who likes to find out the truth.' },
+          { en: 'posts', ua: 'викладає, публікує (в інтернеті)', example: 'He posts his story online and watches the likes begin.' },
+          { en: 'headline', ua: 'заголовок', example: 'First, he writes a headline which will get attention.' },
+          { en: 'fake news', ua: 'фейкові новини', example: 'The story is completely invented. It\'s fake news.' },
+          { en: 'details', ua: 'подробиці, деталі', example: 'Then, he adds a few details.' },
+          { en: 'blog post', ua: 'допис у блозі', example: 'Before long, he has written a blog post.' },
+          { en: 'content', ua: 'контент, вміст', example: 'They were writing content that people wanted to read.' },
+          { en: 'online', ua: 'в інтернеті, онлайн', example: 'I sometimes post my own ideas online.' },
+          { en: 'going viral', ua: 'швидко поширюватися в мережі', example: 'The story that\'s currently going viral is completely invented.' },
+          { en: 'shared', ua: 'поширений (share — ділитися, поширювати)', example: 'There\'s a news story which is being shared by lots of people.' },
+          { en: 'fact-checking', ua: 'перевірка фактів', example: 'He does some fact-checking and goes to his website.' },
+          { en: 'spreading', ua: 'поширення (spread — поширювати)', example: 'Schenk is often unable to stop a fake story from spreading.' }
+        ]
+      },
+      {
+        title: 'Відносні займенники',
+        words: [
+          { en: 'who', ua: 'який, яка (про людей)', example: 'He\'s the man who took my bag.' },
+          { en: 'which', ua: 'який, що (про речі)', example: 'This is the bank card which she was looking for.' },
+          { en: 'where', ua: 'де (про місця)', example: 'This is the building where we got married.' },
+          { en: 'when', ua: 'коли (про час)', example: 'That was the day when I graduated from university.' },
+          { en: 'whose', ua: 'чий, чия (про належність)', example: 'Is that the man whose phone you picked up?' },
+          { en: 'that', ua: 'який, що (замість who / which)', example: 'This is the bank card that she was looking for.' }
+        ]
+      }
+    ]
+  }
+  ,
+  {
+    level: 'B1',
+    lesson: '4A',
+    title: 'B1 · 4A Rules for success',
+    parts: [
+      {
+        title: 'Успіх (success)',
+        words: [
+          { en: 'success', ua: 'успіх', example: 'You can\'t have success in life without working hard.' },
+          { en: 'successful', ua: 'успішний', example: 'She\'s working hard, so I\'m sure she\'ll be successful.' },
+          { en: 'working hard', ua: 'наполегливо працювати', example: 'You can\'t do well without working hard.' },
+          { en: 'talented', ua: 'талановитий', example: 'She\'s a really talented dancer — she\'s so good!' },
+          { en: 'lucky', ua: 'щасливий, везучий', example: 'You can\'t have success in life without being lucky.' },
+          { en: 'do well', ua: 'досягати успіху, мати добрі результати', example: 'You need to work hard to do well at school.' },
+          { en: 'strict', ua: 'суворий, вимогливий', example: 'He works from home, so he needs to be strict about when he starts work.' },
+          { en: 'bad loser', ua: 'той, хто не вміє програвати', example: 'He hates it when his team doesn\'t win. He\'s a bad loser.' },
+          { en: 'failure', ua: 'невдача, провал', example: 'When you lose, do you accept failure?' },
+          { en: 'competitive', ua: 'який прагне перемагати, азартний', example: 'The brothers are very competitive. They always want to win.' },
+          { en: 'give up', ua: 'здаватися, кидати', example: 'You mustn\'t give up.' },
+          { en: 'carry on', ua: 'продовжувати', example: 'Carry on playing and don\'t stop until you win.' },
+          { en: 'achieve', ua: 'досягати', example: 'You have to know what you want to achieve.' },
+          { en: 'set goals', ua: 'ставити цілі', example: 'You need to set goals.' },
+          { en: 'make an effort', ua: 'докладати зусиль', example: 'You have to make an effort every day.' }
+        ]
+      },
+      {
+        title: 'Модальні дієслова',
+        words: [
+          { en: 'have to', ua: 'мусити, треба (немає вибору)', example: 'We have to pay tax on the money we earn.' },
+          { en: 'need to', ua: 'потрібно', example: 'I need to get up early to catch my flight tomorrow.' },
+          { en: 'must', ua: 'мусити, обов\'язково', example: 'You must talk to your manager about the problem.' },
+          { en: 'mustn\'t', ua: 'не можна, заборонено', example: 'You mustn\'t use your mobile phone on the plane.' },
+          { en: 'don\'t have to', ua: 'не обов\'язково', example: 'You don\'t have to finish that report today.' },
+          { en: 'needn\'t', ua: 'не потрібно', example: 'You needn\'t worry too much about that.' },
+          { en: 'should', ua: 'варто, слід (порада)', example: 'You should ask Helen for some advice.' },
+          { en: 'shouldn\'t', ua: 'не варто (порада)', example: 'You shouldn\'t arrive late to meetings.' }
+        ]
+      },
+      {
+        title: 'Фрази для порад (лист)',
+        words: [
+          { en: 'Firstly', ua: 'по-перше', example: 'Firstly, you need to work out what you really want to do.' },
+          { en: 'work out', ua: 'з\'ясувати, зрозуміти', example: 'You need to work out what it is you really want to do.' },
+          { en: 'why not try', ua: 'чому б не спробувати', example: 'Why not try talking to people doing the job?' },
+          { en: 'How about', ua: 'як щодо', example: 'How about doing some work experience?' },
+          { en: 'make sure', ua: 'переконайся, обов\'язково', example: 'Make sure you think carefully before making a big change.' },
+          { en: 'Don\'t be afraid of', ua: 'не бійся', example: 'Don\'t be afraid of change.' },
+          { en: 'get in touch', ua: 'зв\'язатися', example: 'If you want to talk about it, just get in touch.' }
+        ]
+      }
+    ]
+  }
+  ,
+  {
+    level: 'B1+',
+    lesson: '2B',
+    title: 'B1+ · 2B People pleaser',
+    parts: [
+      {
+        title: 'Колокації: почуття й поведінка',
+        words: [
+          { en: 'people pleaser', ua: 'людина, яка завжди намагається всім догодити', example: 'I\'m a real people pleaser — I never say no.' },
+          { en: 'make a comment', ua: 'зробити зауваження, прокоментувати', example: 'My aunt always has to make a comment about my hair.' },
+          { en: 'get upset', ua: 'засмутитися, образитися', example: 'Don\'t get upset — it was only a joke.' },
+          { en: 'avoid an argument', ua: 'уникнути суперечки', example: 'I changed the subject to avoid an argument.' },
+          { en: 'do a favour', ua: 'зробити послугу', example: 'Could you do a favour for me and feed my cat?' },
+          { en: 'in a bad mood', ua: 'у поганому настрої', example: 'Leave him alone — he\'s in a bad mood today.' },
+          { en: 'in a good mood', ua: 'у гарному настрої', example: 'The boss is in a good mood, so ask her now!' },
+          { en: 'feel guilty', ua: 'почуватися винним', example: 'I feel guilty when I eat a whole pizza alone.' },
+          { en: 'my fault', ua: 'моя провина', example: 'Sorry, it\'s my fault that we missed the train.' },
+          { en: 'feel comfortable', ua: 'почуватися комфортно', example: 'I don\'t feel comfortable speaking in front of big groups.' },
+          { en: 'feel like', ua: 'хотіти, мати настрій (+ -ing)', example: 'I don\'t feel like going out tonight.' },
+          { en: 'happy to', ua: 'охоче, з радістю (зробити)', example: 'I\'m happy to help you with your homework.' },
+          { en: 'say no', ua: 'відмовити, сказати «ні»', example: 'It\'s hard for me to say no to my friends.' },
+          { en: 'give a lift', ua: 'підвезти (когось)', example: 'She offered to give a lift to everyone after the party.' },
+          { en: 'lend', ua: 'позичити (комусь)', example: 'Could you lend me some money for lunch?' }
+        ]
+      },
+      {
+        title: 'Як сказати «ні» (saying no)',
+        words: [
+          { en: 'decline', ua: 'відхилити (запрошення)', example: 'I had to decline the invitation to the wedding.' },
+          { en: 'invitation', ua: 'запрошення', example: 'Thanks for the invitation — it sounds fun!' },
+          { en: 'in advance', ua: 'заздалегідь', example: 'Plan what you want to say in advance.' },
+          { en: 'alternative', ua: 'альтернатива, інший варіант', example: 'If you say no, suggest an alternative.' },
+          { en: 'gentle but firm', ua: 'м\'яко, але твердо', example: 'Be gentle but firm when you refuse.' },
+          { en: 'take no for an answer', ua: 'приймати відмову', example: 'My brother won\'t take no for an answer.' },
+          { en: 'convenient', ua: 'зручний', example: 'Is Friday convenient for you?' },
+          { en: 'make', ua: 'встигнути, змогти прийти', example: 'Sorry, I can\'t make Wednesday evening.' },
+          { en: 'something else on', ua: 'інші плани', example: 'I\'m afraid I have something else on that day.' },
+          { en: 'put off', ua: 'перенести, відкласти', example: 'Could we put off the meeting until next week?' },
+          { en: 'arrange', ua: 'домовитися, організувати', example: 'Let\'s arrange it for Monday instead.' },
+          { en: 'out of the office', ua: 'не в офісі', example: 'I\'m out of the office all day tomorrow.' }
+        ]
+      }
+    ]
+  }
+  ,
+  {
+    level: 'B1',
+    lesson: '5B',
+    title: 'B1 · 5B Social issues',
+    parts: [
+      {
+        title: 'Соціальні проблеми',
+        words: [
+          { en: 'levels of pollution', ua: 'рівень забруднення', example: 'Scientists report high levels of pollution in many cities.' },
+          { en: 'protect the environment', ua: 'захищати довкілля', example: 'Children removed waste from a beach to protect the environment.' },
+          { en: 'activists', ua: 'активісти', example: 'Activists start a campaign against the killing of elephants.' },
+          { en: 'campaign', ua: 'кампанія', example: 'They started a campaign to ban plastic bags.' },
+          { en: 'collect', ua: 'збирати', example: 'Teenagers collect coins for charity.' },
+          { en: 'charity', ua: 'благодійна організація', example: 'They raised over €2,500 for a charity that helps children.' },
+          { en: 'donate', ua: 'жертвувати', example: 'Big companies should donate money to protect the environment.' },
+          { en: 'recycle', ua: 'переробляти', example: 'There should be a law that makes people recycle their waste.' },
+          { en: 'waste', ua: 'відходи, сміття', example: 'Schoolchildren remove waste from a beach.' },
+          { en: 'raise money', ua: 'збирати кошти', example: 'They raise money for children in need.' }
+        ]
+      },
+      {
+        title: 'Довкілля',
+        words: [
+          { en: 'rubbish', ua: 'сміття', example: 'People leave their rubbish on the beach.' },
+          { en: 'traffic jams', ua: 'затори', example: 'Traffic jams block the roads and cause pollution.' },
+          { en: 'public transport', ua: 'громадський транспорт', example: 'Let\'s take public transport rather than drive.' },
+          { en: 'climate change', ua: 'зміна клімату', example: 'Climate change means the world is getting hotter.' },
+          { en: 'natural disasters', ua: 'стихійні лиха', example: 'There are more natural disasters like fires and hurricanes now.' },
+          { en: 'rainforest', ua: 'тропічний ліс', example: 'The Amazon rainforest in Brazil is disappearing.' },
+          { en: 'factory smoke', ua: 'дим від заводів', example: 'Factory smoke pollutes the air.' },
+          { en: 'natural resources', ua: 'природні ресурси', example: 'We need to stop using natural resources like oil.' },
+          { en: 'pollutes', ua: 'забруднює', example: 'Factory smoke pollutes the air.' }
+        ]
+      },
+      {
+        title: 'Фрази: проблема і рішення',
+        words: [
+          { en: 'The problem is that', ua: 'Проблема в тому, що', example: 'The problem is that the beach has become polluted.' },
+          { en: 'The issue is that', ua: 'Справа в тому, що', example: 'The issue is that our town has very little for young people to do.' },
+          { en: 'Unfortunately', ua: 'На жаль', example: 'Unfortunately, people leave a lot of plastic on the beach.' },
+          { en: 'One idea is to', ua: 'Одна з ідей — …', example: 'One idea is to organise clean-up projects.' },
+          { en: 'Another suggestion is to', ua: 'Ще одна пропозиція — …', example: 'Another suggestion is to ask for more rubbish bins.' },
+          { en: 'It would also be good to', ua: 'Також було б добре …', example: 'It would also be good to start a recycling project.' },
+          { en: 'We could', ua: 'Ми могли б', example: 'We could organise a group to clean the beach.' }
+        ]
+      }
+    ]
+  }
+  ,
+  {
+    level: 'B1+',
+    lesson: '2C',
+    title: 'B1+ · 2C That\'s annoying!',
+    parts: [
+      {
+        title: 'Pet hates: поведінка на людях',
+        words: [
+          { en: 'pet hate', ua: 'те, що найбільше дратує', example: 'My biggest pet hate is people who are always late.' },
+          { en: 'in a hurry', ua: 'поспішати, у поспіху', example: 'Sorry, I can\'t talk — I\'m in a hurry.' },
+          { en: 'in a rush', ua: 'поспішати, у метушні', example: 'I\'m always in a rush in the morning.' },
+          { en: 'get in the way', ua: 'заважати, ставати на заваді', example: 'Tourists with huge suitcases always get in the way.' },
+          { en: 'get out of the way', ua: 'відійти, звільнити дорогу', example: 'Please get out of the way — I need to pass!' },
+          { en: 'public announcements', ua: 'оголошення (на вокзалі, в аеропорту)', example: 'I can never understand public announcements at the station.' },
+          { en: 'ignore', ua: 'ігнорувати', example: 'Some people ignore the cashier and talk on the phone.' },
+          { en: 'jump the queue', ua: 'пролізти без черги', example: 'It drives me mad when people jump the queue.' },
+          { en: 'join the queue', ua: 'стати в чергу', example: 'If you want tickets, join the queue over there.' },
+          { en: 'drop litter', ua: 'кидати сміття на землю', example: 'Why do people drop litter right next to a bin?' },
+          { en: 'behave badly', ua: 'погано поводитися', example: 'The kids behave badly and their parents do nothing.' },
+          { en: 'react to', ua: 'реагувати на', example: 'Nobody seemed to react to the situation.' },
+          { en: 'respond to', ua: 'реагувати, відповідати на', example: 'She always tries to respond to problems calmly.' },
+          { en: 'argue with', ua: 'сперечатися з', example: 'He loves to argue with people on the internet.' },
+          { en: 'rude', ua: 'грубий, неввічливий', example: 'It\'s rude to look at your phone when someone is talking to you.' }
+        ]
+      },
+      {
+        title: 'Як сказати, що тебе дратує',
+        words: [
+          { en: 'I can\'t stand', ua: 'терпіти не можу', example: 'I can\'t stand it when people chew loudly.' },
+          { en: 'I can\'t bear', ua: 'не виношу', example: 'I can\'t bear it when the train is late.' },
+          { en: 'annoys me', ua: 'мене дратує', example: 'It really annoys me when people don\'t say thank you.' },
+          { en: 'gets on my nerves', ua: 'діє мені на нерви', example: 'Loud music late at night gets on my nerves.' },
+          { en: 'bugs me', ua: 'бісить мене (розм.)', example: 'It bugs me when people don\'t reply to messages.' },
+          { en: 'drives me crazy', ua: 'зводить мене з розуму', example: 'My neighbour\'s barking dog drives me crazy.' },
+          { en: 'don\'t get me started on', ua: 'краще не починай про … (мені є що сказати)', example: 'And don\'t get me started on people who talk in the cinema!' },
+          { en: 'so annoying', ua: 'так дратує!', example: 'Yes, that\'s so annoying!' },
+          { en: 'I don\'t mind', ua: 'я не проти, мене це не турбує', example: 'I don\'t mind waiting a few minutes.' },
+          { en: 'doesn\'t bother me', ua: 'мене не турбує', example: 'Noise in the office doesn\'t bother me.' },
+          { en: 'constantly', ua: 'постійно', example: 'He\'s constantly checking his phone.' },
+          { en: 'forever', ua: 'вічно (про дратівливу звичку)', example: 'My brother is forever borrowing my clothes.' }
+        ]
+      }
+    ]
   }
 ];
 
@@ -134,7 +1068,7 @@ function findWordSet(lessonTitle, studentLevel){
   const m = t.match(/(?:^|[^A-Z0-9])(\d{1,2}[A-E])(?![A-Z0-9])/);
   if(!m) return null;
   const sameLesson = WORD_SETS.filter(s => s.lesson.toUpperCase() === m[1]);
-  const lv = (t.match(/(?:^|[^A-Z0-9])([ABC][12])(?![0-9])/) || String(studentLevel || '').toUpperCase().match(/([ABC][12])/) || [])[1];
+  const lv = (t.match(/(?:^|[^A-Z0-9])([ABC][12]\+?)(?![0-9])/) || String(studentLevel || '').toUpperCase().match(/([ABC][12]\+?)/) || [])[1];
   if(lv) return sameLesson.find(s => s.level.toUpperCase() === lv) || null;
   return sameLesson.length === 1 ? sameLesson[0] : null;
 }

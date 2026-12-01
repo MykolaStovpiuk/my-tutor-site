@@ -142,6 +142,2700 @@ const LESSON_REVIEWS = [
         'I\'ve tried …ing, and it really works.'
       ]
     }
+  },
+  {
+    level: 'B1',
+    lesson: '3D',
+    title: 'B1 · 3D What matters most?',
+    rules: [
+      {
+        title: 'Що таке фразове дієслово',
+        text: 'Дієслово + частка (**up, off, on, away, down, after**…). Значення часто нове, не таке, як у самого дієслова.',
+        examples: [
+          '*I **get up** at 6.15.* — встаю з ліжка',
+          '*My car **broke down**.* — зламалася',
+          'Без об\'єкта: *I **go out** at night. My alarm **goes off** at 7. The plane **takes off** in ten minutes.*'
+        ]
+      },
+      {
+        title: 'Можна розділити',
+        text: 'Об\'єкт може стояти **після частки** або **між дієсловом і часткою**.',
+        examples: [
+          '*I **put on** my coat.* = *I **put** my coat **on**.*',
+          '*We **picked up** our rubbish.* = *We **picked** our rubbish **up**.*',
+          'Так само: **throw away, switch on/off, write down, shut down, look up, try on, take off, put away**'
+        ]
+      },
+      {
+        title: 'Не можна розділити',
+        text: 'Дієслово і частка завжди разом.',
+        examples: [
+          '*I **look after** my children.* — НЕ *I look my children after.*',
+          '*We **got on** the bus.* — НЕ *We got the bus on.*',
+          'Так само: **come across, stick with, log onto, break into, look out for**'
+        ]
+      },
+      {
+        title: 'Займенник — посередині',
+        text: 'Якщо об\'єкт — займенник (**it, them, her, me**…), у розділюваних дієсловах він завжди стоїть між дієсловом і часткою.',
+        examples: [
+          '*I\'ll **throw it away**.* — НЕ *I\'ll throw away it.*',
+          '*She **picked it up**.* — НЕ *She picked up it.*'
+        ]
+      }
+    ],
+    sections: [
+      {
+        title: 'Граматика: обери правильний варіант',
+        intro: 'Розділяється дієслово чи ні? Де стоїть займенник?',
+        items: [
+          { type:'choice', q:'Grandma is ill, so I ___ this week.', options:['look after her','look her after'], answer:0, explain:'**look after** не розділяється.' },
+          { type:'choice', q:'Here\'s your jacket. ___!', options:['Put on it','Put it on'], answer:1, explain:'Займенник — посередині: **put it on**.' },
+          { type:'choice', q:'We ___ outside the cinema.', options:['got on the bus','got the bus on'], answer:0, explain:'**get on** (транспорт) не розділяється.' },
+          { type:'choice', q:'I ___ in an old box last night.', options:['came across these photos','came these photos across'], answer:0, explain:'**come across** = випадково знайти; не розділяється.' },
+          { type:'choice', q:'I don\'t know this word. I\'ll ___.', options:['look up it','look it up'], answer:1, explain:'**look it up** — займенник між дієсловом і часткою.' },
+          { type:'choice', q:'Which sentence is NOT correct?', options:['Switch the TV off.','Switch off the TV.','Switch off it.'], answer:2, explain:'З займенником тільки **switch it off**.' },
+          { type:'choice', q:'Someone ___ last week, but they didn\'t take anything.', options:['broke our house into','broke into our house'], answer:1, explain:'**break into** не розділяється.' },
+          { type:'choice', q:'These shoes are too small. Can I ___ in a bigger size?', options:['try them on','try on them'], answer:0, explain:'**try them on**.' },
+          { type:'choice', q:'I\'m enjoying my guitar lessons, so I\'m going to ___.', options:['stick them with','stick with them'], answer:1, explain:'**stick with** не розділяється.' },
+          { type:'choice', q:'The plane will ___ in thirty minutes.', options:['take off','take on'], answer:0, explain:'Літак злітає — **take off**.' }
+        ]
+      },
+      {
+        title: 'Граматика: напиши з займенником',
+        intro: 'Напиши фразове дієслово з дужок разом із займенником (it / them / her). Зверни увагу на час.',
+        items: [
+          { type:'gap', q:'These old magazines are useless. Let\'s ___.', hint:'(throw away)', answer:['throw them away'], explain:'**throw them away**.' },
+          { type:'gap', q:'This is my new number. Please ___.', hint:'(write down)', answer:['write it down'], explain:'**write it down**.' },
+          { type:'gap', q:'The music is too loud. Can you ___?', hint:'(switch off)', answer:['switch it off','turn it off'], explain:'**switch it off**.' },
+          { type:'gap', q:'I saw some money on the floor, so I ___.', hint:'(pick up, past)', answer:['picked it up'], explain:'**picked it up** — минулий час.' },
+          { type:'gap', q:'Your toys are everywhere! ___ now, please.', hint:'(put away)', answer:['put them away','Put them away'], explain:'**Put them away**.' },
+          { type:'gap', q:'Mrs Garcia asked me to take her cat and ___ while she\'s away.', hint:'(look after)', answer:['look after it','look after her','look after him'], explain:'**look after it** — не розділяється, займенник іде після.' }
+        ]
+      },
+      {
+        title: 'Повторення уроку: що сказали люди',
+        intro: 'BBC Street Interviews, life coach Gavin та коментар Alex.',
+        items: [
+          { type:'choice', q:'Lotte: "I\'m more interested ___ current events."', options:['in','about','on'], answer:0, explain:'**interested in**.' },
+          { type:'choice', q:'Mon Zer: "I don\'t care ___ new trends that much."', options:['for','about','of'], answer:1, explain:'**care about**.' },
+          { type:'choice', q:'Gerard: "I\'m not really ___ brands at all."', options:['in','into','on'], answer:1, explain:'**be into** = захоплюватися.' },
+          { type:'choice', q:'Lily: "Other people\'s opinions are not very ___."', options:['important','interesting','interested'], answer:0, explain:'Для Lily думки інших не дуже важливі.' },
+          { type:'choice', q:'"It\'s important to look ___ for each other."', options:['after','out','up'], answer:1, explain:'**look out for** = підтримувати, оберігати.' },
+          { type:'choice', q:'Gavin: when we learn, we have the things we need to make ___.', options:['no mistakes','the right choices'], answer:1, explain:'**make the right choices**.' },
+          { type:'choice', q:'Gavin: friends make us feel ___ relaxed.', options:['more','less'], answer:0, explain:'Друзі допомагають розслабитися.' },
+          { type:'choice', q:'Gavin: when we\'re very tired, we get ___ more often.', options:['annoyed','jealous'], answer:0, explain:'**annoyed** — роздратований.' },
+          { type:'choice', q:'Alex: "Some dishes take two hours or more, but it\'s ___ it!"', options:['worth','value','good'], answer:0, explain:'**it\'s worth it** — воно того варте.' },
+          { type:'choice', q:'Alex: "I\'m not really ___ shopping in big supermarkets."', options:['into','in','about'], answer:0, explain:'**I\'m not really into …**' }
+        ]
+      },
+      {
+        title: 'Лексика: впиши слово',
+        intro: 'Одне слово в кожен пропуск.',
+        items: [
+          { type:'gap', q:'I need a good ___ between my work and my free time.', hint:'рівновага', answer:['balance'], explain:'**a balance between A and B**.' },
+          { type:'gap', q:'I plan every hour of my day. ___ is really important to me.', hint:'порядок', answer:['structure','Structure'], explain:'**structure**.' },
+          { type:'gap', q:'Music always changes my ___.', hint:'настрій', answer:['mood'], explain:'**change your mood**.' },
+          { type:'gap', q:'My dog gives me a ___ to get out of bed.', hint:'причина', answer:['reason'], explain:'**a reason to get out of bed**.' },
+          { type:'gap', q:'I love to ___ with new dishes.', hint:'експериментувати', answer:['experiment'], explain:'**experiment with**.' },
+          { type:'gap', q:'I try to buy ___ ingredients from the farms near where I live.', hint:'місцеві', answer:['local'], explain:'**local ingredients**.' }
+        ]
+      }
+    ],
+    speaking: {
+      intro: 'Відповідай уголос, 1–2 хвилини на питання. Вживай фрази нижче і фразові дієслова з уроку.',
+      questions: [
+        'What three things or activities are most important in your life? Why?',
+        'What three things are NOT important to you? Why not?',
+        'Is it important for you to follow trends or buy brands? Why / why not?',
+        'How do you keep a balance between work or study and free time?',
+        'What song do you put on when you need a good mood?',
+        'Do you need structure in your day, or do you prefer to be spontaneous?',
+        'Who looks out for you? Who do you look after?',
+        'Tell me about a hobby you started and stuck with. When did you first become interested in it?',
+        'What is a good reason to get out of bed in the morning?',
+        'What would you never throw away? Why?'
+      ],
+      phrases: [
+        'The things that are important in my life are …',
+        'Spending time with … is important.',
+        'It\'s important to look after …',
+        'I\'m not interested in … at all.',
+        'I don\'t care about … that much.',
+        'I\'m not really into …',
+        '… means a lot to me. / I couldn\'t live without …'
+      ]
+    }
+  }
+  ,
+  {
+    level: 'B1+',
+    lesson: '1A',
+    title: 'B1+ · 1A The story of me',
+    rules: [
+      {
+        title: 'Narrative tenses: як розповідати історію в минулому',
+        text: 'У розповіді поєднуємо три часи: **past simple** — головні події, **past continuous** — фон і тимчасові ситуації, **past perfect** — те, що сталося ще раніше.',
+        examples: [
+          '*It was a cold day and the wind **was blowing**. Josh **was walking** home when he **heard** a crash.*'
+        ]
+      },
+      {
+        title: 'Past simple — головні події',
+        text: 'Події, що йдуть одна за одною: **V2 / -ed**.',
+        examples: [
+          '*She **woke up** early, **made** coffee and **went** for a walk.*',
+          '*Suddenly, I **realised** I didn\'t have my keys.*'
+        ]
+      },
+      {
+        title: 'Past continuous — фон і тимчасові ситуації',
+        text: '**was / were + -ing**: що відбувалося в той момент, погода, атмосфера, тимчасове життя. Часто з **while** і **when**.',
+        examples: [
+          '*The sun **was shining** and people **were sitting** in the park.*',
+          '*I got this ring when I **was living** in Italy.* (тимчасово)',
+          '*I **was cooking** when the phone **rang**.* (довга дія + коротка)'
+        ]
+      },
+      {
+        title: 'Past perfect — раніше за інші події',
+        text: '**had + V3**: дія сталася ДО іншої дії в минулому. Часто з **already, just, never … before**.',
+        examples: [
+          '*When we got to the station, the train **had already left**.*',
+          '*I bought a new jacket to replace the one I**\'d lost**.*',
+          '*I **had never ridden** a bike that far before.*'
+        ]
+      },
+      {
+        title: 'Оголошення: note form',
+        text: 'В оголошеннях прибираємо **артиклі, займенники, допоміжні дієслова** і зайві слова — лишаємо головне.',
+        examples: [
+          '*It is in very good condition.* → **Very good condition.**',
+          '*This bike was bought this year but it was never used.* → **Bought this year but never used.**',
+          '*The price includes two chairs.* → **Price includes two chairs.**'
+        ]
+      }
+    ],
+    sections: [
+      {
+        title: 'Граматика: обери правильний час',
+        intro: 'Подумай: головна подія, фон чи щось, що сталося раніше?',
+        items: [
+          { type:'choice', q:'It ___ heavily, so we decided to stay at home.', options:['rained','was raining','had rained'], answer:1, explain:'Фон, погода → **past continuous**.' },
+          { type:'choice', q:'When I opened the fridge, I saw that someone ___ all the cheese.', options:['ate','was eating','had eaten'], answer:2, explain:'З\'їли ще до того, як я відкрив → **past perfect**.' },
+          { type:'choice', q:'I ___ my old friend Dan while I was waiting for the bus.', options:['met','was meeting','had met'], answer:0, explain:'Коротка подія на фоні довгої → **past simple**.' },
+          { type:'choice', q:'At that time, my sister ___ in Warsaw for a few months.', options:['lived','was living','had lived'], answer:1, explain:'Тимчасова ситуація → **past continuous**.' },
+          { type:'choice', q:'She was nervous because she ___ on a plane before.', options:['never flew','was never flying','had never flown'], answer:2, explain:'Досвід до моменту в минулому → **had never + V3**.' },
+          { type:'choice', q:'We got to the cinema late. The film ___ .', options:['already started','had already started','was already starting'], answer:1, explain:'Почався раніше, ніж ми прийшли → **past perfect**.' },
+          { type:'choice', q:'He picked up the guitar, ___ down and started to play.', options:['sat','was sitting','had sat'], answer:0, explain:'Послідовність головних подій → **past simple**.' },
+          { type:'choice', q:'I ___ for my phone for ten minutes when I realised it was in my hand!', options:['looked','had looked','was looking'], answer:2, explain:'Довга дія, яку перервало «усвідомив» → **past continuous**.' },
+          { type:'choice', q:'Tim bought these boots while he ___ around New Zealand.', options:['travelled','was travelling','had travelled'], answer:1, explain:'Тимчасова ситуація (подорож) → **past continuous**.' },
+          { type:'choice', q:'I recognised the man immediately. I ___ him on TV the day before.', options:['saw','was seeing','had seen'], answer:2, explain:'Бачив раніше, ніж упізнав → **past perfect**.' }
+        ]
+      },
+      {
+        title: 'Граматика: знайди правильну форму',
+        intro: 'Напиши дієслово в дужках у past simple, past continuous або past perfect.',
+        items: [
+          { type:'gap', q:'While we ___ dinner, the lights suddenly went out.', hint:'have', answer:['were having'], explain:'Фон, перерваний подією → **were having**.' },
+          { type:'gap', q:'When I got home, I realised I ___ my bag on the train.', hint:'leave', answer:['had left','\'d left'], explain:'Залишив раніше, ніж помітив → **had left**.' },
+          { type:'gap', q:'Last summer, I ___ a cheap guitar at a street market.', hint:'buy', answer:['bought'], explain:'Завершена подія → **past simple**.' },
+          { type:'gap', q:'The streets were wet because it ___ all night.', hint:'rain', answer:['had rained','had been raining','\'d rained'], explain:'Дощ ішов раніше → **had rained**.' },
+          { type:'gap', q:'I ___ about my exam when my teacher called with the results.', hint:'think', answer:['was thinking'], explain:'Процес у момент дзвінка → **was thinking**.' },
+          { type:'gap', q:'My grandma gave me a silver ring that ___ to her mother.', hint:'belong', answer:['had belonged','belonged'], explain:'Належав ще до того → **had belonged** (можна й belonged).' },
+          { type:'gap', q:'We ___ snow before our trip to Norway.', hint:'never / see', answer:['had never seen','\'d never seen'], explain:'Досвід до моменту в минулому → **had never seen**.' },
+          { type:'gap', q:'Suddenly, the dog ___ out of the house and ran after a cat.', hint:'jump', answer:['jumped'], explain:'Головна подія → **past simple**.' }
+        ]
+      },
+      {
+        title: 'Історія: доповни розповідь',
+        intro: 'Одна історія — вісім дієслів. Обери правильну форму.',
+        items: [
+          { type:'choice', q:'It was a sunny afternoon and I ___ in the park with my dog.', options:['walked','was walking','had walked'], answer:1, explain:'Фон історії → **past continuous**.' },
+          { type:'choice', q:'Suddenly, I ___ something shiny in the grass.', options:['noticed','was noticing','had noticed'], answer:0, explain:'Головна подія → **past simple**.' },
+          { type:'choice', q:'It was an old gold watch. Somebody ___ it.', options:['lost','was losing','had lost'], answer:2, explain:'Загубили раніше → **past perfect**.' },
+          { type:'choice', q:'On the back, somebody ___ the words "To Anna, 1975".', options:['wrote','had written','was writing'], answer:1, explain:'Написали задовго до того → **had written**.' },
+          { type:'choice', q:'I ___ the watch to the police station near the park.', options:['took','was taking','had taken'], answer:0, explain:'Наступна подія → **past simple**.' },
+          { type:'choice', q:'A week later, an old lady ___ me.', options:['called','was calling','had called'], answer:0, explain:'Подія → **past simple**.' },
+          { type:'choice', q:'She explained that her husband ___ it to her on their wedding day.', options:['gave','had given','was giving'], answer:1, explain:'Подарував значно раніше → **had given**.' },
+          { type:'choice', q:'She ___ when she thanked me — it was very special to her.', options:['cried','was crying','had cried'], answer:1, explain:'Що відбувалось у той момент → **was crying**.' }
+        ]
+      },
+      {
+        title: 'Лексика: описуємо речі',
+        intro: 'Обери слово, яке найкраще підходить.',
+        items: [
+          { type:'choice', q:'This old bag ___ to my grandfather.', options:['belonged','inherited','owned'], answer:0, explain:'**belong to** — належати.' },
+          { type:'choice', q:'When my aunt died, I ___ her piano.', options:['belonged','inherited','reminded'], answer:1, explain:'**inherit** — успадкувати.' },
+          { type:'choice', q:'It\'s just a cheap ring. It isn\'t ___ a lot.', options:['worth','valuable','special'], answer:0, explain:'**not worth a lot** — небагато коштує.' },
+          { type:'choice', q:'This is a ___ Rolex, not a fake one.', options:['cool','genuine','damaged'], answer:1, explain:'**genuine** — справжній.' },
+          { type:'choice', q:'The box fell off the van, so the TV is a bit ___.', options:['damaged','genuine','special'], answer:0, explain:'**damaged** — пошкоджений.' },
+          { type:'choice', q:'It\'s not expensive, but it\'s really ___ to me because my dad made it.', options:['worth','special','leather'], answer:1, explain:'**special to me** — дорогий для мене.' },
+          { type:'choice', q:'Those sunglasses look really ___ on you!', options:['cool','genuine','inherited'], answer:0, explain:'**cool** — класний, стильний.' },
+          { type:'choice', q:'Her shoes are made of real ___ — they\'re soft and brown.', options:['leather','denim','glass'], answer:0, explain:'**leather** — шкіра.' }
+        ]
+      },
+      {
+        title: 'Лексика: з чого це зроблено?',
+        intro: 'Впиши матеріал: stone, rubber, diamond, iron, cotton, silver, denim, wood, steel, plastic, gold, glass.',
+        items: [
+          { type:'gap', q:'My favourite jeans and jacket are made of ___.', hint:'джинсова тканина', answer:['denim'], explain:'**denim**.' },
+          { type:'gap', q:'The window broke because it was made of thin ___.', hint:'скло', answer:['glass'], explain:'**glass**.' },
+          { type:'gap', q:'The ball bounced high — it was made of ___.', hint:'гума', answer:['rubber'], explain:'**rubber**.' },
+          { type:'gap', q:'Second place gets a ___ medal.', hint:'срібло', answer:['silver'], explain:'**silver** — за друге місце.' },
+          { type:'gap', q:'This T-shirt is 100% ___, so it\'s nice in hot weather.', hint:'бавовна', answer:['cotton'], explain:'**cotton**.' },
+          { type:'gap', q:'Knives and saucepans are often made of stainless ___.', hint:'сталь', answer:['steel'], explain:'**stainless steel** — нержавіюча сталь.' },
+          { type:'gap', q:'The old castle walls are made of ___.', hint:'камінь', answer:['stone'], explain:'**stone**.' },
+          { type:'gap', q:'Please don\'t use ___ bags — they\'re bad for the environment.', hint:'пластик', answer:['plastic'], explain:'**plastic bags**.' },
+          { type:'gap', q:'This chair is made of ___ from a local forest.', hint:'дерево', answer:['wood'], explain:'**wood** — дерево як матеріал (не tree).' },
+          { type:'gap', q:'A ___ is the hardest natural stone in the world.', hint:'діамант', answer:['diamond'], explain:'**diamond**.' }
+        ]
+      },
+      {
+        title: 'Оголошення: note form',
+        intro: 'Обери найкращий варіант для онлайн-оголошення.',
+        items: [
+          { type:'choice', q:'It has been slightly damaged.', options:['Slightly damaged.','It slightly damaged.','Has slightly damaged.'], answer:0, explain:'Прибираємо **it has been** → **Slightly damaged.**' },
+          { type:'choice', q:'The price includes a spare set of strings.', options:['Price includes spare set of strings.','The price includes strings.','Includes the price strings.'], answer:0, explain:'Прибираємо артиклі → **Price includes spare set of strings.**' },
+          { type:'choice', q:'This has never been used.', options:['Never used.','Has never used.','This never used.'], answer:0, explain:'**Never used.**' },
+          { type:'choice', q:'They come in the original box.', options:['Come original box.','In original box.','They in original box.'], answer:1, explain:'**In original box.**' },
+          { type:'choice', q:'It is in the same condition as it was when it was new.', options:['Same new.','Condition: as new.','It as new.'], answer:1, explain:'**Condition: as new.**' }
+        ]
+      }
+    ],
+    speaking: {
+      intro: 'Відповідай уголос, 1–2 хвилини на питання. Розповідай історії: past simple, past continuous і past perfect.',
+      questions: [
+        'Choose three objects that say something about you. What are they and what are they made of?',
+        'Where did you get each object? What were you doing at that time of your life?',
+        'Do you have anything that belonged to your parents or grandparents? What\'s its story?',
+        'Do you own something that isn\'t worth a lot but is very special to you? Why is it special?',
+        'Tell me about a time you lost something important. What had happened? Did you find it?',
+        'Is there something you would never throw away? Why not?',
+        'Have you ever bought or sold something online? What happened?',
+        'Describe one thing you could sell online today, as if you were writing the advert.'
+      ],
+      phrases: [
+        'This … belonged to my …',
+        'I inherited it from …',
+        'It\'s not worth a lot, but it\'s really special to me.',
+        'I got it when I was living / studying in …',
+        'I bought it to replace the one I\'d lost.',
+        'It\'s a bit damaged now, but I still love it.',
+        'It reminds me of …',
+        'It\'s made of …'
+      ]
+    }
+  }
+  ,
+  {
+    level: 'B1+',
+    lesson: '1B',
+    title: 'B1+ · 1B Less is more?',
+    rules: [
+      {
+        title: 'Дієслово + прийменник + -ing',
+        text: 'Якщо після дієслова стоїть прийменник (крім частки **to** інфінітива), наступне дієслово — у формі **-ing**.',
+        examples: [
+          '**succeed in** — *She succeeded in **finding** a cheap flat.*',
+          '**believe in / care about / dream about / think about** — *I dream about **travelling** the world.*',
+          '**concentrate on / apologise for / struggle with** — *He apologised for **being** late.*',
+          '**look forward to** — тут **to** прийменник! *I look forward to **meeting** you.*'
+        ]
+      },
+      {
+        title: 'Фразові дієслова + -ing',
+        text: 'Після більшості фразових дієслів теж **-ing**: **give up, put off, carry on, keep on**.',
+        examples: [
+          '*I gave up **eating** sugar a month ago.*',
+          '*Stop putting off **calling** your grandma!*',
+          '*We carried on **talking** until midnight.*'
+        ]
+      },
+      {
+        title: 'Різне значення: go on, grow up, turn out',
+        text: 'Деякі дієслова міняють значення залежно від форми.',
+        examples: [
+          '**go on doing** — продовжувати: *She went on **singing** after the lights went out.*',
+          '**go on to do** — згодом стати / зробити: *She went on **to become** a pop star.*',
+          '**grow up doing** — робити, поки ріс: *He grew up **playing** football in the street.*',
+          '**grow up to be** — ким став дорослим: *He grew up **to be** a professional player.*',
+          '**turn out to be** — виявитися: *The trip turned out **to be** amazing.*'
+        ]
+      },
+      {
+        title: 'Stop і remember: to do чи doing',
+        text: 'Значення змінюється!',
+        examples: [
+          '**stop doing** — припинити, кинути звичку: *I stopped **buying** magazines.*',
+          '**stop to do** — зупинитися, щоб зробити інше: *We stopped **to buy** some water.*',
+          '**remember to do** — не забути зробити: *Remember **to lock** the door.*',
+          '**remember doing** — пам\'ятати, що робив: *I remember **playing** with this toy.*'
+        ]
+      },
+      {
+        title: 'Як говорити про вподобання',
+        text: 'Корисні фрази з уроку.',
+        examples: [
+          '**It\'s ideal for me.** — Це саме те, що мені треба.',
+          '**I\'m not a big fan of …** / **… is not for me.** — Мені не дуже подобається …',
+          '**I can\'t do without …** — Я не можу обійтися без …',
+          '**It gives me pleasure.** — Це мене радує.',
+          '**We have different tastes.** — У нас різні смаки.'
+        ]
+      }
+    ],
+    sections: [
+      {
+        title: 'Граматика: обери правильну форму',
+        intro: 'Є прийменник? Тоді, швидше за все, -ing.',
+        items: [
+          { type:'choice', q:'My brother finally succeeded in ___ his own business.', options:['start','to start','starting'], answer:2, explain:'**succeed in** + -ing.' },
+          { type:'choice', q:'I\'m really looking forward to ___ my cousins at Christmas.', options:['see','seeing','to see'], answer:1, explain:'**look forward to** + -ing (to — прийменник).' },
+          { type:'choice', q:'Our neighbour apologised for ___ so much noise last night.', options:['making','to make','make'], answer:0, explain:'**apologise for** + -ing.' },
+          { type:'choice', q:'Stop worrying and concentrate on ___ the exam.', options:['pass','passing','to pass'], answer:1, explain:'**concentrate on** + -ing.' },
+          { type:'choice', q:'The party turned out ___ much better than we expected.', options:['being','be','to be'], answer:2, explain:'**turn out to be** — виявитися.' },
+          { type:'choice', q:'I keep putting off ___ the dentist.', options:['to call','calling','call'], answer:1, explain:'**put off** + -ing.' },
+          { type:'choice', q:'She doesn\'t care about ___ expensive clothes.', options:['wearing','to wear','wear'], answer:0, explain:'**care about** + -ing.' },
+          { type:'choice', q:'Lots of people struggle with ___ their homes tidy.', options:['keep','to keep','keeping'], answer:2, explain:'**struggle with** + -ing.' },
+          { type:'choice', q:'We\'re thinking about ___ to a smaller flat.', options:['moving','to move','move'], answer:0, explain:'**think about** + -ing.' },
+          { type:'choice', q:'Tom gave up ___ coffee because he couldn\'t sleep.', options:['to drink','drinking','drink'], answer:1, explain:'**give up** + -ing.' }
+        ]
+      },
+      {
+        title: 'Граматика: різне значення',
+        intro: 'Обери форму, яка відповідає значенню.',
+        items: [
+          { type:'choice', q:'Anna started as a waitress and went on ___ her own restaurant.', options:['opening','to open'], answer:1, explain:'Згодом досягла → **go on to do**.' },
+          { type:'choice', q:'The teacher asked them to be quiet, but they went on ___.', options:['talking','to talk'], answer:0, explain:'Продовжували → **go on doing**.' },
+          { type:'choice', q:'I grew up ___ in a small village near the mountains.', options:['living','to live'], answer:0, explain:'Що робив, поки ріс → **grow up doing**.' },
+          { type:'choice', q:'That shy little boy grew up ___ a famous actor.', options:['being','to be'], answer:1, explain:'Ким став → **grow up to be**.' },
+          { type:'choice', q:'We were tired, so we stopped ___ a coffee.', options:['having','to have'], answer:1, explain:'Зупинились, щоб зробити → **stop to do**.' },
+          { type:'choice', q:'I stopped ___ fast food — I feel much better now.', options:['eating','to eat'], answer:0, explain:'Кинув звичку → **stop doing**.' },
+          { type:'choice', q:'Please remember ___ the plants while I\'m away.', options:['watering','to water'], answer:1, explain:'Не забудь зробити → **remember to do**.' },
+          { type:'choice', q:'I remember ___ this song at my sister\'s wedding.', options:['hearing','to hear'], answer:0, explain:'Спогад → **remember doing**.' }
+        ]
+      },
+      {
+        title: 'Граматика: постав дієслово в правильну форму',
+        intro: 'Історія дизайнерки. Напиши -ing або to-інфінітив.',
+        items: [
+          { type:'gap', q:'Maya grew up ___ pictures of houses on every piece of paper.', hint:'draw', answer:['drawing'], explain:'**grow up doing**.' },
+          { type:'gap', q:'After school, she went on ___ interior design in Milan.', hint:'study', answer:['to study'], explain:'**go on to do** — далі зробила.' },
+          { type:'gap', q:'Her first job turned out ___ really boring.', hint:'be', answer:['to be'], explain:'**turn out to be**.' },
+          { type:'gap', q:'But she carried on ___ hard and learned a lot.', hint:'work', answer:['working'], explain:'**carry on** + -ing.' },
+          { type:'gap', q:'Two years later, she succeeded in ___ her own studio.', hint:'open', answer:['opening'], explain:'**succeed in** + -ing.' },
+          { type:'gap', q:'She believes in ___ homes simple and bright.', hint:'keep', answer:['keeping'], explain:'**believe in** + -ing.' },
+          { type:'gap', q:'Now she dreams about ___ a hotel by the sea.', hint:'design', answer:['designing'], explain:'**dream about** + -ing.' },
+          { type:'gap', q:'"I\'ll never stop ___ new things," she says.', hint:'try', answer:['trying'], explain:'Не припинятиме → **stop doing**.' }
+        ]
+      },
+      {
+        title: 'Лексика: вподобання',
+        intro: 'Обери слово, яке підходить.',
+        items: [
+          { type:'choice', q:'This quiet café is ___ for working on my laptop.', options:['ideal','dream','pleasure'], answer:0, explain:'**ideal** — ідеальний, саме те.' },
+          { type:'choice', q:'Working with animals has always been my ___ job.', options:['ideal','dream','taste'], answer:1, explain:'**dream job** — робота мрії.' },
+          { type:'choice', q:'I live near my office, so I can ___ a car.', options:['appreciate','do without','give up'], answer:1, explain:'**do without** — обходитися без.' },
+          { type:'choice', q:'After a month abroad, you really ___ your family and friends.', options:['appreciate','prefer','dream'], answer:0, explain:'**appreciate** — цінувати.' },
+          { type:'choice', q:'Gardening ___ my grandma a lot of pleasure.', options:['makes','gives','takes'], answer:1, explain:'**give (sb) pleasure**.' },
+          { type:'choice', q:'We never agree on films — we have very different ___.', options:['pleasures','dreams','tastes'], answer:2, explain:'**different tastes**.' },
+          { type:'choice', q:'Extreme sports? No, thanks. They\'re not ___ me.', options:['for','of','to'], answer:0, explain:'**not for me**.' },
+          { type:'choice', q:'I\'m not a big ___ of horror films.', options:['fan','lover','friend'], answer:0, explain:'**not a big fan of**.' }
+        ]
+      },
+      {
+        title: 'Лексика: впиши слово',
+        intro: 'Слова з уроку: ideal, appreciate, do without, pleasure, tastes, fan, stuff, crowded.',
+        items: [
+          { type:'gap', q:'I can\'t ___ my morning coffee — I need it!', hint:'2 слова', answer:['do without'], explain:'**can\'t do without** — не можу без.' },
+          { type:'gap', q:'Our flat is tiny, but it\'s ___ for two people.', hint:'1 слово', answer:['ideal'], explain:'**ideal for**.' },
+          { type:'gap', q:'I\'m not a big ___ of shopping — I order everything online.', hint:'1 слово', answer:['fan'], explain:'**not a big fan of**.' },
+          { type:'gap', q:'Reading in bed gives me real ___.', hint:'1 слово', answer:['pleasure'], explain:'**give pleasure**.' },
+          { type:'gap', q:'I really ___ all your help with the move. Thank you!', hint:'1 слово', answer:['appreciate'], explain:'**appreciate** — бути вдячним.' },
+          { type:'gap', q:'My parents and I have different ___ in furniture.', hint:'1 слово', answer:['tastes'], explain:'**different tastes**.' },
+          { type:'gap', q:'The underground is so ___ in the morning that I can\'t move.', hint:'переповнений', answer:['crowded'], explain:'**crowded**.' },
+          { type:'gap', q:'Our cupboards are full of old ___ we never use.', hint:'речі (розм.)', answer:['stuff'], explain:'**stuff** — незлічуване, без -s.' }
+        ]
+      },
+      {
+        title: 'Повторення статті: Minimalism vs. Maximalism',
+        intro: 'Що сказали Zuleya та Richard у статті?',
+        items: [
+          { type:'choice', q:'Zuleya\'s motto is:', options:['"Less is more"','"Fill the world with colour"'], answer:0, explain:'Для мінімалістів: **"Less is more"**.' },
+          { type:'choice', q:'Zuleya thinks minimalism helps us ___ the things that matter.', options:['buy','appreciate'], answer:1, explain:'**appreciate the things that matter**.' },
+          { type:'choice', q:'For Zuleya, what is really important is:', options:['people and relationships','beautiful objects'], answer:0, explain:'**It\'s people and relationships, not stuff.**' },
+          { type:'choice', q:'Richard\'s love of maximalism started with:', options:['a trip to Mozambique','a Netflix series'], answer:0, explain:'Подорож до **Mozambique** у 20 років.' },
+          { type:'choice', q:'For Richard, maximalism is about:', options:['luxury','joy'], answer:1, explain:'**Maximalism isn\'t about luxury. It\'s about joy.**' },
+          { type:'choice', q:'Richard\'s treasures ___ him and his visitors.', options:['give pleasure to','do without'], answer:0, explain:'**They give pleasure to me and my visitors.**' },
+          { type:'choice', q:'Richard says a minimalist house would be like living in:', options:['a hospital','a museum'], answer:0, explain:'**It would be like living in a hospital!**' }
+        ]
+      }
+    ],
+    speaking: {
+      intro: 'Відповідай уголос, 1–2 хвилини на питання. Вживай дієслова з прийменниками + -ing і емфатичні фрази (I definitely …, I really …, I absolutely can\'t …).',
+      questions: [
+        'Minimalism or maximalism — which is more "you"? Describe your ideal room.',
+        'Social butterfly or stay-at-home: is your ideal evening spent alone or with other people?',
+        'Messy or tidy: does it give you pleasure to keep things tidy?',
+        'How long could you give up checking your phone? What can\'t you do without?',
+        'Do you prefer to concentrate on one thing at a time, or are you a multitasker?',
+        'Do you dream about big things (a dream job, a new country) or do you appreciate what you have now?',
+        'Do you follow your family\'s traditions, or do you have different tastes?',
+        'Are you a planner? What do you usually put off doing?',
+        'What possessions would you never throw away? Which ones could you easily do without?'
+      ],
+      phrases: [
+        'I\'m definitely a … person.',
+        'I really look forward to …ing …',
+        'I\'m not a big fan of … — it\'s not for me.',
+        'I can\'t do without …',
+        '… gives me a lot of pleasure.',
+        'I always put off …ing …',
+        'I believe in …ing …',
+        'We have very different tastes.'
+      ]
+    }
+  },
+  {
+    level: 'B1',
+    lesson: '1C',
+    title: 'B1 · 1C Let\'s talk!',
+    rules: [
+      {
+        title: 'Почати розмову з незнайомцем',
+        text: 'Ввічливо звертаємося через **Excuse me** і ставимо просте питання про ситуацію.',
+        examples: [
+          '***Excuse me, is anyone** sitting here / using this?*',
+          '***Is this your first time** here / at this event?*',
+          '***Do you mind if I** / **Is it OK if I** charge my phone here?*',
+          '***How long have you** lived here / worked here?*',
+          '***Excuse me, do you know if there\'s** a café near here?*',
+          '*I\'m Matt, **by the way**.*'
+        ]
+      },
+      {
+        title: 'Почати розмову зі знайомим',
+        text: 'Із друзями та знайомими починаємо з погоди, новин або планів.',
+        examples: [
+          '***It\'s a lovely** morning, **isn\'t it**?*',
+          '***Did you hear about** the accident?*',
+          '***Did you watch** the match?*',
+          '***Are you doing anything nice** at the weekend?*',
+          '***How was your** weekend / holiday?*'
+        ]
+      },
+      {
+        title: 'Відповісти і підтримати розмову',
+        text: 'Коротко дозволяємо: **No problem. Go ahead. Not at all. Help yourself. Be my guest.** Щоб розмова тривала, повертаємо питання: **What about you? How about you? And you?**',
+        examples: [
+          '*Do you mind if I sit here? — **Not at all.***',
+          '*Is anyone using this? — No, **go ahead**.*',
+          '*I go every year. **How about you?***'
+        ]
+      },
+      {
+        title: 'Закінчити розмову',
+        text: 'Пояснюємо, що треба йти, і прощаємося.',
+        examples: [
+          '***I\'ve got to go.** / **That\'s my** bus.*',
+          '*OK, **nice to meet you**. / **Nice talking to you**.*',
+          '***See you later.** / **Have fun!** / **Have a good time!***'
+        ]
+      }
+    ],
+    sections: [
+      {
+        title: 'Граматика: обери правильний варіант',
+        intro: 'Як у Grammar Bank: обери правильне слово у фразі.',
+        items: [
+          { type:'choice', q:'A: ___, is anyone sitting here?', options:['Excuse','Excuse me'], answer:1, explain:'**Excuse me**, is anyone sitting here?' },
+          { type:'choice', q:'B: No, ___.', options:['go on','go ahead'], answer:1, explain:'**Go ahead** = будь ласка, сідайте.' },
+          { type:'choice', q:'A: Do you mind ___ I charge my phone here?', options:['that','if'], answer:1, explain:'**Do you mind if I …?**' },
+          { type:'choice', q:'B: ___ problem.', options:['No','Is no'], answer:0, explain:'**No problem.**' },
+          { type:'choice', q:'A: Is this ___ first time here?', options:['the','your'], answer:1, explain:'**Is this your first time here?**' },
+          { type:'choice', q:'B: Yes, what ___ you?', options:['for','about'], answer:1, explain:'**What about you?** — питання у відповідь.' },
+          { type:'choice', q:'A: How long ___ here?', options:['have you lived','do you live'], answer:0, explain:'Від минулого до тепер → **have you lived** (Present Perfect).' },
+          { type:'choice', q:'A: Are you going ___ Cambridge?', options:['in','to'], answer:1, explain:'**going to** + місце.' },
+          { type:'choice', q:'B: Sorry, ___ go.', options:['I\'ve got to','I don\'t'], answer:0, explain:'**I\'ve got to go** = мені треба йти.' },
+          { type:'choice', q:'A: ___ you mind if I sit here?', options:['Are','Do'], answer:1, explain:'**Do you mind if …?**' },
+          { type:'choice', q:'B: ___ guest.', options:['You are my','Be my'], answer:1, explain:'**Be my guest.**' },
+          { type:'choice', q:'A: I\'m Jess, ___ way.', options:['on the','by the'], answer:1, explain:'**by the way** = до речі.' },
+          { type:'choice', q:'B: OK, ___ you, Jess.', options:['nice that I meet','nice to meet'], answer:1, explain:'**Nice to meet you.**' },
+          { type:'choice', q:'B: OK, ___ your weekend!', options:['enjoy','enjoying'], answer:0, explain:'Побажання — наказовий спосіб: **Enjoy your weekend!**' }
+        ]
+      },
+      {
+        title: 'Граматика: розстав слова в правильному порядку',
+        intro: 'Напиши речення повністю. Розділові знаки можна не ставити.',
+        items: [
+          { type:'gap', q:'you / talking / to / nice .', hint:'(закінчити розмову)', answer:['Nice talking to you.','nice / talking / to / you .'], explain:'**Nice / talking / to / you.**' },
+          { type:'gap', q:'nice / weekend / you / at / anything / the / doing / are ?', hint:'(питання про плани)', answer:['Are you doing anything nice at the weekend?','are / you / doing / anything / nice / at / the / weekend ?'], explain:'**Are / you / doing / anything / nice / at / the / weekend?**' },
+          { type:'gap', q:'anyone / is / this / using ?', hint:'(почати розмову)', answer:['Is anyone using this?','is / anyone / using / this ?'], explain:'**Is / anyone / using / this?**' },
+          { type:'gap', q:'time / a / good / have .', hint:'(побажання)', answer:['Have a good time.','have / a / good / time .'], explain:'**Have / a / good / time.**' },
+          { type:'gap', q:'if / you / charge / mind / I / phone / here / do / my ?', hint:'(дозвіл)', answer:['Do you mind if I charge my phone here?','do / you / mind / if / I / charge / my / phone / here ?'], explain:'**Do / you / mind / if / I / charge / my / phone / here?**' },
+          { type:'gap', q:'to / OK, / you / meet / nice .', hint:'(знайомство)', answer:['OK, nice to meet you.','OK nice to meet you','OK, / nice / to / meet / you .'], explain:'**OK, / nice / to / meet / you.**' },
+          { type:'gap', q:'train / this / my / is .', hint:'(треба йти)', answer:['This is my train.','this / is / my / train .'], explain:'**This / is / my / train.**' },
+          { type:'gap', q:'later / you / see .', hint:'(прощання)', answer:['See you later.','see / you / later .'], explain:'**See / you / later.**' }
+        ]
+      },
+      {
+        title: 'Повторення уроку: фрази з розмов',
+        intro: 'Розмови з уроку: фестиваль, перший день на роботі, вокзал і співбесіда.',
+        items: [
+          { type:'gap', q:'Excuse me, is ___ sitting here?', hint:'1 слово', answer:['anyone','anybody'], explain:'**Is anyone sitting here?**' },
+          { type:'gap', q:'Have you been to the festival before? — Yes, I go every year. How ___ you?', hint:'1 слово', answer:['about'], explain:'**How about you?**' },
+          { type:'gap', q:'I\'m Kate, by the ___.', hint:'1 слово', answer:['way'], explain:'**by the way**.' },
+          { type:'gap', q:'Great. Well, Justine, I\'ve ___ go.', hint:'2 слова', answer:['got to'], explain:'**I\'ve got to go.**' },
+          { type:'gap', q:'Nice to meet you. — Yes, nice to ___ you.', hint:'1 слово', answer:['meet'], explain:'**Nice to meet you.**' },
+          { type:'gap', q:'Excuse me, do you ___ if I charge my phone here?', hint:'1 слово', answer:['mind'], explain:'**Do you mind if …?**' },
+          { type:'gap', q:'Not at all. ___ my guest.', hint:'1 слово', answer:['Be'], explain:'**Be my guest.**' },
+          { type:'gap', q:'Oh, that\'s my train. Nice ___ to you.', hint:'1 слово', answer:['talking'], explain:'**Nice talking to you.**' },
+          { type:'gap', q:'It\'s a lovely morning, ___ it?', hint:'1 слово', answer:['isn\'t','isnt'], explain:'**isn\'t it?** — розділове питання.' },
+          { type:'gap', q:'Ten thirty. I\'m early. What ___ yours?', hint:'1 слово', answer:['about'], explain:'**What about yours?**' }
+        ]
+      },
+      {
+        title: 'Почати, підтримати чи закінчити?',
+        intro: 'Для чого ця фраза?',
+        items: [
+          { type:'choice', q:'Nice talking to you.', options:['starting','keeping it going','ending'], answer:2, explain:'Закінчуємо розмову.' },
+          { type:'choice', q:'Do you mind if I charge my phone here?', options:['starting','keeping it going','ending'], answer:0, explain:'Починаємо розмову.' },
+          { type:'choice', q:'Help yourself.', options:['starting','keeping it going','ending'], answer:1, explain:'Відповідь, розмова триває.' },
+          { type:'choice', q:'I\'ve got to go.', options:['starting','keeping it going','ending'], answer:2, explain:'Закінчуємо розмову.' },
+          { type:'choice', q:'Do you know if there\'s a café near here?', options:['starting','keeping it going','ending'], answer:0, explain:'Починаємо розмову.' },
+          { type:'choice', q:'What about you?', options:['starting','keeping it going','ending'], answer:1, explain:'Повертаємо питання — розмова триває.' }
+        ]
+      },
+      {
+        title: 'Лексика: тема для розмови',
+        intro: 'Про яку тему це питання? Кожне питання — з уроку.',
+        items: [
+          { type:'choice', q:'Did you hear about the fire in town? It\'s terrible.', options:['the news','the weather','politics'], answer:0, explain:'**the news**' },
+          { type:'choice', q:'That\'s a nice jacket. Where did you get it?', options:['hobbies','clothes and fashion','work or studies'], answer:1, explain:'**clothes and fashion**' },
+          { type:'choice', q:'So, who do you think will win the election?', options:['the news','sport or music events','politics'], answer:2, explain:'**politics**' },
+          { type:'choice', q:'Astrid tells me you like painting. What kinds of things do you paint?', options:['hobbies and free-time activities','holiday experiences','work or studies'], answer:0, explain:'**hobbies and free-time activities**' },
+          { type:'choice', q:'It\'s the Big Music Live this weekend. Are you going?', options:['sport or music events','the news','food and eating out'], answer:0, explain:'**sport or music events**' },
+          { type:'choice', q:'I hear you have a job in finance. Do you enjoy it?', options:['politics','work or studies','hobbies'], answer:1, explain:'**work or studies**' },
+          { type:'choice', q:'Have you tried these pastries? They look delicious.', options:['food and eating out','clothes and fashion','the weather'], answer:0, explain:'**food and eating out**' },
+          { type:'choice', q:'We\'ve just got back from Corfu. It was wonderful.', options:['holiday experiences','sport or music events','the news'], answer:0, explain:'**holiday experiences**' }
+        ]
+      },
+      {
+        title: 'Лексика: Making small talk',
+        intro: 'Впиши тему: clothes, eating, event, experiences, hobbies, news, studies, weather.',
+        items: [
+          { type:'gap', q:'One thing that we all have in common is the ___.', hint:'погода', answer:['weather'], explain:'**the weather**' },
+          { type:'gap', q:'It could be a national ___ like a football match or a festival.', hint:'подія', answer:['event'], explain:'**event**' },
+          { type:'gap', q:'You might want to avoid talking about the ___ because the stories are often sad.', hint:'новини', answer:['news'], explain:'**the news**' },
+          { type:'gap', q:'He told me about his university ___ in business.', hint:'навчання', answer:['studies'], explain:'**studies**' },
+          { type:'gap', q:'He told me about his recent holiday ___ abroad.', hint:'враження', answer:['experiences'], explain:'**holiday experiences**' },
+          { type:'gap', q:'Ask about restaurants — this can lead to a discussion about food and ___ out.', hint:'-ing', answer:['eating'], explain:'**food and eating out**' }
+        ]
+      }
+    ],
+    speaking: {
+      intro: 'Відповідай уголос або розіграй мінідіалоги. Почни розмову, підтримай її питанням і красиво закінчи.',
+      questions: [
+        'How often do you talk to people you don\'t know? In what places?',
+        'Would a "Happy to chat bench" be a good idea where you live? Why / why not?',
+        'Which topics are good for small talk with strangers? Which topics are better to avoid? Why?',
+        'Role-play: it\'s your first day at work. Start a conversation with a colleague in the kitchen.',
+        'Role-play: you are on a train and want to charge your phone. Ask the person next to you, chat and end the conversation.',
+        'Role-play: you meet a friend at the bus stop on Monday morning. Ask about the weekend.',
+        'Role-play: you sit on a "Happy to chat bench" in a park. Someone sits next to you. Keep the conversation going for 2 minutes.'
+      ],
+      phrases: [
+        'Excuse me, is anyone sitting here?',
+        'Is this your first time here?',
+        'Do you mind if I …?',
+        'It\'s a lovely day, isn\'t it?',
+        'Not at all. / Go ahead. / Be my guest.',
+        'How about you? / What about you?',
+        'Oh, that\'s my bus. I\'ve got to go. Nice talking to you!'
+      ]
+    }
+  }
+  ,
+  {
+    level: 'B1+',
+    lesson: '1C',
+    title: 'B1+ · 1C Don\'t forget to …',
+    rules: [
+      {
+        title: 'Прямі прохання (direct requests)',
+        text: '**Can / Could you … ?** або **Will / Would you …, please?** Could і would звучать ввічливіше.',
+        examples: [
+          '*Can you call me back?*',
+          '*Could you pick up some milk?*',
+          '*Would you take out the rubbish, please?*'
+        ]
+      },
+      {
+        title: 'Непрямі прохання (indirect requests) — ще ввічливіше',
+        text: 'Після вступної фрази — **прямий порядок слів**, як у звичайному реченні (без інверсії).',
+        examples: [
+          '**Do you think you could** … ? — *Do you think you could have a look at it?*',
+          '**Do you think you\'ll be able to** … ? — *Do you think you\'ll be able to come today?*',
+          '**I wonder if you could / would** … — *I wonder if you could bring my folder.*',
+          '**I wonder if you\'d mind + -ing** — *I wonder if you\'d mind **helping** me.*',
+          '❌ *Do you think could you …* → ✅ ***Do you think you could …***'
+        ]
+      },
+      {
+        title: 'Фразові дієслова із займенником',
+        text: 'Якщо об\'єкт — займенник (**it, them**), він стоїть **посередині**.',
+        examples: [
+          '*Hang up your clothes.* → *Hang **them** up.*',
+          '*Throw out the old food.* → *Throw **it** out.*',
+          '❌ *Hang up them.* → ✅ ***Hang them up.***'
+        ]
+      },
+      {
+        title: 'Як залишити повідомлення',
+        text: 'План: почати → сказати, чому телефонуєш → деталі → що зробити далі.',
+        examples: [
+          '**Почати:** *Hi, it\'s Anna here. / This is Anna Bondar.* (не *I\'m Anna*)',
+          '**Причина:** *I\'m calling about … / I was ringing to see if …*',
+          '**Деталі:** *You\'ll need to … / You\'ll find it on the table next to …*',
+          '**Кінець:** *Can you call me back? / You can reach me on this number.*',
+          '**Автовідповідач:** *You\'ve reached … Please leave a message and I\'ll get back to you.*'
+        ]
+      }
+    ],
+    sections: [
+      {
+        title: 'Граматика: ввічливі прохання',
+        intro: 'Зверни увагу на порядок слів і форму дієслова.',
+        items: [
+          { type:'choice', q:'Do you think ___ water my plants while I\'m away?', options:['could you','you could','can you'], answer:1, explain:'Непряме прохання → прямий порядок: **you could**.' },
+          { type:'choice', q:'I wonder if you\'d mind ___ the kids from school today.', options:['pick up','to pick up','picking up'], answer:2, explain:'**would mind** + -ing.' },
+          { type:'choice', q:'___ you close the door, please? It\'s cold.', options:['Would','Do','Are'], answer:0, explain:'**Would you …, please?**' },
+          { type:'choice', q:'I wonder if you ___ help me move the sofa.', options:['could','can you','could you'], answer:0, explain:'**I wonder if you could** — без інверсії.' },
+          { type:'choice', q:'Do you think you\'ll be able ___ the report by Friday?', options:['finish','to finish','finishing'], answer:1, explain:'**be able to** + інфінітив.' },
+          { type:'choice', q:'Could you ___ for the electrician to come on Monday?', options:['arrange','arranging','to arrange'], answer:0, explain:'**Could you** + інфінітив без to.' },
+          { type:'choice', q:'I wonder if you would mind ___ behind to help me.', options:['stay','staying','to stay'], answer:1, explain:'**mind** + -ing.' },
+          { type:'choice', q:'Which request is the MOST polite?', options:['Take the rubbish out.','Can you take the rubbish out?','I wonder if you\'d mind taking the rubbish out.'], answer:2, explain:'**I wonder if you\'d mind …** — найввічливіше.' }
+        ]
+      },
+      {
+        title: 'Граматика: виправ або доповни',
+        intro: 'Напиши пропущене слово (або слова).',
+        items: [
+          { type:'gap', q:'Do you think you ___ lend me your car for the weekend?', hint:'1 слово', answer:['could'], explain:'**Do you think you could …?**' },
+          { type:'gap', q:'I ___ if you could send me the photos from the party.', hint:'1 слово', answer:['wonder'], explain:'**I wonder if you could …**' },
+          { type:'gap', q:'I wonder if you\'d mind ___ the door for me.', hint:'open', answer:['opening'], explain:'**mind** + -ing.' },
+          { type:'gap', q:'Do you think you\'ll be ___ to come to the meeting?', hint:'1 слово', answer:['able'], explain:'**be able to**.' },
+          { type:'gap', q:'___ you please turn down the TV? I\'m on the phone.', hint:'1 слово', answer:['Could','could','Would','would','Can','can','Will','will'], explain:'**Could / Would you please …?**' }
+        ]
+      },
+      {
+        title: 'Лексика: фразові дієслова',
+        intro: 'Що ти робиш, коли …?',
+        items: [
+          { type:'choice', q:'The yoghurt in the fridge is three weeks old. You ___.', options:['throw it out','hang it up','turn it up'], answer:0, explain:'**throw out** — викинути.' },
+          { type:'choice', q:'Your jackets are lying on the bed. You ___.', options:['take them out','hang them up','lock them up'], answer:1, explain:'**hang up** — повісити.' },
+          { type:'choice', q:'The bin in the kitchen is full. You ___.', options:['take it out','pick it up','go over it'], answer:0, explain:'**take out the rubbish**.' },
+          { type:'choice', q:'It\'s really cold in the flat. You ___ the heating.', options:['turn up','turn down','tidy up'], answer:0, explain:'**turn up** — зробити сильніше.' },
+          { type:'choice', q:'The music is too loud and you can\'t hear. You ___.', options:['turn it up','turn it down','throw it out'], answer:1, explain:'**turn down** — зробити тихіше.' },
+          { type:'choice', q:'You\'re driving home and you remember you need eggs. You ___ some ___.', options:['pick … up','take … out','hang … up'], answer:0, explain:'**pick up** — купити дорогою.' },
+          { type:'choice', q:'Your friend doesn\'t understand the instructions for the washing machine. You ___ them again.', options:['go over','lock up','throw out'], answer:0, explain:'**go over** — пояснити ще раз.' },
+          { type:'choice', q:'You\'re leaving the house for a month. You ___ the house.', options:['tidy up','lock up','turn up'], answer:1, explain:'**lock up** — замкнути все.' },
+          { type:'choice', q:'Books, cups and papers are everywhere on your desk. You ___.', options:['tidy it up','hang it up','go over it'], answer:0, explain:'**tidy up** — навести лад.' }
+        ]
+      },
+      {
+        title: 'Лексика: фразове дієслово + займенник',
+        intro: 'Заміни слова на it або them. Напиши всю фразу (наприклад: hang them up).',
+        items: [
+          { type:'gap', q:'Your shirts are on the floor! ___ , please.', hint:'hang up + them', answer:['hang them up','Hang them up'], explain:'**Hang them up** — займенник посередині.' },
+          { type:'gap', q:'This bread is old. ___ .', hint:'throw out + it', answer:['throw it out','Throw it out'], explain:'**Throw it out**.' },
+          { type:'gap', q:'The rubbish smells. Can you ___ ?', hint:'take out + it', answer:['take it out'], explain:'**take it out**.' },
+          { type:'gap', q:'The kids are at school. Could you ___ at 3 p.m.?', hint:'pick up + them', answer:['pick them up'], explain:'**pick them up** — забрати.' },
+          { type:'gap', q:'I love this song! ___ !', hint:'turn up + it', answer:['turn it up','Turn it up'], explain:'**Turn it up**.' }
+        ]
+      },
+      {
+        title: 'Телефонне повідомлення: доповни фразу',
+        intro: 'Слова: reached, back, calling, here, find, reach, message, take.',
+        items: [
+          { type:'gap', q:'Hello, you\'ve ___ Dr Koval\'s office.', hint:'1 слово', answer:['reached'], explain:'**You\'ve reached …**' },
+          { type:'gap', q:'I\'m sorry I can\'t ___ your call right now.', hint:'1 слово', answer:['take'], explain:'**take your call**.' },
+          { type:'gap', q:'Please leave a ___ and I\'ll get back to you.', hint:'1 слово', answer:['message'], explain:'**leave a message**.' },
+          { type:'gap', q:'Hi, it\'s Taras ___ . I\'m calling about Saturday.', hint:'1 слово', answer:['here'], explain:'**It\'s Taras here.** (не I\'m Taras)' },
+          { type:'gap', q:'This is Iryna. I\'m ___ about my order.', hint:'1 слово', answer:['calling'], explain:'**I\'m calling about …**' },
+          { type:'gap', q:'You\'ll ___ the keys under the mat by the door.', hint:'1 слово', answer:['find'], explain:'**You\'ll find it …**' },
+          { type:'gap', q:'Can you call me ___ when you get this?', hint:'1 слово', answer:['back'], explain:'**call me back**.' },
+          { type:'gap', q:'You can ___ me on 097 555 1234.', hint:'1 слово', answer:['reach'], explain:'**You can reach me on …**' }
+        ]
+      },
+      {
+        title: 'Телефонне повідомлення: обери правильний варіант',
+        intro: 'Що звучить природно англійською?',
+        items: [
+          { type:'choice', q:'Starting a message:', options:['Hi, I\'m Oleh.','Hi, it\'s Oleh here.'], answer:1, explain:'По телефону: **It\'s … here / This is …**' },
+          { type:'choice', q:'I was ringing to ___ if you could come earlier.', options:['see','look'], answer:0, explain:'**I was ringing to see if …**' },
+          { type:'choice', q:'Please leave a message and we\'ll get ___ to you.', options:['back','again'], answer:0, explain:'**get back to you**.' },
+          { type:'choice', q:'The party starts at 8, ___ you have to be there at 7.30.', options:['so','but'], answer:0, explain:'**so** — тож, отже.' },
+          { type:'choice', q:'It\'s the black folder ___ on my desk.', options:['that\'s sitting','who sits'], answer:0, explain:'**It\'s the one that\'s sitting on …**' }
+        ]
+      }
+    ],
+    speaking: {
+      intro: 'Залиш голосові повідомлення вголос (можна записати на телефон). Спочатку сплануй: початок → причина → деталі → кінець.',
+      questions: [
+        'Which household tasks do you do? Which do you hate the most? Are there any you like?',
+        'You\'re going away for the winter. Leave a message for your neighbour: ask them to water the plants and pick up your post.',
+        'You\'re organising a party. Leave a message for a friend: ask them to pick up the cake and some snacks on the way.',
+        'You left your laptop at home. Leave a message for your flatmate: explain where it is and ask them to bring it to your office.',
+        'You can\'t come to your English lesson. Leave a polite message for your teacher and ask to move the lesson.',
+        'Record your own voicemail greeting for your phone.',
+        'Do you prefer leaving voice messages or writing texts? Why?'
+      ],
+      phrases: [
+        'Hi, it\'s … here. / This is …',
+        'I\'m calling about … / I was ringing to see if …',
+        'Do you think you could …?',
+        'I wonder if you\'d mind …ing …',
+        'You\'ll find it on/in/next to …',
+        'You\'ll need to …',
+        'Can you call me back? / You can reach me on …',
+        'Thanks a lot. Speak soon!'
+      ]
+    }
+  }
+  ,
+  {
+    level: 'A2',
+    lesson: '7D',
+    title: 'A2 · 7D Skills',
+    rules: [
+      {
+        title: 'Дієслова + to + дієслово (to infinitive)',
+        text: 'Після **want, need, decide, plan, learn** ставимо **to** + дієслово.',
+        examples: [
+          '*Do you **want to come** shopping with me?*',
+          '*Can you wait a minute? I **need to call** Sam.*',
+          '*When did Joe **decide to become** a pilot?*',
+          '*I\'m **planning to see** Marta this weekend.*',
+          '*I **learnt to drive** when I was seventeen.*'
+        ]
+      },
+      {
+        title: 'would like / would love / would hate + to',
+        text: '**\'d like to** = хотів би, **\'d love to** = дуже хотів би, **\'d hate to** = дуже не хотів би.',
+        examples: [
+          '*What **would you like to** eat?*',
+          '*I\'**d love to** see your new apartment.*',
+          '*I\'**d hate to** be a doctor.*',
+          'Коротка відповідь: *Would you like to come for dinner?* — ***I\'d love to!***'
+        ]
+      },
+      {
+        title: 'I\'d like to чи I like …ing?',
+        text: '**I\'d like to** — хочу зараз чи в майбутньому. **I like …ing** — подобається взагалі.',
+        examples: [
+          '*I\'**d like to play** tennis.* = I want to play tennis (now).',
+          '*I **like playing** tennis.* = I enjoy it in general.',
+          '❌ *Would you like come?* → ✅ *Would you like **to come**?*',
+          '❌ *I\'m learning driving.* → ✅ *I\'m learning **to drive**.*'
+        ]
+      }
+    ],
+    sections: [
+      {
+        title: 'Граматика: обери правильний варіант',
+        intro: 'Після want, need, decide, plan, learn, would like / love / hate — to + дієслово.',
+        items: [
+          { type:'choice', q:'Would you like ___ for dinner this weekend?', options:['come','to come','coming'], answer:1, explain:'**would like to** + дієслово.' },
+          { type:'choice', q:'I\'m learning ___ at the moment.', options:['driving','to drive','drive'], answer:1, explain:'**learn to drive**.' },
+          { type:'choice', q:'I\'d love ___ that film tonight.', options:['to see','see','seeing'], answer:0, explain:'**\'d love to** + дієслово.' },
+          { type:'choice', q:'What do you plan ___ after you finish university?', options:['doing','do','to do'], answer:2, explain:'**plan to do**.' },
+          { type:'choice', q:'When did you decide ___ a teacher?', options:['to become','become','becoming'], answer:0, explain:'**decide to** + дієслово.' },
+          { type:'choice', q:'I need ___ my mum tonight.', options:['call','to call','calling'], answer:1, explain:'**need to call**.' },
+          { type:'choice', q:'I\'d hate ___ somewhere very cold.', options:['live','to live','living'], answer:1, explain:'**\'d hate to live**.' },
+          { type:'choice', q:'Do you ___ to go out for dinner?', options:['want','like','would'], answer:0, explain:'**Do you want to …?**' },
+          { type:'choice', q:'___ you like to meet for a coffee this afternoon?', options:['Do','Would','Are'], answer:1, explain:'**Would you like to …?** — пропозиція.' },
+          { type:'choice', q:'I\'m planning ___ on holiday twice this year.', options:['go','going','to go'], answer:2, explain:'**planning to go**.' }
+        ]
+      },
+      {
+        title: 'Граматика: I\'d like to чи I like …ing?',
+        intro: 'Хочу (зараз, у майбутньому) чи подобається взагалі?',
+        items: [
+          { type:'choice', q:'I\'m hungry. I\'d ___ a sandwich.', options:['like to have','like having'], answer:0, explain:'Хочу зараз → **I\'d like to have**.' },
+          { type:'choice', q:'I ___ in the sea. I go every summer.', options:['\'d like to swim','like swimming'], answer:1, explain:'Подобається взагалі → **like swimming**.' },
+          { type:'choice', q:'One day I\'d ___ Japan.', options:['love to visit','love visiting'], answer:0, explain:'Мрія на майбутнє → **\'d love to visit**.' },
+          { type:'choice', q:'Do you ___ films? — Yes, I watch a lot.', options:['like watching','\'d like to watch'], answer:0, explain:'Питаємо про звичку → **Do you like watching**.' },
+          { type:'choice', q:'Would you like to come for dinner? — I\'d love ___!', options:['to','it','—'], answer:0, explain:'Коротка відповідь: **I\'d love to!**' }
+        ]
+      },
+      {
+        title: 'Граматика: email Алексі',
+        intro: 'Слова: decided, \'d hate, \'d love, \'m learning, like, need, planned, want. Напиши одне в кожен пропуск.',
+        items: [
+          { type:'gap', q:'Five years ago I got a job at a bank. I ___ to stay in that job all my life, but I wasn\'t happy.', hint:'plan', answer:['planned'], explain:'Минуле → **planned**.' },
+          { type:'gap', q:'…so I ___ to change jobs two weeks ago.', hint:'decide', answer:['decided'], explain:'**decided to change**.' },
+          { type:'gap', q:'I\'d ___ to work with people.', hint:'like', answer:['like'], explain:'**I\'d like to work**.' },
+          { type:'gap', q:'I ___ to work alone.', hint:'\'d hate', answer:['\'d hate','’d hate','would hate'], explain:'**I\'d hate to work alone.**' },
+          { type:'gap', q:'I don\'t like being in an office all day, so I ___ to work outside.', hint:'want', answer:['want'], explain:'**want to work**.' },
+          { type:'gap', q:'At the moment I ___ to speak Spanish at a language school.', hint:'learn', answer:['\'m learning','’m learning','am learning'], explain:'At the moment → **I\'m learning**.' },
+          { type:'gap', q:'I really ___ to practise more.', hint:'need', answer:['need'], explain:'**need to practise**.' },
+          { type:'gap', q:'I ___ to know your opinion! Please write and tell me.', hint:'\'d love', answer:['\'d love','’d love','would love'], explain:'**I\'d love to know**.' }
+        ]
+      },
+      {
+        title: 'Граматика: скажи інакше',
+        intro: 'Напиши пропущені слова так, щоб зміст не змінився.',
+        items: [
+          { type:'gap', q:'I want to finish work at three today. → I\'m ___ finish work at three today.', hint:'plan', answer:['planning to'], explain:'**I\'m planning to finish**.' },
+          { type:'gap', q:'We should take an umbrella. → We ___ take an umbrella.', hint:'need', answer:['need to'], explain:'**We need to take**.' },
+          { type:'gap', q:'Let\'s watch a film. → Would you ___ watch a film?', hint:'like', answer:['like to'], explain:'**Would you like to watch …?**' },
+          { type:'gap', q:'Last year I had swimming lessons. → Last year I ___ swim.', hint:'learn', answer:['learnt to','learned to'], explain:'**learnt / learned to swim**.' },
+          { type:'gap', q:'I wouldn\'t like to be a politician. → I\'d ___ be a politician.', hint:'hate', answer:['hate to'], explain:'**I\'d hate to be**.' },
+          { type:'gap', q:'We really want to visit you. → We\'d ___ visit you.', hint:'love', answer:['love to'], explain:'**We\'d love to visit you.**' },
+          { type:'gap', q:'When did you think, "Let\'s get married"? → When did you ___ get married?', hint:'decide', answer:['decide to'], explain:'**decide to get married**.' }
+        ]
+      },
+      {
+        title: 'Лексика: вміння',
+        intro: 'Обери слово, яке підходить.',
+        items: [
+          { type:'choice', q:'I\'d love to learn to ___ the guitar.', options:['play','make','do'], answer:0, explain:'**play the guitar**.' },
+          { type:'choice', q:'Two people love making videos and they can ___ good videos.', options:['do','make','take'], answer:1, explain:'**make good videos**.' },
+          { type:'choice', q:'Can you ___ another language?', options:['talk','say','speak'], answer:2, explain:'**speak a language**.' },
+          { type:'choice', q:'One person wants to learn to ___ chess.', options:['play','do','make'], answer:0, explain:'**play chess**.' },
+          { type:'choice', q:'I plan to do a ___ in music production.', options:['hobby','course','skill'], answer:1, explain:'**do a course** — пройти курс.' },
+          { type:'choice', q:'I\'m trying to learn the piano as a ___.', options:['hobby','future','question'], answer:0, explain:'**as a hobby** — як хобі.' },
+          { type:'choice', q:'I would like to learn more ___ photography.', options:['for','about','of'], answer:1, explain:'**learn about** something.' },
+          { type:'choice', q:'Three people want to learn to draw and ___.', options:['paint','sing','drive'], answer:0, explain:'**draw and paint** — малювати.' }
+        ]
+      },
+      {
+        title: 'Читання: підсумок опитування',
+        intro: 'Прочитай: «I asked six people, \'What skills do you have and what skills would you like to learn?\' Two people can sing. One person can speak three languages. Two people love making videos. One person would like to learn to cook Thai food, one person wants to learn to play chess and one person would love to learn to dance the tango! The other three people want to learn to draw and paint.»',
+        items: [
+          { type:'choice', q:'How many people answered the question?', options:['three','six','nine'], answer:1, explain:'**I asked six people.**' },
+          { type:'choice', q:'How many people can sing?', options:['one','two','three'], answer:1, explain:'**Two people can sing.**' },
+          { type:'choice', q:'What would one person love to learn?', options:['to dance the tango','to play the guitar','to speak Chinese'], answer:0, explain:'**…would love to learn to dance the tango!**' },
+          { type:'choice', q:'How many people want to learn to draw and paint?', options:['two','three','six'], answer:1, explain:'**The other three people…**' }
+        ]
+      }
+    ],
+    speaking: {
+      intro: 'Відповідай уголос (можна записати на телефон). Використовуй want to, need to, plan to, \'d like to, \'d love to.',
+      questions: [
+        'What do you do? Do you work or study?',
+        'In your work or studies, what do you need to do well?',
+        'In the future, where do you plan to use English?',
+        'What can you do well? What can you do, but not very well?',
+        'What skills would you like to learn? Why?',
+        'What would you hate to do as a job?',
+        'Ask a friend or family member: "What skills do you have and what would you like to learn?" Then say a short summary of their answers.'
+      ],
+      phrases: [
+        'I need to … because …',
+        'I plan to use English for …',
+        'I\'d love / like to learn to …',
+        'I can …, but I want to do it better.',
+        'It\'s important for me to …',
+        'I can …, but not very well.',
+        'I\'d hate to be a …',
+        'I\'m planning to do a course in …'
+      ]
+    }
+  }
+  ,
+  {
+    level: 'B1+',
+    lesson: '1D',
+    title: 'B1+ · 1D Your gadgets',
+    rules: [
+      {
+        title: 'except for / apart from — крім, за винятком',
+        text: 'Кажемо, що щось **не входить** у загальне твердження. Після них — **іменник** (або -ing).',
+        examples: [
+          '*I like all fruit **except for** bananas.* (банани — єдиний виняток)',
+          '*We\'re open every day **apart from** Monday.*',
+          '***Apart from** calling my mum, I don\'t use my phone.*',
+          'Після іменника **for** можна опустити: *everything **except (for)** fish*.',
+          'Але на початку речення — тільки **Except for** або **Apart from**: ❌ *Apart for James* ❌ *Except from*.'
+        ]
+      },
+      {
+        title: 'except + речення',
+        text: 'Якщо далі йде ціле речення (з підметом і дієсловом), вживаємо **except** без **for**.',
+        examples: [
+          '*The twins look the same **except** Ola has longer hair.*',
+          '*A picnic sounds great, **except** it\'s going to rain.*',
+          '❌ *except for it\'s going to rain*'
+        ]
+      },
+      {
+        title: 'even — навіть',
+        text: 'Підкреслює, що щось **дивне чи несподіване**. Стоїть перед основним дієсловом (після be / допоміжного).',
+        examples: [
+          '*I love my phone. I **even** use it in bed.*',
+          '*Tom hates cooking, but **even** he liked the class.*',
+          '*She\'s **even** been to Antarctica!*'
+        ]
+      },
+      {
+        title: 'not even — навіть не',
+        text: 'Підкреслює **несподіване заперечення**.',
+        examples: [
+          '***Not even** Ahmed liked the film — and he loves action films!*',
+          '*I was so tired I **didn\'t even** finish my dinner.*',
+          '❌ *The food was awful, I even finished it.* → ✅ *I **didn\'t even** finish it.*'
+        ]
+      }
+    ],
+    sections: [
+      {
+        title: 'Граматика: обери правильний варіант',
+        intro: 'except for, apart from, even чи not even?',
+        items: [
+          { type:'choice', q:'I like all kinds of music ___ jazz.', options:['except for','even','not even'], answer:0, explain:'Виняток → **except for**.' },
+          { type:'choice', q:'Apart ___ my laptop, I don\'t have many gadgets.', options:['for','from','of'], answer:1, explain:'**apart from**.' },
+          { type:'choice', q:'Everyone came to the party, ___ my grandma!', options:['even','except','apart'], answer:0, explain:'Несподівано → **even**.' },
+          { type:'choice', q:'___ my best friend knows my password.', options:['Not even','Even','Except'], answer:0, explain:'Несподіване заперечення → **Not even**.' },
+          { type:'choice', q:'The two phones are the same, ___ one is a bit heavier.', options:['except for','except','apart from'], answer:1, explain:'Далі ціле речення → **except** (без for).' },
+          { type:'choice', q:'I haven\'t told anyone except ___ my sister.', options:['from','for','that'], answer:1, explain:'**except for**.' },
+          { type:'choice', q:'My dad hates technology. He doesn\'t ___ have a mobile phone!', options:['even','except','apart'], answer:0, explain:'**doesn\'t even** — навіть не має.' },
+          { type:'choice', q:'I check my phone all the time. I ___ check it at the cinema.', options:['even','not even','except'], answer:0, explain:'Дивна звичка → **even**.' },
+          { type:'choice', q:'The hotel was completely empty, ___ two tourists.', options:['apart','apart from','even'], answer:1, explain:'**apart from** + іменник.' },
+          { type:'choice', q:'We go to the gym every day ___ Sunday.', options:['except','even','not even'], answer:0, explain:'**except (for) Sunday**.' }
+        ]
+      },
+      {
+        title: 'Граматика: виправ помилку',
+        intro: 'Обери правильний варіант замість помилки.',
+        items: [
+          { type:'choice', q:'The film was so boring, I even watched the end. ❌', options:['I didn\'t even watch the end.','I even didn\'t watch the end.','I watched even the end.'], answer:0, explain:'Несподіване заперечення → **didn\'t even**.' },
+          { type:'choice', q:'I don\'t use any apps, apart Instagram. ❌', options:['apart for Instagram','apart from Instagram','except from Instagram'], answer:1, explain:'**apart from**.' },
+          { type:'choice', q:'Apart for Max, everyone passed the test. ❌', options:['Except from Max','Except for Max','Apart Max'], answer:1, explain:'**Except for** / **Apart from**.' },
+          { type:'choice', q:'The trip was great, except for the hotel was dirty. ❌', options:['except the hotel was dirty','apart the hotel was dirty','even the hotel was dirty'], answer:0, explain:'Ціле речення → **except** без for.' },
+          { type:'choice', q:'Even Anna didn\'t understand — and she\'s a teacher! (Скажи по-іншому)', options:['Not even Anna understood.','Even not Anna understood.','Except Anna understood.'], answer:0, explain:'**Not even Anna** + стверджувальне дієслово.' }
+        ]
+      },
+      {
+        title: 'Граматика: одне слово в пропуск',
+        intro: 'Форум: «Apart from your phone, what gadget couldn\'t you live without?»',
+        items: [
+          { type:'gap', q:'Apart ___ your phone, what gadget couldn\'t you live without?', hint:'1 слово', answer:['from'], explain:'**apart from**.' },
+          { type:'gap', q:'Olya: I take my headphones everywhere — to work, to the shop and ___ to the shower!', hint:'1 слово', answer:['even'], explain:'Несподівано → **even**.' },
+          { type:'gap', q:'Ivan: I could live without all my gadgets except ___ my smartwatch.', hint:'1 слово', answer:['for'], explain:'**except for**.' },
+          { type:'gap', q:'Dana: I don\'t need any gadgets, ___ even a phone.', hint:'1 слово', answer:['not'], explain:'**not even** a phone.' },
+          { type:'gap', q:'Petro: I hardly use my laptop. I don\'t ___ turn it on at the weekend.', hint:'1 слово', answer:['even'], explain:'**don\'t even**.' },
+          { type:'gap', q:'Mila: I use my phone for everything ___ calling people — I prefer texting!', hint:'1 слово', answer:['except'], explain:'**except** (+ -ing) — можна і **apart from**.' }
+        ]
+      },
+      {
+        title: 'Лексика: гаджети й технології',
+        intro: 'Обери правильне слово.',
+        items: [
+          { type:'choice', q:'Someone who loves new technology is a ___.', options:['technophile','technophobe'], answer:0, explain:'**technophile** — любитель технологій.' },
+          { type:'choice', q:'My aunt is a ___. She thinks smartphones are scary.', options:['technophile','technophobe'], answer:1, explain:'**technophobe**.' },
+          { type:'choice', q:'Paying €500 for a phone case? What a ___ of money!', options:['waste','loss','spend'], answer:0, explain:'**a waste of money**.' },
+          { type:'choice', q:'I put on my ___ and suddenly I was walking on the Moon!', options:['VR headset','smart speaker','coffee maker'], answer:0, explain:'**VR headset**.' },
+          { type:'choice', q:'Too much ___ time is bad for your eyes.', options:['screen','phone','gadget'], answer:0, explain:'**screen time**.' },
+          { type:'choice', q:'Video calls are nice, but I prefer meeting ___.', options:['face-to-face','eye-to-eye','hand-to-hand'], answer:0, explain:'**face-to-face** — наживо.' },
+          { type:'choice', q:'Many people are ___ to their phones — they can\'t put them down.', options:['addicted','relied','distracted'], answer:0, explain:'**addicted to**.' },
+          { type:'choice', q:'I can\'t study with my phone near me — I get ___ easily.', options:['distracted','anxious','invented'], answer:0, explain:'**get distracted**.' },
+          { type:'choice', q:'Imagine a car that can fly at the ___ of a button!', options:['push','touch','press'], answer:0, explain:'**at the push of a button**.' }
+        ]
+      },
+      {
+        title: 'Лексика: впиши слово',
+        intro: 'Слова: detox, rely, up-to-date, live, invented, opinion.',
+        items: [
+          { type:'gap', q:'I switched off all my screens for a week — a real digital ___.', hint:'1 слово', answer:['detox'], explain:'**digital detox**.' },
+          { type:'gap', q:'We ___ on our phones for maps, banking and even shopping lists.', hint:'1 слово', answer:['rely'], explain:'**rely on**.' },
+          { type:'gap', q:'I don\'t need the newest gadgets, but I like my phone to be ___.', hint:'сучасний', answer:['up-to-date','up to date'], explain:'**up-to-date**.' },
+          { type:'gap', q:'I could easily ___ without a smartwatch.', hint:'1 слово', answer:['live'], explain:'**live without**.' },
+          { type:'gap', q:'What gadget would you like to have that hasn\'t been ___ yet?', hint:'винайдений', answer:['invented'], explain:'**invented**.' },
+          { type:'gap', q:'In my honest ___, people spend too much time on screens.', hint:'1 слово', answer:['opinion'], explain:'**In my honest opinion**.' }
+        ]
+      }
+    ],
+    speaking: {
+      intro: 'Відповідай уголос, 1–2 хвилини на питання. Вживай except for, apart from, even і ключові фрази.',
+      questions: [
+        'Are you a technophile or a technophobe? Why?',
+        'List all the gadgets you use on an average day, in the order you use them.',
+        'How old were you when you got your first phone? What do you remember about it?',
+        'Apart from your phone, what gadgets do you love, and which could you live without?',
+        'Is there a gadget you think is a waste of money? Why?',
+        'What gadget would you like to have that hasn\'t been invented yet? What problem would it solve?',
+        'Do you think people spend too much time looking at screens? What about you?',
+        'Could you do a digital detox for a weekend? What would be the hardest part?'
+      ],
+      phrases: [
+        'Apart from my phone/laptop, I\'d say that …',
+        'I could easily live without …',
+        'One thing I\'d love to have / I could do without is …',
+        'In my honest opinion, …',
+        'I would say I definitely …',
+        'I even use it …',
+        'Absolutely! Me too.',
+        'Really? Are you sure …? / Do you honestly think that …?'
+      ]
+    }
+  },
+  {
+    level: 'B2',
+    lesson: '3D',
+    title: 'B2 · 3D Music lover?',
+    rules: [
+      {
+        title: 'do / does / did для підсилення',
+        text: 'У **стверджувальному** реченні ставимо **do / does / did** перед основним дієсловом (в інфінітиві без to), щоб підкреслити, що це **справді так**, особливо коли це суперечить чужій думці або протиставляється чомусь. Наголос у мовленні падає саме на do / does / did.',
+        examples: [
+          '*I **do** want to go to the concert.* (а ти, мабуть, думав, що не хочу)',
+          '*I **did** enjoy their last album.* (я не думав, що сподобається)',
+          '*He **does** enjoy playing the drums.* (а гітару ненавидить)',
+          'Після do / does / did — **інфінітив без -s і без -ed**: ❌ *She does likes* ❌ *I did called* → ✅ *She **does like*** / *I **did call***.'
+        ]
+      },
+      {
+        title: 'Протиставлення: don\'t …, but I do …',
+        text: 'Найчастіше так протиставляємо дві речі: одне **ні**, а інше **так**.',
+        examples: [
+          '*I can\'t stand opera, but I **do** like classical music.*',
+          '*A: He doesn\'t like jazz, does he? — B: No, he **does** like jazz, but he doesn\'t like R&B.*',
+          '*A: You said you would call them. — B: I **did** call them, but they didn\'t answer.*'
+        ]
+      },
+      {
+        title: 'Сильні почуття',
+        text: 'Так само підкреслюємо, що щось нам **дуже** подобається чи вражає.',
+        examples: [
+          '*I **do** love eating out in expensive restaurants.*',
+          '*He **does** look amazing in that new suit.*',
+          '*Oh, I **did** love this song when I was younger!*'
+        ]
+      },
+      {
+        title: 'Підтвердити здогадку: + question tag',
+        text: 'Коли ми майже впевнені й хочемо, щоб співрозмовник погодився, додаємо розділове питання з протилежною формою.',
+        examples: [
+          '*You **do** like spicy food, **don\'t you**?*',
+          '*You **did** remember the passports, **didn\'t you**?*',
+          '*He doesn\'t still work there, **does he**?*'
+        ]
+      },
+      {
+        title: 'Наказовий спосіб',
+        text: '**Do** перед наказом робить запрошення чи прохання теплішим і наполегливішим.',
+        examples: [
+          '***Do** come over after the concert if you have time!*',
+          '***Do** sit down.*'
+        ]
+      }
+    ],
+    sections: [
+      {
+        title: 'Граматика: обери правильний варіант',
+        intro: 'Подумай: підсилюємо ствердження чи заперечуємо?',
+        items: [
+          { type:'choice', q:'I ___ like rock, but I\'m not a big fan of heavy metal.', options:['do','don\'t','did'], answer:0, explain:'Протиставлення: рок подобається, а метал ні → **do like**.' },
+          { type:'choice', q:'A: You forgot to buy the tickets, didn\'t you? B: No, I ___ buy them! They\'re in my bag.', options:['didn\'t','did','do'], answer:1, explain:'Заперечуємо чужу думку про минуле → **did buy**.' },
+          { type:'choice', q:'She ___ play the piano, but she doesn\'t play it very often.', options:['do','does','did'], answer:1, explain:'She → **does play**.' },
+          { type:'choice', q:'___ come to our gig on Saturday if you\'re free!', options:['Do','Does','Did'], answer:0, explain:'Тепле запрошення в наказовому способі → **Do come**.' },
+          { type:'choice', q:'I ___ use to sing in a choir, but I stopped when I went to university.', options:['do','did','didn\'t'], answer:1, explain:'Минуле + used to → **did use to**.' },
+          { type:'choice', q:'You ___ know the lyrics to this song, don\'t you?', options:['do','don\'t','did'], answer:0, explain:'Підтверджуємо здогадку: **do** know …, **don\'t you**?' },
+          { type:'choice', q:'He ___ look happy on stage tonight!', options:['do','does','is'], answer:1, explain:'Сильне враження → **does look**.' },
+          { type:'choice', q:'I wasn\'t sure about the film at first, but I ___ enjoy it in the end.', options:['do','did','was'], answer:1, explain:'Протиставлення очікуванню в минулому → **did enjoy**.' }
+        ]
+      },
+      {
+        title: 'Граматика: do, don\'t, does, doesn\'t чи did?',
+        intro: 'Впиши одне слово.',
+        items: [
+          { type:'gap', q:'I ___ want to go to the festival, but the tickets are too expensive.', hint:'1 слово', answer:['do'], explain:'Хочу, але не можу → **do want**.' },
+          { type:'gap', q:'My sister ___ like pop music, but she does like rap.', hint:'1 слово', answer:['doesn\'t','doesnt','does not'], explain:'Протиставлення: **doesn\'t** like … but **does** like.' },
+          { type:'gap', q:'I ___ call the venue, but nobody answered.', hint:'1 слово', answer:['did'], explain:'**did call** — я справді дзвонив.' },
+          { type:'gap', q:'Max ___ play the guitar really well — you should hear him!', hint:'1 слово', answer:['does'], explain:'Max → **does play**.' },
+          { type:'gap', q:'I ___ listen to jazz much now, but I did listen to it a lot at university.', hint:'1 слово', answer:['don\'t','dont','do not'], explain:'Зараз ні → **don\'t**, а тоді так → **did**.' },
+          { type:'gap', q:'You ___ remember to bring the headphones, didn\'t you?', hint:'1 слово', answer:['did'], explain:'**did** remember …, **didn\'t you**?' },
+          { type:'gap', q:'Liv ___ have much free time, but she does still play the odd gig.', hint:'1 слово', answer:['doesn\'t','doesnt','does not'], explain:'**doesn\'t have** … but **does play**.' },
+          { type:'gap', q:'Are you still OK to drive us to the concert? You ___ offer the other day.', hint:'1 слово', answer:['did'], explain:'Нагадуємо, що це справді було → **did offer**.' }
+        ]
+      },
+      {
+        title: 'Граматика: зроби речення емфатичним',
+        intro: 'Перепиши виділену частину з do / does / did. Напиши тільки два слова: допоміжне + дієслово.',
+        items: [
+          { type:'gap', q:'I don\'t like opera, but I **like** musicals. → but I ___ musicals.', hint:'2 слова', answer:['do like'], explain:'**do like**.' },
+          { type:'gap', q:'She **enjoyed** the concert, even though it rained. → She ___ the concert …', hint:'2 слова', answer:['did enjoy'], explain:'Минуле: **did** + інфінітив → **did enjoy**.' },
+          { type:'gap', q:'He **sings** well, but he\'s very shy. → He ___ well …', hint:'2 слова', answer:['does sing'], explain:'He → **does sing** (без -s у дієслові).' },
+          { type:'gap', q:'I **told** you about the gig — you just forgot! → I ___ you …', hint:'2 слова', answer:['did tell'], explain:'**did tell**, а не did told.' },
+          { type:'gap', q:'They **practise** a lot before every show. → They ___ a lot …', hint:'2 слова', answer:['do practise','do practice'], explain:'**do practise**.' },
+          { type:'gap', q:'This song **brings** back memories! → This song ___ back memories!', hint:'2 слова', answer:['does bring'], explain:'**does bring**.' }
+        ]
+      },
+      {
+        title: 'Граматика: знайди правильне речення',
+        intro: 'Тільки один варіант без помилки.',
+        items: [
+          { type:'choice', q:'Which is correct?', options:['She does likes jazz.','She does like jazz.','She do like jazz.'], answer:1, explain:'**does + like** (без -s).' },
+          { type:'choice', q:'Which is correct?', options:['I did called you yesterday!','I did call you yesterday!','I did calling you yesterday!'], answer:1, explain:'**did + call** (без -ed).' },
+          { type:'choice', q:'Which is correct?', options:['You do like folk music, don\'t you?','You do like folk music, do you?','You like do folk music, don\'t you?'], answer:0, explain:'Ствердження + заперечний tag: **do like …, don\'t you?**' },
+          { type:'choice', q:'Which is correct?', options:['I don\'t play an instrument, but I do think music is important.','I don\'t play an instrument, but I think do music is important.','I don\'t play an instrument, but I does think music is important.'], answer:0, explain:'**I do think** — do стоїть перед дієсловом.' },
+          { type:'choice', q:'Which is correct?', options:['He did went to the gig.','He does went to the gig.','He did go to the gig.'], answer:2, explain:'**did go**, а не did went.' }
+        ]
+      },
+      {
+        title: 'Лексика: музика й концерти',
+        intro: 'Обери правильне слово.',
+        items: [
+          { type:'choice', q:'We saw a great ___ in a tiny bar last night — only fifty people were there.', options:['gig','venue','beat'], answer:0, explain:'**gig** — концерт (неформально).' },
+          { type:'choice', q:'The ___ was an old factory with amazing sound.', options:['act','venue','tune'], answer:1, explain:'**venue** — місце проведення.' },
+          { type:'choice', q:'I don\'t understand the ___, but I love the melody.', options:['lyrics','scores','acts'], answer:0, explain:'**lyrics** — слова пісні.' },
+          { type:'choice', q:'Jazz musicians often ___ — they make up the music as they play.', options:['sing along','improvise','compose'], answer:1, explain:'**improvise** — імпровізувати.' },
+          { type:'choice', q:'Hans Zimmer is famous for his film ___.', options:['scores','lyrics','gigs'], answer:0, explain:'**film scores** — музика до фільмів.' },
+          { type:'choice', q:'I always ___ in the car — my family hates it!', options:['sing along','play along','listen along'], answer:0, explain:'**sing along** — підспівувати.' },
+          { type:'choice', q:'For me, music is the ___ to my life — it\'s always there.', options:['soundtrack','background','beat'], answer:0, explain:'**the soundtrack to my life**.' },
+          { type:'choice', q:'Who was the last ___ you saw live?', options:['act','gig','venue'], answer:0, explain:'**act** — виконавець чи гурт на сцені.' }
+        ]
+      },
+      {
+        title: 'Лексика: як сказати, що подобається',
+        intro: 'Обери фразу, що підходить за змістом.',
+        items: [
+          { type:'choice', q:'I listen to it every single day. I ___ it!', options:['couldn\'t live without','\'m not very keen on','can\'t stand'], answer:0, explain:'Дуже потрібне → **couldn\'t live without**.' },
+          { type:'choice', q:'Rap? Ugh, I ___ it. It gives me a headache.', options:['\'m really into','can\'t stand','\'m a big fan of'], answer:1, explain:'Дуже не подобається → **can\'t stand**.' },
+          { type:'choice', q:'It\'s OK, but I\'m not very ___ on it.', options:['keen','fan','into'], answer:0, explain:'**not very keen on** — не дуже люблю.' },
+          { type:'choice', q:'I\'m really ___ folk music at the moment.', options:['into','on','about'], answer:0, explain:'**be really into** — захоплюватися.' },
+          { type:'choice', q:'I\'m a big ___ of Jamala — I\'ve seen her live three times.', options:['fan','lover','keen'], answer:0, explain:'**a big fan of**.' },
+          { type:'choice', q:'One thing is for ___, music brings us enjoyment.', options:['certain','sure','true'], answer:0, explain:'**One thing is for certain**.' }
+        ]
+      },
+      {
+        title: 'Лексика: впиши слово',
+        intro: 'Слова: tastes, absolutely, background, beat, essential, mood.',
+        items: [
+          { type:'gap', q:'My music ___ have changed a lot since I was a teenager.', hint:'1 слово', answer:['tastes'], explain:'**music tastes**.' },
+          { type:'gap', q:'I ___ love this band — I know all their songs!', hint:'1 слово', answer:['absolutely'], explain:'**I absolutely love**.' },
+          { type:'gap', q:'I need some ___ music when I study — silence is too boring.', hint:'1 слово', answer:['background'], explain:'**background music**.' },
+          { type:'gap', q:'This song has a great ___ — you can\'t stop dancing.', hint:'1 слово', answer:['beat'], explain:'**beat** — ритм.' },
+          { type:'gap', q:'I\'d say music is ___ for society, not a luxury.', hint:'1 слово', answer:['essential'], explain:'**essential** — необхідний.' },
+          { type:'gap', q:'When I\'m feeling down, music can improve my ___.', hint:'1 слово', answer:['mood'], explain:'**improve my mood**.' }
+        ]
+      }
+    ],
+    speaking: {
+      intro: 'Відповідай уголос, 1–2 хвилини на питання. Вживай do / did для підсилення (*I don\'t …, but I do …*) і ключові фрази.',
+      questions: [
+        'Have your music tastes changed since you were younger? How?',
+        'Can you play an instrument? If not, which instrument would you most like to learn?',
+        'Have you ever sung karaoke? What did you think of the experience?',
+        'Do you listen to music to motivate yourself or to help you concentrate? What type of music?',
+        'Which genres do you love, and which can\'t you stand? Why?',
+        'Do you ever go to gigs or concerts? Who was the last act you saw live?',
+        'Who is the most famous musician from your country? What do you think of them?',
+        'What does it mean when someone says music is "the soundtrack to my life"? Is that true for you?',
+        'How important do you think music is to society in general? Is it essential or a luxury?',
+        'What is the first song you ever remember?'
+      ],
+      phrases: [
+        'I absolutely love …',
+        'I\'m really into …',
+        'I\'m a big fan of …',
+        'I couldn\'t live without …',
+        'I\'m not very keen on …',
+        'I can\'t stand …',
+        'I don\'t like …, but I do like …',
+        'I did use to …, but now I …',
+        'One thing I know is that …',
+        'One thing is for certain, …',
+        'I\'d say it\'s …',
+        'It\'s definitely not …',
+        'You do like …, don\'t you?'
+      ]
+    }
+  }
+  ,
+  {
+    level: 'A2',
+    lesson: '5D',
+    title: 'A2 · 5D How was your weekend?',
+    rules: [
+      {
+        title: 'Де стоїть прикметник',
+        text: 'Прикметник стоїть **перед іменником** або **після be, look, feel**.',
+        examples: [
+          '*Berlin is a **large city**.* ❌ *a city large*',
+          '*The film **was great**.* · *Those jeans **look nice**.* · *I **feel hungry**.*',
+          'Між прикметниками **and не ставимо**: *a fantastic new car* ❌ *a fantastic and new car*',
+          'Прикметник **не має множини**: *black shoes* ❌ *blacks shoes*'
+        ]
+      },
+      {
+        title: 'Модифікатори: сильніше чи слабше',
+        text: '**so, really, very** — підсилюють. **quite** (досить), **a bit** (трохи) — послаблюють.',
+        examples: [
+          '*This city is **so / really / very** busy.*',
+          '*Sam is **quite** angry.* · *Sam is **a bit** tired.*',
+          '**a bit** — лише з негативними прикметниками: *It\'s **a bit** boring.* ❌ *a bit good*',
+          '❌ *so much tired* → ✅ ***so** tired*'
+        ]
+      },
+      {
+        title: 'too — занадто (це проблема)',
+        text: '**too** + прикметник = більше, ніж треба. Не плутай з very.',
+        examples: [
+          '*This city is **too** noisy. I can\'t sleep.*',
+          '*This bed is **too** hard for me.*',
+          '❌ *This food is too delicious.* → ✅ *This food is **really** delicious.*'
+        ]
+      },
+      {
+        title: 'Як говорити про вихідні',
+        text: 'Питання і відповіді з уроку.',
+        examples: [
+          '*How was your weekend?* — *It was a really great weekend. / It was a bit boring.*',
+          '*What did you do?* — *Nothing special. / I went for a walk. / I stayed at home.*',
+          '*Who did you go with?* — *With some friends / my family.*',
+          '*When did you get home?* — *Really late, after midnight, I think.*'
+        ]
+      }
+    ],
+    sections: [
+      {
+        title: 'Граматика: виправ помилку',
+        intro: 'Обери правильний варіант.',
+        items: [
+          { type:'choice', q:'That\'s a watch very beautiful. → That\'s ___.', options:['a very beautiful watch','beautiful very watch','very watch beautiful'], answer:0, explain:'Прикметник перед іменником: **a very beautiful watch**.' },
+          { type:'choice', q:'I\'m so much tired after that long walk. → I\'m ___ after that long walk.', options:['so really tired','much so tired','so tired'], answer:2, explain:'**so tired** — без much.' },
+          { type:'choice', q:'This film is a bit interesting. → This film is ___ interesting.', options:['bit','quite','too'], answer:1, explain:'a bit — лише з негативним; тут **quite**.' },
+          { type:'choice', q:'Ben\'s got two new and black phones. → Ben\'s got two ___ phones.', options:['new black','a new and a black','news and blacks'], answer:0, explain:'Без and і без множини: **new black**.' },
+          { type:'choice', q:'It\'s a street very long. → It\'s ___.', options:['a very long street','a long very street','a street long very'], answer:0, explain:'**a very long street**.' },
+          { type:'choice', q:'Could we have two coffees small, please? → two ___, please.', options:['small coffees','smalls coffees','coffees smalls'], answer:0, explain:'**two small coffees**.' },
+          { type:'choice', q:'These questions are too difficults. → These questions are too ___.', options:['difficult','difficults','much difficult'], answer:0, explain:'Прикметник без -s: **difficult**.' }
+        ]
+      },
+      {
+        title: 'Граматика: обери модифікатор',
+        intro: 'very, really, so, quite, a bit чи too? Іноді підходить лише один.',
+        items: [
+          { type:'choice', q:'I feel ___ relaxed today!', options:['really','too'], answer:0, explain:'Позитивне → **really**.' },
+          { type:'choice', q:'You look ___ well.', options:['very','too'], answer:0, explain:'**very well**; too — це проблема.' },
+          { type:'choice', q:'That party wasn\'t ___ good. The food was bad.', options:['very','quite'], answer:0, explain:'**wasn\'t very good** — не дуже добра.' },
+          { type:'choice', q:'I thought the food was ___ good.', options:['a bit','really'], answer:1, explain:'a bit не вживаємо з позитивним → **really good**.' },
+          { type:'choice', q:'The music was ___ loud. I couldn\'t talk to anyone.', options:['too','very much'], answer:0, explain:'Проблема → **too loud**.' },
+          { type:'choice', q:'Look at this phone. It\'s ___ nice.', options:['quite','a bit'], answer:0, explain:'Позитивне → **quite nice**.' },
+          { type:'choice', q:'It\'s ___ expensive. I can\'t buy it.', options:['too','quite'], answer:0, explain:'Не можу купити — проблема → **too**.' },
+          { type:'choice', q:'Dan\'s ___ bored with his job.', options:['a bit','too much'], answer:0, explain:'Негативне → **a bit bored**.' },
+          { type:'choice', q:'The menu is ___ boring!', options:['so','so much'], answer:0, explain:'**so boring** — без much.' },
+          { type:'choice', q:'The service is ___ slow, but the food is good.', options:['a bit','bit'], answer:0, explain:'Завжди **a bit**.' }
+        ]
+      },
+      {
+        title: 'Граматика: порядок слів',
+        intro: 'Напиши речення з цих слів у правильному порядку (крапку можна не ставити).',
+        items: [
+          { type:'gap', q:'restaurant / noisy / this / too / is', hint:'речення', answer:['This restaurant is too noisy'], explain:'**This restaurant is too noisy.**' },
+          { type:'gap', q:'was / boring / that / bit / book / a', hint:'речення', answer:['That book was a bit boring'], explain:'**That book was a bit boring.**' },
+          { type:'gap', q:'nice / looks / shirt / your', hint:'речення', answer:['Your shirt looks nice'], explain:'**Your shirt looks nice.**' },
+          { type:'gap', q:'a / Paris / beautiful / city / is', hint:'речення', answer:['Paris is a beautiful city'], explain:'**Paris is a beautiful city.**' },
+          { type:'gap', q:'really / the / was / good / party', hint:'речення', answer:['The party was really good'], explain:'**The party was really good.**' },
+          { type:'gap', q:'bed / hard / me / for / this / is / too', hint:'речення', answer:['This bed is too hard for me'], explain:'**This bed is too hard for me.**' },
+          { type:'gap', q:'evening / you / great / thank / a / for', hint:'речення', answer:['Thank you for a great evening'], explain:'**Thank you for a great evening.**' }
+        ]
+      },
+      {
+        title: 'Лист Іена: доповни',
+        intro: 'Слова: crowded, loud, too, amazing, excellent, best, really, enjoyed.',
+        items: [
+          { type:'gap', q:'The place was a bit ___ and very loud.', hint:'багато людей', answer:['crowded'], explain:'**a bit crowded**.' },
+          { type:'gap', q:'…a bit crowded and very ___.', hint:'гучний', answer:['loud'], explain:'**very loud**.' },
+          { type:'gap', q:'For me it was ___ much — too much noise, too many people.', hint:'занадто', answer:['too'], explain:'**too much**.' },
+          { type:'gap', q:'The band was really ___ and I\'m glad that I went.', hint:'неймовірний', answer:['amazing'], explain:'**really amazing**.' },
+          { type:'gap', q:'You missed an ___ concert, but we missed you too!', hint:'відмінний, на голосну', answer:['excellent'], explain:'**an excellent concert**.' },
+          { type:'gap', q:'Their hamburgers are the ___!', hint:'найкращі', answer:['best'], explain:'**the best**.' },
+          { type:'gap', q:'We played some online games. I ___ enjoyed that.', hint:'дуже', answer:['really'], explain:'**I really enjoyed that.**' }
+        ]
+      },
+      {
+        title: 'Лексика: вихідні',
+        intro: 'Обери правильне слово.',
+        items: [
+          { type:'choice', q:'On Saturday I went for a ___ in the park.', options:['walk','museum','fun'], answer:0, explain:'**go for a walk**.' },
+          { type:'choice', q:'I spent ___ with my family and my two children.', options:['money','time','fun'], answer:1, explain:'**spend time with**.' },
+          { type:'choice', q:'I took my dog for a ___.', options:['walk','party','home'], answer:0, explain:'**take the dog for a walk**.' },
+          { type:'choice', q:'On Sunday I had ___ with my friends.', options:['fun','funny','time'], answer:0, explain:'**have fun**.' },
+          { type:'choice', q:'How was your weekend? — ___. I stayed at home.', options:['Nothing special','Too special','Very nothing'], answer:0, explain:'**Nothing special.**' },
+          { type:'choice', q:'When did you get home? — Really late, ___ midnight.', options:['after','at','on'], answer:0, explain:'**after midnight**.' },
+          { type:'choice', q:'Who did you go ___?', options:['with','to','for'], answer:0, explain:'**Who did you go with?**' },
+          { type:'choice', q:'I ___ to a party on Saturday.', options:['went','go','did'], answer:0, explain:'Минулий час: **went**.' }
+        ]
+      }
+    ],
+    speaking: {
+      intro: 'Розкажи вголос про свої минулі вихідні (можна записати на телефон). Використовуй модифікатори: really, quite, a bit, too.',
+      questions: [
+        'How was your weekend?',
+        'What did you do on Saturday? And on Sunday?',
+        'Who did you go with?',
+        'When did you get home?',
+        'What was the best part of your weekend? Was anything a bit boring or too crowded?',
+        'Describe a perfect weekend for you.',
+        'Think of a restaurant or café in your town. Is it good? Why? Use at least three modifiers.'
+      ],
+      phrases: [
+        'It was a really great / fun / interesting weekend.',
+        'It was a bit boring / cold / hot.',
+        'Nothing special / much.',
+        'I stayed at home / spent time with my family / met a friend for coffee.',
+        'I went to the gym / for a walk / to a party / shopping.',
+        'With some friends / my family / my colleagues.',
+        'Really early / late, before nine / after midnight, I think.',
+        'The place was too crowded / too loud for me.'
+      ]
+    }
+  }
+  ,
+  {
+    level: 'A2',
+    lesson: '4B',
+    title: 'A2 · 4B What\'s in a number?',
+    rules: [
+      {
+        title: 'How much чи How many?',
+        text: '**How much** + незлічуване (water, money, time, coffee). **How many** + злічуване у множині (cars, hours, people).',
+        examples: [
+          '*How **much** water is there in the human body?*',
+          '*How **many** countries are there in Europe?*',
+          '**How much** без іменника — ціна або вага: *How much is that phone? — It\'s sixty euros.*',
+          'Короткі відповіді: *Not much. / Not many. / A lot!*'
+        ]
+      },
+      {
+        title: 'How + прикметник',
+        text: 'Питаємо про вік, розмір, відстань, час: **How old / tall / big / high / far / long …?**',
+        examples: [
+          '*How **old** are your children?*',
+          '*How **tall** is the Eiffel Tower?*',
+          '*How **far** is your home from the station?* — *Not far.*',
+          '*How **long** do elephants live?* ❌ *How long time*'
+        ]
+      },
+      {
+        title: 'Перепитати (check understanding)',
+        text: 'Не почув число? Коротке питання: **Sorry, how …?**',
+        examples: [
+          '*The class is fifteen euros an hour.* — *Sorry, **how much**?*',
+          '*About seven.* — *Sorry, **how many**?*',
+          '*The lake is 300 metres deep.* — *Sorry, **how deep**?*'
+        ]
+      },
+      {
+        title: 'Кількість і числа',
+        text: '**just under** (98) · **nearly / almost** (98) · **about** (98–102) · **exactly** (100) · **just over** (102) · **over** (140) · **under** (70).',
+        examples: [
+          '**272** = two hundred **and** seventy-two',
+          '**4,490** = four thousand four hundred **and** ninety (кома — для тисяч)',
+          '**2.46** = two **point** four six (крапка — для десяткових)',
+          '**three million**, **a billion** — без -s: ❌ *three millions*'
+        ]
+      }
+    ],
+    sections: [
+      {
+        title: 'Граматика: How much чи How many?',
+        intro: 'Злічуване чи незлічуване?',
+        items: [
+          { type:'choice', q:'How ___ water do we use to make a pair of jeans?', options:['much','many'], answer:0, explain:'water — незлічуване → **much**.' },
+          { type:'choice', q:'How ___ slices of pizza do they eat a day?', options:['much','many'], answer:1, explain:'slices — злічуване → **many**.' },
+          { type:'choice', q:'How ___ coffee do you drink every day?', options:['much','many'], answer:0, explain:'coffee → **much**.' },
+          { type:'choice', q:'How ___ text messages do you send?', options:['much','many'], answer:1, explain:'messages → **many**.' },
+          { type:'choice', q:'How ___ time do you study English?', options:['much','many'], answer:0, explain:'time → **much**.' },
+          { type:'choice', q:'How ___ brothers and sisters have you got?', options:['much','many'], answer:1, explain:'brothers → **many**.' },
+          { type:'choice', q:'How ___ traffic was there this morning?', options:['much','many'], answer:0, explain:'traffic — незлічуване → **much**.' },
+          { type:'choice', q:'How ___ is this watch? — It\'s £350.', options:['much','many'], answer:0, explain:'Ціна → **How much**.' }
+        ]
+      },
+      {
+        title: 'Граматика: How + прикметник',
+        intro: 'Обери слово, яке підходить до відповіді.',
+        items: [
+          { type:'choice', q:'How ___ is that building? — 150 metres.', options:['high','far','many'], answer:0, explain:'**How high**.' },
+          { type:'choice', q:'How ___ children does she have? — Three.', options:['old','tall','many'], answer:2, explain:'**How many children**.' },
+          { type:'choice', q:'How ___ is your car? Can all five of us get in?', options:['big','much','old'], answer:0, explain:'Розмір → **How big**.' },
+          { type:'choice', q:'How ___ is it from the station to your house?', options:['much','far','tall'], answer:1, explain:'Відстань → **How far**.' },
+          { type:'choice', q:'How ___ is your son now? — He\'s seven.', options:['many','long','old'], answer:2, explain:'Вік → **How old**.' },
+          { type:'choice', q:'How ___ was the meeting? — Four hours.', options:['long','far','much'], answer:0, explain:'Час → **How long**.' },
+          { type:'choice', q:'How ___ is your brother? — He\'s two metres.', options:['high','tall','big'], answer:1, explain:'Зріст людини → **How tall**.' },
+          { type:'choice', q:'Which is correct?', options:['How long time do you wait?','How long do you wait?','How many time do you wait?'], answer:1, explain:'**How long** — без time.' }
+        ]
+      },
+      {
+        title: 'Граматика: доповни розмову',
+        intro: 'Одне слово в кожен пропуск.',
+        items: [
+          { type:'gap', q:'A: I\'m at the station. How ___ is it to your house? B: About ten minutes by bus.', hint:'1 слово', answer:['far'], explain:'**How far is it …?**' },
+          { type:'gap', q:'A: And how ___ does it take to walk? B: About half an hour.', hint:'1 слово', answer:['long'], explain:'**How long does it take?**' },
+          { type:'gap', q:'A: The bus, then. How ___ is the ticket?', hint:'1 слово', answer:['much'], explain:'Ціна → **How much**.' },
+          { type:'gap', q:'B: Not ___. It\'s only a pound, I think.', hint:'1 слово', answer:['much'], explain:'**Not much.**' },
+          { type:'gap', q:'A: And how ___ stops before I get off? B: Four or five.', hint:'1 слово', answer:['many'], explain:'stops → **How many**.' },
+          { type:'gap', q:'A: The lake is 300 metres deep. B: Sorry, how ___?', hint:'1 слово', answer:['deep'], explain:'Перепитуємо: **Sorry, how deep?**' }
+        ]
+      },
+      {
+        title: 'Граматика: склади питання',
+        intro: 'Напиши питання з цих слів (слова розділені «/»). Знак питання можна не ставити.',
+        items: [
+          { type:'gap', q:'How / coffee / you / drink / every day? — A lot!', hint:'питання', answer:['How much coffee do you drink every day'], explain:'**How much coffee do you drink every day?**' },
+          { type:'gap', q:'How / states / be / there / the USA? — Fifty, I think.', hint:'питання', answer:['How many states are there in the USA'], explain:'**How many states are there in the USA?**' },
+          { type:'gap', q:'How / be / your parents? — Sixty and fifty-six.', hint:'питання', answer:['How old are your parents'], explain:'**How old are your parents?**' },
+          { type:'gap', q:'How / be / you? — 1.7 metres.', hint:'питання', answer:['How tall are you'], explain:'**How tall are you?**' },
+          { type:'gap', q:'How / money / you / got? — Ten euros.', hint:'питання', answer:['How much money have you got','How much money have you'], explain:'**How much money have you got?**' },
+          { type:'gap', q:'How / be / your / last holiday? — It was two weeks.', hint:'питання', answer:['How long was your last holiday'], explain:'**How long was your last holiday?**' }
+        ]
+      },
+      {
+        title: 'Лексика: кількість',
+        intro: 'Обери правильне слово.',
+        items: [
+          { type:'choice', q:'49 is ___ fifty.', options:['under','over','exactly'], answer:0, explain:'49 < 50 → **under**.' },
+          { type:'choice', q:'998–1002 is ___ a thousand.', options:['exactly','about','over'], answer:1, explain:'Приблизно → **about**.' },
+          { type:'choice', q:'300 is ___ three hundred.', options:['nearly','exactly','just over'], answer:1, explain:'Рівно → **exactly**.' },
+          { type:'choice', q:'712 is ___ seven hundred.', options:['over','under','nearly'], answer:0, explain:'712 > 700 → **over**.' },
+          { type:'choice', q:'99 is just ___ a hundred.', options:['over','under','about'], answer:1, explain:'**just under**.' },
+          { type:'choice', q:'We check our phones 96 times a day — ___ 100 times.', options:['nearly','just over','exactly'], answer:0, explain:'96 → **nearly** 100.' },
+          { type:'choice', q:'We spend 171 minutes on the phone — ___ 170 minutes.', options:['nearly','just over','under'], answer:1, explain:'171 → **just over** 170.' },
+          { type:'choice', q:'One billion is ___ 1,000,000,000.', options:['about','exactly','nearly'], answer:1, explain:'**exactly**.' }
+        ]
+      },
+      {
+        title: 'Лексика: як читати числа',
+        intro: 'Обери правильний варіант.',
+        items: [
+          { type:'choice', q:'272', options:['two hundred seventy-two','two hundred and seventy-two','two hundreds and seventy-two'], answer:1, explain:'Після hundred — **and**.' },
+          { type:'choice', q:'1.4', options:['one point four','one comma four','one and four'], answer:0, explain:'Десяткові — **point**.' },
+          { type:'choice', q:'3,000,000', options:['three millions','three million','three of million'], answer:1, explain:'**million** без -s.' },
+          { type:'choice', q:'In 2018, three ___ five seven two billion viewers watched the World Cup.', options:['and','point','a'], answer:1, explain:'3.572 → **three point five seven two**.' },
+          { type:'choice', q:'What was life like ___ hundred years ago?', options:['—','and','a'], answer:2, explain:'**a hundred**.' },
+          { type:'choice', q:'Over seventy-five and ___ half million people visit Paris every year.', options:['—','a','point'], answer:1, explain:'**and a half**.' },
+          { type:'choice', q:'Which is correct in English?', options:['3.776 metres','3,776 metres'], answer:1, explain:'Кома — для тисяч: **3,776**.' }
+        ]
+      },
+      {
+        title: 'Читання: як ми проводимо життя',
+        intro: 'У Великій Британії пересічна людина живе ~81 рік, спить 26 років і 7 місяців, дивиться ТБ 8 років і 6 місяців, читає 540 книжок, п\'є 75,900 чашок чаю, сміється 3 місяці і каже понад 4,200 слів на день.',
+        items: [
+          { type:'choice', q:'The average person in the UK lives until they\'re ___ 80.', options:['just over','just under','exactly'], answer:0, explain:'81 → **just over** 80.' },
+          { type:'choice', q:'How many books do people read?', options:['nearly 500','540','over 1,000'], answer:1, explain:'**540 books**.' },
+          { type:'choice', q:'How long do people laugh?', options:['three weeks','three months','three years'], answer:1, explain:'**three months**.' },
+          { type:'choice', q:'How many words does an average person say a day?', options:['about 420','over 4,200','exactly 42,000'], answer:1, explain:'**over 4,200 words a day**.' }
+        ]
+      }
+    ],
+    speaking: {
+      intro: 'Відповідай уголос (можна записати на телефон). Використовуй about, nearly, just over, exactly. Попроси когось поставити тобі ці питання й потренуйся перепитувати: Sorry, how many?',
+      questions: [
+        'How many hours do you usually sleep?',
+        'How much coffee or tea do you drink a day?',
+        'How much time do you study English every week?',
+        'How far do you walk every day? How many steps?',
+        'How many text messages do you send a day?',
+        'How far is it from your home to your work or school? How long does it take?',
+        'Find three interesting numbers or statistics on the internet and say them out loud.'
+      ],
+      phrases: [
+        'About seven. / Nearly eight. / Just over two hours.',
+        'Exactly three.',
+        'Not much. / Not many. / Not far. / Not long.',
+        'A lot!',
+        'Sorry, how many? / Sorry, how much? / Sorry, how far?',
+        'Sorry, could you say that again?',
+        'It takes about twenty minutes.',
+        'I think it\'s about …'
+      ]
+    }
+  }
+  ,
+  {
+    level: 'A2',
+    lesson: '7C',
+    title: 'A2 · 7C Phone for information',
+    rules: [
+      {
+        title: 'Якщо ти телефонуєш (caller)',
+        text: 'Скажи, чому дзвониш, попроси інформацію, перепитай і подякуй.',
+        examples: [
+          '*I\'m **calling about** swimming lessons.* · *I\'m **calling to ask** about tickets.*',
+          '***Could you tell me** the opening and closing times?*',
+          '*I **have another** question.* · *I\'ve got **some more** questions.*',
+          '*Let me check. **Did you say** 9.30?* · *Sorry, **could you say that again**?*',
+          '*No, **that\'s all**, thank you.* · *I think **that\'s everything**.* · ***Thank you for your help.***'
+        ]
+      },
+      {
+        title: 'Якщо ти відповідаєш (receptionist)',
+        text: 'Привітайся, попроси зачекати, перепроси і заверши розмову.',
+        examples: [
+          '*Hello, **this is** Mills Leisure Centre.* (не *here is*)',
+          '***You\'re speaking to** Simon. **How can I help** (you)?*',
+          '***What would you like to know?***',
+          '*Sorry, could you **hold on** a minute? / **Just a moment**.* → ***Thank you for waiting.***',
+          '*(I\'m) **sorry about that**.*',
+          '*Can I help you with **anything else**? / Is there anything else?* → ***Thank you for calling.***'
+        ]
+      },
+      {
+        title: 'Номери телефону',
+        text: 'Цифри кажемо по одній. **0** = **oh**, дві однакові поспіль = **double**.',
+        examples: [
+          '*693022* = *six nine three **oh double** two*',
+          '*Call me on my **mobile** / **landline**.*',
+          '*Please **leave** a message* (не *send*) *… so we can **call you back**.*'
+        ]
+      }
+    ],
+    sections: [
+      {
+        title: 'Фрази: хто це каже і навіщо?',
+        intro: 'Обери, для чого кажуть цю фразу.',
+        items: [
+          { type:'choice', q:'Hello, this is the spa.', options:['to start the call','to ask the caller to wait','to end the call'], answer:0, explain:'Початок розмови.' },
+          { type:'choice', q:'Sorry, could you hold on a minute?', options:['to apologise','to ask the caller to wait','to start the call'], answer:1, explain:'**hold on** — зачекати.' },
+          { type:'choice', q:'Thank you for calling.', options:['to end the call','to start the call','to apologise'], answer:0, explain:'Кінець розмови.' },
+          { type:'choice', q:'(I\'m) sorry about that.', options:['to apologise','to end the call','to ask the caller to wait'], answer:0, explain:'Вибачення.' },
+          { type:'choice', q:'Just a moment.', options:['to ask the caller to wait','to end the call','to apologise'], answer:0, explain:'Попросити зачекати.' },
+          { type:'choice', q:'Is there anything else?', options:['to start the call','to end the call','to apologise'], answer:1, explain:'Перед завершенням.' },
+          { type:'choice', q:'You\'re speaking to Simon.', options:['to start the call','to ask the caller to wait','to end the call'], answer:0, explain:'Представляємося на початку.' }
+        ]
+      },
+      {
+        title: 'Граматика розмови: обери правильно',
+        intro: 'Розмова з Tickets GXQ.',
+        items: [
+          { type:'choice', q:'Hello, ___ is Tickets GXQ.', options:['this','here'], answer:0, explain:'**This is …**' },
+          { type:'choice', q:'You ___ to Sheila.', options:['speak','\'re speaking'], answer:1, explain:'**You\'re speaking to …**' },
+          { type:'choice', q:'Hi. I\'m calling ___ about tickets for the festival.', options:['to ask','ask'], answer:0, explain:'**calling to ask**.' },
+          { type:'choice', q:'What ___ you like to know?', options:['do','would'], answer:1, explain:'**What would you like to know?**' },
+          { type:'choice', q:'Let me ___. Hold on a minute.', options:['check','to check'], answer:0, explain:'**Let me check** — без to.' },
+          { type:'choice', q:'Sorry about ___. Yes, we have some tickets.', options:['that','it'], answer:0, explain:'**Sorry about that.**' },
+          { type:'choice', q:'How much? ___ you say eighteen?', options:['Do','Did'], answer:1, explain:'**Did you say …?**' },
+          { type:'choice', q:'I think I\'ll leave it. ___ you for your help.', options:['Thanks','Thank'], answer:1, explain:'**Thank you for your help.**' },
+          { type:'choice', q:'Is there anything ___?', options:['else','extra'], answer:0, explain:'**anything else**.' },
+          { type:'choice', q:'No, I think that\'s ___.', options:['everything','all things'], answer:0, explain:'**that\'s everything**.' }
+        ]
+      },
+      {
+        title: 'Виправ помилку',
+        intro: 'Напиши правильну фразу (крапку чи знак питання можна не ставити).',
+        items: [
+          { type:'gap', q:'How I can help you?', hint:'фраза', answer:['How can I help you'], explain:'**How can I help you?**' },
+          { type:'gap', q:'I call about the two-for-one offer.', hint:'фраза', answer:['I\'m calling about the two-for-one offer','I am calling about the two-for-one offer','I\'m calling about the two for one offer'], explain:'**I\'m calling about …**' },
+          { type:'gap', q:'What do you like to know?', hint:'фраза', answer:['What would you like to know'], explain:'**What would you like to know?**' },
+          { type:'gap', q:'You could hold on a minute?', hint:'фраза', answer:['Could you hold on a minute'], explain:'**Could you hold on a minute?**' },
+          { type:'gap', q:'Thank you for wait.', hint:'фраза', answer:['Thank you for waiting'], explain:'**Thank you for waiting.**' },
+          { type:'gap', q:'I have other question.', hint:'фраза', answer:['I have another question'], explain:'**I have another question.**' },
+          { type:'gap', q:'No, that all, thank you.', hint:'фраза', answer:['No, that\'s all, thank you','No that\'s all thank you','No, that is all, thank you'], explain:'**No, that\'s all, thank you.**' },
+          { type:'gap', q:'Thank you calling.', hint:'фраза', answer:['Thank you for calling'], explain:'**Thank you for calling.**' }
+        ]
+      },
+      {
+        title: 'Розмова в leisure centre: доповни',
+        intro: 'Слова: I\'m phoning, tell me, another, that\'s all, your help.',
+        items: [
+          { type:'gap', q:'A: Hello, this is the leisure centre. How can I help you? B: Hi. ___ to ask about the swimming pool.', hint:'2 слова', answer:['I\'m phoning','I am phoning'], explain:'**I\'m phoning to ask about …**' },
+          { type:'gap', q:'B: Could you ___ the opening times?', hint:'2 слова', answer:['tell me'], explain:'**Could you tell me …?**' },
+          { type:'gap', q:'B: Yes, I have ___ question. How much does it cost to swim there?', hint:'1 слово', answer:['another'], explain:'**another question**.' },
+          { type:'gap', q:'A: Is there anything else? B: No, ___.', hint:'2 слова', answer:['that\'s all','that is all'], explain:'**No, that\'s all.**' },
+          { type:'gap', q:'B: Thank you for ___.', hint:'2 слова', answer:['your help'], explain:'**Thank you for your help.**' }
+        ]
+      },
+      {
+        title: 'Лексика: телефон',
+        intro: 'Обери правильне слово.',
+        items: [
+          { type:'choice', q:'The sound is really bad. Can you call me on the ___?', options:['moment','second','landline'], answer:2, explain:'**landline** — стаціонарний.' },
+          { type:'choice', q:'Please ___ a message after the tone.', options:['leave','call','ring'], answer:0, explain:'**leave a message**.' },
+          { type:'choice', q:'Can you ___ a moment, please?', options:['call','hold','delete'], answer:1, explain:'**hold (on) a moment**.' },
+          { type:'choice', q:'Can you call Gina ___ as soon as possible?', options:['landline','mobile','back'], answer:2, explain:'**call back** — передзвонити.' },
+          { type:'choice', q:'To ___ this message, press three.', options:['ring','delete','phone'], answer:1, explain:'**delete** — видалити.' },
+          { type:'choice', q:'I need to ___ the bank, but I can\'t find the number.', options:['phone','delete','send'], answer:0, explain:'**phone** — зателефонувати.' },
+          { type:'choice', q:'Just ___ a message to 9813 for more information.', options:['send','leave','ring'], answer:0, explain:'SMS → **send a message**.' },
+          { type:'choice', q:'How do we say 0644 on the phone?', options:['zero six double four','oh six double four','oh six four double'], answer:1, explain:'0 = **oh**, 44 = **double four**.' }
+        ]
+      }
+    ],
+    speaking: {
+      intro: 'Розіграй телефонні розмови вголос (можна з кимось або сам за двох). Використовуй дружню інтонацію.',
+      questions: [
+        'How do you usually contact a gym, a hairdresser\'s or a cinema: personally, on the phone, online or by text?',
+        'When was the last time you phoned a company? Why did you call?',
+        'Do you like automated messages when you call a company? Why / Why not?',
+        'You are the caller. Phone a leisure centre and ask about swimming classes today: times, price, do you need to book?',
+        'You are the receptionist. Answer the call, ask the caller to wait, and end the call politely.',
+        'Phone a cinema. Ask about film times and ticket prices. Check one number: "Did you say …?"',
+        'Say your phone number (or an invented one) in English, using "oh" and "double".'
+      ],
+      phrases: [
+        'Hello, this is … You\'re speaking to …',
+        'How can I help you?',
+        'I\'m calling about … / I\'m phoning to ask about …',
+        'Could you tell me the opening times?',
+        'Let me check. Did you say …?',
+        'Sorry, could you hold on a minute? / Thank you for waiting.',
+        'I have another question.',
+        'No, that\'s all. Thank you for your help. / Thank you for calling.'
+      ]
+    }
+  }
+  ,
+  {
+    level: 'B1',
+    lesson: '1D',
+    title: 'B1 · 1D Lifestyle',
+    rules: [
+      {
+        title: 'Модифікатори: quite, pretty, fairly, relatively',
+        text: 'Показують, **наскільки** щось правдиве. **quite** слабше, ніж *very*. **pretty, fairly, relatively, reasonably** мають схоже значення.',
+        examples: [
+          '*My lifestyle is **quite normal**.* (але не дуже)',
+          '*My life is **pretty good** at the moment.*',
+          '*He is **fairly happy** with his lifestyle.*',
+          '*This area is **relatively cheap** to live in.*'
+        ]
+      },
+      {
+        title: 'quite a / an + прикметник + іменник',
+        text: '**quite** стоїть перед артиклем: **quite a / an** + adjective + noun. А **pretty / fairly / relatively** — після артикля.',
+        examples: [
+          '*I have **quite a normal** lifestyle.* (не *a quite normal*)',
+          '*She\'s **quite an easy-going** person.*',
+          '*I do **quite a lot of** studying.*',
+          '*We have **a fairly comfortable** life.*'
+        ]
+      },
+      {
+        title: 'a bit more / a lot more',
+        text: '**a bit (more / less)** — трохи більше / менше. **a lot (more / less)** — набагато більше / менше.',
+        examples: [
+          '*I\'d like to travel **a bit more**.*',
+          '*She\'d like to be **a bit more** healthy.*',
+          '*He\'d like to see his friends **a lot more**.*',
+          '*She\'d like to spend **a lot less**.*'
+        ]
+      }
+    ],
+    sections: [
+      {
+        title: 'Граматика: обери правильне слово',
+        intro: 'Як у Grammar Bank: обери правильний модифікатор.',
+        items: [
+          { type:'choice', q:'I think I have ___ interesting job.', options:['quite','quite an','pretty'], answer:1, explain:'Перед прикметником з іменником: **quite an** interesting job.' },
+          { type:'choice', q:'My lifestyle is ___ busy.', options:['quite','a lot','reasonable'], answer:0, explain:'**quite** + прикметник.' },
+          { type:'choice', q:'I live ___ near to my work.', options:['a lot','more','fairly'], answer:2, explain:'**fairly near** = досить близько.' },
+          { type:'choice', q:'I would say I\'m ___ happy at the moment.', options:['pretty','relative','fair'], answer:0, explain:'**pretty happy**. *relative* і *fair* — не модифікатори.' },
+          { type:'choice', q:'I would like to go out with friends ___.', options:['quite more','a bit more','bit'], answer:1, explain:'**a bit more** = трохи більше.' },
+          { type:'choice', q:'She reduced her hours at work, so now she works ___.', options:['a bit more','a lot more','a bit less'], answer:2, explain:'Менше годин → **a bit less**.' },
+          { type:'choice', q:'He wants to travel ___ and see the country.', options:['relatively','a bit more','fairly'], answer:1, explain:'З дієсловом: travel **a bit more**.' },
+          { type:'choice', q:'For the lifestyle I would like, I need to earn ___ money.', options:['fairly','a lot more','a bit'], answer:1, explain:'**a lot more** money = набагато більше грошей.' },
+          { type:'choice', q:'I\'ve got ___ big family.', options:['a quite','quite a','quite'], answer:1, explain:'**quite a** big family (не *a quite*).' },
+          { type:'choice', q:'I live in a ___ cheap flat close to here.', options:['bit more','quite a','relatively'], answer:2, explain:'**a relatively cheap** flat.' }
+        ]
+      },
+      {
+        title: 'Граматика: розстав слова в правильному порядку',
+        intro: 'Напиши речення повністю. Розділові знаки можна не ставити.',
+        items: [
+          { type:'gap', q:'a / got / family / I\'ve / big / quite', hint:'(родина)', answer:['I\'ve got quite a big family.','I\'ve / got / quite / a / big / family'], explain:'**I\'ve / got / quite / a / big / family.**' },
+          { type:'gap', q:'time / my friends / spend / I / less / now / lot / a / with', hint:'(друзі)', answer:['I spend a lot less time with my friends now.','I / spend / a / lot / less / time / with / my friends / now'], explain:'**I / spend / a / lot / less / time / with / my friends / now.**' },
+          { type:'gap', q:'I\'d / relaxed / bit / like / a / to / be / more', hint:'(бажання)', answer:['I\'d like to be a bit more relaxed.','I\'d / like / to / be / a / bit / more / relaxed'], explain:'**I\'d / like / to / be / a / bit / more / relaxed.**' },
+          { type:'gap', q:'alternative / quite / We / an / lifestyle / have', hint:'(спосіб життя)', answer:['We have quite an alternative lifestyle.','We / have / quite / an / alternative / lifestyle'], explain:'**We / have / quite / an / alternative / lifestyle.**' },
+          { type:'gap', q:'lot / to do / I / these days / more / have / a / work', hint:'(робота)', answer:['I have a lot more work to do these days.','I / have / a / lot / more / work / to do / these days'], explain:'**I / have / a / lot / more / work / to do / these days.**' },
+          { type:'gap', q:'with / want / a house / more / lot / We / space / a', hint:'(житло)', answer:['We want a house with a lot more space.','We / want / a house / with / a / lot / more / space'], explain:'**We / want / a house / with / a / lot / more / space.**' }
+        ]
+      },
+      {
+        title: 'Граматика: додай модифікатор',
+        intro: 'Перепиши речення і постав слово в дужках у правильне місце.',
+        items: [
+          { type:'gap', q:'I live in a small flat. ___', hint:'(quite)', answer:['I live in quite a small flat.'], explain:'**quite a** small flat.' },
+          { type:'gap', q:'We have a comfortable life. ___', hint:'(relatively)', answer:['We have a relatively comfortable life.'], explain:'**a relatively** comfortable life.' },
+          { type:'gap', q:'I work more these days. ___', hint:'(a lot)', answer:['I work a lot more these days.'], explain:'work **a lot more**.' },
+          { type:'gap', q:'I have an easy job at the moment. ___', hint:'(quite)', answer:['I have quite an easy job at the moment.'], explain:'**quite an** easy job.' },
+          { type:'gap', q:'My life is boring most of the time! ___', hint:'(pretty)', answer:['My life is pretty boring most of the time!','My life is pretty boring most of the time.'], explain:'**pretty** boring.' },
+          { type:'gap', q:'I\'d like to exercise more. ___', hint:'(a bit)', answer:['I\'d like to exercise a bit more.','I would like to exercise a bit more.'], explain:'exercise **a bit more**.' }
+        ]
+      },
+      {
+        title: 'Повторення уроку: фрази з тексту',
+        intro: 'Встав фразу: a bit more healthily, a bit more productive, a bit more time, fairly healthy, pretty bored, quite a creative, quite an alternative, work a bit less.',
+        items: [
+          { type:'gap', q:'I\'m ___ person. I love to paint and write my own music.', hint:'3 слова', answer:['quite a creative'], explain:'**quite a creative** person.' },
+          { type:'gap', q:'I think I live ___ lifestyle because I don\'t have a traditional job.', hint:'3 слова', answer:['quite an alternative'], explain:'**quite an alternative** lifestyle.' },
+          { type:'gap', q:'I wish I could be ___ with my days. I\'m always wasting time.', hint:'4 слова', answer:['a bit more productive'], explain:'**a bit more productive**.' },
+          { type:'gap', q:'I think I\'m ___ at the moment. I eat well and exercise every day.', hint:'2 слова', answer:['fairly healthy'], explain:'**fairly healthy**.' },
+          { type:'gap', q:'I\'d like to get a part-time job so that I could ___.', hint:'4 слова', answer:['work a bit less'], explain:'**work a bit less**.' },
+          { type:'gap', q:'I\'d like to have a more exciting job. I\'m ___ with my work at the moment.', hint:'2 слова', answer:['pretty bored'], explain:'**pretty bored**.' },
+          { type:'gap', q:'We should try to eat ___ because we eat too many takeaways.', hint:'4 слова', answer:['a bit more healthily'], explain:'eat **a bit more healthily**.' },
+          { type:'gap', q:'I look after my family a lot, so it would be nice to have ___ to myself.', hint:'4 слова', answer:['a bit more time'], explain:'**a bit more time** to myself.' }
+        ]
+      },
+      {
+        title: 'Лексика: спосіб життя',
+        intro: 'Обери прикметник, який описує людину.',
+        items: [
+          { type:'choice', q:'Olga meets friends or goes to parties almost every evening. Her life is ___.', options:['quiet','social','conservative'], answer:1, explain:'**social** — багато спілкування.' },
+          { type:'choice', q:'Mia lives in a tiny house on wheels and doesn\'t have a traditional job. Her lifestyle is ___.', options:['alternative','normal','conservative'], answer:0, explain:'**alternative** — нетиповий.' },
+          { type:'choice', q:'Ben works two jobs and studies at the weekend. His life is ___.', options:['relaxed','busy','quiet'], answer:1, explain:'**busy** — насичений.' },
+          { type:'choice', q:'Dan eats fast food every day and never does sport. His lifestyle is ___.', options:['healthy','productive','unhealthy'], answer:2, explain:'**unhealthy** — нездоровий.' },
+          { type:'choice', q:'Tom never gets angry and is happy to change plans. He\'s ___.', options:['easy-going','conservative','busy'], answer:0, explain:'**easy-going** — невимушений.' },
+          { type:'choice', q:'My alarm ___ at 6 a.m.', options:['goes on','goes off','goes out'], answer:1, explain:'my alarm **goes off** = дзвонить будильник.' },
+          { type:'choice', q:'After work I like to meet ___ with friends.', options:['up','on','out'], answer:0, explain:'**meet up with** friends.' },
+          { type:'choice', q:'I\'d like a bit more time to ___.', options:['me','myself','my'], answer:1, explain:'**time to myself** = час для себе.' }
+        ]
+      }
+    ],
+    speaking: {
+      intro: 'Відповідай уголос повними реченнями. Використовуй quite, pretty, fairly, a bit more, a lot less.',
+      questions: [
+        'How would you describe your lifestyle: busy or relaxed, quiet or social, normal or alternative, healthy or unhealthy? Why?',
+        'Is there anything you would like to change about your lifestyle?',
+        'Do you spend your free time with friends or with family?',
+        'What does your social media tell us about your lifestyle?',
+        'Describe a typical day: what time does your alarm go off? How do you get to work or college? What do you have for lunch?',
+        'What do you enjoy doing in the evenings?',
+        'Would you like to live in a tiny house? Why / why not?',
+        'Would you prefer to work less and earn less, or work more and earn more?'
+      ],
+      phrases: [
+        'I think I\'m quite / relatively / fairly healthy because …',
+        'My lifestyle is quite normal / alternative because …',
+        'I spend quite a lot of time …',
+        'I\'d like to … a bit more.',
+        'Something I\'d like to do is travel more / work less / be a bit more healthy.',
+        'On a typical day, my alarm goes off at …'
+      ]
+    }
+  }
+  ,
+  {
+    level: 'B1',
+    lesson: '3A',
+    title: 'B1 · 3A Facts and figures',
+    rules: [
+      {
+        title: 'Порядок слів у питаннях',
+        text: '**питальне слово + допоміжне дієслово + підмет + дієслово**. У Yes/No питаннях питального слова немає.',
+        examples: [
+          '***Where do you** live?*',
+          '***What did he** want?*',
+          '***Where have you** been?*',
+          '***Did you** enjoy the film?* — Yes, I did.'
+        ]
+      },
+      {
+        title: 'Subject questions (питання до підмета)',
+        text: 'Коли питаємо **хто / що зробив** (підмет), допоміжне дієслово **не потрібне**: питальне слово + дієслово.',
+        examples: [
+          '***Who invited** you to the party?* — John invited me.',
+          '***Who wrote** the Sherlock Holmes stories?*',
+          '***What happened**?*',
+          '***Who wants** a drink?* (не *Who want*)'
+        ]
+      },
+      {
+        title: 'Object questions (питання до додатка)',
+        text: 'Коли питаємо **кого / що** (додаток), потрібне **do / does / did** або інше допоміжне дієслово.',
+        examples: [
+          '***Who did you invite** to the party?* — I invited all my friends.',
+          '***What did** Tim Berners-Lee **invent**?* — The World Wide Web.',
+          'Порівняй: ***Who wrote** it?* і ***What did** he **write**?*'
+        ]
+      },
+      {
+        title: 'Питання з прийменниками',
+        text: 'Дієслово і прийменник (look for, write about, listen to) тримаємо разом, **прийменник — у кінці питання**.',
+        examples: [
+          '*What did you talk **about**?*',
+          '*Who are you looking **for**?*',
+          '*What music do you listen **to**?*'
+        ]
+      },
+      {
+        title: 'Лист із проханням про інформацію',
+        text: 'Офіційний лист: повні форми (I am), ввічливі фрази, без скорочень. Неофіційний: коротко, скорочення, Hi / Thanks!',
+        examples: [
+          '*Formal: **Dear Sir/Madam**, **I am writing to** ask… **Could you tell me** …? **I would like to know** … **Thank you for your attention.** **Yours faithfully**,*',
+          '*Informal: **Hi Liz**, **Can you send me** some info…? **Thanks!** **All the best / See you soon.***'
+        ]
+      }
+    ],
+    sections: [
+      {
+        title: 'Граматика: постав слова на місце',
+        intro: 'Як у Grammar Bank: додай слова в дужках і напиши питання повністю.',
+        items: [
+          { type:'gap', q:'the competition? (won / who)', hint:'subject question', answer:['Who won the competition?'], explain:'**Who won** the competition? — без did.' },
+          { type:'gap', q:'were you thinking? (what / about)', hint:'прийменник у кінці', answer:['What were you thinking about?'], explain:'**What** were you thinking **about**?' },
+          { type:'gap', q:'to the old theatre? (happened / what)', hint:'subject question', answer:['What happened to the old theatre?'], explain:'**What happened** to the old theatre?' },
+          { type:'gap', q:'Where your great-grandparents come? (from / did)', hint:'прийменник у кінці', answer:['Where did your great-grandparents come from?','Where did your great grandparents come from?'], explain:'Where **did** your great-grandparents come **from**?' },
+          { type:'gap', q:'your parents here? (live / did)', hint:'Yes/No', answer:['Did your parents live here?'], explain:'**Did** your parents **live** here?' },
+          { type:'gap', q:'she here for a long time? (worked / has)', hint:'Yes/No', answer:['Has she worked here for a long time?'], explain:'**Has** she **worked** here for a long time?' },
+          { type:'gap', q:'is all that noise? (who / making)', hint:'subject question', answer:['Who is making all that noise?'], explain:'**Who is making** all that noise?' },
+          { type:'gap', q:'house you looking for? (are / which)', hint:'прийменник у кінці', answer:['Which house are you looking for?'], explain:'**Which** house **are** you looking for?' }
+        ]
+      },
+      {
+        title: 'Граматика: питання до відповіді',
+        intro: 'Напиши питання. Відповідь подано після тире.',
+        items: [
+          { type:'gap', q:'Where ___? — I live in Madrid.', hint:'', answer:['Where do you live?','do you live'], explain:'Where **do you live**?' },
+          { type:'gap', q:'___ the game? — Nick won the game.', hint:'subject question', answer:['Who won the game?','Who won'], explain:'**Who won** the game?' },
+          { type:'gap', q:'___ meat? — No, he doesn\'t eat meat.', hint:'Yes/No', answer:['Does he eat meat?','Does he eat'], explain:'**Does he eat** meat?' },
+          { type:'gap', q:'What ___? — I\'m writing about my first holiday.', hint:'прийменник у кінці', answer:['What are you writing about?','are you writing about'], explain:'What **are you writing about**?' },
+          { type:'gap', q:'When ___ home? — We got home yesterday.', hint:'Past Simple', answer:['When did you get home?','did you get'], explain:'When **did you get** home?' },
+          { type:'gap', q:'What ___? — We ate the chocolate.', hint:'object question', answer:['What did you eat?','did you eat'], explain:'What **did you eat**?' },
+          { type:'gap', q:'___ the film? — Yes, we liked the film.', hint:'Yes/No', answer:['Did you like the film?','Did you like'], explain:'**Did you like** the film?' },
+          { type:'gap', q:'Who ___? — Tim Berners-Lee invented the World Wide Web.', hint:'subject question', answer:['Who invented the World Wide Web?','invented the World Wide Web'], explain:'**Who invented** the World Wide Web?' }
+        ]
+      },
+      {
+        title: 'Subject чи object question?',
+        intro: 'Обери правильне питання.',
+        items: [
+          { type:'choice', q:'Who ___ the Sherlock Holmes stories?', options:['wrote','did write'], answer:0, explain:'Підмет → **Who wrote**…?' },
+          { type:'choice', q:'What ___ Tim Berners-Lee invent?', options:['—','did'], answer:1, explain:'Додаток → **What did** he invent?' },
+          { type:'choice', q:'Who ___ next door?', options:['lives','does live'], answer:0, explain:'**Who lives** next door?' },
+          { type:'choice', q:'Who ___ at the party?', options:['you met','did you meet'], answer:1, explain:'Кого? → **Who did you meet**?' },
+          { type:'choice', q:'What ___ yesterday?', options:['happened','did happen'], answer:0, explain:'**What happened**? — без did.' },
+          { type:'choice', q:'What music ___?', options:['do you listen to','do you listen'], answer:0, explain:'listen **to** — прийменник у кінці.' }
+        ]
+      },
+      {
+        title: 'Лексика: знання',
+        intro: 'Впиши слово: data, general knowledge, guess, memory, mind, note down, option, revise, score, solve.',
+        items: [
+          { type:'gap', q:'information on many different subjects', hint:'2 слова', answer:['general knowledge'], explain:'**general knowledge**' },
+          { type:'gap', q:'your ability to remember things and not forget them', hint:'', answer:['memory'], explain:'**memory**' },
+          { type:'gap', q:'the part of you that thinks and understands things', hint:'', answer:['mind'], explain:'**mind**' },
+          { type:'gap', q:'to write something to help you remember it', hint:'2 слова', answer:['note down'], explain:'**note down**' },
+          { type:'gap', q:'to prepare for a test by studying books and notes', hint:'', answer:['revise'], explain:'**revise**' },
+          { type:'gap', q:'a thing you can choose', hint:'', answer:['option'], explain:'**option**' },
+          { type:'gap', q:'to find the correct answer to a problem', hint:'', answer:['solve'], explain:'**solve**' },
+          { type:'gap', q:'to answer a question without knowing if you are right', hint:'', answer:['guess'], explain:'**guess**' },
+          { type:'gap', q:'the number of points you get during a game or test', hint:'', answer:['score'], explain:'**score**' },
+          { type:'gap', q:'information, especially numbers or facts', hint:'', answer:['data'], explain:'**data**' }
+        ]
+      },
+      {
+        title: 'Лексика: дієслово чи іменник?',
+        intro: 'Як у Vocabulary Bank: впиши правильну форму слова.',
+        items: [
+          { type:'gap', q:'This is a lovely dish, but it takes a lot of ___!', hint:'prepare', answer:['preparation'], explain:'**preparation**' },
+          { type:'gap', q:'If you don\'t know the answer, have a ___!', hint:'guess', answer:['guess'], explain:'have a **guess**' },
+          { type:'gap', q:'I\'m not sure how we can find a ___ to this problem.', hint:'solve', answer:['solution'], explain:'**solution**' },
+          { type:'gap', q:'It took me ages to ___ the whole poem, so I knew every word!', hint:'memory', answer:['memorise','memorize'], explain:'**memorise**' },
+          { type:'gap', q:'I\'ve got an exam tomorrow, so I need to do some ___ tonight.', hint:'revise', answer:['revision'], explain:'**revision**' },
+          { type:'gap', q:'We are sorry to ___ you that this flight has been cancelled.', hint:'information', answer:['inform'], explain:'**inform**' },
+          { type:'gap', q:'Thank you for your patience and ___.', hint:'understand', answer:['understanding'], explain:'**understanding**' },
+          { type:'gap', q:'My ___ of geography is terrible!', hint:'know', answer:['knowledge'], explain:'**knowledge**' }
+        ]
+      },
+      {
+        title: 'Повторення уроку: фрази і лист',
+        intro: 'Обери правильний варіант.',
+        items: [
+          { type:'choice', q:'By the ___, there are about fifty types of fish that can live out of water.', options:['way','time'], answer:0, explain:'**By the way** = до речі.' },
+          { type:'choice', q:'Moving ___ to the next one…', options:['off','on'], answer:1, explain:'**Moving on** = переходимо далі.' },
+          { type:'choice', q:'That ___ me: I think I have a Sherlock Holmes book at home.', options:['reminds','remembers'], answer:0, explain:'**That reminds me** = це мені нагадало.' },
+          { type:'choice', q:'This is completely ___, but have you seen Tom?', options:['the topic','off-topic'], answer:1, explain:'**off-topic** = не по темі.' },
+          { type:'choice', q:'Formal email greeting:', options:['Hi Liz,','Dear Sir/Madam,'], answer:1, explain:'Офіційно: **Dear Sir/Madam,**' },
+          { type:'choice', q:'Formal request:', options:['Could you tell me …?','Can you send me some info?'], answer:0, explain:'Офіційно: **Could you tell me …?**' },
+          { type:'choice', q:'Formal sign-off:', options:['All the best,','Yours faithfully,'], answer:1, explain:'Офіційно: **Yours faithfully,**' },
+          { type:'choice', q:'Which is formal?', options:['I am writing to ask about the course.','Hope to see you soon!'], answer:0, explain:'**I am writing to …** — повна форма, офіційно.' }
+        ]
+      }
+    ],
+    speaking: {
+      intro: 'Відповідай уголос повними реченнями. Потім постав ці питання другу й додай уточнюючі питання (When…? Who…? Why…?).',
+      questions: [
+        'Do you enjoy watching quiz shows? Are they popular in your country?',
+        'What do you think you know a lot about? What don\'t you know much about?',
+        'Do you have a good memory for names?',
+        'Did you always revise for tests at school? How do you revise now?',
+        'Do you note down new English words? Where?',
+        'What do you do in a test if you don\'t know the answer?',
+        'My personal quiz: think of one person, one object, one date and one place that are important to you. Your partner asks questions to find out why.',
+        'Write three general knowledge questions (one with Who…? without did, one with What did…?, one with a preposition at the end) and test a friend.'
+      ],
+      phrases: [
+        'By the way, …',
+        'Moving on to the next one, …',
+        'That reminds me: …',
+        'This is completely off-topic, but …',
+        'I\'m pretty sure it\'s … / I\'m not sure, I\'ll guess!',
+        'Really? When was that? / Why is it important to you?'
+      ]
+    }
+  }
+  ,
+  {
+    level: 'B1',
+    lesson: '5A',
+    title: 'B1 · 5A Fake news',
+    rules: [
+      {
+        title: 'Defining relative clauses',
+        text: 'Підрядне речення дає **важливу інформацію** про людину, місце, річ чи час. Займенник обираємо так: **who** — люди, **which** — речі, **where** — місця, **when** — час, **whose** — належність (чий).',
+        examples: [
+          '*He\'s the man **who** took my bag.*',
+          '*This is the bank card **which** she was looking for.*',
+          '*This is the building **where** we got married.*',
+          '*That was the day **when** I graduated from university.*',
+          '*Is that the man **whose** phone you picked up?*'
+        ]
+      },
+      {
+        title: 'that замість who / which',
+        text: 'Замість **who** або **which** можна вжити **that**. Іноді **that** замінює і **when**. Але **не** замінює **where** і **whose**.',
+        examples: [
+          '*He\'s the man **that** took my bag.*',
+          '*This is the bank card **that** she was looking for.*',
+          '*2011 was the year **that** we first met.*'
+        ]
+      },
+      {
+        title: 'Коли займенник можна пропустити',
+        text: '**who / which / that** можна пропустити, якщо в підрядному реченні **інший підмет** (I, you, she…). Якщо займенник сам є підметом — пропускати не можна. **when** теж іноді пропускаємо.',
+        examples: [
+          '*He\'s the man (who) **I** told you about.* — можна пропустити',
+          '*He\'s the man **who took** my bag.* — не можна пропустити',
+          '*2011 was the year (when) we first met.*'
+        ]
+      },
+      {
+        title: 'Описати річ без назви',
+        text: 'Relative clauses допомагають пояснити слово, яке ти забув.',
+        examples: [
+          '*It\'s the thing **which** you use to hang up the washing.*',
+          '*Someone **who** writes for a newspaper.* — a journalist'
+        ]
+      }
+    ],
+    sections: [
+      {
+        title: 'Граматика: who, which, where, when чи whose?',
+        intro: 'Як у Grammar Bank: обери правильний займенник.',
+        items: [
+          { type:'choice', q:'That\'s the office ___ I did my work experience.', options:['where','which','when'], answer:0, explain:'Місце → **where**.' },
+          { type:'choice', q:'She\'s the woman ___ I was telling you about.', options:['which','who','whose'], answer:1, explain:'Людина → **who**.' },
+          { type:'choice', q:'That\'s the article ___ he wrote for the magazine.', options:['who','where','which'], answer:2, explain:'Річ → **which**.' },
+          { type:'choice', q:'That was the moment ___ I realised my mistake!', options:['when','where','which'], answer:0, explain:'Час → **when**.' },
+          { type:'choice', q:'This is the man ___ laptop I borrowed.', options:['who','whose','which'], answer:1, explain:'Чий ноутбук → **whose**.' },
+          { type:'choice', q:'She\'s the girl ___ left the birthday party early.', options:['who','which','where'], answer:0, explain:'Людина → **who**.' },
+          { type:'choice', q:'Eva married the man ___ she met online.', options:['which','who','where'], answer:1, explain:'Людина → **who**.' },
+          { type:'choice', q:'This is the man ___ blog I was talking about.', options:['who','whose','that'], answer:1, explain:'Чий блог → **whose**.' },
+          { type:'choice', q:'This is the beach ___ I walk every morning.', options:['which','when','where'], answer:2, explain:'Місце → **where**.' },
+          { type:'choice', q:'I can\'t remember the time ___ I last spoke to them.', options:['when','where','who'], answer:0, explain:'Час → **when**.' }
+        ]
+      },
+      {
+        title: 'Граматика: виправ помилку',
+        intro: 'У кожному реченні неправильний займенник. Обери правильний.',
+        items: [
+          { type:'choice', q:'That\'s the café which I met Mia.', options:['when','that','where'], answer:2, explain:'Місце → the café **where** I met Mia.' },
+          { type:'choice', q:'Jill is the journalist who\'s husband you met earlier.', options:['who','whose','that'], answer:1, explain:'Чий чоловік → **whose** husband.' },
+          { type:'choice', q:'I\'ve just read a story who can\'t possibly be real.', options:['when','where','which'], answer:2, explain:'Річ → a story **which**…' },
+          { type:'choice', q:'Do you remember the day which we got really wet in the rain?', options:['when','where','who'], answer:0, explain:'Час → the day **when**…' }
+        ]
+      },
+      {
+        title: 'Граматика: поєднай два речення',
+        intro: 'Напиши одне речення з who, which, where, when або whose.',
+        items: [
+          { type:'gap', q:'I have a friend. His job is really unusual.', hint:'whose', answer:['I have a friend whose job is really unusual.'], explain:'I have a friend **whose** job is really unusual.' },
+          { type:'gap', q:'I like going to places. I know they will be quiet.', hint:'which / that / –', answer:['I like going to places which I know will be quiet.','I like going to places that I know will be quiet.','I like going to places I know will be quiet.'], explain:'I like going to places **(which/that)** I know will be quiet.' },
+          { type:'gap', q:'I remember that day. We first met online then.', hint:'when', answer:['I remember the day when we first met online.','I remember the day we first met online.','I remember that day when we first met online.'], explain:'I remember the day **when** we first met online.' },
+          { type:'gap', q:'I have a neighbour. She shares everything about her life online.', hint:'who / that', answer:['I have a neighbour who shares everything about her life online.','I have a neighbour that shares everything about her life online.'], explain:'I have a neighbour **who** shares everything about her life online.' },
+          { type:'gap', q:'There\'s a page on this website. You can find really strange news stories there.', hint:'where', answer:['There\'s a page on this website where you can find really strange news stories.','There is a page on this website where you can find really strange news stories.'], explain:'There\'s a page on this website **where** you can find really strange news stories.' }
+        ]
+      },
+      {
+        title: 'Граматика: що це?',
+        intro: 'Обери займенник, а потім подумай, яке це слово.',
+        items: [
+          { type:'choice', q:'Someone ___ writes for a newspaper. (journalist)', options:['who','when','which'], answer:0, explain:'Someone **who** writes for a newspaper → **journalist**.' },
+          { type:'choice', q:'The day each year ___ you become a year older. (birthday)', options:['who','which','when'], answer:2, explain:'The day **when** … → **birthday**.' },
+          { type:'choice', q:'An animal ___ has eight legs. (spider)', options:['who','which','where'], answer:1, explain:'An animal **which** has eight legs → **spider**.' },
+          { type:'choice', q:'A personal webpage ___ people can write their own articles. (blog)', options:['who','which','where'], answer:2, explain:'A webpage **where** people write → **blog**.' },
+          { type:'choice', q:'The time of year ___ people like to go to the beach. (summer)', options:['which','when','where'], answer:1, explain:'The time **when** … → **summer**.' },
+          { type:'choice', q:'Someone ___ works in politics. (politician)', options:['which','where','who'], answer:2, explain:'Someone **who** works in politics → **politician**.' }
+        ]
+      },
+      {
+        title: 'Лексика: новини та соцмережі',
+        intro: 'Впиши слово: blog post, details, fake news, find out, headline, journalist, posts, publishes.',
+        items: [
+          { type:'gap', q:'makes a story available for other people to read, in print or online', hint:'-s', answer:['publishes'], explain:'**publishes**' },
+          { type:'gap', q:'someone who writes about the news for a newspaper, radio, TV, etc.', hint:'', answer:['journalist'], explain:'**journalist**' },
+          { type:'gap', q:'to discover information', hint:'2 слова', answer:['find out'], explain:'**find out**' },
+          { type:'gap', q:'uploads a story on the internet', hint:'-s', answer:['posts'], explain:'**posts**' },
+          { type:'gap', q:'the title of a story in the news, usually printed in large letters', hint:'', answer:['headline'], explain:'**headline**' },
+          { type:'gap', q:'news that is invented and not true', hint:'2 слова', answer:['fake news'], explain:'**fake news**' },
+          { type:'gap', q:'the main information in the news story', hint:'', answer:['details'], explain:'**details**' },
+          { type:'gap', q:'an article on someone\'s personal webpage', hint:'2 слова', answer:['blog post'], explain:'**blog post**' }
+        ]
+      },
+      {
+        title: 'Лексика: обери слово',
+        intro: 'Як у воркбуку: обери правильне слово.',
+        items: [
+          { type:'choice', q:'The magazine ___ my article yesterday.', options:['made','produced','published'], answer:2, explain:'**published** my article.' },
+          { type:'choice', q:'Have you seen the ___ on the front page of the newspaper?', options:['headline','sign','title'], answer:0, explain:'**headline** — заголовок новини.' },
+          { type:'choice', q:'A ___ wants to interview me for the local newspaper.', options:['journalist','mechanic','plumber'], answer:0, explain:'**journalist**' },
+          { type:'choice', q:'I\'m going to ___ this photo online later.', options:['place','post','set'], answer:1, explain:'**post** a photo online.' },
+          { type:'choice', q:'We ___ out about the history of the town on a local website.', options:['brought','filled','found'], answer:2, explain:'**found out** = дізналися.' },
+          { type:'choice', q:'You need to write some more ___ for our new blog.', options:['content','knowledge','subjects'], answer:0, explain:'**content** для блогу.' },
+          { type:'choice', q:'The story is ___ viral — millions of people have shared it.', options:['going','doing','making'], answer:0, explain:'**go viral** — швидко поширюватися.' }
+        ]
+      }
+    ],
+    speaking: {
+      intro: 'Відповідай уголос повними реченнями. Спробуй використати relative clauses (who, which, where, when, whose).',
+      questions: [
+        'What was the last news story you discussed with someone? Where did you read or hear it?',
+        'How do you decide if something you see online is real or fake?',
+        'In what ways can fake news be dangerous?',
+        'How do you think social media sites should deal with fake news?',
+        'Would you prefer to be a fake news writer or a fact checker? Why?',
+        'Do you read whole articles or only the headlines?',
+        'Finish the sentences: I know someone who … / I\'d like to go to a place where … / I remember a time when … / I am someone whose …',
+        'Retell a strange news story you know. Is it true or fake? Use: This story is about a man who …'
+      ],
+      phrases: [
+        'I read a story which …',
+        'It\'s about a man who …',
+        'It happened in a town where …',
+        'I usually read the headlines first, but …',
+        'I think it\'s fake news because …',
+        'Before I share a story, I check …'
+      ]
+    }
+  }
+  ,
+  {
+    level: 'B1',
+    lesson: '4A',
+    title: 'B1 · 4A Rules for success',
+    rules: [
+      {
+        title: 'have to / need to / must',
+        text: 'Правила і те, що **необхідно**: вибору немає або це дуже сильна порада. У стверджувальних реченнях мають майже однакове значення.',
+        examples: [
+          '*You **must** talk to your manager about the problem.*',
+          '*We **have to** pay tax on the money we earn.*',
+          '*I **need to** get up early to catch my flight.*',
+          '*Минуле: We **had to** leave early yesterday.* (не *musted*)'
+        ]
+      },
+      {
+        title: 'don\'t have to / needn\'t ≠ mustn\'t',
+        text: '**don\'t have to / needn\'t / don\'t need to** — **не обов\'язково**, але можна, якщо хочеш. **mustn\'t** — **не можна**, заборонено.',
+        examples: [
+          '*You **don\'t have to** finish that report today. Tomorrow will be fine.*',
+          '*You **needn\'t** worry too much about that.*',
+          '*You **mustn\'t** use your mobile phone on the plane.* (заборонено)'
+        ]
+      },
+      {
+        title: 'should / shouldn\'t',
+        text: 'Порада: **should** — це гарна ідея, **shouldn\'t** — погана ідея.',
+        examples: [
+          '*You **should** come to work in smart clothes.*',
+          '*You **shouldn\'t** arrive late to meetings.*',
+          '***Should** I wear a tie?*'
+        ]
+      },
+      {
+        title: 'Форма дієслова',
+        text: 'Після **must, should, needn\'t, mustn\'t** — дієслово **без to**. Після **have to, need to** — з to.',
+        examples: [
+          '*We **must get** there on time.* (не *must to get*)',
+          '*You **should ask** Helen.* (не *should to ask*)',
+          '*You **have to know** what you want.*'
+        ]
+      },
+      {
+        title: 'Лист із порадою (неформальний)',
+        text: 'Порядок порад: **Firstly, … Next, … Lastly, …** Сильна порада: **you need to / you have to / make sure**. Пропозиція: **Try to…, Why not try…?, How about…?, Maybe you can…**',
+        examples: [
+          '*Firstly, you **need to** work out what you really want to do.*',
+          '*Why not **try** talking to people? How about **doing** some work experience?*',
+          '*Lastly, **make sure** you think carefully. Don\'t be afraid **of** change.*'
+        ]
+      }
+    ],
+    sections: [
+      {
+        title: 'Граматика: обери правильне слово',
+        intro: 'Як у Grammar Bank: обери правильний варіант.',
+        items: [
+          { type:'choice', q:'You ___ go running if that\'s not your style.', options:['don\'t have to','need to'], answer:0, explain:'Не обов\'язково → **don\'t have to**.' },
+          { type:'choice', q:'But you ___ try to do at least an hour of moderate exercise.', options:['should','don\'t have'], answer:0, explain:'Порада → **should**.' },
+          { type:'choice', q:'You ___ eat healthily.', options:['should to','need to'], answer:1, explain:'**need to** eat. Після should — без to.' },
+          { type:'choice', q:'You ___ try to plan your meals.', options:['mustn\'t','should'], answer:1, explain:'Порада → **should**.' },
+          { type:'choice', q:'You ___ eat lots of sweet snacks. Try fruit instead.', options:['mustn\'t','don\'t have to'], answer:0, explain:'Не варто / не можна → **mustn\'t**.' },
+          { type:'choice', q:'You ___ eat more calories than you will use in the day.', options:['shouldn\'t','have to'], answer:0, explain:'Погана ідея → **shouldn\'t**.' },
+          { type:'choice', q:'You ___ go to bed early every day, but most of us need 6–8 hours of sleep.', options:['don\'t need to','should'], answer:0, explain:'Не обов\'язково → **don\'t need to**.' },
+          { type:'choice', q:'If you want to make changes in your life, you ___ stay positive.', options:['must','don\'t have to'], answer:0, explain:'Необхідно → **must**.' }
+        ]
+      },
+      {
+        title: 'Граматика: що це означає?',
+        intro: 'Обери значення речення.',
+        items: [
+          { type:'choice', q:'I have to finish this report by 5 p.m.', options:['It\'s necessary.','It\'s not necessary.'], answer:0, explain:'**have to** = необхідно.' },
+          { type:'choice', q:'We needn\'t do this by the end of the day.', options:['It\'s necessary.','It\'s not necessary.'], answer:1, explain:'**needn\'t** = не потрібно.' },
+          { type:'choice', q:'You shouldn\'t go out without a coat.', options:['It\'s not necessary.','It\'s not a good idea.'], answer:1, explain:'**shouldn\'t** = погана ідея.' },
+          { type:'choice', q:'We don\'t need to go out later.', options:['It\'s not necessary.','It\'s not a good idea.'], answer:0, explain:'**don\'t need to** = не обов\'язково.' },
+          { type:'choice', q:'You mustn\'t put your foot on the seat.', options:['It\'s not allowed.','It\'s not necessary.'], answer:0, explain:'**mustn\'t** = не можна.' },
+          { type:'choice', q:'You don\'t have to sit there.', options:['It\'s not allowed.','It\'s not necessary.'], answer:1, explain:'**don\'t have to** = не обов\'язково.' }
+        ]
+      },
+      {
+        title: 'Граматика: виправ помилку',
+        intro: 'Обери слово, яке має бути замість виділеного.',
+        items: [
+          { type:'choice', q:'You **don\'t have to** go into that room while the paint is drying or you\'ll get paint on you.', options:['needn\'t','mustn\'t','should'], answer:1, explain:'Заборона → **mustn\'t**.' },
+          { type:'choice', q:'You **must to** see a doctor if you\'re not feeling well.', options:['should','mustn\'t','don\'t have to'], answer:0, explain:'**should** see — без to.' },
+          { type:'choice', q:'It\'s a public holiday tomorrow, so we **mustn\'t** go to work.', options:['don\'t need to','have to','must'], answer:0, explain:'Не обов\'язково → **don\'t need to**.' },
+          { type:'choice', q:'You **shouldn\'t** wear a suit if you don\'t want to.', options:['mustn\'t','needn\'t','must'], answer:1, explain:'Не обов\'язково → **needn\'t**.' }
+        ]
+      },
+      {
+        title: 'Граматика: порада для вивчення мови',
+        intro: 'Допиши модальне дієслово: should, shouldn\'t, have to, don\'t have to, need to, needn\'t, must.',
+        items: [
+          { type:'gap', q:'It\'s a good idea to practise speaking. → You ___ practise speaking as much as you can.', hint:'порада', answer:['should'], explain:'**should**' },
+          { type:'gap', q:'It isn\'t necessary to be 100% correct. → You ___ be 100% correct all the time.', hint:'не обов\'язково', answer:['don\'t have to','don\'t need to','needn\'t','do not have to'], explain:'**don\'t have to / needn\'t**' },
+          { type:'gap', q:'It\'s not a good idea to study without a break. → You ___ spend hours studying without a break.', hint:'погана ідея', answer:['shouldn\'t','should not'], explain:'**shouldn\'t**' },
+          { type:'gap', q:'It\'s a good idea to study every day. → You ___ study for a short time every day.', hint:'порада', answer:['should'], explain:'**should**' },
+          { type:'gap', q:'It\'s necessary to understand how you learn best. → You ___ understand how you learn best.', hint:'необхідно', answer:['need to','have to','must'], explain:'**need to / have to / must**' },
+          { type:'gap', q:'It isn\'t necessary to look up every word. → You ___ look up every word in a dictionary.', hint:'не обов\'язково', answer:['don\'t have to','don\'t need to','needn\'t','do not have to'], explain:'**don\'t have to / needn\'t**' }
+        ]
+      },
+      {
+        title: 'Лексика: успіх',
+        intro: 'Впиши слово: bad loser, carry on, competitive, failure, give up, talented.',
+        items: [
+          { type:'gap', q:'A project that does not succeed is a f___.', hint:'', answer:['failure'], explain:'**failure**' },
+          { type:'gap', q:'If we stop trying, we g___ u___.', hint:'2 слова', answer:['give up'], explain:'**give up**' },
+          { type:'gap', q:'When something becomes hard but we don\'t stop, we c___ o___.', hint:'2 слова', answer:['carry on'], explain:'**carry on**' },
+          { type:'gap', q:'A person who always tries to win is c___.', hint:'', answer:['competitive'], explain:'**competitive**' },
+          { type:'gap', q:'A person who gets angry if they don\'t win is a b___ l___.', hint:'2 слова', answer:['bad loser'], explain:'a **bad loser**' },
+          { type:'gap', q:'If you have a natural ability, you are t___.', hint:'', answer:['talented'], explain:'**talented**' }
+        ]
+      },
+      {
+        title: 'Лексика: обери слово',
+        intro: 'Як у воркбуку: обери правильне слово.',
+        items: [
+          { type:'choice', q:'I\'m ___ about finishing work on time, so I never work later than 6 p.m.', options:['talented','competitive','strict'], answer:2, explain:'**strict** — суворий до себе.' },
+          { type:'choice', q:'I used to take piano lessons, but I ___ them up when I was fourteen.', options:['gave','carried','worked'], answer:0, explain:'**gave up** — кинув.' },
+          { type:'choice', q:'I\'m a very bad ___ when I play any kind of game.', options:['failure','loser','success'], answer:1, explain:'a bad **loser**.' },
+          { type:'choice', q:'We always work ___, but our manager never thanks us.', options:['hard','talented','competitive'], answer:0, explain:'work **hard**.' },
+          { type:'choice', q:'I didn\'t ___ very well in my vocabulary test.', options:['give','carry','do'], answer:2, explain:'**do well** — мати добрий результат.' },
+          { type:'choice', q:'If we ___ on working hard, we\'ll get a pay rise.', options:['carry','give','work'], answer:0, explain:'**carry on** — продовжувати.' },
+          { type:'choice', q:'Firstly, you need to work ___ what you really want to do.', options:['out','up','on'], answer:0, explain:'**work out** — з\'ясувати.' },
+          { type:'choice', q:'How about ___ some work experience?', options:['do','doing','to do'], answer:1, explain:'**How about + -ing**.' }
+        ]
+      }
+    ],
+    speaking: {
+      intro: 'Відповідай уголос повними реченнями. Використовуй have to, need to, must, mustn\'t, should, don\'t have to.',
+      questions: [
+        'Are you stricter in some areas of your life than others? Can you give examples?',
+        'What things do you think you are most talented at?',
+        'Were you competitive when you were a child? Are you competitive now?',
+        'What successes are you proud of in your life so far?',
+        'Give three rules for success: run a marathon / start a business / learn a language fluently / be an online influencer.',
+        'A friend has joined a new company and wants a senior job in ten years. What advice would you give her?',
+        'What goals do you have for the next ten years? What do you need to do to achieve them?',
+        'Your friend is fed up with their job and wants to change careers. Give three pieces of advice (Firstly… Next… Lastly…).'
+      ],
+      phrases: [
+        'If you want to …, you have to / need to …',
+        'You mustn\'t give up.',
+        'You don\'t have to be the most talented, but you should …',
+        'I think the best advice is that she should …',
+        'I\'m not sure about that. You needn\'t …',
+        'Why not try …? / How about …-ing?'
+      ]
+    }
+  }
+  ,
+  {
+    level: 'B1+',
+    lesson: '2B',
+    title: 'B1+ · 2B People pleaser',
+    rules: [
+      {
+        title: 'Defining relative clauses — підрядні означальні',
+        text: 'Дають **важливу інформацію** про людину, річ, місце чи час. Без них речення незрозуміле.',
+        examples: [
+          '**who** — люди: *A people pleaser is someone **who** never says no.*',
+          '**which** — речі: *I avoid films **which** are too long.*',
+          '**where** — місця: *That\'s the café **where** we first met.*',
+          '**when** — час: *I remember the day **when** I got my first job.*',
+          '**whose** — чий: *I have a friend **whose** dad is a pilot.*'
+        ]
+      },
+      {
+        title: 'that замість who / which / when',
+        text: 'У defining clauses **that** може замінити **who, which** або **when** (але не whose і зазвичай не where).',
+        examples: [
+          '*The man **that** lives next door is a chef.*',
+          '*Swimming is something **that** always relaxes me.*',
+          '❌ *a friend that dad is a pilot* → ✅ *a friend **whose** dad …*'
+        ]
+      },
+      {
+        title: 'Коли займенник можна пропустити',
+        text: 'Якщо після who / which / that є **свій підмет** (I, you, she…) — займенник можна опустити. Якщо займенник сам є підметом — не можна.',
+        examples: [
+          '*Tom is a friend **(that)** I met at university.* — є підмет **I** → можна опустити.',
+          '*Tom is the friend **who** helped me.* — who = підмет → не можна.',
+          '*The restaurant we went to was great.* ✅'
+        ]
+      },
+      {
+        title: '-ing і to + інфінітив замість relative clause',
+        text: 'Можна скоротити речення.',
+        examples: [
+          '*We didn\'t see the woman **driving** the car.* = *who was driving*',
+          '*The winner is the person **ending up** with the most points.*',
+          'Після **the first, the last, the only** і найвищого ступеня — **to + V**:',
+          '*He isn\'t the first person **to tell** me that.* = *who has told*',
+          '*Cho was the only one **to stay** up late.*'
+        ]
+      },
+      {
+        title: 'Як ввічливо відмовити в листі',
+        text: 'Порядок: тема як у запрошенні → відмова → причина → альтернатива → ввічливе завершення.',
+        examples: [
+          '**Відмова:** *I\'m sorry, but I can\'t make Thursday. / I\'m afraid Thursday isn\'t convenient for me.*',
+          '**Причина:** *I\'m out of the office all day. / I have something else on.*',
+          '**Альтернатива:** *I wonder if we could arrange it for Monday instead? / Would you mind if we put it off until next week?*',
+          '**Кінець:** *Best wishes, / Regards,*'
+        ]
+      }
+    ],
+    sections: [
+      {
+        title: 'Граматика: обери займенник',
+        intro: 'who, which, where, when чи whose?',
+        items: [
+          { type:'choice', q:'This is the street ___ I grew up.', options:['which','where','when'], answer:1, explain:'Місце → **where**.' },
+          { type:'choice', q:'I have a neighbour ___ dog barks all night.', options:['who','whose','that'], answer:1, explain:'Чий собака → **whose**.' },
+          { type:'choice', q:'Do you remember the summer ___ we went to Odesa?', options:['which','who','when'], answer:2, explain:'Час → **when**.' },
+          { type:'choice', q:'Marta is someone ___ always avoids arguments.', options:['which','who','whose'], answer:1, explain:'Людина → **who**.' },
+          { type:'choice', q:'I always put off jobs ___ I find boring.', options:['who','which','where'], answer:1, explain:'Речі → **which** (або that).' },
+          { type:'choice', q:'People ___ say yes to everything often feel tired.', options:['which','that','whose'], answer:1, explain:'**that** = who для людей.' },
+          { type:'choice', q:'That\'s the shop ___ sells really good coffee.', options:['where','which','who'], answer:1, explain:'Магазин **продає** → підмет-річ → **which**. (where — якщо далі свій підмет: the shop where I buy coffee)' },
+          { type:'choice', q:'He\'s the teacher ___ classes are always fun.', options:['who\'s','whose','who'], answer:1, explain:'Чиї уроки → **whose** (не who\'s = who is).' }
+        ]
+      },
+      {
+        title: 'Граматика: що можна пропустити?',
+        intro: 'Обери речення, де займенник можна опустити.',
+        items: [
+          { type:'choice', q:'Де займенник можна пропустити?', options:['The film that we saw was great.','The film that won the prize was great.'], answer:0, explain:'Є підмет **we** → *The film we saw was great.*' },
+          { type:'choice', q:'Де займенник можна пропустити?', options:['She\'s the girl who called me.','She\'s the girl who I called.'], answer:1, explain:'Є підмет **I** → *She\'s the girl I called.*' },
+          { type:'choice', q:'Де займенник можна пропустити?', options:['The book which I lent you is mine.','The book which is on the table is mine.'], answer:0, explain:'*The book I lent you …*' },
+          { type:'choice', q:'Яке речення правильне?', options:['The restaurant we went to was fantastic.','The restaurant when we went to was fantastic.'], answer:0, explain:'Займенник пропущено, бо є підмет **we**.' },
+          { type:'choice', q:'Яке речення правильне?', options:['The park that I go running is beautiful.','The park where I go running is beautiful.'], answer:1, explain:'Місце, де щось роблю → **where**.' }
+        ]
+      },
+      {
+        title: 'Граматика: -ing чи to + V',
+        intro: 'Скороти relative clause.',
+        items: [
+          { type:'choice', q:'She was the first person ___ the room.', options:['leaving','to leave','left'], answer:1, explain:'Після **the first** → **to + V**.' },
+          { type:'choice', q:'Who\'s the man ___ to your mum?', options:['talking','to talk','talks'], answer:0, explain:'= who is talking → **-ing**.' },
+          { type:'choice', q:'You\'re not the only one ___ that mistake.', options:['making','to make','made'], answer:1, explain:'Після **the only** → **to + V**.' },
+          { type:'choice', q:'Students ___ lots of practice usually do well.', options:['doing','to do','do'], answer:0, explain:'= who do → **doing**.' },
+          { type:'choice', q:'Anna was the last person ___ John that night.', options:['seeing','to see','saw'], answer:1, explain:'Після **the last** → **to see**.' }
+        ]
+      },
+      {
+        title: 'Граматика: з\'єднай речення',
+        intro: 'Напиши пропущений займенник: who, which, where, when або whose.',
+        items: [
+          { type:'gap', q:'This is the app. It helps me learn Italian. → This is the app ___ helps me learn Italian.', hint:'1 слово', answer:['which','that'], explain:'**which / that**.' },
+          { type:'gap', q:'Yusuf is the man. You like his dog. → Yusuf is the man ___ dog you like.', hint:'1 слово', answer:['whose'], explain:'**whose**.' },
+          { type:'gap', q:'The woman lives next door. She is an actress. → The woman ___ lives next door is an actress.', hint:'1 слово', answer:['who','that'], explain:'**who / that**.' },
+          { type:'gap', q:'Monday is the day. I start my new job then. → Monday is the day ___ I start my new job.', hint:'1 слово', answer:['when','that'], explain:'**when**.' },
+          { type:'gap', q:'That\'s the town. I was born there. → That\'s the town ___ I was born.', hint:'1 слово', answer:['where'], explain:'**where**.' },
+          { type:'gap', q:'Kateryna is the student. Her essay won a prize. → Kateryna is the student ___ essay won a prize.', hint:'1 слово', answer:['whose'], explain:'**whose**.' }
+        ]
+      },
+      {
+        title: 'Лексика: почуття й поведінка',
+        intro: 'Обери правильне слово.',
+        items: [
+          { type:'choice', q:'Oleh was in a really ___ mood. Nobody knew what was wrong.', options:['bad','upset','guilty'], answer:0, explain:'**in a bad mood**.' },
+          { type:'choice', q:'It\'s my ___ we\'re late. I forgot the tickets.', options:['guilty','fault','comment'], answer:1, explain:'**It\'s my fault**.' },
+          { type:'choice', q:'I don\'t feel ___ at big parties. I prefer small groups.', options:['guilty','comfortable','upset'], answer:1, explain:'**feel comfortable**.' },
+          { type:'choice', q:'He didn\'t go out because he didn\'t feel ___ it.', options:['guilty','in a bad mood','like'], answer:2, explain:'**feel like** — мати бажання.' },
+          { type:'choice', q:'Can I ask you to ___ me a favour?', options:['make','do','get'], answer:1, explain:'**do a favour**.' },
+          { type:'choice', q:'She never ___ negative comments about other people.', options:['makes','says','does'], answer:0, explain:'**make a comment**.' },
+          { type:'choice', q:'I ___ upset when my friends forget my birthday.', options:['get','do','make'], answer:0, explain:'**get upset**.' },
+          { type:'choice', q:'I feel ___ when I say no to my mum.', options:['guilty','fault','favour'], answer:0, explain:'**feel guilty**.' }
+        ]
+      },
+      {
+        title: 'Лексика: впиши слово',
+        intro: 'Слова: argument, comment, fault, favour, feel, guilty, mood, upset.',
+        items: [
+          { type:'gap', q:'If someone makes a negative ___ on my post, I just ignore it.', hint:'1 слово', answer:['comment'], explain:'**make a comment**.' },
+          { type:'gap', q:'I don\'t get ___ about small things.', hint:'1 слово', answer:['upset'], explain:'**get upset**.' },
+          { type:'gap', q:'Maybe they\'re just in a bad ___ today.', hint:'1 слово', answer:['mood'], explain:'**in a bad mood**.' },
+          { type:'gap', q:'If I don\'t ___ like doing something, I don\'t do it.', hint:'1 слово', answer:['feel'], explain:'**feel like**.' },
+          { type:'gap', q:'I\'d do anything to avoid an ___!', hint:'1 слово', answer:['argument'], explain:'**avoid an argument**.' },
+          { type:'gap', q:'Whenever something goes wrong, I always think it\'s my ___.', hint:'1 слово', answer:['fault'], explain:'**my fault**.' },
+          { type:'gap', q:'I always say yes when someone asks me to do them a ___.', hint:'1 слово', answer:['favour'], explain:'**do someone a favour**.' },
+          { type:'gap', q:'I don\'t feel ___ saying no — it\'s my time!', hint:'1 слово', answer:['guilty'], explain:'**feel guilty**.' }
+        ]
+      },
+      {
+        title: 'Лист-відмова: доповни',
+        intro: 'Слова: arrange, convenient, have, make, office, put.',
+        items: [
+          { type:'gap', q:'I\'m afraid that Tuesday isn\'t ___ for me.', hint:'1 слово', answer:['convenient'], explain:'**isn\'t convenient for me**.' },
+          { type:'gap', q:'I\'m out of the ___ all day.', hint:'1 слово', answer:['office'], explain:'**out of the office**.' },
+          { type:'gap', q:'I wonder if we could ___ it for Friday instead?', hint:'1 слово', answer:['arrange'], explain:'**arrange it for …**' },
+          { type:'gap', q:'Sorry, I can\'t ___ the meeting on Monday.', hint:'1 слово', answer:['make'], explain:'**can\'t make** — не встигну.' },
+          { type:'gap', q:'There\'s another meeting which I ___ to go to.', hint:'1 слово', answer:['have'], explain:'**have to go to**.' },
+          { type:'gap', q:'Would you mind if we ___ it off until next week?', hint:'1 слово', answer:['put'], explain:'**put off** — перенести.' }
+        ]
+      }
+    ],
+    speaking: {
+      intro: 'Відповідай уголос, 1–2 хвилини на питання. Вживай relative clauses (who, which, where, when, whose) і колокації з уроку.',
+      questions: [
+        'What is a "people pleaser"? Are you one? Give examples.',
+        'When you get dressed, do you think about the comments people will make?',
+        'Do you get upset when your posts on social media don\'t get many likes?',
+        'Do you avoid arguments? What do you do when you disagree with everyone in a group?',
+        'Is it easy for you to say no when a friend asks you to do them a favour?',
+        'Do you feel guilty when someone near you is in a bad mood?',
+        'Finish the sentences about you: "I try to avoid people who …", "I love places where …", "I remember a time when …".',
+        'Which tips for saying no would work for you? Which wouldn\'t? Why?',
+        'A friend invites you to a party you don\'t want to go to. Say no politely: reason + alternative.'
+      ],
+      phrases: [
+        'I\'m (not) someone who …',
+        'I try to avoid people who …',
+        'I don\'t feel comfortable …ing …',
+        'I feel guilty when …',
+        'I\'m happy to … , but …',
+        'I\'m sorry, but I can\'t make …',
+        'I have something else on.',
+        'I wonder if we could … instead?'
+      ]
+    }
+  }
+  ,
+  {
+    level: 'B1',
+    lesson: '5B',
+    title: 'B1 · 5B Social issues',
+    rules: [
+      {
+        title: 'Reported speech: час «відступає» назад',
+        text: 'Після **said / told** дієслово з прямої мови зазвичай переходить **на один час назад**.',
+        examples: [
+          '*present simple → past simple: \'I always recycle.\' → He said that he always **recycled**.*',
+          '*present continuous → past continuous: \'I\'m feeling stressed.\' → He said he **was feeling** stressed.*',
+          '*present perfect → past perfect: \'I\'ve passed my exams.\' → She said she **had passed** her exams.*',
+          '*past simple → past perfect: \'We saw her.\' → They said they **had seen** her.*',
+          '*am / is / are going to → was / were going to · will → would · can → could · have to → had to*'
+        ]
+      },
+      {
+        title: 'Займенники теж змінюються',
+        text: 'Змінюємо **I / my / we / our** відповідно до того, хто розповідає.',
+        examples: [
+          '*\'I\'ll go.\' → She said that **she** would go.*',
+          '*\'It\'s **my** car.\' → He said that it was **his** car.*',
+          '*\'We haven\'t received **your** application.\' → They told her that **they** hadn\'t received **her** application.*'
+        ]
+      },
+      {
+        title: 'say чи tell?',
+        text: '**tell + кому** (told me / told us / told Matt), без to. **say** — без особи, або **say to + кому**.',
+        examples: [
+          '*He **told me** that he\'d be late.* (не *told to me*)',
+          '*She **said** that she wanted to stay.*',
+          '*She **said to me** that she wanted to stay.*'
+        ]
+      },
+      {
+        title: 'Онлайн-коментар: проблема і рішення',
+        text: 'Проблема: **The problem is that…, The issue is that…, Unfortunately,…** Рішення: **One idea is to…, Another suggestion is to…, It would also be good to…, We could…**',
+        examples: [
+          '*The problem is that the beach has become polluted.*',
+          '*One idea is to organise clean-up projects. We could ask for more rubbish bins.*'
+        ]
+      }
+    ],
+    sections: [
+      {
+        title: 'Граматика: допиши reported speech',
+        intro: 'Як у Grammar Bank: зміни час і займенники.',
+        items: [
+          { type:'gap', q:'\'We\'re going to clean the beach.\' → He said that ___ going to clean the beach.', hint:'2 слова', answer:['they were'], explain:'They **were** going to…' },
+          { type:'gap', q:'\'I go to the recycling centre every week.\' → He said that ___ to the recycling centre every week.', hint:'2 слова', answer:['he went'], explain:'go → **went**' },
+          { type:'gap', q:'\'We\'ve never donated to a charity before.\' → They said that ___ never donated to a charity before.', hint:'2 слова', answer:['they had','they\'d'], explain:'have donated → **had** donated' },
+          { type:'gap', q:'\'I\'ve lost my passport.\' → She said that she had lost ___ passport.', hint:'1 слово', answer:['her'], explain:'my → **her**' },
+          { type:'gap', q:'\'I\'m feeling a bit stressed.\' → He told me that he ___ feeling a bit stressed.', hint:'1 слово', answer:['was'], explain:'am feeling → **was** feeling' },
+          { type:'gap', q:'\'We grew these carrots in our garden.\' → They told us that they had grown the carrots in ___ garden.', hint:'1 слово', answer:['their'], explain:'our → **their**' },
+          { type:'gap', q:'\'I can\'t stay long.\' → She said that she ___ stay long.', hint:'1 слово', answer:['couldn\'t','could not'], explain:'can\'t → **couldn\'t**' },
+          { type:'gap', q:'\'I have to go to a meeting.\' → She said that she ___ to go to a meeting.', hint:'1 слово', answer:['had'], explain:'have to → **had to**' }
+        ]
+      },
+      {
+        title: 'Граматика: обери правильне',
+        intro: 'Обери правильний варіант.',
+        items: [
+          { type:'choice', q:'The organisers said they ___ need our help, so we went home.', options:['don\'t','hadn\'t','didn\'t'], answer:2, explain:'don\'t need → **didn\'t** need.' },
+          { type:'choice', q:'Matthew said he ___ to a concert later that evening.', options:['was going','go','is going'], answer:0, explain:'is going → **was going**.' },
+          { type:'choice', q:'Annie ___ us that she\'d had a great time.', options:['replied','told','said'], answer:1, explain:'**told us** — tell + особа.' },
+          { type:'choice', q:'It\'s 5 p.m. now and Liam said that he ___ at work until 7 p.m.', options:['is','\'s being','\'d be'], answer:2, explain:'will be → **would be**.' },
+          { type:'choice', q:'When I called Ben, he said he ___ football in the park.', options:['played','was playing','is playing'], answer:1, explain:'am playing → **was playing**.' },
+          { type:'choice', q:'Last year, Lisa said that she ___ to over twenty different countries.', options:['have been','go','had been'], answer:2, explain:'have been → **had been**.' }
+        ]
+      },
+      {
+        title: 'Граматика: виправ помилку',
+        intro: 'Напиши правильне речення в reported speech.',
+        items: [
+          { type:'gap', q:'\'Recycling waste is very important to me.\' → She told to me that recycling waste was very important to her.', hint:'told …', answer:['She told me that recycling waste was very important to her.'], explain:'**told me** — без to.' },
+          { type:'gap', q:'\'I\'m going to meet a group of activists.\' → He told me that he met a group of activists.', hint:'going to', answer:['He told me that he was going to meet a group of activists.'], explain:'**was going to meet**' },
+          { type:'gap', q:'\'Maja called me.\' → He said that Maja has called him.', hint:'past perfect', answer:['He said that Maja had called him.'], explain:'**had called**' },
+          { type:'gap', q:'\'We\'ll meet you.\' → They told us that they will meet us.', hint:'would', answer:['They told us that they would meet us.'], explain:'**would meet**' },
+          { type:'gap', q:'\'I\'ll see you at the party, Matt.\' → She told Matt that she will see him at the party.', hint:'would', answer:['She told Matt that she would see him at the party.'], explain:'**would see**' },
+          { type:'gap', q:'\'I can collect the documents.\' → She told to her manager that she could collect the documents.', hint:'told …', answer:['She told her manager that she could collect the documents.'], explain:'**told her manager** — без to.' }
+        ]
+      },
+      {
+        title: 'Лексика: соціальні проблеми',
+        intro: 'Впиши слово: activists, campaign, charity, collect, donate, levels, pollution, recycle, waste.',
+        items: [
+          { type:'gap', q:'Big companies should ___ money to protect the environment.', hint:'', answer:['donate'], explain:'**donate** money' },
+          { type:'gap', q:'It\'s important that ___ campaign for social change.', hint:'', answer:['activists'], explain:'**activists**' },
+          { type:'gap', q:'I admire people who ___ money for charity.', hint:'', answer:['collect'], explain:'**collect** money' },
+          { type:'gap', q:'There should be a law that makes people ___ their waste.', hint:'', answer:['recycle'], explain:'**recycle** their waste' },
+          { type:'gap', q:'There are high levels of ___ because we buy too many things.', hint:'', answer:['pollution'], explain:'levels of **pollution**' },
+          { type:'gap', q:'We need to organise a ___ to stop people dropping rubbish.', hint:'', answer:['campaign'], explain:'a **campaign**' },
+          { type:'gap', q:'I give £10 to a local ___ each month.', hint:'', answer:['charity'], explain:'**charity**' },
+          { type:'gap', q:'Schoolchildren removed ___ from the beach.', hint:'', answer:['waste','rubbish'], explain:'**waste**' }
+        ]
+      },
+      {
+        title: 'Лексика: довкілля',
+        intro: 'Як у Vocabulary Bank: обери правильне.',
+        items: [
+          { type:'choice', q:'By 2070, there will probably be no oil, but there will be other ___.', options:['climate change','factory smoke','natural resources'], answer:2, explain:'**natural resources**' },
+          { type:'choice', q:'The terrible forest fires in California are an example of a ___.', options:['natural resource','natural disaster','rainforest'], answer:1, explain:'**natural disaster**' },
+          { type:'choice', q:'Many natural disasters are happening because of ___.', options:['rubbish','public transport','climate change'], answer:2, explain:'**climate change**' },
+          { type:'choice', q:'One example of air pollution is ___.', options:['natural resources','factory smoke','rainforests'], answer:1, explain:'**factory smoke**' },
+          { type:'choice', q:'The environment is cleaner when people pick up their ___.', options:['factory smoke','public transport','rubbish'], answer:2, explain:'**rubbish**' },
+          { type:'choice', q:'I was late because I spent half an hour in a ___.', options:['traffic jam','climate change','public transport'], answer:0, explain:'**traffic jam**' },
+          { type:'choice', q:'Let\'s take public ___ rather than drive.', options:['transport','traffic','smoke'], answer:0, explain:'**public transport**' }
+        ]
+      },
+      {
+        title: 'Повторення уроку: онлайн-коментар',
+        intro: 'Проблема чи рішення? Обери правильну фразу.',
+        items: [
+          { type:'choice', q:'___ the beach has become polluted.', options:['The problem is that','One idea is to'], answer:0, explain:'Проблема: **The problem is that…**' },
+          { type:'choice', q:'___ organise groups of young people to clean the beach.', options:['Unfortunately,','One idea is to'], answer:1, explain:'Рішення: **One idea is to…**' },
+          { type:'choice', q:'Another suggestion ___ ask the local government for more rubbish bins.', options:['is to','is that'], answer:0, explain:'**Another suggestion is to** + дієслово.' },
+          { type:'choice', q:'It would also be good ___ a recycling project.', options:['to start','starting'], answer:0, explain:'**It would also be good to** + дієслово.' },
+          { type:'choice', q:'___, people leave a lot of plastic and cans.', options:['Unfortunately','We could'], answer:0, explain:'**Unfortunately** — вводить проблему.' },
+          { type:'choice', q:'___ build a skatepark for teenagers.', options:['We could','The issue is'], answer:0, explain:'**We could** + дієслово — рішення.' }
+        ]
+      }
+    ],
+    speaking: {
+      intro: 'Відповідай уголос повними реченнями. Для переказу використовуй said / told me that…',
+      questions: [
+        'What problems are there in your town or city? What changes could improve them?',
+        'Do you have problems with rubbish, traffic jams or pollution where you live?',
+        'Do you recycle? What do you recycle?',
+        'Have you ever donated money or collected money for charity?',
+        'Do you know any young activists or campaigns in the news?',
+        'What community projects happen where you live? What projects are needed?',
+        'Plan a campaign: what is the issue, what is your goal, who will help you?',
+        'Report a conversation you had this week: My friend told me that … / She said that …'
+      ],
+      phrases: [
+        'The problem is that …',
+        'Unfortunately, …',
+        'One idea is to …',
+        'It would also be good to …',
+        'I agree that big companies should …',
+        'My friend told me that he was going to …'
+      ]
+    }
+  }
+  ,
+  {
+    level: 'B1+',
+    lesson: '2C',
+    title: 'B1+ · 2C That\'s annoying!',
+    rules: [
+      {
+        title: 'Фрази: що мене дратує',
+        text: 'Після цих фраз часто йде **when + речення**.',
+        examples: [
+          '**I can\'t stand it / I can\'t bear it** *when people are late.*',
+          '**It really annoys me / It gets on my nerves** *when the bus doesn\'t come.*',
+          '**It bugs me / It drives me crazy (nuts, mad)** *when …* — розмовні.',
+          '**Don\'t get me started on** *people who never say thank you!*',
+          'Не забувай **it**: ❌ *I can\'t stand when …* → ✅ *I can\'t stand **it** when …*'
+        ]
+      },
+      {
+        title: 'Замість when: relative clause або -ing',
+        text: 'Можна одразу назвати людей чи дію.',
+        examples: [
+          '*Children **who** misbehave in restaurants really bug me.*',
+          '*I can\'t stand people **shortening** my name.*',
+          '*It gets on my nerves **— people talking** in the cinema.*'
+        ]
+      },
+      {
+        title: 'always / constantly / forever + continuous',
+        text: '**Present (або past) continuous** з **always, constantly, continually, forever** — про звичку, яка дратує.',
+        examples: [
+          '*You\'re **always losing** your keys!*',
+          '*My dad\'s **forever complaining** about the noise.*',
+          '*Our old car **was continually breaking** down.*',
+          'Іноді — позитивно: *Babies are so cute. They\'re **constantly laughing**!*'
+        ]
+      },
+      {
+        title: 'Як відреагувати',
+        text: 'Погодитися чи ні.',
+        examples: [
+          '**Згоден:** *Yes, so annoying! / Yes, that annoys me, too. / Yes, I hate that, too. / That gets on my nerves, too.*',
+          '**Не згоден:** *I don\'t mind that. / That doesn\'t bother me.*'
+        ]
+      }
+    ],
+    sections: [
+      {
+        title: 'Лексика: pet hates',
+        intro: 'Обери правильне слово.',
+        items: [
+          { type:'choice', q:'If you want to buy tickets, you\'ll need to ___ the queue over there.', options:['join','jump','lift'], answer:0, explain:'**join the queue** — стати в чергу.' },
+          { type:'choice', q:'It\'s so rude when people ___ the queue!', options:['join','jump','get'], answer:1, explain:'**jump the queue** — пролізти без черги.' },
+          { type:'choice', q:'Why do some people ___ litter in the park?', options:['drop','lift','behave'], answer:0, explain:'**drop litter**.' },
+          { type:'choice', q:'I hate it when people stand in the doorway and don\'t get out of my ___.', options:['road','way','path'], answer:1, explain:'**get out of the way**.' },
+          { type:'choice', q:'You need to get up earlier. You\'re always in a ___ in the morning.', options:['rush','problem','queue'], answer:0, explain:'**in a rush / in a hurry**.' },
+          { type:'choice', q:'So many people just ___ the public announcements.', options:['hear','ignore','reply'], answer:1, explain:'**ignore** — не звертати уваги.' },
+          { type:'choice', q:'The children behaved really ___ at the party — I was proud of them.', options:['well','rude','good'], answer:0, explain:'**behave well / badly** — прислівник.' },
+          { type:'choice', q:'Max is always ___ with someone on the phone. So loud!', options:['annoying','arguing','reacting'], answer:1, explain:'**argue with someone**.' },
+          { type:'choice', q:'Someone fell over, but nobody ___ to the situation.', options:['reacted','replied','ignored'], answer:0, explain:'**react to a situation**.' }
+        ]
+      },
+      {
+        title: 'Лексика: впиши слово',
+        intro: 'Слова: hurry, way, jump, badly, react, rude.',
+        items: [
+          { type:'gap', q:'I hate it when I\'m in a ___ and people walk really slowly.', hint:'1 слово', answer:['hurry'], explain:'**in a hurry**.' },
+          { type:'gap', q:'Tourists with selfie sticks always get in the ___.', hint:'1 слово', answer:['way'], explain:'**get in the way**.' },
+          { type:'gap', q:'It bugs me when people ___ the queue at the bus stop.', hint:'1 слово', answer:['jump'], explain:'**jump the queue**.' },
+          { type:'gap', q:'I can\'t stand it when children behave ___ in restaurants.', hint:'1 слово', answer:['badly'], explain:'**behave badly**.' },
+          { type:'gap', q:'… and their parents don\'t ___ at all!', hint:'1 слово', answer:['react'], explain:'**react** — реагувати.' },
+          { type:'gap', q:'Talking on the phone during a film is so ___.', hint:'грубо', answer:['rude'], explain:'**rude**.' }
+        ]
+      },
+      {
+        title: 'Фрази: що мене дратує',
+        intro: 'Обери правильний варіант.',
+        items: [
+          { type:'choice', q:'I can\'t ___ it when people eat with their mouths open.', options:['stand','annoy','mind'], answer:0, explain:'**I can\'t stand it when …**' },
+          { type:'choice', q:'It really gets ___ my nerves.', options:['in','on','at'], answer:1, explain:'**get on my nerves**.' },
+          { type:'choice', q:'Loud phone calls on the bus ___ me crazy!', options:['make','drive','get'], answer:1, explain:'**drive me crazy**.' },
+          { type:'choice', q:'And don\'t get me ___ on people who leave dirty dishes!', options:['started','starting','start'], answer:0, explain:'**Don\'t get me started on …**' },
+          { type:'choice', q:'— People who chew gum loudly! — Yes, ___ annoying!', options:['so','such','too'], answer:0, explain:'**So annoying!**' },
+          { type:'choice', q:'— Noisy neighbours? — Oh, that doesn\'t ___ me.', options:['bother','mind','stand'], answer:0, explain:'**That doesn\'t bother me.**' },
+          { type:'choice', q:'Which sentence is correct?', options:['I can\'t bear when the train is late.','I can\'t bear it when the train is late.'], answer:1, explain:'Потрібне **it**.' },
+          { type:'choice', q:'Which is informal?', options:['It really annoys me.','It bugs me.'], answer:1, explain:'**It bugs me / It drives me nuts** — розмовні.' }
+        ]
+      },
+      {
+        title: 'Граматика: always / constantly / forever',
+        intro: 'Обери форму, яка показує роздратування.',
+        items: [
+          { type:'choice', q:'My flatmate ___ his dirty dishes in the sink!', options:['always leaves','is always leaving'], answer:1, explain:'Дратує → **is always leaving**.' },
+          { type:'choice', q:'You ___ my charger without asking!', options:['are constantly taking','constantly take are'], answer:0, explain:'**are constantly taking**.' },
+          { type:'choice', q:'My old laptop ___ down. I was so happy to get a new one.', options:['was continually breaking','is continually breaking'], answer:0, explain:'Минуле → **was continually breaking**.' },
+          { type:'choice', q:'Oh no, I\'ve lost my earring again! I\'m ___ that.', options:['usually doing','always doing'], answer:1, explain:'**always** + continuous (не usually).' },
+          { type:'choice', q:'This light ___. It\'s so annoying!', options:['is constantly buzzing','constantly is buzz'], answer:0, explain:'**is constantly buzzing**.' }
+        ]
+      },
+      {
+        title: 'Граматика: виправ помилку',
+        intro: 'Напиши правильне слово.',
+        items: [
+          { type:'gap', q:'It gets ___ nerves when people play loud music. (виправ: It gets my nerves)', hint:'2 слова', answer:['on my'], explain:'**gets on my nerves**.' },
+          { type:'gap', q:'The guy next door is continually ___ along to his favourite songs.', hint:'sing', answer:['singing'], explain:'**is continually singing**.' },
+          { type:'gap', q:'This noise ___ me mad. (не is drives)', hint:'drive', answer:['drives'], explain:'**drives me mad**.' },
+          { type:'gap', q:'— It\'s constantly buzzing. — It doesn\'t ___ me. I\'ve stopped noticing.', hint:'1 слово', answer:['bother'], explain:'**It doesn\'t bother me.**' },
+          { type:'gap', q:'My brother is ___ complaining about his job.', hint:'вічно', answer:['forever','always','constantly'], explain:'**forever / always / constantly**.' },
+          { type:'gap', q:'And don\'t ___ me started on broken zips!', hint:'1 слово', answer:['get'], explain:'**Don\'t get me started on …**' }
+        ]
+      },
+      {
+        title: 'Діалог: доповни',
+        intro: 'Слова: bear, bugs, checking, crazy, forever, it, nerves, so.',
+        items: [
+          { type:'gap', q:'A: I can\'t ___ it when I\'m with a friend and they keep looking at their phone.', hint:'1 слово', answer:['bear','stand'], explain:'**I can\'t bear it when …**' },
+          { type:'gap', q:'B: Yes, it really ___ me, too.', hint:'1 слово', answer:['bugs','annoys'], explain:'**It bugs me**.' },
+          { type:'gap', q:'B: Last night my friend was constantly ___ her messages.', hint:'1 слово', answer:['checking'], explain:'**was constantly checking**.' },
+          { type:'gap', q:'A: That\'s ___ annoying!', hint:'1 слово', answer:['so'], explain:'**So annoying!**' },
+          { type:'gap', q:'A: And it drives me ___ when people photograph their food at dinner.', hint:'1 слово', answer:['crazy','mad','nuts'], explain:'**drives me crazy**.' },
+          { type:'gap', q:'B: My friend\'s ___ posting photos of her meals.', hint:'вічно', answer:['forever','always','constantly'], explain:'**She\'s forever posting …**' },
+          { type:'gap', q:'B: It really gets on my ___!', hint:'1 слово', answer:['nerves'], explain:'**gets on my nerves**.' },
+          { type:'gap', q:'A: I can\'t stand ___, either.', hint:'1 слово', answer:['it','that'], explain:'**I can\'t stand it**.' }
+        ]
+      }
+    ],
+    speaking: {
+      intro: 'Відповідай уголос, 1–2 хвилини на питання. Вживай фрази з уроку й always / constantly / forever + -ing.',
+      questions: [
+        'What\'s your biggest pet hate about people\'s behaviour in public?',
+        'What annoys you about people on public transport?',
+        'Talk about three things that annoy you on social media.',
+        'What gets on your nerves in a cinema or a restaurant?',
+        'Have you ever had a neighbour or flatmate who was always doing something annoying? What was it?',
+        'What annoys you on online video calls?',
+        'What bad habits do you have that might annoy other people?',
+        'Which "pet hates" don\'t bother you at all? Why not?'
+      ],
+      phrases: [
+        'I can\'t stand it when …',
+        'It really gets on my nerves when …',
+        'It drives me crazy when …',
+        'Don\'t get me started on …!',
+        'He\'s always / forever …ing …',
+        'Yes, so annoying! / That annoys me, too.',
+        'I don\'t mind that. / That doesn\'t bother me.'
+      ]
+    }
   }
 ];
 
@@ -151,7 +2845,7 @@ function findLessonReview(lessonTitle, studentLevel){
   const m = t.match(/(?:^|[^A-Z0-9])(\d{1,2}[A-E])(?![A-Z0-9])/);
   if(!m) return null;
   const same = LESSON_REVIEWS.filter(r => r.lesson.toUpperCase() === m[1]);
-  const lv = (t.match(/(?:^|[^A-Z0-9])([ABC][12])(?![0-9])/) || String(studentLevel || '').toUpperCase().match(/([ABC][12])/) || [])[1];
+  const lv = (t.match(/(?:^|[^A-Z0-9])([ABC][12]\+?)(?![0-9])/) || String(studentLevel || '').toUpperCase().match(/([ABC][12]\+?)/) || [])[1];
   if(lv) return same.find(r => r.level.toUpperCase() === lv) || null;
   return same.length === 1 ? same[0] : null;
 }
