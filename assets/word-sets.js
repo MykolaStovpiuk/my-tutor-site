@@ -5605,6 +5605,375 @@ const WORD_SETS = [
       }
     ]
   }
+  ,
+  {
+    "level": "A2",
+    "lesson": "4A",
+    "title": "A2 · 4A What a decade!",
+    "parts": [
+      {
+        "title": "Часові вирази (time phrases)",
+        "words": [
+          {
+            "en": "in 2010",
+            "ua": "у 2010 році",
+            "example": "The first Instagram photo was in 2010."
+          },
+          {
+            "en": "in the summer",
+            "ua": "влітку",
+            "example": "We were at the sea in the summer."
+          },
+          {
+            "en": "on 16 July",
+            "ua": "16 липня",
+            "example": "It was on 16 July."
+          },
+          {
+            "en": "on Saturday",
+            "ua": "у суботу",
+            "example": "There was a big party on Saturday."
+          },
+          {
+            "en": "after the lesson",
+            "ua": "після уроку",
+            "example": "We were at the café after the lesson."
+          },
+          {
+            "en": "this morning",
+            "ua": "сьогодні вранці",
+            "example": "I was very tired this morning."
+          },
+          {
+            "en": "last night",
+            "ua": "минулої ночі / учора ввечері",
+            "example": "Last night I was at a concert."
+          },
+          {
+            "en": "last weekend",
+            "ua": "минулих вихідних",
+            "example": "Last weekend, I was at home."
+          },
+          {
+            "en": "a week ago",
+            "ua": "тиждень тому",
+            "example": "I was in Lviv a week ago."
+          },
+          {
+            "en": "a long time ago",
+            "ua": "давно",
+            "example": "It feels like a long time ago."
+          },
+          {
+            "en": "yesterday",
+            "ua": "учора",
+            "example": "Were you at work yesterday?"
+          },
+          {
+            "en": "decade",
+            "ua": "десятиліття",
+            "example": "Her album was the bestselling album of the decade."
+          }
+        ]
+      },
+      {
+        "title": "Дати (dates)",
+        "words": [
+          {
+            "en": "the first of January",
+            "ua": "перше січня",
+            "example": "My birthday is on the first of January."
+          },
+          {
+            "en": "the tenth of June",
+            "ua": "десяте червня",
+            "example": "10/06 is the tenth of June."
+          },
+          {
+            "en": "twenty ten",
+            "ua": "дві тисячі десятий (рік)",
+            "example": "In twenty ten I was a student."
+          },
+          {
+            "en": "nineteen ninety-eight",
+            "ua": "тисяча дев'ятсот дев'яносто восьмий",
+            "example": "She was born in nineteen ninety-eight."
+          },
+          {
+            "en": "February",
+            "ua": "лютий",
+            "example": "It was cold in February."
+          },
+          {
+            "en": "August",
+            "ua": "серпень",
+            "example": "We were on holiday in August."
+          },
+          {
+            "en": "twelfth",
+            "ua": "дванадцятий",
+            "example": "Today is the twelfth of May."
+          },
+          {
+            "en": "twentieth",
+            "ua": "двадцятий",
+            "example": "It was the twentieth of March."
+          }
+        ]
+      }
+    ]
+  }
+  ,
+  {
+    "level": "A2",
+    "lesson": "4C",
+    "title": "A2 · 4C Where can I get it?",
+    "parts": [
+      {
+        "title": "Магазини (shops)",
+        "words": [
+          {
+            "en": "baker's",
+            "ua": "пекарня",
+            "example": "You can buy fresh bread at the baker's."
+          },
+          {
+            "en": "bookshop",
+            "ua": "книгарня",
+            "example": "Is there a bookshop near here?"
+          },
+          {
+            "en": "butcher's",
+            "ua": "м'ясна крамниця",
+            "example": "What can you get at a butcher's? You can get lamb."
+          },
+          {
+            "en": "clothes shop",
+            "ua": "магазин одягу",
+            "example": "She needs to find a clothes shop."
+          },
+          {
+            "en": "department store",
+            "ua": "універмаг",
+            "example": "You can buy everything in a department store."
+          },
+          {
+            "en": "dry cleaner's",
+            "ua": "хімчистка",
+            "example": "Take your suit to the dry cleaner's."
+          },
+          {
+            "en": "electronics shop",
+            "ua": "магазин електроніки",
+            "example": "I need a phone charger from an electronics shop."
+          },
+          {
+            "en": "greengrocer's",
+            "ua": "овочева крамниця",
+            "example": "I buy fruit at the greengrocer's."
+          },
+          {
+            "en": "pharmacy",
+            "ua": "аптека",
+            "example": "Get some painkillers at the pharmacy."
+          },
+          {
+            "en": "stationer's",
+            "ua": "канцтовари",
+            "example": "You can get pens at the stationer's."
+          },
+          {
+            "en": "shoe shop",
+            "ua": "взуттєвий магазин",
+            "example": "There's a good shoe shop near here."
+          },
+          {
+            "en": "sports shop",
+            "ua": "спортивний магазин",
+            "example": "I bought trainers at the sports shop."
+          }
+        ]
+      },
+      {
+        "title": "У магазині (shopping)",
+        "words": [
+          {
+            "en": "Could you help me",
+            "ua": "Чи не могли б ви мені допомогти?",
+            "example": "Excuse me. Could you help me?"
+          },
+          {
+            "en": "Do you sell",
+            "ua": "Чи продаєте ви…?",
+            "example": "Do you sell phone chargers for this phone?"
+          },
+          {
+            "en": "How much is it",
+            "ua": "Скільки це коштує?",
+            "example": "I like this bag. How much is it?"
+          },
+          {
+            "en": "I'll take it",
+            "ua": "Я візьму це",
+            "example": "Good, I'll take it."
+          },
+          {
+            "en": "pay by card",
+            "ua": "платити карткою",
+            "example": "Can I pay by card?"
+          },
+          {
+            "en": "receipt",
+            "ua": "чек",
+            "example": "Could I have a receipt, please?"
+          },
+          {
+            "en": "try it on",
+            "ua": "приміряти",
+            "example": "Can I try it on?"
+          },
+          {
+            "en": "changing rooms",
+            "ua": "примірочні",
+            "example": "Where are the changing rooms?"
+          },
+          {
+            "en": "What size are you",
+            "ua": "Який у вас розмір?",
+            "example": "What size are you? I'm a medium."
+          },
+          {
+            "en": "in a different colour",
+            "ua": "іншого кольору",
+            "example": "Have you got it in a different colour?"
+          },
+          {
+            "en": "painkillers",
+            "ua": "знеболювальні",
+            "example": "I have a terrible headache. I need some painkillers."
+          },
+          {
+            "en": "I'll leave it",
+            "ua": "Я не буду брати",
+            "example": "It's not right. I'll leave it, thank you."
+          }
+        ]
+      }
+    ]
+  }
+  ,
+  {
+    "level": "A2",
+    "lesson": "4D",
+    "title": "A2 · 4D Sakura time",
+    "parts": [
+      {
+        "title": "Погода й пори року (weather and seasons)",
+        "words": [
+          {
+            "en": "spring",
+            "ua": "весна",
+            "example": "Many people's favourite season is spring."
+          },
+          {
+            "en": "summer",
+            "ua": "літо",
+            "example": "It's usually hot in summer."
+          },
+          {
+            "en": "autumn",
+            "ua": "осінь",
+            "example": "I think you should come in autumn."
+          },
+          {
+            "en": "winter",
+            "ua": "зима",
+            "example": "They shouldn't come in winter."
+          },
+          {
+            "en": "season",
+            "ua": "пора року",
+            "example": "What's your favourite season? Why?"
+          },
+          {
+            "en": "sunny",
+            "ua": "сонячно",
+            "example": "It's sunny today."
+          },
+          {
+            "en": "cloudy",
+            "ua": "хмарно",
+            "example": "It's cloudy, but it isn't cold."
+          },
+          {
+            "en": "rainy",
+            "ua": "дощово",
+            "example": "Autumn here is often rainy."
+          },
+          {
+            "en": "windy",
+            "ua": "вітряно",
+            "example": "It's very windy by the sea."
+          },
+          {
+            "en": "snow",
+            "ua": "сніг",
+            "example": "There's a lot of snow in the mountains."
+          },
+          {
+            "en": "warm clothes",
+            "ua": "теплий одяг",
+            "example": "You should bring some warm clothes."
+          },
+          {
+            "en": "weather forecast",
+            "ua": "прогноз погоди",
+            "example": "Check the weather forecast before you go."
+          }
+        ]
+      },
+      {
+        "title": "Слова з уроку (sakura)",
+        "words": [
+          {
+            "en": "cherry blossom",
+            "ua": "цвіт вишні",
+            "example": "People buy cherry blossom tea and cakes."
+          },
+          {
+            "en": "blossoms open",
+            "ua": "квіти розпускаються",
+            "example": "In spring the blossoms open on the cherry trees."
+          },
+          {
+            "en": "travel from south to north",
+            "ua": "рухатися з півдня на північ",
+            "example": "The blossoms travel from south to north."
+          },
+          {
+            "en": "traditional clothes",
+            "ua": "традиційний одяг",
+            "example": "Some women wear traditional clothes."
+          },
+          {
+            "en": "the best time to visit",
+            "ua": "найкращий час для відвідин",
+            "example": "When is the best time to visit Japan?"
+          },
+          {
+            "en": "tourists",
+            "ua": "туристи",
+            "example": "There aren't so many tourists at that time."
+          },
+          {
+            "en": "It depends",
+            "ua": "Залежить від…",
+            "example": "When should you come? Well, it depends."
+          }
+        ]
+      }
+    ]
+  }
 ];
 
 /* Ключ набору: «A2 6B» */
