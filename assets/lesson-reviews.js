@@ -7845,6 +7845,3035 @@ const LESSON_REVIEWS = [
       ]
     }
   }
+  ,
+  {
+    "level": "B1",
+    "lesson": "6A",
+    "title": "B1 · 6A The two Pablos",
+    "rules": [
+      {
+        "title": "used to",
+        "text": "Звички та стани в минулому, яких **вже немає**. used to + інфінітив без to.",
+        "examples": [
+          "*He **used to draw** at school.*",
+          "*I **used to live** in Paris.* (тепер не живу)"
+        ]
+      },
+      {
+        "title": "Заперечення і питання",
+        "text": "В запереченні та питанні — **use to** (без d), бо є did.",
+        "examples": [
+          "*I **didn't use to like** vegetables.*",
+          "***Did** you **use to play** an instrument?*"
+        ]
+      },
+      {
+        "title": "used to чи past simple?",
+        "text": "Одна дія в конкретний момент → тільки past simple.",
+        "examples": [
+          "*I **went** to Rome in 2019.* (не *used to go*)",
+          "*I **used to go** to Rome every summer.*"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "title": "Граматика: used to",
+        "intro": "Обери правильний варіант.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "Picasso ___ paint in many different styles.",
+            "options": [
+              "used to",
+              "use to",
+              "was used to"
+            ],
+            "answer": 0,
+            "explain": "Ствердження: **used to**."
+          },
+          {
+            "type": "choice",
+            "q": "I didn't ___ like classical music.",
+            "options": [
+              "use to",
+              "used to",
+              "using to"
+            ],
+            "answer": 0,
+            "explain": "Після didn't: **use to**."
+          },
+          {
+            "type": "choice",
+            "q": "___ you use to play an instrument?",
+            "options": [
+              "Did",
+              "Do",
+              "Were"
+            ],
+            "answer": 0,
+            "explain": "Питання з **Did**."
+          },
+          {
+            "type": "choice",
+            "q": "We ___ to Spain last summer.",
+            "options": [
+              "went",
+              "used to go",
+              "use to go"
+            ],
+            "answer": 0,
+            "explain": "Одна подія → **went**."
+          },
+          {
+            "type": "choice",
+            "q": "She used to ___ in a small village.",
+            "options": [
+              "live",
+              "lived",
+              "living"
+            ],
+            "answer": 0,
+            "explain": "used to + **інфінітив**."
+          },
+          {
+            "type": "choice",
+            "q": "My brother ___ have long hair, but now he's bald.",
+            "options": [
+              "used to",
+              "uses to",
+              "is used to"
+            ],
+            "answer": 0,
+            "explain": "Стан у минулому: **used to**."
+          }
+        ]
+      },
+      {
+        "title": "Граматика: допиши з used to",
+        "intro": "Використай дієслово в дужках з used to (стверджувальна, заперечна або питальна форма).",
+        "items": [
+          {
+            "type": "gap",
+            "q": "I ___ chocolate, but now I love it. (not / like)",
+            "hint": "",
+            "answer": [
+              "didn't use to like",
+              "did not use to like"
+            ],
+            "explain": "**didn't use to like**"
+          },
+          {
+            "type": "gap",
+            "q": "___ to school by bus when you were a child? (you / go)",
+            "hint": "",
+            "answer": [
+              "Did you use to go"
+            ],
+            "explain": "**Did you use to go** …?"
+          },
+          {
+            "type": "gap",
+            "q": "When I was a child, I ___ in the garden every day. (play)",
+            "hint": "",
+            "answer": [
+              "used to play"
+            ],
+            "explain": "**used to play**"
+          },
+          {
+            "type": "gap",
+            "q": "He ___ a lot of sport, but now he's lazy. (do)",
+            "hint": "",
+            "answer": [
+              "used to do"
+            ],
+            "explain": "**used to do**"
+          },
+          {
+            "type": "gap",
+            "q": "They ___ TV in the evenings — they read books. (not / watch)",
+            "hint": "",
+            "answer": [
+              "didn't use to watch",
+              "did not use to watch"
+            ],
+            "explain": "**didn't use to watch**"
+          }
+        ]
+      },
+      {
+        "title": "Лексика: мистецтво",
+        "intro": "Обери правильне слово.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "Casals was a great ___ — he played the cello all over the world.",
+            "options": [
+              "performer",
+              "painter",
+              "architect"
+            ],
+            "answer": 0,
+            "explain": "**performer** — виконавець."
+          },
+          {
+            "type": "choice",
+            "q": "Picasso produced thousands of works of ___.",
+            "options": [
+              "art",
+              "arts",
+              "artist"
+            ],
+            "answer": 0,
+            "explain": "**works of art**"
+          },
+          {
+            "type": "choice",
+            "q": "The show had hundreds of people in the ___.",
+            "options": [
+              "audience",
+              "studio",
+              "venue"
+            ],
+            "answer": 0,
+            "explain": "**audience** — глядачі."
+          },
+          {
+            "type": "choice",
+            "q": "He drew over fifty ___ before he chose the best design.",
+            "options": [
+              "sketches",
+              "recordings",
+              "subjects"
+            ],
+            "answer": 0,
+            "explain": "**sketches** — ескізи."
+          },
+          {
+            "type": "choice",
+            "q": "She danced in lots of famous ___ in Paris.",
+            "options": [
+              "venues",
+              "audiences",
+              "styles"
+            ],
+            "answer": 0,
+            "explain": "**venues** — місця проведення."
+          },
+          {
+            "type": "choice",
+            "q": "You can visit the artist's ___ and see where he worked.",
+            "options": [
+              "studio",
+              "audience",
+              "image"
+            ],
+            "answer": 0,
+            "explain": "**studio** — майстерня."
+          },
+          {
+            "type": "choice",
+            "q": "An ___ designs buildings.",
+            "options": [
+              "architect",
+              "composer",
+              "photographer"
+            ],
+            "answer": 0,
+            "explain": "**architect**"
+          }
+        ]
+      }
+    ],
+    "speaking": {
+      "intro": "Відповідай уголос. Використовуй used to / didn't use to.",
+      "questions": [
+        "What did you use to do in your free time when you were a child?",
+        "Did you use to play an instrument or draw?",
+        "What music did you use to listen to as a teenager?",
+        "What didn't you use to like, but you like now?",
+        "Who is your favourite artist, musician or photographer? Why?",
+        "When did you last go to an art gallery or a concert?"
+      ],
+      "phrases": [
+        "I used to …",
+        "I didn't use to …",
+        "When I was younger, …",
+        "Now I …",
+        "My favourite artist is …"
+      ]
+    }
+  }
+  ,
+  {
+    "level": "B1",
+    "lesson": "6B",
+    "title": "B1 · 6B Be creative",
+    "rules": [
+      {
+        "title": "Порівняльний ступінь",
+        "text": "Короткі прикметники: **-er + than**; довгі: **more … than**. Винятки: good → better, bad → worse, far → further.",
+        "examples": [
+          "*She's **taller than** me.*",
+          "*It's **more interesting than** the book.*"
+        ]
+      },
+      {
+        "title": "Найвищий ступінь",
+        "text": "**the -est** / **the most …**. Винятки: the best, the worst, the furthest.",
+        "examples": [
+          "*It's **the biggest** city in the country.*",
+          "*It's **the most creative** idea.*"
+        ]
+      },
+      {
+        "title": "as … as / less … than",
+        "text": "Однакові: **as + прикм. + as**. Не однакові: **not as … as**. Менше: **less … than**.",
+        "examples": [
+          "*He's **as tall as** his dad.*",
+          "*This film is**n't as good as** the first one.*",
+          "*It's **less expensive than** I thought.*"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "title": "Граматика: обери правильну форму",
+        "intro": "Обери правильний варіант.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "This painting is ___ than that one.",
+            "options": [
+              "more beautiful",
+              "beautifuller",
+              "most beautiful"
+            ],
+            "answer": 0,
+            "explain": "Довгий прикметник → **more beautiful**."
+          },
+          {
+            "type": "choice",
+            "q": "It's ___ restaurant in town.",
+            "options": [
+              "the best",
+              "the better",
+              "the most good"
+            ],
+            "answer": 0,
+            "explain": "good → **the best**."
+          },
+          {
+            "type": "choice",
+            "q": "My handwriting is ___ than yours.",
+            "options": [
+              "worse",
+              "badder",
+              "more bad"
+            ],
+            "answer": 0,
+            "explain": "bad → **worse**."
+          },
+          {
+            "type": "choice",
+            "q": "She's as creative ___ her sister.",
+            "options": [
+              "as",
+              "than",
+              "like"
+            ],
+            "answer": 0,
+            "explain": "**as … as**"
+          },
+          {
+            "type": "choice",
+            "q": "This book is ___ interesting than the film.",
+            "options": [
+              "less",
+              "least",
+              "fewer"
+            ],
+            "answer": 0,
+            "explain": "**less … than**"
+          },
+          {
+            "type": "choice",
+            "q": "It was ___ day of the year.",
+            "options": [
+              "the hottest",
+              "the hotest",
+              "the more hot"
+            ],
+            "answer": 0,
+            "explain": "hot → **the hottest** (подвоєння t)."
+          },
+          {
+            "type": "choice",
+            "q": "Today is ___ than yesterday.",
+            "options": [
+              "easier",
+              "more easy",
+              "easyer"
+            ],
+            "answer": 0,
+            "explain": "easy → **easier**."
+          }
+        ]
+      },
+      {
+        "title": "Граматика: допиши",
+        "intro": "Напиши правильну форму прикметника в дужках.",
+        "items": [
+          {
+            "type": "gap",
+            "q": "Learning to paint is ___ than I thought. (difficult)",
+            "hint": "",
+            "answer": [
+              "more difficult"
+            ],
+            "explain": "**more difficult**"
+          },
+          {
+            "type": "gap",
+            "q": "He's ___ person I know. (talented)",
+            "hint": "",
+            "answer": [
+              "the most talented"
+            ],
+            "explain": "**the most talented**"
+          },
+          {
+            "type": "gap",
+            "q": "My new phone isn't as ___ as my old one. (fast)",
+            "hint": "",
+            "answer": [
+              "fast"
+            ],
+            "explain": "**as fast as** — прикметник не змінюється."
+          },
+          {
+            "type": "gap",
+            "q": "Which is ___ city in the world? (big)",
+            "hint": "",
+            "answer": [
+              "the biggest"
+            ],
+            "explain": "**the biggest**"
+          },
+          {
+            "type": "gap",
+            "q": "I live ___ from school than you. (far)",
+            "hint": "",
+            "answer": [
+              "further",
+              "farther"
+            ],
+            "explain": "**further**"
+          }
+        ]
+      },
+      {
+        "title": "Лексика: творчість",
+        "intro": "Обери правильне слово (споріднені слова).",
+        "items": [
+          {
+            "type": "choice",
+            "q": "All you need is a little ___.",
+            "options": [
+              "imagination",
+              "imaginative",
+              "imagine"
+            ],
+            "answer": 0,
+            "explain": "Іменник → **imagination**."
+          },
+          {
+            "type": "choice",
+            "q": "He's a skilful and ___ cook.",
+            "options": [
+              "imaginative",
+              "imagination",
+              "imagine"
+            ],
+            "answer": 0,
+            "explain": "Прикметник → **imaginative**."
+          },
+          {
+            "type": "choice",
+            "q": "___ is perhaps the most important skill for the future.",
+            "options": [
+              "Creativity",
+              "Creative",
+              "Create"
+            ],
+            "answer": 0,
+            "explain": "Іменник → **Creativity**."
+          },
+          {
+            "type": "choice",
+            "q": "In what ways are you ___?",
+            "options": [
+              "talented",
+              "talent",
+              "talents"
+            ],
+            "answer": 0,
+            "explain": "Прикметник → **talented**."
+          },
+          {
+            "type": "choice",
+            "q": "Perhaps you are keen on ___.",
+            "options": [
+              "photography",
+              "photographic",
+              "photograph"
+            ],
+            "answer": 0,
+            "explain": "Заняття → **photography**."
+          },
+          {
+            "type": "choice",
+            "q": "You might not be very ___, but you can still be creative.",
+            "options": [
+              "artistic",
+              "art",
+              "artist"
+            ],
+            "answer": 0,
+            "explain": "Прикметник → **artistic**."
+          }
+        ]
+      },
+      {
+        "title": "Слова-зв'язки у відгуку",
+        "intro": "Обери правильне слово.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "The food was delicious, ___ the service was slow.",
+            "options": [
+              "although",
+              "because of",
+              "unless"
+            ],
+            "answer": 0,
+            "explain": "**although** — хоча."
+          },
+          {
+            "type": "choice",
+            "q": "Don't buy this album ___ you're already a fan.",
+            "options": [
+              "unless",
+              "although",
+              "because of"
+            ],
+            "answer": 0,
+            "explain": "**unless** — якщо не."
+          },
+          {
+            "type": "choice",
+            "q": "I would recommend it ___ the food.",
+            "options": [
+              "because of",
+              "although",
+              "while"
+            ],
+            "answer": 0,
+            "explain": "**because of** + іменник."
+          },
+          {
+            "type": "choice",
+            "q": "___ it is busy, the atmosphere is friendly.",
+            "options": [
+              "While",
+              "Unless",
+              "Because of"
+            ],
+            "answer": 0,
+            "explain": "**While** — хоча."
+          }
+        ]
+      }
+    ],
+    "speaking": {
+      "intro": "Відповідай уголос. Порівнюй: -er / more / the most / as … as.",
+      "questions": [
+        "In what ways are you creative?",
+        "Who is the most creative person you know?",
+        "Is it better to be talented or hard-working? Why?",
+        "Which is more creative: cooking, drawing or writing?",
+        "Describe a great restaurant, film or album you'd recommend.",
+        "Is your city more interesting than it was ten years ago?"
+      ],
+      "phrases": [
+        "I'm more … than …",
+        "The most creative person I know is …",
+        "It isn't as … as …",
+        "I would recommend it because of …",
+        "Although …, …"
+      ]
+    }
+  }
+  ,
+  {
+    "level": "B1",
+    "lesson": "6C",
+    "title": "B1 · 6C Why do you think that?",
+    "rules": [
+      {
+        "title": "Сильні прикметники",
+        "text": "Сильні прикметники вже означають «дуже»: з ними **absolutely / really**, а не *very*.",
+        "examples": [
+          "*very bad → **terrible**; very good → **fantastic***",
+          "*It was **absolutely fantastic**!* (не *very fantastic*)"
+        ]
+      },
+      {
+        "title": "Запитати думку і причину",
+        "text": "What did you think of …? / What makes you say that? / Why do you think that?",
+        "examples": [
+          "*— **What did you think of** the film? — **In my view**, it was terrible.*",
+          "*— **What makes you say that**? — **The reason is**, …*"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "title": "Лексика: сильний прикметник",
+        "intro": "Яке слово означає «дуже …»?",
+        "items": [
+          {
+            "type": "choice",
+            "q": "very big",
+            "options": [
+              "huge",
+              "tiny",
+              "essential"
+            ],
+            "answer": 0,
+            "explain": "**huge**"
+          },
+          {
+            "type": "choice",
+            "q": "very small",
+            "options": [
+              "tiny",
+              "huge",
+              "horrible"
+            ],
+            "answer": 0,
+            "explain": "**tiny**"
+          },
+          {
+            "type": "choice",
+            "q": "very interesting",
+            "options": [
+              "fascinating",
+              "terrible",
+              "essential"
+            ],
+            "answer": 0,
+            "explain": "**fascinating**"
+          },
+          {
+            "type": "choice",
+            "q": "very important",
+            "options": [
+              "essential",
+              "outstanding",
+              "tiny"
+            ],
+            "answer": 0,
+            "explain": "**essential**"
+          },
+          {
+            "type": "choice",
+            "q": "very difficult",
+            "options": [
+              "impossible",
+              "fantastic",
+              "huge"
+            ],
+            "answer": 0,
+            "explain": "**impossible**"
+          },
+          {
+            "type": "choice",
+            "q": "very good",
+            "options": [
+              "outstanding",
+              "horrible",
+              "tiny"
+            ],
+            "answer": 0,
+            "explain": "**outstanding / fantastic**"
+          },
+          {
+            "type": "choice",
+            "q": "very bad",
+            "options": [
+              "terrible",
+              "fascinating",
+              "essential"
+            ],
+            "answer": 0,
+            "explain": "**terrible / horrible**"
+          }
+        ]
+      },
+      {
+        "title": "Граматика: very чи absolutely?",
+        "intro": "Обери правильний варіант.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "The film was ___ fantastic!",
+            "options": [
+              "absolutely",
+              "very",
+              "a bit"
+            ],
+            "answer": 0,
+            "explain": "Сильний прикметник → **absolutely**."
+          },
+          {
+            "type": "choice",
+            "q": "The hotel was ___ good.",
+            "options": [
+              "very",
+              "absolutely",
+              "completely"
+            ],
+            "answer": 0,
+            "explain": "Звичайний прикметник → **very**."
+          },
+          {
+            "type": "choice",
+            "q": "The plot was ___ impossible to understand.",
+            "options": [
+              "absolutely",
+              "very",
+              "quite a bit"
+            ],
+            "answer": 0,
+            "explain": "**absolutely impossible**"
+          },
+          {
+            "type": "choice",
+            "q": "Their flat is ___ big.",
+            "options": [
+              "very",
+              "absolutely",
+              "totally"
+            ],
+            "answer": 0,
+            "explain": "big — звичайний → **very**."
+          },
+          {
+            "type": "choice",
+            "q": "The building is ___ huge.",
+            "options": [
+              "really",
+              "very",
+              "a little"
+            ],
+            "answer": 0,
+            "explain": "З сильними — **really / absolutely**."
+          }
+        ]
+      },
+      {
+        "title": "Фрази: думка і причина",
+        "intro": "Обери правильну фразу.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "— I didn't like it. — Really? ___",
+            "options": [
+              "What makes you say that?",
+              "In my view.",
+              "For me."
+            ],
+            "answer": 0,
+            "explain": "Питаємо про причину."
+          },
+          {
+            "type": "choice",
+            "q": "___ the new building? — I love it!",
+            "options": [
+              "What did you think of",
+              "What makes you",
+              "The reason is"
+            ],
+            "answer": 0,
+            "explain": "**What did you think of …?**"
+          },
+          {
+            "type": "choice",
+            "q": "___, it's a really new and exciting design.",
+            "options": [
+              "In my view",
+              "What makes you say that",
+              "Why do you"
+            ],
+            "answer": 0,
+            "explain": "**In my view** — на мою думку."
+          },
+          {
+            "type": "choice",
+            "q": "___, I don't like black and white photos.",
+            "options": [
+              "The reason is",
+              "What did you think",
+              "Why do you think"
+            ],
+            "answer": 0,
+            "explain": "**The reason is** — причина."
+          },
+          {
+            "type": "choice",
+            "q": "We disagree, but I suppose ___.",
+            "options": [
+              "we're all different",
+              "the reason is",
+              "what makes you say that"
+            ],
+            "answer": 0,
+            "explain": "**we're all different**"
+          }
+        ]
+      }
+    ],
+    "speaking": {
+      "intro": "Відповідай уголос. Використовуй сильні прикметники та фрази для думок.",
+      "questions": [
+        "What did you think of the last film you saw?",
+        "Describe a building in your city that you think is fantastic or horrible.",
+        "What's an essential thing you take on holiday?",
+        "Have you ever been to a fascinating museum or exhibition?",
+        "Talk about a piece of modern art. Do you like it? What makes you say that?"
+      ],
+      "phrases": [
+        "In my view, …",
+        "For me, …",
+        "I would say …",
+        "What makes you say that?",
+        "The reason is, …",
+        "It was absolutely …"
+      ]
+    }
+  }
+  ,
+  {
+    "level": "B1",
+    "lesson": "6D",
+    "title": "B1 · 6D An artist at work",
+    "rules": [
+      {
+        "title": "Present perfect + for / since",
+        "text": "Дія почалася в минулому і **триває зараз**. **for** + період, **since** + момент.",
+        "examples": [
+          "*I**'ve lived** here **for** eighteen years.*",
+          "*He**'s worked** here **since** 2021.*"
+        ]
+      },
+      {
+        "title": "yet / already / just",
+        "text": "**yet** — в запереченнях і питаннях (в кінці). **already** — вже. **just** — щойно.",
+        "examples": [
+          "*Rosa **hasn't arrived yet**.*",
+          "*Have you finished **yet**?*",
+          "*I**'ve already** seen it.*"
+        ]
+      },
+      {
+        "title": "How long …?",
+        "text": "Питання про тривалість: **How long have you …?**",
+        "examples": [
+          "***How long have you known** her? — **For** ten years.*"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "title": "Граматика: for чи since?",
+        "intro": "Обери правильне слово.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "I've known her ___ ten years.",
+            "options": [
+              "for",
+              "since",
+              "yet"
+            ],
+            "answer": 0,
+            "explain": "Період → **for**."
+          },
+          {
+            "type": "choice",
+            "q": "He's worked here ___ 2021.",
+            "options": [
+              "since",
+              "for",
+              "yet"
+            ],
+            "answer": 0,
+            "explain": "Момент → **since**."
+          },
+          {
+            "type": "choice",
+            "q": "We've lived in this flat ___ last summer.",
+            "options": [
+              "since",
+              "for",
+              "already"
+            ],
+            "answer": 0,
+            "explain": "Момент → **since**."
+          },
+          {
+            "type": "choice",
+            "q": "She's been an artist ___ a long time.",
+            "options": [
+              "for",
+              "since",
+              "just"
+            ],
+            "answer": 0,
+            "explain": "Період → **for**."
+          },
+          {
+            "type": "choice",
+            "q": "I haven't seen him ___ Monday.",
+            "options": [
+              "since",
+              "for",
+              "yet"
+            ],
+            "answer": 0,
+            "explain": "Момент → **since**."
+          },
+          {
+            "type": "choice",
+            "q": "They've had their dog ___ three months.",
+            "options": [
+              "for",
+              "since",
+              "already"
+            ],
+            "answer": 0,
+            "explain": "Період → **for**."
+          }
+        ]
+      },
+      {
+        "title": "Граматика: допиши",
+        "intro": "Допиши present perfect або for / since / yet.",
+        "items": [
+          {
+            "type": "gap",
+            "q": "Rosa hasn't arrived ___.",
+            "hint": "",
+            "answer": [
+              "yet"
+            ],
+            "explain": "**yet** — в кінці заперечення."
+          },
+          {
+            "type": "gap",
+            "q": "How long ___ you lived in Berlin?",
+            "hint": "",
+            "answer": [
+              "have"
+            ],
+            "explain": "**How long have you …?**"
+          },
+          {
+            "type": "gap",
+            "q": "I ___ this artist for years. (know)",
+            "hint": "",
+            "answer": [
+              "'ve known",
+              "have known"
+            ],
+            "explain": "**'ve known**"
+          },
+          {
+            "type": "gap",
+            "q": "He ___ in this studio since 2015. (work)",
+            "hint": "",
+            "answer": [
+              "'s worked",
+              "has worked"
+            ],
+            "explain": "**has worked**"
+          },
+          {
+            "type": "gap",
+            "q": "Have you finished the sketch ___?",
+            "hint": "",
+            "answer": [
+              "yet"
+            ],
+            "explain": "**yet** — в питанні."
+          },
+          {
+            "type": "gap",
+            "q": "I've been interested in art ___ I was a child.",
+            "hint": "",
+            "answer": [
+              "since"
+            ],
+            "explain": "**since** + момент."
+          }
+        ]
+      },
+      {
+        "title": "Лексика: художник і нагорода",
+        "intro": "Обери правильне слово.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "He is one of the top ___ artists — he works today.",
+            "options": [
+              "contemporary",
+              "ancient",
+              "traditional"
+            ],
+            "answer": 0,
+            "explain": "**contemporary** — сучасний."
+          },
+          {
+            "type": "choice",
+            "q": "Yinka likes to ___ his idea on paper first.",
+            "options": [
+              "sketch",
+              "nominate",
+              "deserve"
+            ],
+            "answer": 0,
+            "explain": "**sketch**"
+          },
+          {
+            "type": "choice",
+            "q": "I'd like to ___ my friend for the award.",
+            "options": [
+              "nominate",
+              "deserve",
+              "sketch"
+            ],
+            "answer": 0,
+            "explain": "**nominate**"
+          },
+          {
+            "type": "choice",
+            "q": "I think Marco ___ the award.",
+            "options": [
+              "deserves",
+              "nominates",
+              "sketches"
+            ],
+            "answer": 0,
+            "explain": "**deserves**"
+          },
+          {
+            "type": "choice",
+            "q": "She's a creative ___ — she's brilliant at everything.",
+            "options": [
+              "genius",
+              "sculpture",
+              "award"
+            ],
+            "answer": 0,
+            "explain": "**genius**"
+          }
+        ]
+      }
+    ],
+    "speaking": {
+      "intro": "Відповідай уголос. Використовуй present perfect з for / since.",
+      "questions": [
+        "How long have you lived in your town?",
+        "How long have you known your best friend?",
+        "How long have you studied English?",
+        "Is there anything you haven't done yet this week?",
+        "Who would you nominate for a 'creative genius' award? Why?"
+      ],
+      "phrases": [
+        "I've lived here for / since …",
+        "I've known … since …",
+        "I haven't … yet.",
+        "I'd like to nominate …",
+        "He / She deserves the award because …"
+      ]
+    }
+  }
+  ,
+  {
+    "level": "B1",
+    "lesson": "7A",
+    "title": "B1 · 7A Good tourists",
+    "rules": [
+      {
+        "title": "First conditional",
+        "text": "Реальна ситуація в майбутньому: **If + present, will + дієслово**.",
+        "examples": [
+          "*If you **travel** out of season, it **will be** cheaper.*",
+          "*If it **rains**, we**'ll stay** at home.*"
+        ]
+      },
+      {
+        "title": "Second conditional",
+        "text": "Уявна / малоймовірна ситуація: **If + past simple, would + дієслово**.",
+        "examples": [
+          "*If I **had** more money, I **would travel** more.*",
+          "*If I **were** you, I**'d book** a tour.*"
+        ]
+      },
+      {
+        "title": "Порядок частин",
+        "text": "Частини можна поміняти. Кома — тільки коли if на початку.",
+        "examples": [
+          "*I'd travel more **if** I had more money.*"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "title": "Граматика: first чи second conditional?",
+        "intro": "Обери правильний варіант.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "If you ___ out of season, you'll avoid the crowds.",
+            "options": [
+              "travel",
+              "travelled",
+              "will travel"
+            ],
+            "answer": 0,
+            "explain": "First conditional: **if + present**."
+          },
+          {
+            "type": "choice",
+            "q": "If I won the lottery, I ___ around the world.",
+            "options": [
+              "would travel",
+              "will travel",
+              "travel"
+            ],
+            "answer": 0,
+            "explain": "Second: **would travel**."
+          },
+          {
+            "type": "choice",
+            "q": "If it rains tomorrow, we ___ to the museum.",
+            "options": [
+              "'ll go",
+              "'d go",
+              "went"
+            ],
+            "answer": 0,
+            "explain": "Реальна ситуація → **'ll go**."
+          },
+          {
+            "type": "choice",
+            "q": "If I ___ you, I'd book the hotel now.",
+            "options": [
+              "were",
+              "am",
+              "will be"
+            ],
+            "answer": 0,
+            "explain": "**If I were you** — порада."
+          },
+          {
+            "type": "choice",
+            "q": "What would you do if you ___ lost in a foreign city?",
+            "options": [
+              "got",
+              "get",
+              "will get"
+            ],
+            "answer": 0,
+            "explain": "Second: **if + past**."
+          },
+          {
+            "type": "choice",
+            "q": "We won't find accommodation if we ___ book soon.",
+            "options": [
+              "don't",
+              "didn't",
+              "won't"
+            ],
+            "answer": 0,
+            "explain": "First: **if + present**."
+          }
+        ]
+      },
+      {
+        "title": "Граматика: допиши",
+        "intro": "Напиши правильну форму дієслова в дужках.",
+        "items": [
+          {
+            "type": "gap",
+            "q": "If I had more time, I ___ more countries. (visit)",
+            "hint": "",
+            "answer": [
+              "would visit",
+              "'d visit"
+            ],
+            "explain": "**would visit**"
+          },
+          {
+            "type": "gap",
+            "q": "If you respect local customs, people ___ friendlier. (be)",
+            "hint": "",
+            "answer": [
+              "will be",
+              "'ll be"
+            ],
+            "explain": "**will be**"
+          },
+          {
+            "type": "gap",
+            "q": "If I ___ rich, I'd live in a resort. (be)",
+            "hint": "",
+            "answer": [
+              "were",
+              "was"
+            ],
+            "explain": "**were / was**"
+          },
+          {
+            "type": "gap",
+            "q": "If we ___ early, we'll avoid the queues. (leave)",
+            "hint": "",
+            "answer": [
+              "leave"
+            ],
+            "explain": "**leave**"
+          },
+          {
+            "type": "gap",
+            "q": "She ___ go sightseeing if she wasn't so tired. (would)",
+            "hint": "",
+            "answer": [
+              "would",
+              "'d"
+            ],
+            "explain": "**would**"
+          }
+        ]
+      },
+      {
+        "title": "Лексика: подорожі",
+        "intro": "Обери правильне слово.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "Travel out of ___ when there are not so many tourists.",
+            "options": [
+              "season",
+              "order",
+              "date"
+            ],
+            "answer": 0,
+            "explain": "**out of season**"
+          },
+          {
+            "type": "choice",
+            "q": "I hate standing in ___.",
+            "options": [
+              "queues",
+              "customs",
+              "souvenirs"
+            ],
+            "answer": 0,
+            "explain": "**queues** — черги."
+          },
+          {
+            "type": "choice",
+            "q": "It's not easy to find cheap ___.",
+            "options": [
+              "accommodation",
+              "luggage",
+              "nightlife"
+            ],
+            "answer": 0,
+            "explain": "**accommodation** — житло."
+          },
+          {
+            "type": "choice",
+            "q": "You can't take all that ___ on the plane!",
+            "options": [
+              "luggage",
+              "check-in",
+              "resort"
+            ],
+            "answer": 0,
+            "explain": "**luggage** — багаж."
+          },
+          {
+            "type": "choice",
+            "q": "I'd like to buy a ___ to take home.",
+            "options": [
+              "souvenir",
+              "monument",
+              "queue"
+            ],
+            "answer": 0,
+            "explain": "**souvenir**"
+          },
+          {
+            "type": "choice",
+            "q": "It's important to respect local ___.",
+            "options": [
+              "customs",
+              "resorts",
+              "traffic jams"
+            ],
+            "answer": 0,
+            "explain": "**customs** — звичаї."
+          },
+          {
+            "type": "choice",
+            "q": "Is the ___ rate better here or in the hotel?",
+            "options": [
+              "exchange",
+              "change",
+              "money"
+            ],
+            "answer": 0,
+            "explain": "**exchange rate**"
+          }
+        ]
+      }
+    ],
+    "speaking": {
+      "intro": "Відповідай уголос. Використовуй first і second conditional.",
+      "questions": [
+        "What will you do if the weather is nice this weekend?",
+        "If you could go anywhere in the world, where would you go?",
+        "What makes a good tourist? What do bad tourists do?",
+        "Would you prefer a city break or a beach resort? Why?",
+        "What would you do if you lost your luggage?",
+        "What souvenirs do you usually buy?"
+      ],
+      "phrases": [
+        "If I …, I'll …",
+        "If I could …, I'd …",
+        "A good tourist …",
+        "I'd rather …",
+        "I'd probably …"
+      ]
+    }
+  }
+  ,
+  {
+    "level": "B1",
+    "lesson": "7B",
+    "title": "B1 · 7B Globetrotters",
+    "rules": [
+      {
+        "title": "Злічувані та незлічувані",
+        "text": "**a few / too many / not many** — зі злічуваними. **a bit of / too much / not much** — з незлічуваними.",
+        "examples": [
+          "*She knows **a few** actors.*",
+          "*I need **a bit of** help.*"
+        ]
+      },
+      {
+        "title": "Багато, достатньо, мало",
+        "text": "**plenty of / lots of** — з обома. **enough** — достатньо. **hardly any** — майже жодних.",
+        "examples": [
+          "*We have **plenty of** time.*",
+          "*There isn't **enough** time.*",
+          "*I have **hardly any** friends here.*"
+        ]
+      },
+      {
+        "title": "too much / too many",
+        "text": "**too** = більше, ніж треба (негатив).",
+        "examples": [
+          "*There's **too much** salt.*",
+          "*There are **too many** people.*"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "title": "Граматика: обери правильне слово",
+        "intro": "Обери правильний варіант.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "There are ___ people here. Let's go somewhere quieter.",
+            "options": [
+              "too many",
+              "too much",
+              "a bit of"
+            ],
+            "answer": 0,
+            "explain": "people — злічувані → **too many**."
+          },
+          {
+            "type": "choice",
+            "q": "There's ___ salt on this meat.",
+            "options": [
+              "too much",
+              "too many",
+              "a few"
+            ],
+            "answer": 0,
+            "explain": "salt — незлічуване → **too much**."
+          },
+          {
+            "type": "choice",
+            "q": "I need ___ help with my homework.",
+            "options": [
+              "a bit of",
+              "a few",
+              "many"
+            ],
+            "answer": 0,
+            "explain": "help — незлічуване → **a bit of**."
+          },
+          {
+            "type": "choice",
+            "q": "She knows ___ actors.",
+            "options": [
+              "a few",
+              "a bit of",
+              "much"
+            ],
+            "answer": 0,
+            "explain": "actors — злічувані → **a few**."
+          },
+          {
+            "type": "choice",
+            "q": "Don't worry, we have ___ time.",
+            "options": [
+              "plenty of",
+              "too many",
+              "a few"
+            ],
+            "answer": 0,
+            "explain": "**plenty of** — достатньо."
+          },
+          {
+            "type": "choice",
+            "q": "There isn't ___ room for everyone.",
+            "options": [
+              "enough",
+              "plenty",
+              "a few"
+            ],
+            "answer": 0,
+            "explain": "**enough**"
+          },
+          {
+            "type": "choice",
+            "q": "I have ___ friends here — maybe one or two.",
+            "options": [
+              "hardly any",
+              "plenty of",
+              "lots of"
+            ],
+            "answer": 0,
+            "explain": "**hardly any** — майже жодних."
+          }
+        ]
+      },
+      {
+        "title": "Лексика: нові враження",
+        "intro": "Обери правильне слово.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "A shop sold lots of fruits I'd never ___ of.",
+            "options": [
+              "heard",
+              "noticed",
+              "explored"
+            ],
+            "answer": 0,
+            "explain": "**heard of**"
+          },
+          {
+            "type": "choice",
+            "q": "I ___ across a few lovely cafés.",
+            "options": [
+              "came",
+              "went",
+              "got"
+            ],
+            "answer": 0,
+            "explain": "**came across** — натрапив."
+          },
+          {
+            "type": "choice",
+            "q": "I ___ the town on my first day.",
+            "options": [
+              "explored",
+              "expected",
+              "accepted"
+            ],
+            "answer": 0,
+            "explain": "**explored**"
+          },
+          {
+            "type": "choice",
+            "q": "I'd ___ to be lonely, but I wasn't.",
+            "options": [
+              "expected",
+              "explored",
+              "realised"
+            ],
+            "answer": 0,
+            "explain": "**expected**"
+          },
+          {
+            "type": "choice",
+            "q": "The locals ___ me and I made friends.",
+            "options": [
+              "accepted",
+              "explored",
+              "noticed"
+            ],
+            "answer": 0,
+            "explain": "**accepted**"
+          }
+        ]
+      },
+      {
+        "title": "Лексика: природа",
+        "intro": "Обери правильне слово.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "Angel Falls is the biggest ___ in Venezuela.",
+            "options": [
+              "waterfall",
+              "valley",
+              "stream"
+            ],
+            "answer": 0,
+            "explain": "**waterfall**"
+          },
+          {
+            "type": "choice",
+            "q": "The Amazon is the world's largest ___.",
+            "options": [
+              "rainforest",
+              "seaside",
+              "coast"
+            ],
+            "answer": 0,
+            "explain": "**rainforest**"
+          },
+          {
+            "type": "choice",
+            "q": "The Alps are a famous mountain ___.",
+            "options": [
+              "range",
+              "valley",
+              "park"
+            ],
+            "answer": 0,
+            "explain": "**mountain range**"
+          },
+          {
+            "type": "choice",
+            "q": "We live at the bottom of a ___.",
+            "options": [
+              "valley",
+              "waterfall",
+              "stream"
+            ],
+            "answer": 0,
+            "explain": "**valley** — долина."
+          },
+          {
+            "type": "choice",
+            "q": "I used to go fishing by a small ___.",
+            "options": [
+              "stream",
+              "range",
+              "jungle"
+            ],
+            "answer": 0,
+            "explain": "**stream** — струмок."
+          },
+          {
+            "type": "choice",
+            "q": "I saw elephants in the Kruger National ___.",
+            "options": [
+              "Park",
+              "Range",
+              "Coast"
+            ],
+            "answer": 0,
+            "explain": "**National Park**"
+          }
+        ]
+      }
+    ],
+    "speaking": {
+      "intro": "Відповідай уголос. Використовуй a few, a bit of, plenty of, too many, enough.",
+      "questions": [
+        "Is there enough to do in your town? Are there too many tourists?",
+        "Would you like to live in another country? Where?",
+        "Describe a time you came across something surprising when travelling.",
+        "Do you prefer the coast, the countryside or the mountains?",
+        "What's the most beautiful natural place you've visited?"
+      ],
+      "phrases": [
+        "There are plenty of …",
+        "There aren't enough …",
+        "There are too many …",
+        "I came across …",
+        "I'd love to explore …"
+      ]
+    }
+  }
+  ,
+  {
+    "level": "B1",
+    "lesson": "7C",
+    "title": "B1 · 7C Recommendations",
+    "rules": [
+      {
+        "title": "Дати рекомендацію",
+        "text": "Сильні: **You absolutely have to … / You must … / Make sure you …**. М'якше: **You should definitely …**",
+        "examples": [
+          "***You absolutely have to** see the Great Wall.*",
+          "***Make sure you** try a pastel de nata.*",
+          "***Don't leave without** seeing the palace.*"
+        ]
+      },
+      {
+        "title": "Реагувати",
+        "text": "That sounds good / great. How exciting! / Thanks for the tip.",
+        "examples": [
+          "*— You must visit Trastevere. — **That sounds good**, thanks.*"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "title": "Лексика: опиши місце",
+        "intro": "Обери правильне слово.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "This ___ bridge is over 800 years old.",
+            "options": [
+              "ancient",
+              "modern",
+              "vibrant"
+            ],
+            "answer": 0,
+            "explain": "**ancient** — стародавній."
+          },
+          {
+            "type": "choice",
+            "q": "The streets are so ___ you can't drive down them.",
+            "options": [
+              "narrow",
+              "wide",
+              "huge"
+            ],
+            "answer": 0,
+            "explain": "**narrow** — вузький."
+          },
+          {
+            "type": "choice",
+            "q": "I love sitting in the park — it's so ___.",
+            "options": [
+              "peaceful",
+              "vibrant",
+              "narrow"
+            ],
+            "answer": 0,
+            "explain": "**peaceful** — спокійний."
+          },
+          {
+            "type": "choice",
+            "q": "Cross the narrow, ___ bridges.",
+            "options": [
+              "wooden",
+              "wide",
+              "famous"
+            ],
+            "answer": 0,
+            "explain": "**wooden** — дерев'яний."
+          },
+          {
+            "type": "choice",
+            "q": "Shanghai is a ___, exciting and modern city.",
+            "options": [
+              "vibrant",
+              "peaceful",
+              "ancient"
+            ],
+            "answer": 0,
+            "explain": "**vibrant** — яскравий, енергійний."
+          },
+          {
+            "type": "choice",
+            "q": "The river is 500 m ___.",
+            "options": [
+              "wide",
+              "narrow",
+              "long"
+            ],
+            "answer": 0,
+            "explain": "**wide** — широкий."
+          },
+          {
+            "type": "choice",
+            "q": "I prefer cities where the buildings are ___.",
+            "options": [
+              "colourful",
+              "historical",
+              "narrow"
+            ],
+            "answer": 0,
+            "explain": "**colourful** — барвисті."
+          }
+        ]
+      },
+      {
+        "title": "Фрази: рекомендації",
+        "intro": "Допиши пропущене слово.",
+        "items": [
+          {
+            "type": "gap",
+            "q": "You absolutely ___ to see the Great Wall.",
+            "hint": "",
+            "answer": [
+              "have"
+            ],
+            "explain": "**You absolutely have to**"
+          },
+          {
+            "type": "gap",
+            "q": "Make ___ you try the local food.",
+            "hint": "",
+            "answer": [
+              "sure"
+            ],
+            "explain": "**Make sure you**"
+          },
+          {
+            "type": "gap",
+            "q": "Don't leave ___ seeing the palace at night.",
+            "hint": "",
+            "answer": [
+              "without"
+            ],
+            "explain": "**Don't leave without** + -ing"
+          },
+          {
+            "type": "gap",
+            "q": "You should ___ visit the museum.",
+            "hint": "",
+            "answer": [
+              "definitely"
+            ],
+            "explain": "**should definitely**"
+          },
+          {
+            "type": "gap",
+            "q": "It's one of the best things to ___ in Mexico.",
+            "hint": "",
+            "answer": [
+              "do"
+            ],
+            "explain": "**the best things to do**"
+          },
+          {
+            "type": "gap",
+            "q": "— You must visit the old town. — That ___ good, thanks!",
+            "hint": "",
+            "answer": [
+              "sounds"
+            ],
+            "explain": "**That sounds good**"
+          }
+        ]
+      }
+    ],
+    "speaking": {
+      "intro": "Відповідай уголос. Порадь місця у своєму місті чи країні.",
+      "questions": [
+        "Recommend three places a tourist must see in your city.",
+        "Describe the most beautiful street or square you know.",
+        "What food should visitors definitely try in your country?",
+        "Is your town ancient, modern, peaceful or vibrant?",
+        "What's one of the best things to do on a weekend in your area?"
+      ],
+      "phrases": [
+        "You absolutely have to …",
+        "You must …",
+        "Make sure you …",
+        "Don't leave without …",
+        "It's famous for …",
+        "It's one of the best things to do …"
+      ]
+    }
+  }
+  ,
+  {
+    "level": "B1",
+    "lesson": "7D",
+    "title": "B1 · 7D Why travel?",
+    "rules": [
+      {
+        "title": "Зворотні займенники",
+        "text": "myself, yourself, himself, herself, itself, ourselves, yourselves, themselves — коли **дія повертається на того, хто її робить**.",
+        "examples": [
+          "*He made a coffee for **himself**.*",
+          "*They introduced **themselves**.*"
+        ]
+      },
+      {
+        "title": "by myself / ourselves …",
+        "text": "**by + myself** = сам, без нікого. Також для підсилення: зробив **сам**.",
+        "examples": [
+          "*I like travelling **by myself**.*",
+          "*We made the cake **ourselves**.*"
+        ]
+      },
+      {
+        "title": "Сталі вирази",
+        "text": "**Enjoy yourself!** / **Help yourself!** Без зворотного: *I feel* (не *feel myself*), *relax*, *meet*.",
+        "examples": [
+          "***Enjoy yourself** at the party!*",
+          "*I **feel** tired.*"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "title": "Граматика: обери займенник",
+        "intro": "Обери правильний варіант.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "She works best by ___.",
+            "options": [
+              "herself",
+              "himself",
+              "itself"
+            ],
+            "answer": 0,
+            "explain": "she → **herself**."
+          },
+          {
+            "type": "choice",
+            "q": "We made the cake ___.",
+            "options": [
+              "ourselves",
+              "ourself",
+              "themselves"
+            ],
+            "answer": 0,
+            "explain": "we → **ourselves**."
+          },
+          {
+            "type": "choice",
+            "q": "Can you two introduce ___?",
+            "options": [
+              "yourselves",
+              "yourself",
+              "themselves"
+            ],
+            "answer": 0,
+            "explain": "ви (двоє) → **yourselves**."
+          },
+          {
+            "type": "choice",
+            "q": "The light switched ___ on.",
+            "options": [
+              "itself",
+              "himself",
+              "themself"
+            ],
+            "answer": 0,
+            "explain": "it → **itself**."
+          },
+          {
+            "type": "choice",
+            "q": "I like travelling by ___.",
+            "options": [
+              "myself",
+              "me",
+              "mine"
+            ],
+            "answer": 0,
+            "explain": "**by myself**"
+          },
+          {
+            "type": "choice",
+            "q": "They introduced ___ to the group.",
+            "options": [
+              "themselves",
+              "theirselves",
+              "ourselves"
+            ],
+            "answer": 0,
+            "explain": "they → **themselves**."
+          },
+          {
+            "type": "choice",
+            "q": "Enjoy ___ at the party!",
+            "options": [
+              "yourself",
+              "you",
+              "yours"
+            ],
+            "answer": 0,
+            "explain": "**Enjoy yourself!**"
+          }
+        ]
+      },
+      {
+        "title": "Граматика: допиши",
+        "intro": "Допиши зворотний займенник.",
+        "items": [
+          {
+            "type": "gap",
+            "q": "He made a coffee for ___.",
+            "hint": "",
+            "answer": [
+              "himself"
+            ],
+            "explain": "**himself**"
+          },
+          {
+            "type": "gap",
+            "q": "Help ___ to some cake!",
+            "hint": "",
+            "answer": [
+              "yourself",
+              "yourselves"
+            ],
+            "explain": "**Help yourself!**"
+          },
+          {
+            "type": "gap",
+            "q": "I taught ___ to play the guitar.",
+            "hint": "",
+            "answer": [
+              "myself"
+            ],
+            "explain": "**myself**"
+          },
+          {
+            "type": "gap",
+            "q": "The children made the decorations ___.",
+            "hint": "",
+            "answer": [
+              "themselves"
+            ],
+            "explain": "**themselves**"
+          },
+          {
+            "type": "gap",
+            "q": "We really enjoyed ___ on holiday.",
+            "hint": "",
+            "answer": [
+              "ourselves"
+            ],
+            "explain": "**ourselves**"
+          }
+        ]
+      },
+      {
+        "title": "Лексика: навіщо подорожувати",
+        "intro": "Обери правильне слово.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "Travel can open our ___.",
+            "options": [
+              "minds",
+              "routines",
+              "sceneries"
+            ],
+            "answer": 0,
+            "explain": "**open our minds**"
+          },
+          {
+            "type": "choice",
+            "q": "The ___ was amazing — mountains, lakes, forests.",
+            "options": [
+              "scenery",
+              "routine",
+              "variety"
+            ],
+            "answer": 0,
+            "explain": "**scenery** — краєвид."
+          },
+          {
+            "type": "choice",
+            "q": "There's a wide ___ of food to try.",
+            "options": [
+              "variety",
+              "scenery",
+              "diverse"
+            ],
+            "answer": 0,
+            "explain": "**a wide variety of**"
+          },
+          {
+            "type": "choice",
+            "q": "It's a big, ___ country with many cultures.",
+            "options": [
+              "diverse",
+              "lively",
+              "routine"
+            ],
+            "answer": 0,
+            "explain": "**diverse** — різноманітний."
+          },
+          {
+            "type": "choice",
+            "q": "When we travel, we escape from our daily ___.",
+            "options": [
+              "routine",
+              "scenery",
+              "variety"
+            ],
+            "answer": 0,
+            "explain": "**routine**"
+          }
+        ]
+      }
+    ],
+    "speaking": {
+      "intro": "Відповідай уголос. Використовуй зворотні займенники.",
+      "questions": [
+        "Do you prefer travelling by yourself or with others? Why?",
+        "Why do people travel? Why do you travel?",
+        "Have you ever taught yourself something?",
+        "Where did you really enjoy yourself on holiday?",
+        "Does travel open our minds? How?"
+      ],
+      "phrases": [
+        "I prefer travelling by myself because …",
+        "I taught myself to …",
+        "We really enjoyed ourselves in …",
+        "Travel helps us …",
+        "The scenery was …"
+      ]
+    }
+  }
+  ,
+  {
+    "level": "B1",
+    "lesson": "8A",
+    "title": "B1 · 8A Practical skills",
+    "rules": [
+      {
+        "title": "can / could",
+        "text": "**can** — вміння зараз, **could** — вміння в минулому (загалом).",
+        "examples": [
+          "*I **can** fix a roof.*",
+          "*When I was ten, I **could** swim really well.*"
+        ]
+      },
+      {
+        "title": "be able to",
+        "text": "Для форм, яких немає в can: **will be able to, have been able to, to be able to**. В минулому для **конкретного разу** — **was able to**.",
+        "examples": [
+          "*I'**ll be able to** help you tomorrow.*",
+          "*I've never **been able to** draw.*",
+          "*The boat sank, but we **were able to** swim to safety.*"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "title": "Граматика: can, could, be able to",
+        "intro": "Обери правильний варіант.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "When I was five, I ___ read.",
+            "options": [
+              "could",
+              "can",
+              "will be able to"
+            ],
+            "answer": 0,
+            "explain": "Минуле вміння → **could**."
+          },
+          {
+            "type": "choice",
+            "q": "I'll ___ help you next week.",
+            "options": [
+              "be able to",
+              "can",
+              "could"
+            ],
+            "answer": 0,
+            "explain": "Після will → **be able to**."
+          },
+          {
+            "type": "choice",
+            "q": "I've never ___ to play the piano.",
+            "options": [
+              "been able",
+              "could",
+              "can"
+            ],
+            "answer": 0,
+            "explain": "Present perfect → **been able to**."
+          },
+          {
+            "type": "choice",
+            "q": "The boat sank, but we ___ to swim to safety.",
+            "options": [
+              "were able",
+              "could",
+              "can"
+            ],
+            "answer": 0,
+            "explain": "Конкретний раз → **were able to**."
+          },
+          {
+            "type": "choice",
+            "q": "She ___ speak three languages.",
+            "options": [
+              "can",
+              "is able",
+              "cans"
+            ],
+            "answer": 0,
+            "explain": "**can** + дієслово."
+          },
+          {
+            "type": "choice",
+            "q": "I'd like to ___ to fix my own car.",
+            "options": [
+              "be able",
+              "can",
+              "could"
+            ],
+            "answer": 0,
+            "explain": "Після to → **be able to**."
+          }
+        ]
+      },
+      {
+        "title": "Лексика: фразові дієслова",
+        "intro": "Обери правильне слово.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "It was easy for her to pick ___ Portuguese.",
+            "options": [
+              "up",
+              "out",
+              "after"
+            ],
+            "answer": 0,
+            "explain": "**pick up** — швидко вивчити."
+          },
+          {
+            "type": "choice",
+            "q": "I'm going to set ___ my own business.",
+            "options": [
+              "up",
+              "on",
+              "with"
+            ],
+            "answer": 0,
+            "explain": "**set up** — заснувати."
+          },
+          {
+            "type": "choice",
+            "q": "I can't work ___ what it means.",
+            "options": [
+              "out",
+              "up",
+              "after"
+            ],
+            "answer": 0,
+            "explain": "**work out** — зрозуміти."
+          },
+          {
+            "type": "choice",
+            "q": "I have to look ___ my little cousin.",
+            "options": [
+              "after",
+              "up",
+              "out"
+            ],
+            "answer": 0,
+            "explain": "**look after** — доглядати."
+          },
+          {
+            "type": "choice",
+            "q": "I don't get on ___ my boss.",
+            "options": [
+              "with",
+              "up",
+              "out"
+            ],
+            "answer": 0,
+            "explain": "**get on with** — ладнати."
+          },
+          {
+            "type": "choice",
+            "q": "We need someone who can come up ___ great ideas.",
+            "options": [
+              "with",
+              "on",
+              "after"
+            ],
+            "answer": 0,
+            "explain": "**come up with** — придумати."
+          },
+          {
+            "type": "choice",
+            "q": "She decided to take ___ the guitar.",
+            "options": [
+              "up",
+              "on",
+              "out"
+            ],
+            "answer": 0,
+            "explain": "**take up** — почати займатися."
+          }
+        ]
+      },
+      {
+        "title": "Лексика: практичні вміння",
+        "intro": "Обери правильне слово.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "He has to ___ old parts of the engine.",
+            "options": [
+              "replace",
+              "upload",
+              "arrange"
+            ],
+            "answer": 0,
+            "explain": "**replace**"
+          },
+          {
+            "type": "choice",
+            "q": "He ___ the videos to YouTube.",
+            "options": [
+              "uploads",
+              "installs",
+              "repairs"
+            ],
+            "answer": 0,
+            "explain": "**uploads**"
+          },
+          {
+            "type": "choice",
+            "q": "They put ___ shelves in the kitchen.",
+            "options": [
+              "up",
+              "on",
+              "in"
+            ],
+            "answer": 0,
+            "explain": "**put up** shelves"
+          },
+          {
+            "type": "choice",
+            "q": "He ___ electricity in the van.",
+            "options": [
+              "installed",
+              "calculated",
+              "uploaded"
+            ],
+            "answer": 0,
+            "explain": "**installed**"
+          },
+          {
+            "type": "choice",
+            "q": "He was able to turn his hobby ___ a job.",
+            "options": [
+              "into",
+              "on",
+              "up"
+            ],
+            "answer": 0,
+            "explain": "**turn into**"
+          }
+        ]
+      }
+    ],
+    "speaking": {
+      "intro": "Відповідай уголос. Використовуй can / could / be able to.",
+      "questions": [
+        "What practical things can you do? (fix, repair, cook, put up shelves …)",
+        "What could you do when you were a child that you can't do now?",
+        "What would you like to be able to do in five years?",
+        "Have you ever picked up a skill very quickly?",
+        "Would you like to set up your own business? What kind?"
+      ],
+      "phrases": [
+        "I can …",
+        "I couldn't … when I was …",
+        "I'd like to be able to …",
+        "I was able to …",
+        "I picked up … quickly."
+      ]
+    }
+  }
+  ,
+  {
+    "level": "B1",
+    "lesson": "8B",
+    "title": "B1 · 8B Video",
+    "rules": [
+      {
+        "title": "Active чи passive?",
+        "text": "Active: важливо, **хто робить**. Passive: важливо, **що відбувається з об'єктом**: **be + 3-тя форма**.",
+        "examples": [
+          "*People **watch** millions of videos.* (active)",
+          "*Millions of videos **are watched** every day.* (passive)"
+        ]
+      },
+      {
+        "title": "Час у passive",
+        "text": "Час показує **be**: is/are + V3 (present), was/were + V3 (past). Хто зробив — **by**.",
+        "examples": [
+          "*The video **was made** in 2020.*",
+          "*It **was filmed by** a student.*"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "title": "Граматика: active чи passive?",
+        "intro": "Обери правильний варіант.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "Millions of videos ___ online every day.",
+            "options": [
+              "are watched",
+              "watch",
+              "are watching"
+            ],
+            "answer": 0,
+            "explain": "Passive present → **are watched**."
+          },
+          {
+            "type": "choice",
+            "q": "This clip ___ by a famous director last year.",
+            "options": [
+              "was made",
+              "made",
+              "is made"
+            ],
+            "answer": 0,
+            "explain": "Passive past → **was made**."
+          },
+          {
+            "type": "choice",
+            "q": "The host ___ to the viewer in every episode.",
+            "options": [
+              "chats",
+              "is chatted",
+              "was chatted"
+            ],
+            "answer": 0,
+            "explain": "Хто робить — host → active **chats**."
+          },
+          {
+            "type": "choice",
+            "q": "The video ___ more than a million times.",
+            "options": [
+              "has been shared",
+              "has shared",
+              "shared"
+            ],
+            "answer": 0,
+            "explain": "Passive → **has been shared**."
+          },
+          {
+            "type": "choice",
+            "q": "Information ___ more quickly from videos.",
+            "options": [
+              "is absorbed",
+              "absorbs",
+              "absorbed"
+            ],
+            "answer": 0,
+            "explain": "Passive → **is absorbed**."
+          },
+          {
+            "type": "choice",
+            "q": "Who ___ this video?",
+            "options": [
+              "edited",
+              "was edited",
+              "is edited"
+            ],
+            "answer": 0,
+            "explain": "Хто зробив → active **edited**."
+          }
+        ]
+      },
+      {
+        "title": "Граматика: допиши passive",
+        "intro": "Напиши дієслово в passive.",
+        "items": [
+          {
+            "type": "gap",
+            "q": "The first YouTube video ___ in 2005. (upload, past)",
+            "hint": "",
+            "answer": [
+              "was uploaded"
+            ],
+            "explain": "**was uploaded**"
+          },
+          {
+            "type": "gap",
+            "q": "Videos ___ a lot in marketing. (use, present)",
+            "hint": "",
+            "answer": [
+              "are used"
+            ],
+            "explain": "**are used**"
+          },
+          {
+            "type": "gap",
+            "q": "The show ___ in London last month. (film, past)",
+            "hint": "",
+            "answer": [
+              "was filmed"
+            ],
+            "explain": "**was filmed**"
+          },
+          {
+            "type": "gap",
+            "q": "This vlog ___ by thousands of people every day. (watch, present)",
+            "hint": "",
+            "answer": [
+              "is watched"
+            ],
+            "explain": "**is watched**"
+          },
+          {
+            "type": "gap",
+            "q": "The clips ___ by a professional. (edit, past)",
+            "hint": "",
+            "answer": [
+              "were edited"
+            ],
+            "explain": "**were edited**"
+          }
+        ]
+      },
+      {
+        "title": "Лексика: відео і техніка",
+        "intro": "Обери правильне слово.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "When you ___ a video, you keep the best parts.",
+            "options": [
+              "edit",
+              "share",
+              "like"
+            ],
+            "answer": 0,
+            "explain": "**edit**"
+          },
+          {
+            "type": "choice",
+            "q": "If you ___ a video, you send it to other people.",
+            "options": [
+              "share",
+              "edit",
+              "absorb"
+            ],
+            "answer": 0,
+            "explain": "**share**"
+          },
+          {
+            "type": "choice",
+            "q": "First, plug it ___ at the wall.",
+            "options": [
+              "in",
+              "on",
+              "up"
+            ],
+            "answer": 0,
+            "explain": "**plug it in**"
+          },
+          {
+            "type": "choice",
+            "q": "Shut it down and then ___ it.",
+            "options": [
+              "restart",
+              "charge",
+              "unplug"
+            ],
+            "answer": 0,
+            "explain": "**restart**"
+          },
+          {
+            "type": "choice",
+            "q": "My phone ran out of ___.",
+            "options": [
+              "charge",
+              "update",
+              "battery up"
+            ],
+            "answer": 0,
+            "explain": "**ran out of charge**"
+          },
+          {
+            "type": "choice",
+            "q": "It says I need to install an ___.",
+            "options": [
+              "update",
+              "upload",
+              "unplug"
+            ],
+            "answer": 0,
+            "explain": "**install an update**"
+          },
+          {
+            "type": "choice",
+            "q": "Videos are naturally ___ — people love them.",
+            "options": [
+              "appealing",
+              "focused",
+              "absorbed"
+            ],
+            "answer": 0,
+            "explain": "**appealing**"
+          }
+        ]
+      }
+    ],
+    "speaking": {
+      "intro": "Відповідай уголос. Спробуй passive: is made / was filmed / are watched.",
+      "questions": [
+        "What kind of videos do you watch? Where?",
+        "Do you ever make, edit or share videos?",
+        "Do you learn better from videos or from books? Why?",
+        "Describe a video that went viral. Who was it made by?",
+        "How do you charge your phone and how long does it last?"
+      ],
+      "phrases": [
+        "I usually watch …",
+        "It was made by …",
+        "It's watched by …",
+        "I learn better from … because …",
+        "First you …, then you …"
+      ]
+    }
+  }
+  ,
+  {
+    "level": "B1",
+    "lesson": "8C",
+    "title": "B1 · 8C Technical problems",
+    "rules": [
+      {
+        "title": "Описати проблему",
+        "text": "There's a problem with … / It isn't working. / **It keeps + -ing** (постійно). / **It won't + дієслово** (не хоче).",
+        "examples": [
+          "*My computer **keeps crashing**.*",
+          "*It **won't save** the file.*"
+        ]
+      },
+      {
+        "title": "Дати пораду",
+        "text": "**Have you tried + -ing?** / Have you checked …? / Maybe you need to …",
+        "examples": [
+          "***Have you tried switching** it off and on again?*",
+          "***Maybe you need to replace** the batteries.*"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "title": "Фрази: проблема і порада",
+        "intro": "Обери правильний варіант.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "My computer keeps ___.",
+            "options": [
+              "crashing",
+              "crash",
+              "to crash"
+            ],
+            "answer": 0,
+            "explain": "**keeps + -ing**."
+          },
+          {
+            "type": "choice",
+            "q": "It won't ___ the file.",
+            "options": [
+              "save",
+              "saving",
+              "to save"
+            ],
+            "answer": 0,
+            "explain": "**won't + дієслово**."
+          },
+          {
+            "type": "choice",
+            "q": "Have you tried ___ it off and on again?",
+            "options": [
+              "switching",
+              "switch",
+              "to switching"
+            ],
+            "answer": 0,
+            "explain": "**Have you tried + -ing**."
+          },
+          {
+            "type": "choice",
+            "q": "Have you ___ that it's plugged in?",
+            "options": [
+              "checked",
+              "tried",
+              "kept"
+            ],
+            "answer": 0,
+            "explain": "**Have you checked …?**"
+          },
+          {
+            "type": "choice",
+            "q": "Maybe you need ___ the batteries.",
+            "options": [
+              "to replace",
+              "replacing",
+              "replace"
+            ],
+            "answer": 0,
+            "explain": "**need to + дієслово**."
+          },
+          {
+            "type": "choice",
+            "q": "Great, it's working ___!",
+            "options": [
+              "now",
+              "yet",
+              "since"
+            ],
+            "answer": 0,
+            "explain": "**It's working now!**"
+          }
+        ]
+      },
+      {
+        "title": "Лексика: технічні проблеми",
+        "intro": "Обери правильне слово.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "I can't open the ___ in your email.",
+            "options": [
+              "attachment",
+              "socket",
+              "cable"
+            ],
+            "answer": 0,
+            "explain": "**attachment** — вкладення."
+          },
+          {
+            "type": "choice",
+            "q": "I've forgotten my ___.",
+            "options": [
+              "password",
+              "keyboard",
+              "screen"
+            ],
+            "answer": 0,
+            "explain": "**password**"
+          },
+          {
+            "type": "choice",
+            "q": "The photocopier is out of ___.",
+            "options": [
+              "order",
+              "charge",
+              "work"
+            ],
+            "answer": 0,
+            "explain": "**out of order**"
+          },
+          {
+            "type": "choice",
+            "q": "We got ___ off after a few minutes.",
+            "options": [
+              "cut",
+              "switched",
+              "shut"
+            ],
+            "answer": 0,
+            "explain": "**cut off** — роз'єднали."
+          },
+          {
+            "type": "choice",
+            "q": "I've just ___ the files by mistake.",
+            "options": [
+              "deleted",
+              "crashed",
+              "broken"
+            ],
+            "answer": 0,
+            "explain": "**deleted**"
+          },
+          {
+            "type": "choice",
+            "q": "There's a ___ next to the TV — you can plug it in there.",
+            "options": [
+              "socket",
+              "cable",
+              "PIN"
+            ],
+            "answer": 0,
+            "explain": "**socket** — розетка."
+          },
+          {
+            "type": "choice",
+            "q": "Just type in your ___ to pay.",
+            "options": [
+              "PIN",
+              "socket",
+              "attachment"
+            ],
+            "answer": 0,
+            "explain": "**PIN**"
+          }
+        ]
+      },
+      {
+        "title": "Допиши фразу",
+        "intro": "Допиши пропущене слово.",
+        "items": [
+          {
+            "type": "gap",
+            "q": "There's a problem ___ my laptop.",
+            "hint": "",
+            "answer": [
+              "with"
+            ],
+            "explain": "**a problem with**"
+          },
+          {
+            "type": "gap",
+            "q": "My phone ___ working.",
+            "hint": "",
+            "answer": [
+              "isn't",
+              "is not"
+            ],
+            "explain": "**isn't working**"
+          },
+          {
+            "type": "gap",
+            "q": "I have a slow internet ___.",
+            "hint": "",
+            "answer": [
+              "connection"
+            ],
+            "explain": "**internet connection**"
+          },
+          {
+            "type": "gap",
+            "q": "I put all the files on this USB storage ___.",
+            "hint": "",
+            "answer": [
+              "device"
+            ],
+            "explain": "**USB storage device**"
+          },
+          {
+            "type": "gap",
+            "q": "Can I pay by credit ___?",
+            "hint": "",
+            "answer": [
+              "card"
+            ],
+            "explain": "**credit card**"
+          }
+        ]
+      }
+    ],
+    "speaking": {
+      "intro": "Відповідай уголос. Опиши проблему і дай пораду.",
+      "questions": [
+        "What technical problems have you had recently?",
+        "What do you do when your computer keeps crashing?",
+        "Have you ever deleted something important by mistake?",
+        "Roleplay: your phone won't charge. Ask for help. / Give advice.",
+        "Which gadget could you not live without?"
+      ],
+      "phrases": [
+        "There's a problem with …",
+        "It keeps …",
+        "It won't …",
+        "Have you tried …?",
+        "Maybe you need to …",
+        "Great, it's working now!"
+      ]
+    }
+  }
+  ,
+  {
+    "level": "B1",
+    "lesson": "8D",
+    "title": "B1 · 8D Learning languages",
+    "rules": [
+      {
+        "title": "Дієслова + -ing",
+        "text": "Після **enjoy, practise, recommend, suggest, keep, imagine, can't stand, don't mind, wouldn't mind, look forward to** — дієслово з **-ing**.",
+        "examples": [
+          "*I **enjoy learning** Chinese.*",
+          "*I **recommend using** an app.*",
+          "*I **look forward to hearing** from you.*"
+        ]
+      },
+      {
+        "title": "-ing як підмет",
+        "text": "Дія як підмет речення — теж -ing.",
+        "examples": [
+          "***Joining** a class is a good way to start.*",
+          "***Learning** a language takes a long time.*"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "title": "Граматика: обери правильну форму",
+        "intro": "Обери правильний варіант.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "I enjoy ___ Chinese.",
+            "options": [
+              "learning",
+              "to learn",
+              "learn"
+            ],
+            "answer": 0,
+            "explain": "**enjoy + -ing**."
+          },
+          {
+            "type": "choice",
+            "q": "She practises ___ to English every day.",
+            "options": [
+              "listening",
+              "to listen",
+              "listen"
+            ],
+            "answer": 0,
+            "explain": "**practise + -ing**."
+          },
+          {
+            "type": "choice",
+            "q": "I recommend ___ an app.",
+            "options": [
+              "using",
+              "to use",
+              "use"
+            ],
+            "answer": 0,
+            "explain": "**recommend + -ing**."
+          },
+          {
+            "type": "choice",
+            "q": "Can you imagine ___ eleven languages?",
+            "options": [
+              "speaking",
+              "to speak",
+              "speak"
+            ],
+            "answer": 0,
+            "explain": "**imagine + -ing**."
+          },
+          {
+            "type": "choice",
+            "q": "I can't stand ___ housework.",
+            "options": [
+              "doing",
+              "to do",
+              "do"
+            ],
+            "answer": 0,
+            "explain": "**can't stand + -ing**."
+          },
+          {
+            "type": "choice",
+            "q": "I look forward to ___ from you.",
+            "options": [
+              "hearing",
+              "hear",
+              "heard"
+            ],
+            "answer": 0,
+            "explain": "**look forward to + -ing** (to тут прийменник)."
+          },
+          {
+            "type": "choice",
+            "q": "___ a class is a good way to start.",
+            "options": [
+              "Joining",
+              "Join",
+              "To joining"
+            ],
+            "answer": 0,
+            "explain": "Підмет → **Joining**."
+          }
+        ]
+      },
+      {
+        "title": "Граматика: допиши -ing",
+        "intro": "Напиши дієслово в дужках з -ing.",
+        "items": [
+          {
+            "type": "gap",
+            "q": "I suggest ___ a course. (do)",
+            "hint": "",
+            "answer": [
+              "doing"
+            ],
+            "explain": "**doing**"
+          },
+          {
+            "type": "gap",
+            "q": "Keep ___! You're doing well. (work)",
+            "hint": "",
+            "answer": [
+              "working"
+            ],
+            "explain": "**working**"
+          },
+          {
+            "type": "gap",
+            "q": "I wouldn't mind ___ that. (try)",
+            "hint": "",
+            "answer": [
+              "trying"
+            ],
+            "explain": "**trying**"
+          },
+          {
+            "type": "gap",
+            "q": "He's good at ___ up new words. (pick)",
+            "hint": "",
+            "answer": [
+              "picking"
+            ],
+            "explain": "**picking up**"
+          },
+          {
+            "type": "gap",
+            "q": "___ to podcasts helps me a lot. (listen)",
+            "hint": "",
+            "answer": [
+              "Listening"
+            ],
+            "explain": "**Listening**"
+          }
+        ]
+      },
+      {
+        "title": "Лексика: вивчення мов",
+        "intro": "Обери правильне слово.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "I take one-to-___ lessons twice a week.",
+            "options": [
+              "one",
+              "two",
+              "many"
+            ],
+            "answer": 0,
+            "explain": "**one-to-one lessons**"
+          },
+          {
+            "type": "choice",
+            "q": "We pick ___ over 1,000 new words every year.",
+            "options": [
+              "up",
+              "out",
+              "on"
+            ],
+            "answer": 0,
+            "explain": "**pick up**"
+          },
+          {
+            "type": "choice",
+            "q": "You need to know the ___ first.",
+            "options": [
+              "basics",
+              "podcasts",
+              "apps"
+            ],
+            "answer": 0,
+            "explain": "**the basics**"
+          },
+          {
+            "type": "choice",
+            "q": "It takes a long time ___ learn a language.",
+            "options": [
+              "to",
+              "for",
+              "at"
+            ],
+            "answer": 0,
+            "explain": "**It takes a long time to …**"
+          },
+          {
+            "type": "choice",
+            "q": "I listen to ___ in English on the way to work.",
+            "options": [
+              "podcasts",
+              "basics",
+              "classes"
+            ],
+            "answer": 0,
+            "explain": "**podcasts**"
+          }
+        ]
+      }
+    ],
+    "speaking": {
+      "intro": "Відповідай уголос. Використовуй дієслова + -ing.",
+      "questions": [
+        "What do you enjoy doing in English?",
+        "What do you recommend doing to learn new words?",
+        "Can you imagine speaking five languages? Which ones?",
+        "What can't you stand doing in lessons?",
+        "Which do you prefer: one-to-one lessons, apps or classes?",
+        "What language would you like to learn next?"
+      ],
+      "phrases": [
+        "I enjoy …ing",
+        "I recommend …ing",
+        "I can't stand …ing",
+        "I wouldn't mind …ing",
+        "It takes a long time to …",
+        "I'm looking forward to …ing"
+      ]
+    }
+  }
 ];
 
 /* Знайти повторення за назвою уроку: «B2 Lesson 1B», «B2 1B», «1B». */

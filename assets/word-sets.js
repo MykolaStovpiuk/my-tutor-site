@@ -2593,6 +2593,1437 @@ const WORD_SETS = [
       }
     ]
   }
+  ,
+  {
+    "level": "B1",
+    "lesson": "6A",
+    "title": "B1 · 6A The two Pablos",
+    "parts": [
+      {
+        "title": "Мистецтво",
+        "words": [
+          {
+            "en": "the arts",
+            "ua": "мистецтво (музика, література, живопис, кіно)",
+            "example": "In the arts, Picasso and Casals are world famous."
+          },
+          {
+            "en": "painter",
+            "ua": "художник",
+            "example": "Picasso was possibly the greatest painter of the twentieth century."
+          },
+          {
+            "en": "musician",
+            "ua": "музикант",
+            "example": "Casals was one of Spain's greatest musicians."
+          },
+          {
+            "en": "composer",
+            "ua": "композитор",
+            "example": "He later became famous for his performances of this composer's music."
+          },
+          {
+            "en": "performer",
+            "ua": "виконавець",
+            "example": "Casals was a great performer."
+          },
+          {
+            "en": "recordings",
+            "ua": "записи",
+            "example": "His recordings continue to influence musicians today."
+          },
+          {
+            "en": "works of art",
+            "ua": "твори мистецтва",
+            "example": "Picasso produced thousands of works of art."
+          },
+          {
+            "en": "style",
+            "ua": "стиль",
+            "example": "He painted in many different styles."
+          },
+          {
+            "en": "subjects",
+            "ua": "теми, сюжети",
+            "example": "He painted many different subjects."
+          },
+          {
+            "en": "image",
+            "ua": "зображення",
+            "example": "He created some of the most famous images of the century."
+          }
+        ]
+      },
+      {
+        "title": "Мистецтво: люди, місця, речі",
+        "words": [
+          {
+            "en": "dancer",
+            "ua": "танцівник",
+            "example": "She was a dancer in the 1920s."
+          },
+          {
+            "en": "architect",
+            "ua": "архітектор",
+            "example": "The architect was working on the plan for years."
+          },
+          {
+            "en": "photographer",
+            "ua": "фотограф",
+            "example": "It's showing photos by my favourite photographer."
+          },
+          {
+            "en": "audience",
+            "ua": "глядачі, публіка",
+            "example": "The show had hundreds of people in the audience every night."
+          },
+          {
+            "en": "studio",
+            "ua": "студія, майстерня",
+            "example": "You can visit the artist's studio."
+          },
+          {
+            "en": "art gallery",
+            "ua": "художня галерея",
+            "example": "I went to the art gallery yesterday."
+          },
+          {
+            "en": "venues",
+            "ua": "місця проведення (концертів, вистав)",
+            "example": "She danced in lots of famous venues in Paris."
+          },
+          {
+            "en": "show",
+            "ua": "шоу, вистава",
+            "example": "The show became famous because of its great music."
+          },
+          {
+            "en": "drawings",
+            "ua": "малюнки",
+            "example": "You can see many of her drawings in pencil there."
+          },
+          {
+            "en": "sketches",
+            "ua": "ескізи",
+            "example": "He drew over fifty sketches before he chose the best design."
+          }
+        ]
+      },
+      {
+        "title": "used to",
+        "words": [
+          {
+            "en": "used to",
+            "ua": "колись (звичка в минулому)",
+            "example": "He used to draw at school."
+          },
+          {
+            "en": "didn't use to",
+            "ua": "раніше не",
+            "example": "I didn't use to like vegetables."
+          },
+          {
+            "en": "Did you use to",
+            "ua": "Ти раніше …?",
+            "example": "Did you use to play an instrument?"
+          }
+        ]
+      }
+    ]
+  }
+  ,
+  {
+    "level": "B1",
+    "lesson": "6B",
+    "title": "B1 · 6B Be creative",
+    "parts": [
+      {
+        "title": "Творчість: споріднені слова",
+        "words": [
+          {
+            "en": "talent",
+            "ua": "талант",
+            "example": "You don't have to have more talent than everyone else."
+          },
+          {
+            "en": "talented",
+            "ua": "талановитий",
+            "example": "In what ways are you talented?"
+          },
+          {
+            "en": "imagination",
+            "ua": "уява",
+            "example": "All you need is a little imagination."
+          },
+          {
+            "en": "imaginative",
+            "ua": "з багатою уявою",
+            "example": "He's a skilful and imaginative cook."
+          },
+          {
+            "en": "imagine",
+            "ua": "уявляти",
+            "example": "It is easy to imagine that creativity is important."
+          },
+          {
+            "en": "create",
+            "ua": "створювати",
+            "example": "You can create something new and exciting."
+          },
+          {
+            "en": "creative",
+            "ua": "творчий, креативний",
+            "example": "All of these are creative activities."
+          },
+          {
+            "en": "creativity",
+            "ua": "креативність",
+            "example": "Creativity is perhaps the most important skill for the future."
+          },
+          {
+            "en": "artistic",
+            "ua": "художній, творчий",
+            "example": "You might not be very artistic."
+          },
+          {
+            "en": "photography",
+            "ua": "фотографія (заняття)",
+            "example": "Perhaps you are keen on photography."
+          },
+          {
+            "en": "photographic",
+            "ua": "фотографічний",
+            "example": "Use your photographic abilities to take pictures."
+          },
+          {
+            "en": "skill",
+            "ua": "вміння, навичка",
+            "example": "Your painting skills may not be brilliant."
+          },
+          {
+            "en": "skilful",
+            "ua": "вправний",
+            "example": "She's a skilful cook."
+          },
+          {
+            "en": "original",
+            "ua": "оригінальний",
+            "example": "He enjoys creating new and original recipes."
+          }
+        ]
+      },
+      {
+        "title": "Відгук: слова-зв'язки",
+        "words": [
+          {
+            "en": "although",
+            "ua": "хоча",
+            "example": "The food was delicious, although the service was slow."
+          },
+          {
+            "en": "while",
+            "ua": "хоча; тоді як",
+            "example": "While it is busy, the atmosphere is friendly."
+          },
+          {
+            "en": "unless",
+            "ua": "якщо не",
+            "example": "Don't buy this album unless you're already a fan."
+          },
+          {
+            "en": "because of",
+            "ua": "через, завдяки",
+            "example": "I would recommend it because of the food."
+          }
+        ]
+      }
+    ]
+  }
+  ,
+  {
+    "level": "B1",
+    "lesson": "6C",
+    "title": "B1 · 6C Why do you think that?",
+    "parts": [
+      {
+        "title": "Сильні прикметники",
+        "words": [
+          {
+            "en": "terrible",
+            "ua": "жахливий (дуже поганий)",
+            "example": "It's terrible. It takes up loads of memory!"
+          },
+          {
+            "en": "horrible",
+            "ua": "огидний, жахливий",
+            "example": "I think it looks horrible."
+          },
+          {
+            "en": "fantastic",
+            "ua": "фантастичний (дуже добрий)",
+            "example": "It was fantastic! The acting was really good."
+          },
+          {
+            "en": "outstanding",
+            "ua": "видатний",
+            "example": "It was really outstanding. All the flavours were amazing!"
+          },
+          {
+            "en": "fascinating",
+            "ua": "захопливий (дуже цікавий)",
+            "example": "The curved walls are fascinating when the sun shines."
+          },
+          {
+            "en": "huge",
+            "ua": "величезний",
+            "example": "It's in the city centre and it's huge."
+          },
+          {
+            "en": "tiny",
+            "ua": "крихітний",
+            "example": "It's tiny! I could hardly see it."
+          },
+          {
+            "en": "essential",
+            "ua": "необхідний (дуже важливий)",
+            "example": "It's essential if you want to get fit."
+          },
+          {
+            "en": "impossible",
+            "ua": "неможливий (дуже складний)",
+            "example": "The plot was impossible to understand."
+          },
+          {
+            "en": "absolutely",
+            "ua": "абсолютно (з сильними прикметниками)",
+            "example": "It was absolutely fantastic!"
+          }
+        ]
+      },
+      {
+        "title": "Думки та причини",
+        "words": [
+          {
+            "en": "What did you think of",
+            "ua": "що ти думаєш про",
+            "example": "What did you think of the film?"
+          },
+          {
+            "en": "In my view",
+            "ua": "на мою думку",
+            "example": "In my view, it's a really new and exciting design."
+          },
+          {
+            "en": "For me",
+            "ua": "як на мене",
+            "example": "For me, it has no meaning."
+          },
+          {
+            "en": "I would say",
+            "ua": "я б сказав",
+            "example": "I would say it's his best one."
+          },
+          {
+            "en": "What makes you say that",
+            "ua": "чому ти так вважаєш",
+            "example": "Really? What makes you say that?"
+          },
+          {
+            "en": "The reason is",
+            "ua": "причина в тому, що",
+            "example": "The reason is, I don't like black and white photos."
+          },
+          {
+            "en": "we're all different",
+            "ua": "ми всі різні",
+            "example": "I suppose we're all different."
+          }
+        ]
+      }
+    ]
+  }
+  ,
+  {
+    "level": "B1",
+    "lesson": "6D",
+    "title": "B1 · 6D An artist at work",
+    "parts": [
+      {
+        "title": "Present perfect: for, since, yet",
+        "words": [
+          {
+            "en": "for",
+            "ua": "протягом (період)",
+            "example": "I've lived in Berlin for eighteen years."
+          },
+          {
+            "en": "since",
+            "ua": "з (момент)",
+            "example": "He's worked here since 2021."
+          },
+          {
+            "en": "yet",
+            "ua": "ще (не); вже (в питаннях)",
+            "example": "Rosa hasn't arrived yet."
+          }
+        ]
+      },
+      {
+        "title": "Художник і нагорода",
+        "words": [
+          {
+            "en": "contemporary",
+            "ua": "сучасний",
+            "example": "He is one of the top contemporary artists."
+          },
+          {
+            "en": "sculpture",
+            "ua": "скульптура",
+            "example": "The sculpture goes to a costume maker."
+          },
+          {
+            "en": "sketch",
+            "ua": "робити ескіз",
+            "example": "Yinka likes to sketch his idea on paper first."
+          },
+          {
+            "en": "genius",
+            "ua": "геній",
+            "example": "I'd like to nominate him for the creative genius award."
+          },
+          {
+            "en": "nominate",
+            "ua": "номінувати",
+            "example": "I'm going to nominate my friend Marco."
+          },
+          {
+            "en": "deserves",
+            "ua": "заслуговує",
+            "example": "I think Marco deserves the award."
+          },
+          {
+            "en": "award",
+            "ua": "нагорода",
+            "example": "He deserves the award because he is so creative."
+          }
+        ]
+      }
+    ]
+  }
+  ,
+  {
+    "level": "B1",
+    "lesson": "7A",
+    "title": "B1 · 7A Good tourists",
+    "parts": [
+      {
+        "title": "Подорожі та туризм",
+        "words": [
+          {
+            "en": "tourist destinations",
+            "ua": "туристичні місця",
+            "example": "Spain and Japan are popular tourist destinations."
+          },
+          {
+            "en": "out of season",
+            "ua": "не в сезон",
+            "example": "Travel out of season when there are not so many tourists."
+          },
+          {
+            "en": "customs",
+            "ua": "звичаї",
+            "example": "It's important to respect local customs."
+          },
+          {
+            "en": "culture",
+            "ua": "культура",
+            "example": "Family life is very important in Italian culture."
+          },
+          {
+            "en": "celebrations",
+            "ua": "свята, святкування",
+            "example": "It's a time for family celebrations."
+          },
+          {
+            "en": "festivals",
+            "ua": "фестивалі, свята",
+            "example": "Chinese New Year is one of China's most important festivals."
+          },
+          {
+            "en": "weekend trip",
+            "ua": "поїздка на вихідні",
+            "example": "We're going on a weekend trip to the Lake District."
+          },
+          {
+            "en": "go sightseeing",
+            "ua": "оглядати визначні місця",
+            "example": "I'd prefer not to go sightseeing today."
+          },
+          {
+            "en": "tourist attractions",
+            "ua": "туристичні пам'ятки",
+            "example": "We saw all the main tourist attractions."
+          },
+          {
+            "en": "queues",
+            "ua": "черги",
+            "example": "I hate standing in queues."
+          },
+          {
+            "en": "traffic jams",
+            "ua": "затори",
+            "example": "There are often traffic jams on the way to the beach."
+          }
+        ]
+      },
+      {
+        "title": "Подорожі: Vocabulary Bank",
+        "words": [
+          {
+            "en": "accommodation",
+            "ua": "житло",
+            "example": "It's not easy to find cheap accommodation."
+          },
+          {
+            "en": "luggage",
+            "ua": "багаж",
+            "example": "You can't take all that luggage on the plane!"
+          },
+          {
+            "en": "check-in",
+            "ua": "реєстрація",
+            "example": "I'll meet you at the check-in desk."
+          },
+          {
+            "en": "backpacker",
+            "ua": "бекпекер",
+            "example": "I travelled around Europe with another backpacker."
+          },
+          {
+            "en": "exchange rate",
+            "ua": "курс обміну",
+            "example": "Is the exchange rate better here or in the hotel?"
+          },
+          {
+            "en": "city break",
+            "ua": "коротка поїздка в місто",
+            "example": "We've booked a city break to Venice."
+          },
+          {
+            "en": "souvenir",
+            "ua": "сувенір",
+            "example": "I'd like to buy a souvenir to take home."
+          },
+          {
+            "en": "monument",
+            "ua": "пам'ятник",
+            "example": "I took photos of the historical monuments."
+          },
+          {
+            "en": "resort",
+            "ua": "курорт",
+            "example": "It's a beautiful resort on the Pacific coast."
+          },
+          {
+            "en": "nightlife",
+            "ua": "нічне життя",
+            "example": "The resort has a great nightlife."
+          },
+          {
+            "en": "book a tour",
+            "ua": "замовити екскурсію",
+            "example": "Let's book a tour of the historical centre."
+          },
+          {
+            "en": "rent bicycles",
+            "ua": "орендувати велосипеди",
+            "example": "We should rent bicycles and cycle around the island."
+          }
+        ]
+      }
+    ]
+  }
+  ,
+  {
+    "level": "B1",
+    "lesson": "7B",
+    "title": "B1 · 7B Globetrotters",
+    "parts": [
+      {
+        "title": "Кількість",
+        "words": [
+          {
+            "en": "hardly any",
+            "ua": "майже жодних",
+            "example": "I have hardly any friends here."
+          },
+          {
+            "en": "a few",
+            "ua": "декілька (злічувані)",
+            "example": "She knows a few actors."
+          },
+          {
+            "en": "a bit of",
+            "ua": "трохи (незлічувані)",
+            "example": "I need a bit of help."
+          },
+          {
+            "en": "plenty of",
+            "ua": "багато, достатньо",
+            "example": "We have plenty of time."
+          },
+          {
+            "en": "too much",
+            "ua": "занадто багато (незлічувані)",
+            "example": "There's too much salt on this meat."
+          },
+          {
+            "en": "too many",
+            "ua": "занадто багато (злічувані)",
+            "example": "There are too many people here."
+          },
+          {
+            "en": "enough",
+            "ua": "достатньо",
+            "example": "There isn't enough time."
+          },
+          {
+            "en": "lots of",
+            "ua": "багато",
+            "example": "Lots of people my age travel abroad."
+          }
+        ]
+      },
+      {
+        "title": "Нові враження",
+        "words": [
+          {
+            "en": "surprising",
+            "ua": "дивовижний, несподіваний",
+            "example": "Everything was surprising to me."
+          },
+          {
+            "en": "strange",
+            "ua": "дивний",
+            "example": "It was strange to see a mango tree in my garden."
+          },
+          {
+            "en": "heard of",
+            "ua": "чув про",
+            "example": "A shop sold lots of fruits I'd never heard of."
+          },
+          {
+            "en": "realise",
+            "ua": "усвідомити",
+            "example": "It was strange to realise this heat was normal."
+          },
+          {
+            "en": "explored",
+            "ua": "досліджував",
+            "example": "I explored the town."
+          },
+          {
+            "en": "came across",
+            "ua": "випадково натрапив на",
+            "example": "I came across a few cafés."
+          },
+          {
+            "en": "notice",
+            "ua": "помічати",
+            "example": "They didn't seem to notice the stranger."
+          },
+          {
+            "en": "accepted",
+            "ua": "прийняли (до свого кола)",
+            "example": "They accepted me."
+          },
+          {
+            "en": "expected",
+            "ua": "очікував",
+            "example": "I'd expected to be lonely."
+          }
+        ]
+      },
+      {
+        "title": "Природа",
+        "words": [
+          {
+            "en": "coast",
+            "ua": "узбережжя",
+            "example": "I walked along the coast every morning."
+          },
+          {
+            "en": "countryside",
+            "ua": "сільська місцевість",
+            "example": "I prefer the countryside now."
+          },
+          {
+            "en": "jungle",
+            "ua": "джунглі",
+            "example": "I'd like to explore a jungle."
+          },
+          {
+            "en": "mountain range",
+            "ua": "гірський хребет",
+            "example": "The Alps are a famous mountain range."
+          },
+          {
+            "en": "national park",
+            "ua": "національний парк",
+            "example": "I saw elephants in the Kruger National Park."
+          },
+          {
+            "en": "rainforest",
+            "ua": "тропічний ліс",
+            "example": "The Amazon is the world's largest rainforest."
+          },
+          {
+            "en": "seaside",
+            "ua": "морське узбережжя",
+            "example": "As a child, I loved going to the seaside."
+          },
+          {
+            "en": "stream",
+            "ua": "струмок",
+            "example": "I used to go fishing by a small stream."
+          },
+          {
+            "en": "valley",
+            "ua": "долина",
+            "example": "We live at the bottom of a valley."
+          },
+          {
+            "en": "waterfall",
+            "ua": "водоспад",
+            "example": "Angel Falls is the biggest waterfall in Venezuela."
+          }
+        ]
+      }
+    ]
+  }
+  ,
+  {
+    "level": "B1",
+    "lesson": "7C",
+    "title": "B1 · 7C Recommendations",
+    "parts": [
+      {
+        "title": "Описати місце",
+        "words": [
+          {
+            "en": "ancient",
+            "ua": "стародавній",
+            "example": "This ancient bridge is over 800 years old."
+          },
+          {
+            "en": "modern",
+            "ua": "сучасний",
+            "example": "Shanghai is a vibrant, exciting and modern city."
+          },
+          {
+            "en": "narrow",
+            "ua": "вузький",
+            "example": "The streets are so narrow you can't drive down them."
+          },
+          {
+            "en": "wide",
+            "ua": "широкий",
+            "example": "The river is 500 m wide."
+          },
+          {
+            "en": "peaceful",
+            "ua": "спокійний, мирний",
+            "example": "I love sitting in the park — it's so peaceful."
+          },
+          {
+            "en": "wooden",
+            "ua": "дерев'яний",
+            "example": "Cross the narrow, wooden bridges."
+          },
+          {
+            "en": "colourful",
+            "ua": "барвистий",
+            "example": "I prefer cities where the buildings are colourful."
+          },
+          {
+            "en": "famous",
+            "ua": "відомий",
+            "example": "It's famous for its beautiful views."
+          },
+          {
+            "en": "traditional",
+            "ua": "традиційний",
+            "example": "Enjoy looking at the traditional buildings."
+          },
+          {
+            "en": "historical",
+            "ua": "історичний",
+            "example": "Walk along the Bund and see the historical buildings."
+          },
+          {
+            "en": "vibrant",
+            "ua": "яскравий, енергійний",
+            "example": "It's a vibrant, exciting city."
+          }
+        ]
+      },
+      {
+        "title": "Рекомендації",
+        "words": [
+          {
+            "en": "You absolutely have to",
+            "ua": "тобі обов'язково треба",
+            "example": "You absolutely have to see the Great Wall."
+          },
+          {
+            "en": "You must",
+            "ua": "ти мусиш",
+            "example": "You must visit Trastevere."
+          },
+          {
+            "en": "You should definitely",
+            "ua": "тобі точно варто",
+            "example": "You should definitely visit the museum."
+          },
+          {
+            "en": "Make sure you",
+            "ua": "обов'язково",
+            "example": "Make sure you try a pastel de nata."
+          },
+          {
+            "en": "one of the best things to do",
+            "ua": "одна з найкращих речей",
+            "example": "It's one of the best things to do in Mexico."
+          },
+          {
+            "en": "Don't leave without",
+            "ua": "не їдь, не",
+            "example": "Don't leave without seeing the palace at night."
+          },
+          {
+            "en": "That sounds good",
+            "ua": "звучить добре",
+            "example": "That sounds good, thanks."
+          },
+          {
+            "en": "How exciting",
+            "ua": "як цікаво",
+            "example": "Oh, wow! How exciting!"
+          }
+        ]
+      }
+    ]
+  }
+  ,
+  {
+    "level": "B1",
+    "lesson": "7D",
+    "title": "B1 · 7D Why travel?",
+    "parts": [
+      {
+        "title": "Зворотні займенники",
+        "words": [
+          {
+            "en": "myself",
+            "ua": "себе (я)",
+            "example": "I like travelling by myself."
+          },
+          {
+            "en": "yourself",
+            "ua": "себе (ти)",
+            "example": "Help yourself!"
+          },
+          {
+            "en": "himself",
+            "ua": "себе (він)",
+            "example": "He made a coffee for himself."
+          },
+          {
+            "en": "herself",
+            "ua": "себе (вона)",
+            "example": "She works best by herself."
+          },
+          {
+            "en": "itself",
+            "ua": "себе (воно)",
+            "example": "The light switched itself on."
+          },
+          {
+            "en": "ourselves",
+            "ua": "себе (ми)",
+            "example": "We made the cake ourselves."
+          },
+          {
+            "en": "yourselves",
+            "ua": "себе (ви)",
+            "example": "Can you two introduce yourselves?"
+          },
+          {
+            "en": "themselves",
+            "ua": "себе (вони)",
+            "example": "They introduced themselves."
+          },
+          {
+            "en": "by myself",
+            "ua": "сам, на самоті",
+            "example": "I prefer going by myself."
+          },
+          {
+            "en": "Enjoy yourself",
+            "ua": "гарно провести час",
+            "example": "Enjoy yourself at the party!"
+          }
+        ]
+      },
+      {
+        "title": "Навіщо подорожувати",
+        "words": [
+          {
+            "en": "diverse",
+            "ua": "різноманітний",
+            "example": "It's such a fantastic, big, diverse country."
+          },
+          {
+            "en": "scenery",
+            "ua": "краєвид, пейзаж",
+            "example": "The scenery was amazing."
+          },
+          {
+            "en": "a wide variety of",
+            "ua": "широкий вибір",
+            "example": "There's a wide variety of food to try."
+          },
+          {
+            "en": "lively",
+            "ua": "жвавий",
+            "example": "It just feels so lively."
+          },
+          {
+            "en": "open our minds",
+            "ua": "розширити світогляд",
+            "example": "Travel can open our minds."
+          },
+          {
+            "en": "routine",
+            "ua": "рутина",
+            "example": "When we travel, our routine changes."
+          },
+          {
+            "en": "escape",
+            "ua": "втекти, вирватися",
+            "example": "We escape from everyday life."
+          }
+        ]
+      }
+    ]
+  }
+  ,
+  {
+    "level": "B1",
+    "lesson": "8A",
+    "title": "B1 · 8A Practical skills",
+    "parts": [
+      {
+        "title": "Практичні вміння",
+        "words": [
+          {
+            "en": "repair",
+            "ua": "ремонтувати",
+            "example": "He sometimes has to repair things that go wrong."
+          },
+          {
+            "en": "replace",
+            "ua": "замінювати",
+            "example": "He has to replace old parts."
+          },
+          {
+            "en": "upload",
+            "ua": "завантажувати (в інтернет)",
+            "example": "He uploads the videos to YouTube."
+          },
+          {
+            "en": "put up",
+            "ua": "повісити, встановити",
+            "example": "They put up shelves."
+          },
+          {
+            "en": "arrange",
+            "ua": "організувати, домовитися",
+            "example": "They arranged access to running water."
+          },
+          {
+            "en": "calculate",
+            "ua": "обчислювати",
+            "example": "He calculated what size it should be."
+          },
+          {
+            "en": "design",
+            "ua": "проектувати",
+            "example": "With an architect, he designed the house."
+          },
+          {
+            "en": "install",
+            "ua": "встановлювати",
+            "example": "He installed electricity in the van."
+          },
+          {
+            "en": "turn into",
+            "ua": "перетворити на",
+            "example": "Slowly, his hobby began to turn into a real job."
+          },
+          {
+            "en": "solve a problem",
+            "ua": "розв'язати проблему",
+            "example": "They had to solve a problem with the water."
+          }
+        ]
+      },
+      {
+        "title": "Фразові дієслова: вміння",
+        "words": [
+          {
+            "en": "pick up",
+            "ua": "швидко вивчити",
+            "example": "It was easy for her to pick up Portuguese."
+          },
+          {
+            "en": "set up",
+            "ua": "заснувати (бізнес)",
+            "example": "I'm going to set up my own business."
+          },
+          {
+            "en": "make up",
+            "ua": "вигадувати",
+            "example": "I can make up songs or stories."
+          },
+          {
+            "en": "work out",
+            "ua": "зрозуміти, з'ясувати",
+            "example": "I can't work out what it means."
+          },
+          {
+            "en": "look after",
+            "ua": "доглядати",
+            "example": "I have to look after my little cousin."
+          },
+          {
+            "en": "get on with",
+            "ua": "ладнати з",
+            "example": "I don't get on with my boss."
+          },
+          {
+            "en": "take up",
+            "ua": "почати займатися",
+            "example": "She decided to take up the guitar."
+          },
+          {
+            "en": "come up with",
+            "ua": "придумати",
+            "example": "We need someone who can come up with great ideas."
+          }
+        ]
+      },
+      {
+        "title": "can, could, be able to",
+        "words": [
+          {
+            "en": "can",
+            "ua": "можу, вмію",
+            "example": "I can fix a roof."
+          },
+          {
+            "en": "could",
+            "ua": "міг, умів",
+            "example": "I could draw quite well."
+          },
+          {
+            "en": "be able to",
+            "ua": "бути здатним",
+            "example": "I'd like to be able to install a washing machine."
+          },
+          {
+            "en": "was able to",
+            "ua": "зміг (конкретний раз)",
+            "example": "When the boat sank, we were able to swim to safety. I was able to help."
+          }
+        ]
+      }
+    ]
+  }
+  ,
+  {
+    "level": "B1",
+    "lesson": "8B",
+    "title": "B1 · 8B Video",
+    "parts": [
+      {
+        "title": "Відео",
+        "words": [
+          {
+            "en": "clip",
+            "ua": "кліп, уривок",
+            "example": "A video clip is a short piece from a longer video."
+          },
+          {
+            "en": "share",
+            "ua": "поширювати",
+            "example": "If you share a video, you send it to other people."
+          },
+          {
+            "en": "edit",
+            "ua": "редагувати, монтувати",
+            "example": "When you edit a video, you keep the best parts."
+          },
+          {
+            "en": "like",
+            "ua": "вподобати",
+            "example": "You might like the video."
+          },
+          {
+            "en": "comment on",
+            "ua": "коментувати",
+            "example": "Do you ever comment on videos online?"
+          },
+          {
+            "en": "make videos",
+            "ua": "знімати відео",
+            "example": "A lot of people make videos for marketing."
+          },
+          {
+            "en": "video podcast",
+            "ua": "відеоподкаст",
+            "example": "A video podcast is often called a vlog."
+          },
+          {
+            "en": "viewer",
+            "ua": "глядач",
+            "example": "The host chats to the viewer."
+          },
+          {
+            "en": "host",
+            "ua": "ведучий",
+            "example": "The host is filmed eating a large meal."
+          },
+          {
+            "en": "appealing",
+            "ua": "привабливий",
+            "example": "Videos are naturally appealing."
+          },
+          {
+            "en": "absorb",
+            "ua": "засвоювати",
+            "example": "We absorb information more quickly from videos."
+          },
+          {
+            "en": "stay focused",
+            "ua": "залишатися зосередженим",
+            "example": "Students feel more motivated to stay focused."
+          },
+          {
+            "en": "influence",
+            "ua": "впливати",
+            "example": "Videos can influence people."
+          }
+        ]
+      },
+      {
+        "title": "Техніка 1",
+        "words": [
+          {
+            "en": "plug it in",
+            "ua": "увімкнути в розетку",
+            "example": "First, plug it in at the wall."
+          },
+          {
+            "en": "switch it on",
+            "ua": "увімкнути",
+            "example": "Then switch it on."
+          },
+          {
+            "en": "press the button",
+            "ua": "натиснути кнопку",
+            "example": "Press the button to start it."
+          },
+          {
+            "en": "unplug",
+            "ua": "вимкнути з розетки",
+            "example": "Always unplug it before you do anything else."
+          },
+          {
+            "en": "switch off",
+            "ua": "вимкнути",
+            "example": "Please switch off the lights."
+          },
+          {
+            "en": "shut it down",
+            "ua": "вимкнути (комп'ютер)",
+            "example": "Shut it down and then restart it."
+          },
+          {
+            "en": "restart",
+            "ua": "перезапустити",
+            "example": "Shut it down and then restart it."
+          },
+          {
+            "en": "charge",
+            "ua": "заряджати",
+            "example": "Is there somewhere I can charge it?"
+          },
+          {
+            "en": "ran out of charge",
+            "ua": "розрядився",
+            "example": "My phone ran out of charge."
+          },
+          {
+            "en": "install an update",
+            "ua": "встановити оновлення",
+            "example": "It says I need to install an update."
+          }
+        ]
+      }
+    ]
+  }
+  ,
+  {
+    "level": "B1",
+    "lesson": "8C",
+    "title": "B1 · 8C Technical problems",
+    "parts": [
+      {
+        "title": "Технічні проблеми",
+        "words": [
+          {
+            "en": "isn't working",
+            "ua": "не працює",
+            "example": "My phone isn't working."
+          },
+          {
+            "en": "deleted",
+            "ua": "видалив",
+            "example": "I've just deleted the files by mistake."
+          },
+          {
+            "en": "out of order",
+            "ua": "не працює (про апарат)",
+            "example": "The photocopier is out of order."
+          },
+          {
+            "en": "crashing",
+            "ua": "зависати, вилітати",
+            "example": "My computer keeps crashing."
+          },
+          {
+            "en": "attachment",
+            "ua": "вкладення",
+            "example": "I can't open the attachment."
+          },
+          {
+            "en": "password",
+            "ua": "пароль",
+            "example": "I've forgotten my password."
+          },
+          {
+            "en": "internet connection",
+            "ua": "інтернет-з'єднання",
+            "example": "I have a slow internet connection."
+          },
+          {
+            "en": "broken",
+            "ua": "зламаний",
+            "example": "The printer is broken."
+          },
+          {
+            "en": "cut off",
+            "ua": "роз'єднати (дзвінок)",
+            "example": "We got cut off after a few minutes."
+          }
+        ]
+      },
+      {
+        "title": "Техніка 2",
+        "words": [
+          {
+            "en": "socket",
+            "ua": "розетка",
+            "example": "There's a socket next to the TV."
+          },
+          {
+            "en": "keyboard",
+            "ua": "клавіатура",
+            "example": "The keyboard is fine but the screen is broken."
+          },
+          {
+            "en": "screen",
+            "ua": "екран",
+            "example": "How much time do you spend in front of a screen?"
+          },
+          {
+            "en": "PIN",
+            "ua": "PIN-код",
+            "example": "Just type in your PIN."
+          },
+          {
+            "en": "files",
+            "ua": "файли",
+            "example": "Do you have the electronic files in a folder?"
+          },
+          {
+            "en": "USB storage device",
+            "ua": "флешка",
+            "example": "I put them all on this USB storage device."
+          },
+          {
+            "en": "cable",
+            "ua": "кабель",
+            "example": "Is this the right cable?"
+          },
+          {
+            "en": "credit card",
+            "ua": "кредитна картка",
+            "example": "Can I pay by credit card?"
+          }
+        ]
+      },
+      {
+        "title": "Описати проблему і порадити",
+        "words": [
+          {
+            "en": "There's a problem with",
+            "ua": "є проблема з",
+            "example": "There's a problem with my laptop."
+          },
+          {
+            "en": "It keeps",
+            "ua": "він постійно",
+            "example": "It keeps crashing."
+          },
+          {
+            "en": "It won't",
+            "ua": "він не хоче",
+            "example": "It won't save the file."
+          },
+          {
+            "en": "Have you tried",
+            "ua": "ти пробував",
+            "example": "Have you tried switching it off and on again?"
+          },
+          {
+            "en": "Have you checked",
+            "ua": "ти перевірив",
+            "example": "Have you checked that it's plugged in?"
+          },
+          {
+            "en": "Maybe you need to",
+            "ua": "можливо, тобі треба",
+            "example": "Maybe you need to replace the batteries."
+          },
+          {
+            "en": "It's working now",
+            "ua": "тепер працює",
+            "example": "Great, it's working now!"
+          }
+        ]
+      }
+    ]
+  }
+  ,
+  {
+    "level": "B1",
+    "lesson": "8D",
+    "title": "B1 · 8D Learning languages",
+    "parts": [
+      {
+        "title": "Дієслова + -ing",
+        "words": [
+          {
+            "en": "enjoy",
+            "ua": "отримувати задоволення",
+            "example": "I enjoy learning Chinese."
+          },
+          {
+            "en": "practise",
+            "ua": "практикувати",
+            "example": "She practises listening to English every day."
+          },
+          {
+            "en": "recommend",
+            "ua": "рекомендувати",
+            "example": "I recommend using an app."
+          },
+          {
+            "en": "suggest",
+            "ua": "пропонувати",
+            "example": "I suggest doing a course."
+          },
+          {
+            "en": "keep",
+            "ua": "продовжувати",
+            "example": "Keep working!"
+          },
+          {
+            "en": "imagine",
+            "ua": "уявляти",
+            "example": "Can you imagine speaking eleven languages?"
+          },
+          {
+            "en": "can't stand",
+            "ua": "терпіти не можу",
+            "example": "I can't stand doing housework."
+          },
+          {
+            "en": "look forward to",
+            "ua": "з нетерпінням чекати",
+            "example": "I look forward to hearing from you."
+          },
+          {
+            "en": "wouldn't mind",
+            "ua": "був би не проти",
+            "example": "I wouldn't mind trying that."
+          }
+        ]
+      },
+      {
+        "title": "Вивчення мов",
+        "words": [
+          {
+            "en": "pick up",
+            "ua": "засвоювати",
+            "example": "We pick up over 1,000 new words every year."
+          },
+          {
+            "en": "joining a class",
+            "ua": "записатися на курс",
+            "example": "Joining a class is a good way to start."
+          },
+          {
+            "en": "one-to-one lessons",
+            "ua": "індивідуальні уроки",
+            "example": "I take one-to-one lessons twice a week."
+          },
+          {
+            "en": "language-learning apps",
+            "ua": "застосунки для вивчення мов",
+            "example": "I use language-learning apps every day."
+          },
+          {
+            "en": "podcasts",
+            "ua": "подкасти",
+            "example": "I listen to podcasts in English."
+          },
+          {
+            "en": "the basics",
+            "ua": "основи",
+            "example": "You need to know the basics."
+          },
+          {
+            "en": "It takes a long time to",
+            "ua": "потрібно багато часу, щоб",
+            "example": "It takes a long time to learn a language."
+          }
+        ]
+      }
+    ]
+  }
 ];
 
 /* Ключ набору: «A2 6B» */
