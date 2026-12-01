@@ -453,7 +453,6 @@ function bindLessonRows(c){
     const l = T.lessons.find(x => x.id == b.dataset.toggle);
     const status = l.status === 'done' ? 'planned' : 'done';
     const patch = { status };
-    if(status === 'done' && !l.lesson_date) patch.lesson_date = todayStr();
     b.disabled = true;
     const { error } = await sb.from('cabinet_lessons').update(patch).eq('id', l.id);
     if(error){ toast('Не вдалося зберегти'); b.disabled = false; return; }
