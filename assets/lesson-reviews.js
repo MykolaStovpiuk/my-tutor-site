@@ -12479,6 +12479,1416 @@ const LESSON_REVIEWS = [
       ]
     }
   }
+  ,
+  {
+    "level": "A2",
+    "lesson": "2A",
+    "title": "A2 · 2A Can't live without it",
+    "rules": [
+      {
+        "title": "Злічувані (C) і незлічувані (U)",
+        "text": "**C** можна порахувати: an apple, two apples. **U** не можна: rice, water, pasta — без множини, дієслово в однині.",
+        "examples": [
+          "*banana → bananas* · *onion → onions*",
+          "*water, pasta, rice* ❌ *waters, pastas, rices*",
+          "*This pasta **is** delicious.*"
+        ]
+      },
+      {
+        "title": "a, an, some, a lot of",
+        "text": "**a / an** + однина (an — перед голосним звуком). **some** — певна кількість. **a lot of** — багато (C і U).",
+        "examples": [
+          "*I have **a** banana.* · *Do you want **an** apple?*",
+          "*Let's buy **some** beans.* · *I'd like **some** pasta.*",
+          "*We eat **a lot of** rice.*"
+        ]
+      },
+      {
+        "title": "any; some у проханнях",
+        "text": "**any** — у запереченнях і питаннях. **some / something** — коли просимо або пропонуємо.",
+        "examples": [
+          "*We don't have **any** lemons.* · *Do you have **any** orange juice?*",
+          "*Can I have **some** sugar, please?*",
+          "*Would you like **something** to drink?*"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "title": "Граматика: a, an, some чи any?",
+        "intro": "Обери правильне слово.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "I eat ___ avocado every day.",
+            "options": [
+              "a",
+              "an",
+              "some"
+            ],
+            "answer": 1,
+            "explain": "Голосний звук → **an**."
+          },
+          {
+            "type": "choice",
+            "q": "I have ___ banana for breakfast.",
+            "options": [
+              "a",
+              "an",
+              "any"
+            ],
+            "answer": 0,
+            "explain": "**a banana**."
+          },
+          {
+            "type": "choice",
+            "q": "I need ___ potatoes for tonight.",
+            "options": [
+              "a",
+              "some",
+              "any"
+            ],
+            "answer": 1,
+            "explain": "**some potatoes**."
+          },
+          {
+            "type": "choice",
+            "q": "We always have ___ cheese at home.",
+            "options": [
+              "a",
+              "some",
+              "any"
+            ],
+            "answer": 1,
+            "explain": "U, ствердження → **some**."
+          },
+          {
+            "type": "choice",
+            "q": "They don't have ___ black grapes here.",
+            "options": [
+              "some",
+              "any",
+              "a"
+            ],
+            "answer": 1,
+            "explain": "Заперечення → **any**."
+          },
+          {
+            "type": "choice",
+            "q": "Do you have ___ orange juice?",
+            "options": [
+              "any",
+              "a",
+              "an"
+            ],
+            "answer": 0,
+            "explain": "Питання → **any**."
+          },
+          {
+            "type": "choice",
+            "q": "Can I have ___ sugar, please?",
+            "options": [
+              "any",
+              "a",
+              "some"
+            ],
+            "answer": 2,
+            "explain": "Прохання → **some**."
+          },
+          {
+            "type": "choice",
+            "q": "Would you like ___ to drink?",
+            "options": [
+              "anything",
+              "something",
+              "any"
+            ],
+            "answer": 1,
+            "explain": "Пропозиція → **something**."
+          }
+        ]
+      },
+      {
+        "title": "Знайди помилку",
+        "intro": "Тільки одне речення правильне.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "",
+            "options": [
+              "Do you eat meats?",
+              "Do you eat meat?",
+              "Do you eat a meat?"
+            ],
+            "answer": 1,
+            "explain": "meat — U."
+          },
+          {
+            "type": "choice",
+            "q": "",
+            "options": [
+              "Pastas are good for you.",
+              "Pasta is good for you.",
+              "Pasta are good for you."
+            ],
+            "answer": 1,
+            "explain": "**Pasta is**."
+          },
+          {
+            "type": "choice",
+            "q": "",
+            "options": [
+              "Can I have four potato, please?",
+              "Can I have four potatoes, please?",
+              "Can I have four potatos, please?"
+            ],
+            "answer": 1,
+            "explain": "**potatoes**."
+          },
+          {
+            "type": "choice",
+            "q": "",
+            "options": [
+              "Would you like apple?",
+              "Would you like an apple?",
+              "Would you like a apple?"
+            ],
+            "answer": 1,
+            "explain": "**an apple**."
+          },
+          {
+            "type": "choice",
+            "q": "",
+            "options": [
+              "My parents don't eat butters.",
+              "My parents don't eat butter.",
+              "My parents don't eat a butter."
+            ],
+            "answer": 1,
+            "explain": "butter — U."
+          }
+        ]
+      },
+      {
+        "title": "What's for dinner?",
+        "intro": "Впиши a, an, some, any або a lot of.",
+        "items": [
+          {
+            "type": "gap",
+            "q": "Oh no, we don't have ___ eggs.",
+            "hint": "заперечення",
+            "answer": [
+              "any"
+            ],
+            "explain": "**any**."
+          },
+          {
+            "type": "gap",
+            "q": "So I can't make an omelette. Do we have ___ spaghetti?",
+            "hint": "питання",
+            "answer": [
+              "any"
+            ],
+            "explain": "**any**."
+          },
+          {
+            "type": "gap",
+            "q": "Yes, I can see ___ spaghetti. Five packets!",
+            "hint": "багато",
+            "answer": [
+              "a lot of"
+            ],
+            "explain": "**a lot of**."
+          },
+          {
+            "type": "gap",
+            "q": "Yes, we have ___ tomato.",
+            "hint": "один",
+            "answer": [
+              "a"
+            ],
+            "explain": "**a tomato**."
+          },
+          {
+            "type": "gap",
+            "q": "And ___ onion?",
+            "hint": "один",
+            "answer": [
+              "an"
+            ],
+            "explain": "**an onion**."
+          },
+          {
+            "type": "gap",
+            "q": "We just need ___ butter.",
+            "hint": "трохи",
+            "answer": [
+              "some"
+            ],
+            "explain": "**some butter**."
+          }
+        ]
+      },
+      {
+        "title": "Лексика: яка група?",
+        "intro": "Fruit, vegetables, meat or fish, drinks, other?",
+        "items": [
+          {
+            "type": "choice",
+            "q": "salmon",
+            "options": [
+              "fruit",
+              "vegetables",
+              "meat or fish",
+              "other"
+            ],
+            "answer": 2,
+            "explain": "**meat or fish**."
+          },
+          {
+            "type": "choice",
+            "q": "broccoli",
+            "options": [
+              "fruit",
+              "vegetables",
+              "drinks",
+              "other"
+            ],
+            "answer": 1,
+            "explain": "**vegetables**."
+          },
+          {
+            "type": "choice",
+            "q": "grapes",
+            "options": [
+              "fruit",
+              "vegetables",
+              "meat or fish",
+              "drinks"
+            ],
+            "answer": 0,
+            "explain": "**fruit**."
+          },
+          {
+            "type": "choice",
+            "q": "yoghurt",
+            "options": [
+              "fruit",
+              "meat or fish",
+              "drinks",
+              "other"
+            ],
+            "answer": 3,
+            "explain": "**other**."
+          },
+          {
+            "type": "choice",
+            "q": "orange juice",
+            "options": [
+              "fruit",
+              "vegetables",
+              "drinks",
+              "other"
+            ],
+            "answer": 2,
+            "explain": "**drinks**."
+          },
+          {
+            "type": "choice",
+            "q": "Countable or uncountable: rice",
+            "options": [
+              "C",
+              "U"
+            ],
+            "answer": 1,
+            "explain": "**U**."
+          },
+          {
+            "type": "choice",
+            "q": "Countable or uncountable: egg",
+            "options": [
+              "C",
+              "U"
+            ],
+            "answer": 0,
+            "explain": "**C**."
+          }
+        ]
+      },
+      {
+        "title": "and, but чи or?",
+        "intro": "Сполучники в коментарях про comfort food.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "My number one food is fish ___ chips.",
+            "options": [
+              "and",
+              "but",
+              "or"
+            ],
+            "answer": 0,
+            "explain": "**and** — додаємо."
+          },
+          {
+            "type": "choice",
+            "q": "I'm Spanish, ___ I live in Germany.",
+            "options": [
+              "and",
+              "but",
+              "or"
+            ],
+            "answer": 1,
+            "explain": "**but** — протиставляємо."
+          },
+          {
+            "type": "choice",
+            "q": "I like it with lemonade ___ tea.",
+            "options": [
+              "and",
+              "but",
+              "or"
+            ],
+            "answer": 2,
+            "explain": "**or** — вибір."
+          },
+          {
+            "type": "choice",
+            "q": "I can make a good tortilla, ___ my mother's tortilla is the best.",
+            "options": [
+              "and",
+              "but",
+              "or"
+            ],
+            "answer": 1,
+            "explain": "**but**."
+          }
+        ]
+      }
+    ],
+    "speaking": {
+      "intro": "Відповідай уголос (можна записати на телефон). Використовуй a / an / some / any та and, but, or.",
+      "questions": [
+        "What do you have for breakfast every morning?",
+        "Who does the food shopping in your home? And who does the cooking?",
+        "Where do you like buying food: in big shops, small shops or at a market? Why?",
+        "What food do you always have at home?",
+        "What food do you like but never have at home? Why not?",
+        "What is your favourite comfort food? When do you eat it?"
+      ],
+      "phrases": [
+        "I really like … / I don't like … / I can't live without …",
+        "Me too! / Me neither.",
+        "We always have some … at home.",
+        "We never have any …",
+        "Can I have some …, please? / Would you like something to drink?",
+        "My favourite comfort food is … I eat it when I feel …",
+        "It brings back memories of my childhood."
+      ]
+    }
+  }
+  ,
+  {
+    "level": "A2",
+    "lesson": "2B",
+    "title": "A2 · 2B Your lifestyle and you",
+    "rules": [
+      {
+        "title": "Прислівники частоти",
+        "text": "**never (0%) · hardly ever (10%) · sometimes (40%) · often (60%) · usually (80%) · always (100%)**",
+        "examples": [
+          "Перед більшістю дієслів: *We **always have** breakfast at seven.*",
+          "Після **be**: *David's **often** tired.* · *They're **sometimes** late.*",
+          "Заперечення: *Marta **doesn't usually work** at the weekend.*"
+        ]
+      },
+      {
+        "title": "never / hardly ever",
+        "text": "З **never** і **hardly ever** дієслово стверджувальне.",
+        "examples": [
+          "*She **never listens** to me.* ❌ *She doesn't never listen*",
+          "*Stefan is **hardly ever** ill.*"
+        ]
+      },
+      {
+        "title": "Вирази частоти — в кінці",
+        "text": "**every day, once a week, twice a month, three times a year, on Thursdays** ставимо в кінці речення.",
+        "examples": [
+          "*I have lunch with my parents **every Sunday**.* ❌ *every Sundays*",
+          "*Kate walks to work **once or twice a month**.*",
+          "*How often do you go to the cinema?*"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "title": "Де стоїть прислівник?",
+        "intro": "Обери правильне речення.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "I get up early. (0%)",
+            "options": [
+              "I get up never early.",
+              "I never get up early.",
+              "Never I get up early."
+            ],
+            "answer": 1,
+            "explain": "Перед дієсловом: **I never get up early.**"
+          },
+          {
+            "type": "choice",
+            "q": "I have breakfast with my family. (100%)",
+            "options": [
+              "I always have breakfast with my family.",
+              "I have always breakfast with my family."
+            ],
+            "answer": 0,
+            "explain": "**always have**."
+          },
+          {
+            "type": "choice",
+            "q": "We're tired in the morning. (60%)",
+            "options": [
+              "We often are tired.",
+              "We're often tired."
+            ],
+            "answer": 1,
+            "explain": "Після be: **We're often tired.**"
+          },
+          {
+            "type": "choice",
+            "q": "I go to bed before 11 p.m. (10%)",
+            "options": [
+              "I hardly ever go to bed before 11 p.m.",
+              "I go hardly ever to bed before 11 p.m."
+            ],
+            "answer": 0,
+            "explain": "**hardly ever go**."
+          },
+          {
+            "type": "choice",
+            "q": "The hotel receptionist is friendly. (100%)",
+            "options": [
+              "The receptionist always is friendly.",
+              "The receptionist is always friendly."
+            ],
+            "answer": 1,
+            "explain": "**is always**."
+          },
+          {
+            "type": "choice",
+            "q": "Jack / not usually / work at the weekend",
+            "options": [
+              "Jack usually doesn't work at the weekend.",
+              "Jack doesn't usually work at the weekend."
+            ],
+            "answer": 1,
+            "explain": "**doesn't usually work**."
+          }
+        ]
+      },
+      {
+        "title": "Знайди помилку",
+        "intro": "Тільки одне речення правильне.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "",
+            "options": [
+              "I meet my sister every Tuesdays.",
+              "I meet my sister every Tuesday."
+            ],
+            "answer": 1,
+            "explain": "**every Tuesday** — однина."
+          },
+          {
+            "type": "choice",
+            "q": "",
+            "options": [
+              "She doesn't never listen to me.",
+              "She never listens to me."
+            ],
+            "answer": 1,
+            "explain": "**never** + стверджувальне дієслово."
+          },
+          {
+            "type": "choice",
+            "q": "",
+            "options": [
+              "He plays football twice a week.",
+              "He plays football twice in week."
+            ],
+            "answer": 0,
+            "explain": "**twice a week**."
+          },
+          {
+            "type": "choice",
+            "q": "",
+            "options": [
+              "How often you go to the gym?",
+              "How often do you go to the gym?"
+            ],
+            "answer": 1,
+            "explain": "**How often do you …?**"
+          }
+        ]
+      },
+      {
+        "title": "Скажи інакше",
+        "intro": "Напиши пропущені слова, щоб зміст не змінився.",
+        "items": [
+          {
+            "type": "gap",
+            "q": "Baz is always early for class. → Baz is ___ late for class.",
+            "hint": "1 слово",
+            "answer": [
+              "never"
+            ],
+            "explain": "**never late**."
+          },
+          {
+            "type": "gap",
+            "q": "I wash my hair every Monday. → I wash my hair ___ a week.",
+            "hint": "1 слово",
+            "answer": [
+              "once"
+            ],
+            "explain": "**once a week**."
+          },
+          {
+            "type": "gap",
+            "q": "I drink coffee once a month. → I ___ drink coffee.",
+            "hint": "2 слова",
+            "answer": [
+              "hardly ever"
+            ],
+            "explain": "**hardly ever**."
+          },
+          {
+            "type": "gap",
+            "q": "Bianca doesn't study in the evenings. → Bianca ___ studies in the evenings.",
+            "hint": "1 слово",
+            "answer": [
+              "never"
+            ],
+            "explain": "**never studies**."
+          },
+          {
+            "type": "gap",
+            "q": "My brother always goes out on Saturday night. → He goes out ___ Saturday night.",
+            "hint": "1 слово",
+            "answer": [
+              "every"
+            ],
+            "explain": "**every Saturday night**."
+          }
+        ]
+      },
+      {
+        "title": "Склади питання",
+        "intro": "Напиши речення з цих слів (крапку чи знак питання можна не ставити).",
+        "items": [
+          {
+            "type": "gap",
+            "q": "students / My / late. / never / are",
+            "hint": "речення",
+            "answer": [
+              "My students are never late"
+            ],
+            "explain": "**My students are never late.**"
+          },
+          {
+            "type": "gap",
+            "q": "often / go / How / cinema? / you / do / to / the",
+            "hint": "питання",
+            "answer": [
+              "How often do you go to the cinema"
+            ],
+            "explain": "**How often do you go to the cinema?**"
+          },
+          {
+            "type": "gap",
+            "q": "go? / does / How / the / boat / often",
+            "hint": "питання",
+            "answer": [
+              "How often does the boat go"
+            ],
+            "explain": "**How often does the boat go?**"
+          },
+          {
+            "type": "gap",
+            "q": "goes / three / times / It / day. / a",
+            "hint": "речення",
+            "answer": [
+              "It goes three times a day"
+            ],
+            "explain": "**It goes three times a day.**"
+          }
+        ]
+      },
+      {
+        "title": "Лексика: яке дієслово?",
+        "intro": "go, go to, get up, check, meet, spend?",
+        "items": [
+          {
+            "type": "choice",
+            "q": "___ shopping / running / online",
+            "options": [
+              "go",
+              "go to",
+              "spend"
+            ],
+            "answer": 0,
+            "explain": "**go** + -ing / online."
+          },
+          {
+            "type": "choice",
+            "q": "___ a party / a meeting / the gym",
+            "options": [
+              "go",
+              "go to",
+              "check"
+            ],
+            "answer": 1,
+            "explain": "**go to** + місце / подія."
+          },
+          {
+            "type": "choice",
+            "q": "___ early / late",
+            "options": [
+              "get up",
+              "meet",
+              "check"
+            ],
+            "answer": 0,
+            "explain": "**get up**."
+          },
+          {
+            "type": "choice",
+            "q": "___ your messages / your emails",
+            "options": [
+              "check",
+              "spend",
+              "go"
+            ],
+            "answer": 0,
+            "explain": "**check**."
+          },
+          {
+            "type": "choice",
+            "q": "___ someone for lunch / for coffee",
+            "options": [
+              "meet",
+              "spend",
+              "go to"
+            ],
+            "answer": 0,
+            "explain": "**meet**."
+          },
+          {
+            "type": "choice",
+            "q": "___ time with your family / online / alone",
+            "options": [
+              "spend",
+              "check",
+              "get up"
+            ],
+            "answer": 0,
+            "explain": "**spend time**."
+          }
+        ]
+      }
+    ],
+    "speaking": {
+      "intro": "Що для тебе важливе: health, online life, shopping, sleep, sport, time alone, work? Розкажи вголос, як часто ти це робиш.",
+      "questions": [
+        "What do you usually do first in the morning?",
+        "How often do you see your friends?",
+        "How often do you exercise?",
+        "Do you spend a lot of time online?",
+        "How do you meet new people?",
+        "Which do you do more: check emails or check messages? Go shopping or shop online?"
+      ],
+      "phrases": [
+        "I always / usually / often / sometimes …",
+        "I hardly ever / never …",
+        "… once a week / twice a month / every day.",
+        "… is very important to me. / … isn't important to me.",
+        "I check my messages more. And you? — Me too.",
+        "She sleeps ten hours, but I usually sleep six."
+      ]
+    }
+  }
+  ,
+  {
+    "level": "A2",
+    "lesson": "2C",
+    "title": "A2 · 2C Eating out",
+    "rules": [
+      {
+        "title": "Прохання: Can / Could / I'd like",
+        "text": "**Can I / Could we have …, please?** · **I'd like …, please.** **Could** трохи ввічливіше за can.",
+        "examples": [
+          "*Can I have a glass of water, please?*",
+          "*Could we have a table near the window?*",
+          "*I'd like the salmon, please.* ❌ *I like the salmon* (це — мені подобається)"
+        ]
+      },
+      {
+        "title": "some, the",
+        "text": "У проханнях з множиною та U — **some**, не any. Страва з меню — **the**.",
+        "examples": [
+          "*Can I have **some** potatoes, please?*",
+          "*I'd like **the** chocolate ice cream.*",
+          "*Could we have **the** bill, please?*"
+        ]
+      },
+      {
+        "title": "Як відповідає офіціант",
+        "text": "Просто yes / no звучить неввічливо — використовуй фрази.",
+        "examples": [
+          "*Yes, of course. / Yes, certainly. / Sure, no problem.*",
+          "*I'm sorry, we don't have any soup left.*",
+          "*I'm afraid we close at ten.*"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "title": "Граматика: обери правильно",
+        "intro": "Ввічливі прохання.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "Can we have ___ bread, please?",
+            "options": [
+              "some",
+              "any"
+            ],
+            "answer": 0,
+            "explain": "Прохання → **some**."
+          },
+          {
+            "type": "choice",
+            "q": "___ the lamb curry, please.",
+            "options": [
+              "I'd like",
+              "I like"
+            ],
+            "answer": 0,
+            "explain": "Замовлення → **I'd like**."
+          },
+          {
+            "type": "choice",
+            "q": "___ have some sparkling mineral water, please?",
+            "options": [
+              "I could",
+              "Could I"
+            ],
+            "answer": 1,
+            "explain": "Питання → **Could I**."
+          },
+          {
+            "type": "choice",
+            "q": "Sure, ___ problem.",
+            "options": [
+              "not",
+              "no"
+            ],
+            "answer": 1,
+            "explain": "**no problem**."
+          },
+          {
+            "type": "choice",
+            "q": "Can we have ___, please?",
+            "options": [
+              "bill",
+              "the bill"
+            ],
+            "answer": 1,
+            "explain": "**the bill**."
+          },
+          {
+            "type": "choice",
+            "q": "I'm sorry, we don't have ___ chicken left.",
+            "options": [
+              "some",
+              "any"
+            ],
+            "answer": 1,
+            "explain": "Заперечення → **any**."
+          },
+          {
+            "type": "choice",
+            "q": "Could I have ___ of water, please?",
+            "options": [
+              "a bottle",
+              "bottle"
+            ],
+            "answer": 0,
+            "explain": "**a bottle**."
+          },
+          {
+            "type": "choice",
+            "q": "___ we don't have any green tea.",
+            "options": [
+              "I afraid",
+              "I'm afraid"
+            ],
+            "answer": 1,
+            "explain": "**I'm afraid**."
+          }
+        ]
+      },
+      {
+        "title": "У ресторані: доповни",
+        "intro": "Одне слово в кожен пропуск.",
+        "items": [
+          {
+            "type": "gap",
+            "q": "Good evening. ___ you have a reservation?",
+            "hint": "1 слово",
+            "answer": [
+              "Do"
+            ],
+            "explain": "**Do you have …?**"
+          },
+          {
+            "type": "gap",
+            "q": "We have a table ___ two for half past seven.",
+            "hint": "1 слово",
+            "answer": [
+              "for"
+            ],
+            "explain": "**a table for two**."
+          },
+          {
+            "type": "gap",
+            "q": "___ you ready to order?",
+            "hint": "1 слово",
+            "answer": [
+              "Are"
+            ],
+            "explain": "**Are you ready to order?**"
+          },
+          {
+            "type": "gap",
+            "q": "And then I'___ like the salmon, please.",
+            "hint": "1 літера",
+            "answer": [
+              "d"
+            ],
+            "explain": "**I'd like**."
+          },
+          {
+            "type": "gap",
+            "q": "___ you like something to drink?",
+            "hint": "1 слово",
+            "answer": [
+              "Would"
+            ],
+            "explain": "**Would you like …?**"
+          },
+          {
+            "type": "gap",
+            "q": "___ is your meal? — Very good, thanks.",
+            "hint": "1 слово",
+            "answer": [
+              "How"
+            ],
+            "explain": "**How is your meal?**"
+          },
+          {
+            "type": "gap",
+            "q": "Would you like to look at the ___ menu?",
+            "hint": "солодке",
+            "answer": [
+              "dessert"
+            ],
+            "explain": "**dessert menu**."
+          },
+          {
+            "type": "gap",
+            "q": "Could we have the ___, please? We want to pay.",
+            "hint": "1 слово",
+            "answer": [
+              "bill"
+            ],
+            "explain": "**the bill**."
+          }
+        ]
+      },
+      {
+        "title": "Лексика: частини меню",
+        "intro": "Куди в меню це належить?",
+        "items": [
+          {
+            "type": "choice",
+            "q": "Soup of the day",
+            "options": [
+              "starters",
+              "desserts",
+              "cold drinks"
+            ],
+            "answer": 0,
+            "explain": "**starter**."
+          },
+          {
+            "type": "choice",
+            "q": "Thai green chicken curry with rice",
+            "options": [
+              "side dishes",
+              "main courses",
+              "desserts"
+            ],
+            "answer": 1,
+            "explain": "**main course**."
+          },
+          {
+            "type": "choice",
+            "q": "Chips, green salad, seasonal vegetables",
+            "options": [
+              "side dishes",
+              "starters",
+              "hot drinks"
+            ],
+            "answer": 0,
+            "explain": "**side dishes**."
+          },
+          {
+            "type": "choice",
+            "q": "Lemon tart, chocolate brownie",
+            "options": [
+              "main courses",
+              "desserts",
+              "starters"
+            ],
+            "answer": 1,
+            "explain": "**desserts**."
+          },
+          {
+            "type": "choice",
+            "q": "A 15% ___ will be added to the bill.",
+            "options": [
+              "service charge",
+              "waiter",
+              "dinner for two"
+            ],
+            "answer": 0,
+            "explain": "**service charge**."
+          },
+          {
+            "type": "choice",
+            "q": "Water with bubbles is ___ water.",
+            "options": [
+              "still",
+              "sparkling"
+            ],
+            "answer": 1,
+            "explain": "**sparkling**."
+          }
+        ]
+      },
+      {
+        "title": "Читання: Looks good, tastes good?",
+        "intro": "Стаття: у мережі тисячі фото їжі; найважливіше — яскрава, барвиста їжа; паста й локшина завжди гарно виглядають; фотографуй згори; деякі ресторани мають спеціальне світло й дзеркала.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "The best way to take a photo of food is ___.",
+            "options": [
+              "from the side",
+              "from above"
+            ],
+            "answer": 1,
+            "explain": "**Take your photo from above!**"
+          },
+          {
+            "type": "choice",
+            "q": "What always looks good in a photo?",
+            "options": [
+              "pasta or noodles",
+              "soup"
+            ],
+            "answer": 0,
+            "explain": "**Pasta or noodles always look good.**"
+          },
+          {
+            "type": "choice",
+            "q": "'Rainbow food' is ___.",
+            "options": [
+              "food of different colours on one plate",
+              "very spicy food"
+            ],
+            "answer": 0,
+            "explain": "red, orange, yellow, green… **all on one plate**."
+          }
+        ]
+      }
+    ],
+    "speaking": {
+      "intro": "Розіграй розмову в ресторані вголос: ти клієнт (або офіціант). Використовуй ввічливу інтонацію.",
+      "questions": [
+        "What is your favourite type of restaurant? Do you know any good local restaurants?",
+        "Do you ever take photos of your food? Do you post them online?",
+        "You arrive at a restaurant. Say you have a reservation.",
+        "Order a starter, a main course and a side dish.",
+        "Order a drink and a dessert.",
+        "Ask for the bill. Then be the waiter: answer politely."
+      ],
+      "phrases": [
+        "We have a table for two for half past seven.",
+        "Could we have a table near the window?",
+        "For a starter, I'd like … / Can I have …, please?",
+        "Could I have some sparkling water, please?",
+        "It's very good, thanks.",
+        "Could we have the bill, please?",
+        "Yes, certainly. / I'm afraid we don't have any …"
+      ]
+    }
+  }
+  ,
+  {
+    "level": "A2",
+    "lesson": "2D",
+    "title": "A2 · 2D The Indian Relay",
+    "rules": [
+      {
+        "title": "love, like, enjoy, don't like, hate + -ing",
+        "text": "Після цих дієслів — дієслово з **-ing**.",
+        "examples": [
+          "*I **love talking** to people.*",
+          "*I **enjoy swimming**.* · *I **don't like making** mistakes.*",
+          "*Oliver **likes riding** his horses in the mountains.*"
+        ]
+      },
+      {
+        "title": "Правопис -ing",
+        "text": "Зазвичай **+ing** (waiting). На -e: **e → ing** (write → writing). Приголосна-голосна-приголосна: **подвоюємо** (run → running). На -y, -w, -x не подвоюємо (play → playing).",
+        "examples": [
+          "*take → taking* · *get up → getting up* · *know → knowing*"
+        ]
+      },
+      {
+        "title": "like -ing чи would like to?",
+        "text": "**like + -ing** — подобається взагалі. **would like + to** — хочу зараз.",
+        "examples": [
+          "*I **like playing** tennis.*",
+          "*I'm tired. I**'d like to sit** down.*"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "title": "Напиши форму -ing",
+        "intro": "Наприклад: wait → waiting.",
+        "items": [
+          {
+            "type": "gap",
+            "q": "come → ___",
+            "hint": "1 слово",
+            "answer": [
+              "coming"
+            ],
+            "explain": "Відкидаємо -e: **coming**."
+          },
+          {
+            "type": "gap",
+            "q": "swim → ___",
+            "hint": "1 слово",
+            "answer": [
+              "swimming"
+            ],
+            "explain": "Подвоюємо: **swimming**."
+          },
+          {
+            "type": "gap",
+            "q": "sit → ___",
+            "hint": "1 слово",
+            "answer": [
+              "sitting"
+            ],
+            "explain": "**sitting**."
+          },
+          {
+            "type": "gap",
+            "q": "give → ___",
+            "hint": "1 слово",
+            "answer": [
+              "giving"
+            ],
+            "explain": "**giving**."
+          },
+          {
+            "type": "gap",
+            "q": "watch → ___",
+            "hint": "1 слово",
+            "answer": [
+              "watching"
+            ],
+            "explain": "**watching**."
+          },
+          {
+            "type": "gap",
+            "q": "stop → ___",
+            "hint": "1 слово",
+            "answer": [
+              "stopping"
+            ],
+            "explain": "**stopping**."
+          },
+          {
+            "type": "gap",
+            "q": "play → ___",
+            "hint": "1 слово",
+            "answer": [
+              "playing"
+            ],
+            "explain": "На -y не подвоюємо: **playing**."
+          }
+        ]
+      },
+      {
+        "title": "How to relax",
+        "intro": "Напиши дієслово в дужках у формі -ing.",
+        "items": [
+          {
+            "type": "gap",
+            "q": "When people relax, what do they like ___? (do)",
+            "hint": "do",
+            "answer": [
+              "doing"
+            ],
+            "explain": "**doing**."
+          },
+          {
+            "type": "gap",
+            "q": "Some people enjoy ___ a sport. (play)",
+            "hint": "play",
+            "answer": [
+              "playing"
+            ],
+            "explain": "**playing**."
+          },
+          {
+            "type": "gap",
+            "q": "…and others love ___. (dance)",
+            "hint": "dance",
+            "answer": [
+              "dancing"
+            ],
+            "explain": "**dancing**."
+          },
+          {
+            "type": "gap",
+            "q": "They really like ___ alone with a good book. (sit)",
+            "hint": "sit",
+            "answer": [
+              "sitting"
+            ],
+            "explain": "**sitting**."
+          },
+          {
+            "type": "gap",
+            "q": "Many people also love ___ alone in nature. (walk)",
+            "hint": "walk",
+            "answer": [
+              "walking"
+            ],
+            "explain": "**walking**."
+          },
+          {
+            "type": "gap",
+            "q": "They hate ___ a break from work. (take)",
+            "hint": "take",
+            "answer": [
+              "taking"
+            ],
+            "explain": "**taking**."
+          }
+        ]
+      },
+      {
+        "title": "Обери правильно",
+        "intro": "-ing чи to?",
+        "items": [
+          {
+            "type": "choice",
+            "q": "I like ___ thirty. It's a good age.",
+            "options": [
+              "be",
+              "being",
+              "to being"
+            ],
+            "answer": 1,
+            "explain": "**like being**."
+          },
+          {
+            "type": "choice",
+            "q": "Everyone hates ___ goodbye at airports.",
+            "options": [
+              "saying",
+              "say",
+              "to saying"
+            ],
+            "answer": 0,
+            "explain": "**hates saying**."
+          },
+          {
+            "type": "choice",
+            "q": "Guz loves ___ in the sea.",
+            "options": [
+              "swiming",
+              "swimming",
+              "swim"
+            ],
+            "answer": 1,
+            "explain": "**swimming**."
+          },
+          {
+            "type": "choice",
+            "q": "I'm tired. I'd like ___ down.",
+            "options": [
+              "sitting",
+              "to sit",
+              "sit"
+            ],
+            "answer": 1,
+            "explain": "Хочу зараз → **'d like to sit**."
+          },
+          {
+            "type": "choice",
+            "q": "George hates ___ shoes.",
+            "options": [
+              "choosing",
+              "choose",
+              "chooseing"
+            ],
+            "answer": 0,
+            "explain": "**choosing**."
+          }
+        ]
+      },
+      {
+        "title": "Читання: Quebec Winter Carnival",
+        "intro": "«In Quebec we have a big festival every winter. It's really good fun. I love looking at the ice sculptures. I always watch the canoe race on the icy river — it's very exciting. My favourite thing is the evening parade. I like watching it with my family.»",
+        "items": [
+          {
+            "type": "choice",
+            "q": "When is the carnival?",
+            "options": [
+              "every summer",
+              "every winter"
+            ],
+            "answer": 1,
+            "explain": "**every winter**."
+          },
+          {
+            "type": "choice",
+            "q": "Where is the canoe race?",
+            "options": [
+              "on the icy river",
+              "in the mountains"
+            ],
+            "answer": 0,
+            "explain": "**on the icy river**."
+          },
+          {
+            "type": "choice",
+            "q": "What is the writer's favourite thing?",
+            "options": [
+              "the ice sculptures",
+              "the evening parade"
+            ],
+            "answer": 1,
+            "explain": "**My favourite thing is the evening parade.**"
+          },
+          {
+            "type": "choice",
+            "q": "In the Indian Relay, each rider rides ___.",
+            "options": [
+              "one horse",
+              "three different horses"
+            ],
+            "answer": 1,
+            "explain": "**three different horses**."
+          }
+        ]
+      },
+      {
+        "title": "Лексика: події",
+        "intro": "Обери слово.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "The carnival ___ seventeen days.",
+            "options": [
+              "lasts",
+              "happens",
+              "celebrates"
+            ],
+            "answer": 0,
+            "explain": "**lasts** — триває."
+          },
+          {
+            "type": "choice",
+            "q": "They have a fair to ___ the end of summer.",
+            "options": [
+              "celebrate",
+              "ride",
+              "win"
+            ],
+            "answer": 0,
+            "explain": "**celebrate**."
+          },
+          {
+            "type": "choice",
+            "q": "There can only be one ___.",
+            "options": [
+              "team",
+              "winner",
+              "race"
+            ],
+            "answer": 1,
+            "explain": "**winner**."
+          },
+          {
+            "type": "choice",
+            "q": "It isn't only a race, it's a ___ of life.",
+            "options": [
+              "way",
+              "tradition",
+              "team"
+            ],
+            "answer": 0,
+            "explain": "**way of life**."
+          }
+        ]
+      }
+    ],
+    "speaking": {
+      "intro": "Подумай про особливу подію (фестиваль, свято). Розкажи про неї вголос 1–2 хвилини.",
+      "questions": [
+        "What's the special event? When and where does it happen?",
+        "How long does it last?",
+        "What do you like doing at this event? Describe three activities.",
+        "What's your favourite thing about the event?",
+        "Say four things you like, love, enjoy or hate doing — and why.",
+        "Write a description of your event (80–100 words)."
+      ],
+      "phrases": [
+        "Let me tell you about …",
+        "It happens in [place] in [month].",
+        "At this time we always …",
+        "The [event] lasts [number] days.",
+        "It's one of the best things all year.",
+        "My favourite thing is …",
+        "We really enjoy watching it together.",
+        "I love / enjoy / don't like / hate …ing"
+      ]
+    }
+  }
 ];
 
 /* Знайти повторення за назвою уроку: «B2 Lesson 1B», «B2 1B», «1B». */

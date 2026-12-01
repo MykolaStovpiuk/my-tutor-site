@@ -4556,6 +4556,523 @@ const WORD_SETS = [
       }
     ]
   }
+  ,
+  {
+    "level": "A2",
+    "lesson": "2A",
+    "title": "A2 · 2A Can't live without it",
+    "parts": [
+      {
+        "title": "Фрукти й овочі",
+        "words": [
+          {
+            "en": "apple",
+            "ua": "яблуко",
+            "example": "I have an apple for breakfast every day."
+          },
+          {
+            "en": "avocado",
+            "ua": "авокадо",
+            "example": "I eat an avocado every day."
+          },
+          {
+            "en": "grapes",
+            "ua": "виноград",
+            "example": "They don't have any black grapes here."
+          },
+          {
+            "en": "lemon",
+            "ua": "лимон",
+            "example": "We don't have any lemons."
+          },
+          {
+            "en": "strawberries",
+            "ua": "полуниця",
+            "example": "I love strawberries with yoghurt."
+          },
+          {
+            "en": "broccoli",
+            "ua": "броколі",
+            "example": "My kids don't like broccoli."
+          },
+          {
+            "en": "beans",
+            "ua": "квасоля",
+            "example": "Let's buy some beans."
+          },
+          {
+            "en": "tomatoes",
+            "ua": "помідори",
+            "example": "Do we have any tomatoes?"
+          },
+          {
+            "en": "potatoes",
+            "ua": "картопля",
+            "example": "I need some potatoes for tonight."
+          },
+          {
+            "en": "onion",
+            "ua": "цибуля",
+            "example": "I have a carrot, an onion and some potatoes."
+          },
+          {
+            "en": "mushrooms",
+            "ua": "гриби",
+            "example": "I don't eat mushrooms."
+          },
+          {
+            "en": "cucumber",
+            "ua": "огірок",
+            "example": "Can I have a cucumber, please?"
+          }
+        ]
+      },
+      {
+        "title": "М'ясо, риба та інше",
+        "words": [
+          {
+            "en": "salmon",
+            "ua": "лосось",
+            "example": "We have salmon on Fridays."
+          },
+          {
+            "en": "chicken",
+            "ua": "курка",
+            "example": "Noodles with chicken is my comfort food."
+          },
+          {
+            "en": "prawns",
+            "ua": "креветки",
+            "example": "I love prawns, but they're expensive."
+          },
+          {
+            "en": "cheese",
+            "ua": "сир",
+            "example": "We always have some cheese at home."
+          },
+          {
+            "en": "eggs",
+            "ua": "яйця",
+            "example": "Oh no, we don't have any eggs."
+          },
+          {
+            "en": "rice",
+            "ua": "рис",
+            "example": "We eat a lot of rice in my family."
+          },
+          {
+            "en": "yoghurt",
+            "ua": "йогурт",
+            "example": "I have yoghurt and fruit for breakfast."
+          },
+          {
+            "en": "butter",
+            "ua": "вершкове масло",
+            "example": "We just need some butter."
+          },
+          {
+            "en": "orange juice",
+            "ua": "апельсиновий сік",
+            "example": "Do you have any orange juice?"
+          },
+          {
+            "en": "comfort food",
+            "ua": "їжа для душі (що втішає)",
+            "example": "What is your favourite comfort food?"
+          },
+          {
+            "en": "home-made",
+            "ua": "домашній",
+            "example": "My mother's home-made pierogi are the best."
+          }
+        ]
+      }
+    ]
+  }
+  ,
+  {
+    "level": "A2",
+    "lesson": "2B",
+    "title": "A2 · 2B Your lifestyle and you",
+    "parts": [
+      {
+        "title": "Щоденні справи (everyday activities)",
+        "words": [
+          {
+            "en": "go shopping",
+            "ua": "ходити по магазинах",
+            "example": "We often go shopping together."
+          },
+          {
+            "en": "go running",
+            "ua": "бігати",
+            "example": "I usually get up early and go running."
+          },
+          {
+            "en": "go online",
+            "ua": "виходити в інтернет",
+            "example": "I always go online and check my messages."
+          },
+          {
+            "en": "go to a party",
+            "ua": "піти на вечірку",
+            "example": "Do you want to go to a party on Saturday?"
+          },
+          {
+            "en": "go to a meeting",
+            "ua": "піти на нараду",
+            "example": "I need to go to a meeting at ten."
+          },
+          {
+            "en": "go to the gym",
+            "ua": "ходити у спортзал",
+            "example": "I go to the gym every day."
+          },
+          {
+            "en": "get up early",
+            "ua": "рано вставати",
+            "example": "I usually get up early."
+          },
+          {
+            "en": "get up late",
+            "ua": "пізно вставати",
+            "example": "I like to get up late on Sundays."
+          },
+          {
+            "en": "check your messages",
+            "ua": "перевіряти повідомлення",
+            "example": "Do you check your messages first in the morning?"
+          },
+          {
+            "en": "check emails",
+            "ua": "перевіряти пошту",
+            "example": "Which do you do more, check emails or check messages?"
+          },
+          {
+            "en": "meet someone for lunch",
+            "ua": "зустрітися з кимось на обід",
+            "example": "I want to meet someone for lunch."
+          },
+          {
+            "en": "meet friends for coffee",
+            "ua": "зустрітися з друзями на каву",
+            "example": "I often meet friends for coffee."
+          },
+          {
+            "en": "spend time with your family",
+            "ua": "проводити час із родиною",
+            "example": "It's important to spend time with your family."
+          },
+          {
+            "en": "spend time online",
+            "ua": "проводити час в інтернеті",
+            "example": "Do you spend time online every day?"
+          },
+          {
+            "en": "spend time alone",
+            "ua": "проводити час на самоті",
+            "example": "I like to spend time alone."
+          }
+        ]
+      },
+      {
+        "title": "Як часто (frequency)",
+        "words": [
+          {
+            "en": "always",
+            "ua": "завжди",
+            "example": "I always make something healthy!"
+          },
+          {
+            "en": "usually",
+            "ua": "зазвичай",
+            "example": "What do you usually do first in the morning?"
+          },
+          {
+            "en": "often",
+            "ua": "часто",
+            "example": "I often meet friends for coffee."
+          },
+          {
+            "en": "sometimes",
+            "ua": "іноді",
+            "example": "Sometimes I meet people at the gym."
+          },
+          {
+            "en": "hardly ever",
+            "ua": "майже ніколи",
+            "example": "We hardly ever meet, maybe once a month."
+          },
+          {
+            "en": "never",
+            "ua": "ніколи",
+            "example": "I'm never online at the weekend."
+          },
+          {
+            "en": "once a week",
+            "ua": "раз на тиждень",
+            "example": "I do some sport once a week."
+          },
+          {
+            "en": "twice a month",
+            "ua": "двічі на місяць",
+            "example": "Sometimes we go twice a month."
+          },
+          {
+            "en": "every day",
+            "ua": "щодня",
+            "example": "I go to the gym every day."
+          }
+        ]
+      }
+    ]
+  }
+  ,
+  {
+    "level": "A2",
+    "lesson": "2C",
+    "title": "A2 · 2C Eating out",
+    "parts": [
+      {
+        "title": "У ресторані (restaurant words)",
+        "words": [
+          {
+            "en": "starter",
+            "ua": "закуска",
+            "example": "For a starter, I'd like the soup of the day."
+          },
+          {
+            "en": "main course",
+            "ua": "основна страва",
+            "example": "And for the main course I'd like the steak."
+          },
+          {
+            "en": "side dish",
+            "ua": "гарнір",
+            "example": "Would you like a side dish with that?"
+          },
+          {
+            "en": "dessert",
+            "ua": "десерт",
+            "example": "Would you like to look at the dessert menu?"
+          },
+          {
+            "en": "bill",
+            "ua": "рахунок",
+            "example": "Could we have the bill, please?"
+          },
+          {
+            "en": "waiter",
+            "ua": "офіціант",
+            "example": "Ask your waiter about our daily specials!"
+          },
+          {
+            "en": "service charge",
+            "ua": "плата за обслуговування",
+            "example": "A 15% service charge will be added to the bill."
+          },
+          {
+            "en": "dinner for two",
+            "ua": "вечеря на двох",
+            "example": "Every month we give a free dinner for two for the best photo."
+          },
+          {
+            "en": "reservation",
+            "ua": "бронювання",
+            "example": "Good evening. Do you have a reservation?"
+          },
+          {
+            "en": "soup of the day",
+            "ua": "суп дня",
+            "example": "Can I have the soup of the day, please?"
+          },
+          {
+            "en": "still water",
+            "ua": "негазована вода",
+            "example": "A bottle of still water, please."
+          },
+          {
+            "en": "sparkling water",
+            "ua": "газована вода",
+            "example": "Could I have some sparkling water, please?"
+          },
+          {
+            "en": "menu",
+            "ua": "меню",
+            "example": "Can we see the menu, please?"
+          }
+        ]
+      },
+      {
+        "title": "Фрази в ресторані",
+        "words": [
+          {
+            "en": "a table for two",
+            "ua": "столик на двох",
+            "example": "We have a table for two for half past seven."
+          },
+          {
+            "en": "Are you ready to order",
+            "ua": "Ви готові замовити?",
+            "example": "Are you ready to order? Yes, we are."
+          },
+          {
+            "en": "I'd like",
+            "ua": "Я б хотів / хотіла",
+            "example": "I'd like the chocolate ice cream, please."
+          },
+          {
+            "en": "Could I have",
+            "ua": "Чи можна мені…?",
+            "example": "Could I have a glass of water, please?"
+          },
+          {
+            "en": "How is your meal",
+            "ua": "Як вам страва?",
+            "example": "How is your meal? It's very good, thanks."
+          },
+          {
+            "en": "Yes, certainly",
+            "ua": "Так, звісно",
+            "example": "Could we have the bill? Yes, certainly."
+          },
+          {
+            "en": "I'm afraid",
+            "ua": "На жаль",
+            "example": "I'm afraid we don't have any green tea."
+          },
+          {
+            "en": "colourful",
+            "ua": "яскравий, барвистий",
+            "example": "Fruit juice is colourful and looks good in a photo."
+          }
+        ]
+      }
+    ]
+  }
+  ,
+  {
+    "level": "A2",
+    "lesson": "2D",
+    "title": "A2 · 2D The Indian Relay",
+    "parts": [
+      {
+        "title": "Подобається чи ні (likes and dislikes)",
+        "words": [
+          {
+            "en": "love",
+            "ua": "дуже любити",
+            "example": "I love talking to people."
+          },
+          {
+            "en": "like",
+            "ua": "подобатися",
+            "example": "I like studying English."
+          },
+          {
+            "en": "enjoy",
+            "ua": "отримувати задоволення",
+            "example": "I enjoy swimming in the sea."
+          },
+          {
+            "en": "all right",
+            "ua": "нормально (50/50)",
+            "example": "Shopping for clothes is all right."
+          },
+          {
+            "en": "don't like",
+            "ua": "не подобатися",
+            "example": "I don't like making mistakes."
+          },
+          {
+            "en": "hate",
+            "ua": "ненавидіти",
+            "example": "I hate living in a city."
+          }
+        ]
+      },
+      {
+        "title": "Свята й події (events)",
+        "words": [
+          {
+            "en": "special event",
+            "ua": "особлива подія",
+            "example": "Think of a special event, like a festival."
+          },
+          {
+            "en": "festival",
+            "ua": "фестиваль",
+            "example": "In Quebec we have a big festival every winter."
+          },
+          {
+            "en": "national holiday",
+            "ua": "національне свято",
+            "example": "Independence Day is a national holiday."
+          },
+          {
+            "en": "tradition",
+            "ua": "традиція",
+            "example": "This race is a tradition for American Indians."
+          },
+          {
+            "en": "way of life",
+            "ua": "спосіб життя",
+            "example": "For Oliver, the relay isn't only a race, it's a way of life."
+          },
+          {
+            "en": "race",
+            "ua": "перегони, змагання",
+            "example": "I always watch the canoe race."
+          },
+          {
+            "en": "parade",
+            "ua": "парад",
+            "example": "My favourite thing is the evening parade."
+          },
+          {
+            "en": "fair",
+            "ua": "ярмарок",
+            "example": "Every year the people of Okanogan County have a fair."
+          },
+          {
+            "en": "celebrate",
+            "ua": "святкувати",
+            "example": "They have a fair to celebrate the end of summer."
+          },
+          {
+            "en": "ice sculpture",
+            "ua": "льодова скульптура",
+            "example": "I love looking at the ice sculptures."
+          },
+          {
+            "en": "ride a horse",
+            "ua": "їздити верхи",
+            "example": "Can you ride a horse?"
+          },
+          {
+            "en": "team",
+            "ua": "команда",
+            "example": "The horses are also part of the team."
+          },
+          {
+            "en": "winner",
+            "ua": "переможець",
+            "example": "There can only be one winner."
+          },
+          {
+            "en": "exciting",
+            "ua": "захопливий",
+            "example": "They race on the icy river and it's very exciting."
+          },
+          {
+            "en": "lasts",
+            "ua": "триває",
+            "example": "The carnival lasts seventeen days."
+          }
+        ]
+      }
+    ]
+  }
 ];
 
 /* Ключ набору: «A2 6B» */
