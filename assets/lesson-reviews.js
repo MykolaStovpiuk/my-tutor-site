@@ -5625,6 +5625,2226 @@ const LESSON_REVIEWS = [
       ]
     }
   }
+  ,
+  {
+    "level": "B1",
+    "lesson": "3B",
+    "title": "B1 · 3B Decisions",
+    "rules": [
+      {
+        "title": "be going to",
+        "text": "План або намір: я **вже вирішив**.",
+        "examples": [
+          "*I**'m going to start** university next year.*",
+          "*We **aren't going to have** a holiday this year.*"
+        ]
+      },
+      {
+        "title": "Present continuous для домовленостей",
+        "text": "Фіксований план: є час, місце, люди, квитки. З go / come зазвичай present continuous.",
+        "examples": [
+          "*I**'m meeting** Anna at 7 tonight.*",
+          "*We**'re going** to Spain on Friday.*"
+        ]
+      },
+      {
+        "title": "will",
+        "text": "Рішення **в момент розмови**.",
+        "examples": [
+          "*I'm tired. I think I**'ll go** to bed.*",
+          "*The phone's ringing. I**'ll get** it!*"
+        ]
+      },
+      {
+        "title": "might",
+        "text": "Можливий план, **не впевнений**. Без to. У питаннях зазвичай: Do you think you might…?",
+        "examples": [
+          "*I **might go** out later.* (не *might to go*)",
+          "***Do you think you might** see Maria?*"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "title": "Граматика: план, домовленість, рішення чи «не впевнений»?",
+        "intro": "Що виражає речення?",
+        "items": [
+          {
+            "type": "choice",
+            "q": "I'm meeting my dentist at 10 a.m. on Tuesday.",
+            "options": [
+              "arrangement",
+              "decision now",
+              "not sure"
+            ],
+            "answer": 0,
+            "explain": "Час і місце → **arrangement**."
+          },
+          {
+            "type": "choice",
+            "q": "We're going to paint the kitchen this summer.",
+            "options": [
+              "plan",
+              "decision now",
+              "not sure"
+            ],
+            "answer": 0,
+            "explain": "**be going to** — план."
+          },
+          {
+            "type": "choice",
+            "q": "The phone's ringing. I'll get it!",
+            "options": [
+              "decision now",
+              "plan",
+              "arrangement"
+            ],
+            "answer": 0,
+            "explain": "**will** — рішення зараз."
+          },
+          {
+            "type": "choice",
+            "q": "I might watch a film later, or I might read.",
+            "options": [
+              "not sure",
+              "plan",
+              "arrangement"
+            ],
+            "answer": 0,
+            "explain": "**might** — не впевнений."
+          },
+          {
+            "type": "choice",
+            "q": "They're flying to Rome on Friday. They've got the tickets.",
+            "options": [
+              "arrangement",
+              "not sure",
+              "decision now"
+            ],
+            "answer": 0,
+            "explain": "Квитки є → **arrangement**."
+          },
+          {
+            "type": "choice",
+            "q": "It's cold in here. I'll close the window.",
+            "options": [
+              "decision now",
+              "plan",
+              "arrangement"
+            ],
+            "answer": 0,
+            "explain": "**will** — рішення зараз."
+          }
+        ]
+      },
+      {
+        "title": "Граматика: обери правильну форму",
+        "intro": "Обери правильний варіант.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "We ___ tonight, but we're not sure.",
+            "options": [
+              "might go out",
+              "'ll go out",
+              "'re going out"
+            ],
+            "answer": 0,
+            "explain": "Не впевнений → **might**."
+          },
+          {
+            "type": "choice",
+            "q": "I've got tickets for the film. We ___ it at 8 p.m.",
+            "options": [
+              "'re seeing",
+              "see",
+              "might see"
+            ],
+            "answer": 0,
+            "explain": "Домовленість → **'re seeing**."
+          },
+          {
+            "type": "choice",
+            "q": "I'm so tired. I think I ___ an early night.",
+            "options": [
+              "'ll have",
+              "having",
+              "have"
+            ],
+            "answer": 0,
+            "explain": "Рішення зараз → **'ll have**."
+          },
+          {
+            "type": "choice",
+            "q": "He's ___ study biology at university.",
+            "options": [
+              "going to",
+              "going",
+              "will"
+            ],
+            "answer": 0,
+            "explain": "**going to** + дієслово."
+          },
+          {
+            "type": "choice",
+            "q": "I ___ come to class tomorrow. I'm not sure yet.",
+            "options": [
+              "might not",
+              "won't to",
+              "might not to"
+            ],
+            "answer": 0,
+            "explain": "**might not** — без to."
+          },
+          {
+            "type": "choice",
+            "q": "___ see Maria later?",
+            "options": [
+              "Do you think you might",
+              "Might you",
+              "Are you might"
+            ],
+            "answer": 0,
+            "explain": "У питаннях: **Do you think you might**…?"
+          }
+        ]
+      },
+      {
+        "title": "Граматика: розкрий дужки",
+        "intro": "Напиши дієслово в правильній формі.",
+        "items": [
+          {
+            "type": "gap",
+            "q": "A: What ___ later? (you / do) B: I'm having dinner with my family.",
+            "hint": "",
+            "answer": [
+              "are you doing",
+              "are you going to do"
+            ],
+            "explain": "What **are you doing** later?"
+          },
+          {
+            "type": "gap",
+            "q": "I'm very tired. I think I ___ at home. (stay)",
+            "hint": "рішення зараз",
+            "answer": [
+              "'ll stay",
+              "will stay"
+            ],
+            "explain": "I think I**'ll stay**"
+          },
+          {
+            "type": "gap",
+            "q": "My cousin ___ married in September. (get)",
+            "hint": "домовленість",
+            "answer": [
+              "is getting",
+              "'s getting",
+              "is going to get"
+            ],
+            "explain": "**is getting** married"
+          },
+          {
+            "type": "gap",
+            "q": "We ___ to the sea, but it's expensive. (might / go)",
+            "hint": "",
+            "answer": [
+              "might go"
+            ],
+            "explain": "**might go**"
+          },
+          {
+            "type": "gap",
+            "q": "Why have you bought paint? — I ___ my bedroom this weekend. (paint)",
+            "hint": "план",
+            "answer": [
+              "'m going to paint",
+              "am going to paint",
+              "'m painting"
+            ],
+            "explain": "**'m going to paint**"
+          }
+        ]
+      },
+      {
+        "title": "Лексика: рішення",
+        "intro": "Обери правильне слово.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "I can't make up my ___ about which phone to buy.",
+            "options": [
+              "mind",
+              "sense",
+              "decision"
+            ],
+            "answer": 0,
+            "explain": "**make up my mind**"
+          },
+          {
+            "type": "choice",
+            "q": "Think about the advantages and ___.",
+            "options": [
+              "disadvantages",
+              "choices",
+              "options"
+            ],
+            "answer": 0,
+            "explain": "advantages and **disadvantages**"
+          },
+          {
+            "type": "choice",
+            "q": "We ___ all the options before we booked the hotel.",
+            "options": [
+              "considered",
+              "focused",
+              "made"
+            ],
+            "answer": 0,
+            "explain": "**considered**"
+          },
+          {
+            "type": "choice",
+            "q": "I'm glad I moved. I think I made the right ___.",
+            "options": [
+              "choice",
+              "mind",
+              "sense"
+            ],
+            "answer": 0,
+            "explain": "the right **choice**"
+          },
+          {
+            "type": "choice",
+            "q": "This instruction doesn't ___ sense to me.",
+            "options": [
+              "make",
+              "do",
+              "have"
+            ],
+            "answer": 0,
+            "explain": "**make sense**"
+          },
+          {
+            "type": "choice",
+            "q": "Let's focus ___ the most important tasks first.",
+            "options": [
+              "on",
+              "at",
+              "in"
+            ],
+            "answer": 0,
+            "explain": "**focus on**"
+          },
+          {
+            "type": "choice",
+            "q": "I need to ___ a decision before the end of the week.",
+            "options": [
+              "make",
+              "do",
+              "take up"
+            ],
+            "answer": 0,
+            "explain": "**make a decision**"
+          },
+          {
+            "type": "choice",
+            "q": "Please ___ one answer from the list below.",
+            "options": [
+              "select",
+              "focus",
+              "consider"
+            ],
+            "answer": 0,
+            "explain": "**select**"
+          }
+        ]
+      }
+    ],
+    "speaking": {
+      "intro": "Відповідай уголос: going to, present continuous, will, might.",
+      "questions": [
+        "What are you doing after this lesson?",
+        "Are you going to have a holiday soon?",
+        "What are you planning to do next year?",
+        "Are you good or bad at making decisions?",
+        "Who do you talk to when you have an important decision to make?",
+        "What's the biggest decision you made last year?",
+        "Do you think you might change your job or studies in the future?",
+        "Your friend got two job offers. What advice would you give?"
+      ],
+      "phrases": [
+        "I'm going to …",
+        "I'm meeting … on Friday.",
+        "I haven't decided yet. I might …",
+        "It depends on …",
+        "I can't make up my mind.",
+        "It makes sense to …"
+      ]
+    }
+  }
+  ,
+  {
+    "level": "B1",
+    "lesson": "4B",
+    "title": "B1 · 4B Famous firsts",
+    "rules": [
+      {
+        "title": "a / an",
+        "text": "Перша згадка (нова інформація); з професіями; коли не важливо, який саме.",
+        "examples": [
+          "*I saw **a** mouse in the kitchen.*",
+          "*I'm **a** doctor. He's **an** artist.*"
+        ]
+      },
+      {
+        "title": "the",
+        "text": "Коли зрозуміло, про що мова (уже згадували); єдине у своєму роді; з **найвищим ступенем**; the first / the only; річки, океани, the United Kingdom, the USA; in the morning, at the end.",
+        "examples": [
+          "*I got on a plane. **The** plane was huge.*",
+          "*Ali was **the** greatest boxer.*",
+          "*Yuri Gagarin was **the** first man in space.*",
+          "*the River Danube, the Pacific Ocean, **the** USA*"
+        ]
+      },
+      {
+        "title": "Без артикля",
+        "text": "Говоримо **загалом** про людей і речі (множина, незлічувані); більшість назв міст і країн; спорт; at work, on Monday, for lunch, on foot.",
+        "examples": [
+          "***Elephants** are bigger than lions.*",
+          "*I live in **Paris**.*",
+          "*He plays **football**.*",
+          "*I was **at work**.*"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "title": "Граматика: a, the чи без артикля?",
+        "intro": "Як у Grammar Bank.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "My parents are both ___ doctors.",
+            "options": [
+              "—",
+              "the",
+              "a"
+            ],
+            "answer": 0,
+            "explain": "Множина, загалом → **без артикля**."
+          },
+          {
+            "type": "choice",
+            "q": "We live on ___ west coast of France.",
+            "options": [
+              "the",
+              "a",
+              "—"
+            ],
+            "answer": 0,
+            "explain": "**the** west coast"
+          },
+          {
+            "type": "choice",
+            "q": "My son's been ___ plumber for about five years.",
+            "options": [
+              "a",
+              "the",
+              "—"
+            ],
+            "answer": 0,
+            "explain": "Професія → **a**."
+          },
+          {
+            "type": "choice",
+            "q": "That bike's blue but ___ one I had was red.",
+            "options": [
+              "the",
+              "a",
+              "—"
+            ],
+            "answer": 0,
+            "explain": "Конкретний → **the**."
+          },
+          {
+            "type": "choice",
+            "q": "I was at ___ work when you called yesterday.",
+            "options": [
+              "—",
+              "the",
+              "a"
+            ],
+            "answer": 0,
+            "explain": "**at work** — без артикля."
+          },
+          {
+            "type": "choice",
+            "q": "Yuri Gagarin was ___ first man in space.",
+            "options": [
+              "the",
+              "a",
+              "—"
+            ],
+            "answer": 0,
+            "explain": "**the** first"
+          },
+          {
+            "type": "choice",
+            "q": "I grew up in ___ Delhi.",
+            "options": [
+              "—",
+              "the",
+              "a"
+            ],
+            "answer": 0,
+            "explain": "Місто → без артикля."
+          },
+          {
+            "type": "choice",
+            "q": "I've just bought ___ new pair of trainers.",
+            "options": [
+              "a",
+              "the",
+              "—"
+            ],
+            "answer": 0,
+            "explain": "Перша згадка → **a**."
+          },
+          {
+            "type": "choice",
+            "q": "Do you think it's usual for ___ people to work too hard these days?",
+            "options": [
+              "—",
+              "the",
+              "a"
+            ],
+            "answer": 0,
+            "explain": "Загалом → без артикля."
+          }
+        ]
+      },
+      {
+        "title": "Граматика: виправ помилку",
+        "intro": "Напиши правильне речення.",
+        "items": [
+          {
+            "type": "gap",
+            "q": "I have mobile phone.",
+            "hint": "",
+            "answer": [
+              "I have a mobile phone."
+            ],
+            "explain": "**a** mobile phone"
+          },
+          {
+            "type": "gap",
+            "q": "I think YouTube is best platform for video sharing.",
+            "hint": "",
+            "answer": [
+              "I think YouTube is the best platform for video sharing."
+            ],
+            "explain": "**the** best"
+          },
+          {
+            "type": "gap",
+            "q": "Bobby's girlfriend is engineer.",
+            "hint": "",
+            "answer": [
+              "Bobby's girlfriend is an engineer."
+            ],
+            "explain": "**an** engineer"
+          },
+          {
+            "type": "gap",
+            "q": "The women live longer than men.",
+            "hint": "",
+            "answer": [
+              "Women live longer than men."
+            ],
+            "explain": "Загалом — без the."
+          },
+          {
+            "type": "gap",
+            "q": "We looked up and saw an aeroplane in sky.",
+            "hint": "",
+            "answer": [
+              "We looked up and saw an aeroplane in the sky."
+            ],
+            "explain": "**the** sky"
+          },
+          {
+            "type": "gap",
+            "q": "My wife and I have lived in USA for several years.",
+            "hint": "",
+            "answer": [
+              "My wife and I have lived in the USA for several years."
+            ],
+            "explain": "**the** USA"
+          }
+        ]
+      },
+      {
+        "title": "Граматика: My first YouTube video",
+        "intro": "Напиши a, an, the або «no», якщо артикль не потрібен.",
+        "items": [
+          {
+            "type": "gap",
+            "q": "___ first time I was on YouTube I was eight years old.",
+            "hint": "",
+            "answer": [
+              "The",
+              "the"
+            ],
+            "explain": "**The** first time"
+          },
+          {
+            "type": "gap",
+            "q": "I was living in ___ Wales.",
+            "hint": "",
+            "answer": [
+              "—",
+              "-",
+              "no",
+              "no article"
+            ],
+            "explain": "Країна → без артикля."
+          },
+          {
+            "type": "gap",
+            "q": "I had ___ new dog and I wanted to make a video.",
+            "hint": "",
+            "answer": [
+              "a"
+            ],
+            "explain": "**a** new dog"
+          },
+          {
+            "type": "gap",
+            "q": "Unfortunately, ___ dogs don't always understand the plans of eight-year-olds.",
+            "hint": "",
+            "answer": [
+              "—",
+              "-",
+              "no",
+              "no article"
+            ],
+            "explain": "Загалом → без артикля."
+          },
+          {
+            "type": "gap",
+            "q": "She lay on ___ floor and closed her eyes.",
+            "hint": "",
+            "answer": [
+              "the"
+            ],
+            "explain": "**the** floor"
+          },
+          {
+            "type": "gap",
+            "q": "I gave her ___ old toy to play with.",
+            "hint": "",
+            "answer": [
+              "an"
+            ],
+            "explain": "**an** old toy"
+          },
+          {
+            "type": "gap",
+            "q": "Suddenly, the dog bit me on ___ nose.",
+            "hint": "",
+            "answer": [
+              "the"
+            ],
+            "explain": "**the** nose"
+          }
+        ]
+      },
+      {
+        "title": "Лексика: технології",
+        "intro": "Обери правильне дієслово.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "When we ___ the website last year, we didn't expect so many visitors.",
+            "options": [
+              "launched",
+              "made",
+              "did"
+            ],
+            "answer": 0,
+            "explain": "**launch** a website"
+          },
+          {
+            "type": "choice",
+            "q": "Some of her videos have ___ viral.",
+            "options": [
+              "gone",
+              "made",
+              "got"
+            ],
+            "answer": 0,
+            "explain": "**go viral**"
+          },
+          {
+            "type": "choice",
+            "q": "Excuse me, can I borrow your phone? I need to ___ a call.",
+            "options": [
+              "make",
+              "do",
+              "take"
+            ],
+            "answer": 0,
+            "explain": "**make a call**"
+          },
+          {
+            "type": "choice",
+            "q": "My new website ___ live tomorrow afternoon!",
+            "options": [
+              "goes",
+              "makes",
+              "takes"
+            ],
+            "answer": 0,
+            "explain": "**go live**"
+          },
+          {
+            "type": "choice",
+            "q": "The food looked amazing, so I ___ a photo.",
+            "options": [
+              "took",
+              "made",
+              "did"
+            ],
+            "answer": 0,
+            "explain": "**take a photo**"
+          },
+          {
+            "type": "choice",
+            "q": "It's easy to ___ an account. You just use your email.",
+            "options": [
+              "create",
+              "do",
+              "go"
+            ],
+            "answer": 0,
+            "explain": "**create an account**"
+          },
+          {
+            "type": "choice",
+            "q": "I use this website to ___ information about history.",
+            "options": [
+              "find",
+              "make",
+              "take"
+            ],
+            "answer": 0,
+            "explain": "**find information**"
+          },
+          {
+            "type": "choice",
+            "q": "Why don't you ___ an app to track your fitness?",
+            "options": [
+              "download",
+              "launch",
+              "go"
+            ],
+            "answer": 0,
+            "explain": "**download an app**"
+          }
+        ]
+      },
+      {
+        "title": "Лексика: утворення слів",
+        "intro": "Напиши правильну форму слова.",
+        "items": [
+          {
+            "type": "gap",
+            "q": "My uncle is an ___. He's always building strange machines! (invent)",
+            "hint": "людина",
+            "answer": [
+              "inventor"
+            ],
+            "explain": "**inventor**"
+          },
+          {
+            "type": "gap",
+            "q": "I've spent fifteen years in ___: school and university. (educate)",
+            "hint": "іменник",
+            "answer": [
+              "education"
+            ],
+            "explain": "**education**"
+          },
+          {
+            "type": "gap",
+            "q": "The party was a ___. Everyone loved the food. (succeed)",
+            "hint": "іменник",
+            "answer": [
+              "success"
+            ],
+            "explain": "**success**"
+          },
+          {
+            "type": "gap",
+            "q": "Our president is a good ___. Everyone respects her. (lead)",
+            "hint": "людина",
+            "answer": [
+              "leader"
+            ],
+            "explain": "**leader**"
+          },
+          {
+            "type": "gap",
+            "q": "The ___ weighed more than 1 kg. (invent)",
+            "hint": "іменник",
+            "answer": [
+              "invention"
+            ],
+            "explain": "**invention**"
+          },
+          {
+            "type": "gap",
+            "q": "Tim Berners-Lee was the ___ of the first webpage. (create)",
+            "hint": "людина",
+            "answer": [
+              "creator"
+            ],
+            "explain": "**creator**"
+          },
+          {
+            "type": "gap",
+            "q": "Martin Cooper was an ___ of Motorola. (employ)",
+            "hint": "людина",
+            "answer": [
+              "employee"
+            ],
+            "explain": "**employee**"
+          },
+          {
+            "type": "gap",
+            "q": "He called a ___ to say he'd won the race. (compete)",
+            "hint": "людина",
+            "answer": [
+              "competitor"
+            ],
+            "explain": "**competitor**"
+          }
+        ]
+      }
+    ],
+    "speaking": {
+      "intro": "Відповідай уголос. Стеж за артиклями.",
+      "questions": [
+        "What social media do you use and why?",
+        "Do you take pictures or make videos on your phone? Do you post them?",
+        "Can you remember the first time you downloaded an app or shared a video?",
+        "What are your favourite websites for news, shopping, studying?",
+        "Which apps do you use to learn English?",
+        "Tell me about an important 'first' in your life: first day at school, first flight, first home.",
+        "Which invention changed the world the most?",
+        "How have mobile phones changed the way we communicate?"
+      ],
+      "phrases": [
+        "The first time I … was …",
+        "I use … to find information about …",
+        "I downloaded an app called …",
+        "It went viral.",
+        "The best website for … is …",
+        "I think the most important invention is …"
+      ]
+    }
+  }
+  ,
+  {
+    "level": "B1",
+    "lesson": "4C",
+    "title": "B1 · 4C Sports and games",
+    "rules": [
+      {
+        "title": "Мета і організація",
+        "text": "The aim / goal of the game is to… · There are (six players). · It is played (on a court / outdoors). · It consists of / is made of… · It lasts / takes (one hour).",
+        "examples": [
+          "*The **aim of the game is to** score goals.*",
+          "*It **is played** on a court.* (не *is play*)",
+          "*It **lasts** one hour.*"
+        ]
+      },
+      {
+        "title": "Порядок дій",
+        "text": "First, / To start, … · Then / Next, … · After that, …",
+        "examples": [
+          "***To start**, you throw a coin. **After that**, you move.*"
+        ]
+      },
+      {
+        "title": "Правила",
+        "text": "You score / succeed **by** + -ing. · You can… · You have to / must… · You can't / mustn't… (без to після must, can).",
+        "examples": [
+          "*You score **by shooting** the ball into the goal.*",
+          "*You **must** move forward.* (не *must to move*)",
+          "*You **can't** touch the ball with your hands.*"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "title": "Граматика: обери правильне слово",
+        "intro": "Як у Grammar Bank.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "The ___ of this game is to win points.",
+            "options": [
+              "aim",
+              "score",
+              "time"
+            ],
+            "answer": 0,
+            "explain": "The **aim** of the game"
+          },
+          {
+            "type": "choice",
+            "q": "The game is ___ outdoors.",
+            "options": [
+              "played",
+              "play",
+              "for play"
+            ],
+            "answer": 0,
+            "explain": "is **played**"
+          },
+          {
+            "type": "choice",
+            "q": "___ start the game, you throw a coin.",
+            "options": [
+              "To",
+              "For",
+              "At"
+            ],
+            "answer": 0,
+            "explain": "**To start**"
+          },
+          {
+            "type": "choice",
+            "q": "This board game ___ about an hour.",
+            "options": [
+              "lasts",
+              "makes",
+              "has"
+            ],
+            "answer": 0,
+            "explain": "**lasts**"
+          },
+          {
+            "type": "choice",
+            "q": "To take part, you ___ to be under sixteen.",
+            "options": [
+              "have",
+              "must",
+              "can't"
+            ],
+            "answer": 0,
+            "explain": "**have to**"
+          },
+          {
+            "type": "choice",
+            "q": "You win the match ___ scoring more points.",
+            "options": [
+              "by",
+              "for",
+              "in"
+            ],
+            "answer": 0,
+            "explain": "**by** + -ing"
+          },
+          {
+            "type": "choice",
+            "q": "You ___ kick the other players.",
+            "options": [
+              "mustn't",
+              "score",
+              "haven't"
+            ],
+            "answer": 0,
+            "explain": "**mustn't**"
+          },
+          {
+            "type": "choice",
+            "q": "First, you swim. ___, you run.",
+            "options": [
+              "After that",
+              "On",
+              "After then"
+            ],
+            "answer": 0,
+            "explain": "**After that**"
+          },
+          {
+            "type": "choice",
+            "q": "The game consists ___ a board and some cards.",
+            "options": [
+              "of",
+              "with",
+              "by"
+            ],
+            "answer": 0,
+            "explain": "consists **of**"
+          }
+        ]
+      },
+      {
+        "title": "Граматика: виправ помилку",
+        "intro": "Напиши правильне речення.",
+        "items": [
+          {
+            "type": "gap",
+            "q": "The game is play on a board.",
+            "hint": "",
+            "answer": [
+              "The game is played on a board."
+            ],
+            "explain": "is **played**"
+          },
+          {
+            "type": "gap",
+            "q": "The goal are to get to the end of the board.",
+            "hint": "",
+            "answer": [
+              "The goal is to get to the end of the board."
+            ],
+            "explain": "The goal **is**"
+          },
+          {
+            "type": "gap",
+            "q": "There is two to three players.",
+            "hint": "",
+            "answer": [
+              "There are two to three players."
+            ],
+            "explain": "There **are**"
+          },
+          {
+            "type": "gap",
+            "q": "Then, you must to move forward.",
+            "hint": "",
+            "answer": [
+              "Then, you must move forward.",
+              "Then you must move forward."
+            ],
+            "explain": "must **move**"
+          },
+          {
+            "type": "gap",
+            "q": "After then, read the instructions.",
+            "hint": "",
+            "answer": [
+              "After that, read the instructions.",
+              "After that read the instructions."
+            ],
+            "explain": "**After that**"
+          },
+          {
+            "type": "gap",
+            "q": "You succeed for getting to the end first.",
+            "hint": "",
+            "answer": [
+              "You succeed by getting to the end first."
+            ],
+            "explain": "succeed **by**"
+          }
+        ]
+      },
+      {
+        "title": "Лексика: спорт та ігри",
+        "intro": "Обери правильне слово.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "Do you take ___ in any sports?",
+            "options": [
+              "part",
+              "place",
+              "role"
+            ],
+            "answer": 0,
+            "explain": "**take part in**"
+          },
+          {
+            "type": "choice",
+            "q": "I don't ___ any team, but I watch football on TV.",
+            "options": [
+              "support",
+              "win",
+              "play"
+            ],
+            "answer": 0,
+            "explain": "**support** a team"
+          },
+          {
+            "type": "choice",
+            "q": "I don't understand how you ___ points in rugby.",
+            "options": [
+              "score",
+              "make",
+              "take"
+            ],
+            "answer": 0,
+            "explain": "**score** points"
+          },
+          {
+            "type": "choice",
+            "q": "We have a chess set and other ___ games.",
+            "options": [
+              "board",
+              "team",
+              "video"
+            ],
+            "answer": 0,
+            "explain": "**board games**"
+          },
+          {
+            "type": "choice",
+            "q": "We won the final! We're the ___!",
+            "options": [
+              "champions",
+              "fans",
+              "referees"
+            ],
+            "answer": 0,
+            "explain": "**champions**"
+          },
+          {
+            "type": "choice",
+            "q": "The match ended 2–2. It was a ___.",
+            "options": [
+              "draw",
+              "win",
+              "pass"
+            ],
+            "answer": 0,
+            "explain": "**draw** — нічия."
+          }
+        ]
+      },
+      {
+        "title": "Лексика: обладнання, люди, місця",
+        "intro": "Що це?",
+        "items": [
+          {
+            "type": "choice",
+            "q": "You hit the ball with it in tennis.",
+            "options": [
+              "racquet",
+              "bat",
+              "stick"
+            ],
+            "answer": 0,
+            "explain": "**racquet**"
+          },
+          {
+            "type": "choice",
+            "q": "You hit the ball with it in baseball.",
+            "options": [
+              "bat",
+              "racquet",
+              "court"
+            ],
+            "answer": 0,
+            "explain": "**bat**"
+          },
+          {
+            "type": "choice",
+            "q": "The person who controls the match.",
+            "options": [
+              "referee",
+              "goalkeeper",
+              "player"
+            ],
+            "answer": 0,
+            "explain": "**referee**"
+          },
+          {
+            "type": "choice",
+            "q": "The player who stops the ball near the goal.",
+            "options": [
+              "goalkeeper",
+              "referee",
+              "fan"
+            ],
+            "answer": 0,
+            "explain": "**goalkeeper**"
+          },
+          {
+            "type": "choice",
+            "q": "Where you play tennis or basketball.",
+            "options": [
+              "court",
+              "pitch",
+              "field"
+            ],
+            "answer": 0,
+            "explain": "**court**"
+          },
+          {
+            "type": "choice",
+            "q": "Where you play football.",
+            "options": [
+              "pitch",
+              "court",
+              "track"
+            ],
+            "answer": 0,
+            "explain": "**pitch**"
+          }
+        ]
+      },
+      {
+        "title": "Повторення уроку: Chinese Chess",
+        "intro": "Встав слово: First, is played, lasts, must, Then, There are, You can, you can't.",
+        "items": [
+          {
+            "type": "gap",
+            "q": "Chinese Chess ___ on a wooden board.",
+            "hint": "2 слова",
+            "answer": [
+              "is played"
+            ],
+            "explain": "**is played**"
+          },
+          {
+            "type": "gap",
+            "q": "___ two players and each player has sixteen pieces.",
+            "hint": "2 слова",
+            "answer": [
+              "There are"
+            ],
+            "explain": "**There are**"
+          },
+          {
+            "type": "gap",
+            "q": "___, you take out the board and place the pieces.",
+            "hint": "",
+            "answer": [
+              "First"
+            ],
+            "explain": "**First**"
+          },
+          {
+            "type": "gap",
+            "q": "___, you choose a player to start.",
+            "hint": "",
+            "answer": [
+              "Then"
+            ],
+            "explain": "**Then**"
+          },
+          {
+            "type": "gap",
+            "q": "When a piece is captured, it is removed and ___ use it again.",
+            "hint": "2 слова",
+            "answer": [
+              "you can't",
+              "you cannot"
+            ],
+            "explain": "**you can't**"
+          },
+          {
+            "type": "gap",
+            "q": "The game usually ___ between twenty minutes and several hours.",
+            "hint": "",
+            "answer": [
+              "lasts"
+            ],
+            "explain": "**lasts**"
+          }
+        ]
+      }
+    ],
+    "speaking": {
+      "intro": "Поясни правила вголос: aim, There are…, It is played…, First… Then…, You can / must / mustn't…",
+      "questions": [
+        "Do you take part in any sports? Which ones?",
+        "Are you a fan of any teams or players?",
+        "Do you think chess and e-sports are sports? Why?",
+        "What video games or board games do you play?",
+        "Explain the rules of your favourite sport or game.",
+        "Explain the rules of a game from your childhood.",
+        "Invent a new sport: a mixture of two sports. How do you play it?",
+        "Which sport would you like to try? Why?"
+      ],
+      "phrases": [
+        "The aim of the game is to …",
+        "There are … players in each team.",
+        "It is played on a court / outdoors.",
+        "To start, … Then, … After that, …",
+        "You score by …-ing.",
+        "You mustn't …"
+      ]
+    }
+  }
+  ,
+  {
+    "level": "B1",
+    "lesson": "4D",
+    "title": "B1 · 4D Memorable journeys",
+    "rules": [
+      {
+        "title": "Present perfect + найвищий ступінь",
+        "text": "Найкращий / найгірший досвід **за все життя**: the + superlative + I've (ever) + past participle. **ever** стоїть між have і дієсловом.",
+        "examples": [
+          "*It's **the best** film **I've seen**.*",
+          "*It's **the nicest** trip **I've ever been** on.*",
+          "*That's **the worst** restaurant **I've ever been** to.*",
+          "*This is **the most beautiful** car **I've ever seen**.*"
+        ]
+      },
+      {
+        "title": "Типові помилки",
+        "text": "the **most** + довгий прикметник (без of); past participle, а не past simple; **have** обов'язкове.",
+        "examples": [
+          "*It's the **most memorable** journey I've ever been on.* (не *most of memorable*)",
+          "*the biggest car I've ever **driven*** (не *drove*)",
+          "*the bumpiest road **I've** ever seen* (не *I ever seen*)"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "title": "Граматика: з'єднай половинки",
+        "intro": "Обери закінчення.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "This is the slowest car ___",
+            "options": [
+              "I've ever driven.",
+              "I've ever met.",
+              "you've asked me."
+            ],
+            "answer": 0,
+            "explain": "car → **driven**"
+          },
+          {
+            "type": "choice",
+            "q": "Claire is the most unusual person ___",
+            "options": [
+              "I've ever met.",
+              "I've ever cooked.",
+              "I've read."
+            ],
+            "answer": 0,
+            "explain": "person → **met**"
+          },
+          {
+            "type": "choice",
+            "q": "I think that was the worst meal ___",
+            "options": [
+              "I've ever cooked.",
+              "I've ever stayed in.",
+              "I've ever met."
+            ],
+            "answer": 0,
+            "explain": "meal → **cooked**"
+          },
+          {
+            "type": "choice",
+            "q": "This is the most expensive hotel ___",
+            "options": [
+              "I've ever stayed in.",
+              "I've ever driven.",
+              "I've read."
+            ],
+            "answer": 0,
+            "explain": "hotel → **stayed in**"
+          },
+          {
+            "type": "choice",
+            "q": "That's the most interesting question ___",
+            "options": [
+              "you've asked me.",
+              "I've ever cooked.",
+              "I've ever driven."
+            ],
+            "answer": 0,
+            "explain": "question → **asked**"
+          },
+          {
+            "type": "choice",
+            "q": "This is the saddest book ___",
+            "options": [
+              "I've read.",
+              "I've ever stayed in.",
+              "I've ever met."
+            ],
+            "answer": 0,
+            "explain": "book → **read**"
+          }
+        ]
+      },
+      {
+        "title": "Граматика: виправ помилку",
+        "intro": "Напиши правильне речення.",
+        "items": [
+          {
+            "type": "gap",
+            "q": "It's the most of memorable journey I've ever been on.",
+            "hint": "",
+            "answer": [
+              "It's the most memorable journey I've ever been on."
+            ],
+            "explain": "the **most memorable**"
+          },
+          {
+            "type": "gap",
+            "q": "This is the biggest car I've ever drove.",
+            "hint": "",
+            "answer": [
+              "This is the biggest car I've ever driven."
+            ],
+            "explain": "**driven**"
+          },
+          {
+            "type": "gap",
+            "q": "It's the bumpiest road I ever seen.",
+            "hint": "",
+            "answer": [
+              "It's the bumpiest road I've ever seen."
+            ],
+            "explain": "**I've** ever seen"
+          },
+          {
+            "type": "gap",
+            "q": "He's the more intelligent child I've ever met.",
+            "hint": "",
+            "answer": [
+              "He's the most intelligent child I've ever met."
+            ],
+            "explain": "the **most** intelligent"
+          },
+          {
+            "type": "gap",
+            "q": "It was best meal I've ever eaten.",
+            "hint": "",
+            "answer": [
+              "It was the best meal I've ever eaten."
+            ],
+            "explain": "**the** best"
+          },
+          {
+            "type": "gap",
+            "q": "This is the longest book she is ever written.",
+            "hint": "",
+            "answer": [
+              "This is the longest book she has ever written.",
+              "This is the longest book she's ever written."
+            ],
+            "explain": "she **has** ever written"
+          }
+        ]
+      },
+      {
+        "title": "Граматика: розкрий дужки",
+        "intro": "Напиши правильну форму.",
+        "items": [
+          {
+            "type": "gap",
+            "q": "That's ___ joke I've ever heard. (funny)",
+            "hint": "",
+            "answer": [
+              "the funniest"
+            ],
+            "explain": "**the funniest**"
+          },
+          {
+            "type": "gap",
+            "q": "You're the most helpful neighbour we ___. (ever / have)",
+            "hint": "",
+            "answer": [
+              "'ve ever had",
+              "have ever had"
+            ],
+            "explain": "**'ve ever had**"
+          },
+          {
+            "type": "gap",
+            "q": "This is ___ storm I've ever seen. (bad)",
+            "hint": "",
+            "answer": [
+              "the worst"
+            ],
+            "explain": "**the worst**"
+          },
+          {
+            "type": "gap",
+            "q": "It was the most boring holiday I ___ on. (go)",
+            "hint": "",
+            "answer": [
+              "'ve ever been",
+              "'ve been",
+              "have been",
+              "have ever been"
+            ],
+            "explain": "**'ve been** on"
+          },
+          {
+            "type": "gap",
+            "q": "Jake is ___ manager I've had. (patient)",
+            "hint": "",
+            "answer": [
+              "the most patient"
+            ],
+            "explain": "**the most patient**"
+          },
+          {
+            "type": "gap",
+            "q": "That's the silliest thing I ___ you say. (ever / hear)",
+            "hint": "",
+            "answer": [
+              "'ve ever heard",
+              "have ever heard"
+            ],
+            "explain": "**'ve ever heard**"
+          }
+        ]
+      },
+      {
+        "title": "Лексика: подорож",
+        "intro": "Обери правильне слово.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "Outside the city the roads are very ___.",
+            "options": [
+              "bumpy",
+              "memorable",
+              "stuck"
+            ],
+            "answer": 0,
+            "explain": "**bumpy**"
+          },
+          {
+            "type": "choice",
+            "q": "His car got ___ in the river.",
+            "options": [
+              "stuck",
+              "lost",
+              "bumpy"
+            ],
+            "answer": 0,
+            "explain": "**got stuck**"
+          },
+          {
+            "type": "choice",
+            "q": "The car stopped. We'd run ___ of petrol.",
+            "options": [
+              "out",
+              "off",
+              "away"
+            ],
+            "answer": 0,
+            "explain": "**run out of**"
+          },
+          {
+            "type": "choice",
+            "q": "Neither of us knew the city, so we got ___ several times.",
+            "options": [
+              "lost",
+              "stuck",
+              "out"
+            ],
+            "answer": 0,
+            "explain": "**got lost**"
+          },
+          {
+            "type": "choice",
+            "q": "We stopped and decided to ___ for the night.",
+            "options": [
+              "camp",
+              "run",
+              "drive"
+            ],
+            "answer": 0,
+            "explain": "**camp**"
+          },
+          {
+            "type": "choice",
+            "q": "It was ___ because the views were amazing.",
+            "options": [
+              "memorable",
+              "bumpy",
+              "lost"
+            ],
+            "answer": 0,
+            "explain": "**memorable**"
+          }
+        ]
+      }
+    ],
+    "speaking": {
+      "intro": "Розкажи вголос: використовуй the best / the most … I've ever …",
+      "questions": [
+        "What's the most memorable journey you've ever been on?",
+        "What's the best holiday you've ever had?",
+        "What's the worst hotel you've ever stayed in?",
+        "What's the most interesting place you've ever been to?",
+        "Have you ever got lost or run out of petrol? What happened?",
+        "Would you like to do a difficult road trip? Why / why not?",
+        "What's the best film you've ever seen?",
+        "Who is the most interesting person you've ever met?"
+      ],
+      "phrases": [
+        "The most memorable journey I've ever been on was …",
+        "It was my first time in …",
+        "It was one of the most amazing …",
+        "It was memorable because …",
+        "The journey took … days.",
+        "… is definitely the most interesting place I've been to."
+      ]
+    }
+  }
+  ,
+  {
+    "level": "B1",
+    "lesson": "5C",
+    "title": "B1 · 5C Good news, bad news",
+    "rules": [
+      {
+        "title": "Повідомити новини",
+        "text": "Добрі: Guess what! · I've got some (amazing) news. · I'm really pleased to tell you… Погані: Bad news, I'm afraid. · Unfortunately, … · There's something I need to tell you. Будь-які: You won't believe this (but)… · I've got something to tell you. · You know …? Well, …",
+        "examples": [
+          "***Guess what!** I'm moving house tomorrow.*",
+          "***Bad news, I'm afraid.** I lost my wallet.*"
+        ]
+      },
+      {
+        "title": "Відреагувати",
+        "text": "На добрі: Wow, that's amazing / fantastic! · That's wonderful news! · I'm so pleased for you. · Congratulations! · Well done! На погані: That's terrible / awful. · I'm really sorry. · What a shame. · I'm sorry to hear that.",
+        "examples": [
+          "*That's wonderful news! **I'm so pleased for you.***",
+          "*Oh no! **I'm sorry to hear that.***"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "title": "Допиши фразу",
+        "intro": "Перша літера вже є.",
+        "items": [
+          {
+            "type": "gap",
+            "q": "G___ what! I'm moving house tomorrow.",
+            "hint": "",
+            "answer": [
+              "Guess"
+            ],
+            "explain": "**Guess** what!"
+          },
+          {
+            "type": "gap",
+            "q": "Really? Wow, that's w___!",
+            "hint": "",
+            "answer": [
+              "wonderful"
+            ],
+            "explain": "**wonderful**"
+          },
+          {
+            "type": "gap",
+            "q": "Bad news, I'm a___.",
+            "hint": "",
+            "answer": [
+              "afraid"
+            ],
+            "explain": "I'm **afraid**"
+          },
+          {
+            "type": "gap",
+            "q": "I lost my wallet. — Oh no! That's t___.",
+            "hint": "",
+            "answer": [
+              "terrible"
+            ],
+            "explain": "**terrible**"
+          },
+          {
+            "type": "gap",
+            "q": "There's something I n___ to tell you.",
+            "hint": "",
+            "answer": [
+              "need"
+            ],
+            "explain": "I **need** to tell you"
+          },
+          {
+            "type": "gap",
+            "q": "I'm going to have a baby! — C___!",
+            "hint": "",
+            "answer": [
+              "Congratulations"
+            ],
+            "explain": "**Congratulations!**"
+          },
+          {
+            "type": "gap",
+            "q": "I can't b___ it! I'm so pleased for you!",
+            "hint": "",
+            "answer": [
+              "believe"
+            ],
+            "explain": "**believe**"
+          }
+        ]
+      },
+      {
+        "title": "Обери реакцію",
+        "intro": "Що краще сказати?",
+        "items": [
+          {
+            "type": "choice",
+            "q": "I passed my driving test!",
+            "options": [
+              "Well done! That's great news!",
+              "What a shame.",
+              "I'm sorry to hear that."
+            ],
+            "answer": 0,
+            "explain": "Добра новина."
+          },
+          {
+            "type": "choice",
+            "q": "I've lost my job.",
+            "options": [
+              "Oh no. I'm sorry to hear that.",
+              "Congratulations!",
+              "I'm so pleased for you."
+            ],
+            "answer": 0,
+            "explain": "Погана новина."
+          },
+          {
+            "type": "choice",
+            "q": "We got engaged last week!",
+            "options": [
+              "That's awesome! Congratulations to you both!",
+              "That's awful.",
+              "What a shame."
+            ],
+            "answer": 0,
+            "explain": "Добра новина."
+          },
+          {
+            "type": "choice",
+            "q": "I failed my exams again.",
+            "options": [
+              "What a shame. I'm really sorry.",
+              "Wow, that's amazing!",
+              "Well done!"
+            ],
+            "answer": 0,
+            "explain": "Погана новина."
+          },
+          {
+            "type": "choice",
+            "q": "You won't believe this, but I got a promotion!",
+            "options": [
+              "Really? That's amazing!",
+              "That's terrible.",
+              "I'm afraid."
+            ],
+            "answer": 0,
+            "explain": "Добра новина."
+          }
+        ]
+      },
+      {
+        "title": "Розстав слова",
+        "intro": "Напиши фразу повністю.",
+        "items": [
+          {
+            "type": "gap",
+            "q": "this / believe / but / you / won't — we're getting married.",
+            "hint": "",
+            "answer": [
+              "You won't believe this, but",
+              "You won't believe this but"
+            ],
+            "explain": "**You won't believe this, but** …"
+          },
+          {
+            "type": "gap",
+            "q": "good / that / news / is",
+            "hint": "",
+            "answer": [
+              "That is good news",
+              "That is good news!"
+            ],
+            "explain": "**That is good news!**"
+          },
+          {
+            "type": "gap",
+            "q": "something / tell / you / got / to — I've …",
+            "hint": "",
+            "answer": [
+              "I've got something to tell you",
+              "got something to tell you"
+            ],
+            "explain": "I've **got something to tell you**"
+          },
+          {
+            "type": "gap",
+            "q": "a / shame / what",
+            "hint": "",
+            "answer": [
+              "What a shame",
+              "What a shame."
+            ],
+            "explain": "**What a shame.**"
+          },
+          {
+            "type": "gap",
+            "q": "believe / I / it / can't",
+            "hint": "",
+            "answer": [
+              "I can't believe it",
+              "I can't believe it!"
+            ],
+            "explain": "**I can't believe it!**"
+          }
+        ]
+      },
+      {
+        "title": "Лексика: події",
+        "intro": "Обери правильне дієслово.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "I ___ my driving test! I'm so happy.",
+            "options": [
+              "passed",
+              "won",
+              "got"
+            ],
+            "answer": 0,
+            "explain": "**pass** a test"
+          },
+          {
+            "type": "choice",
+            "q": "I ___ my accountancy exams for the third time.",
+            "options": [
+              "failed",
+              "lost",
+              "broke"
+            ],
+            "answer": 0,
+            "explain": "**fail** exams"
+          },
+          {
+            "type": "choice",
+            "q": "I ___ promoted, so I'm earning more money.",
+            "options": [
+              "got",
+              "had",
+              "made"
+            ],
+            "answer": 0,
+            "explain": "**get promoted**"
+          },
+          {
+            "type": "choice",
+            "q": "My sister has ___ a baby.",
+            "options": [
+              "had",
+              "got",
+              "made"
+            ],
+            "answer": 0,
+            "explain": "**have a baby**"
+          },
+          {
+            "type": "choice",
+            "q": "I ___ an argument with a friend.",
+            "options": [
+              "had",
+              "made",
+              "did"
+            ],
+            "answer": 0,
+            "explain": "**have an argument**"
+          },
+          {
+            "type": "choice",
+            "q": "How did you ___ your last birthday?",
+            "options": [
+              "celebrate",
+              "win",
+              "pass"
+            ],
+            "answer": 0,
+            "explain": "**celebrate** a birthday"
+          },
+          {
+            "type": "choice",
+            "q": "Why did you last ___ house?",
+            "options": [
+              "move",
+              "change",
+              "go"
+            ],
+            "answer": 0,
+            "explain": "**move house**"
+          },
+          {
+            "type": "choice",
+            "q": "Have you ever ___ a competition?",
+            "options": [
+              "won",
+              "passed",
+              "got"
+            ],
+            "answer": 0,
+            "explain": "**win** a competition"
+          },
+          {
+            "type": "choice",
+            "q": "They got ___ last week. The wedding is in June.",
+            "options": [
+              "engaged",
+              "married",
+              "promoted"
+            ],
+            "answer": 0,
+            "explain": "**get engaged**"
+          }
+        ]
+      }
+    ],
+    "speaking": {
+      "intro": "Розіграй вголос: повідом новину → відреагуй.",
+      "questions": [
+        "Has anything exciting happened to you in the last month?",
+        "When was the last time you had an argument? What was it about?",
+        "How did you celebrate your last birthday?",
+        "Have you ever broken your phone or laptop? What happened?",
+        "Have you ever won a competition?",
+        "Tell a friend a piece of good news. How do they react?",
+        "Tell a friend a piece of bad news. How do they react?",
+        "What is the best news you've heard this year?"
+      ],
+      "phrases": [
+        "Guess what!",
+        "I've got some amazing news.",
+        "Bad news, I'm afraid.",
+        "You won't believe this, but …",
+        "That's wonderful news! I'm so pleased for you.",
+        "Oh no! I'm sorry to hear that."
+      ]
+    }
+  }
+  ,
+  {
+    "level": "B1",
+    "lesson": "5D",
+    "title": "B1 · 5D News in the future",
+    "rules": [
+      {
+        "title": "will",
+        "text": "Впевнений прогноз.",
+        "examples": [
+          "*I think the price of petrol **will go up**.*",
+          "*I'm sure he **will get** the job.*"
+        ]
+      },
+      {
+        "title": "might",
+        "text": "Не впевнений.",
+        "examples": [
+          "*They **might win** the game, but they **might not**.*"
+        ]
+      },
+      {
+        "title": "be going to",
+        "text": "Прогноз, коли **бачимо ознаки**.",
+        "examples": [
+          "*Look at those black clouds — it**'s going to rain**!*"
+        ]
+      },
+      {
+        "title": "probably / definitely",
+        "text": "Після **will**, але **перед won't**. З going to: be + probably / definitely + going to.",
+        "examples": [
+          "*She**'ll definitely pass** the exam.*",
+          "*She **probably won't** call again.* (не *won't probably*)",
+          "*She**'s probably going to** miss the bus.*"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "title": "Граматика: обери правильне",
+        "intro": "Обери правильний варіант.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "I'm sure you ___ well tomorrow.",
+            "options": [
+              "'ll play",
+              "play",
+              "might to play"
+            ],
+            "answer": 0,
+            "explain": "Впевнений → **will**."
+          },
+          {
+            "type": "choice",
+            "q": "You ___ get a message from Jon later.",
+            "options": [
+              "might",
+              "probably might",
+              "will might"
+            ],
+            "answer": 0,
+            "explain": "Не впевнений → **might**."
+          },
+          {
+            "type": "choice",
+            "q": "It ___ be warm enough to swim in the sea.",
+            "options": [
+              "probably won't",
+              "won't probably",
+              "not will probably"
+            ],
+            "answer": 0,
+            "explain": "**probably won't**"
+          },
+          {
+            "type": "choice",
+            "q": "Look at the sky! It ___ rain.",
+            "options": [
+              "'s going to",
+              "might to",
+              "will to"
+            ],
+            "answer": 0,
+            "explain": "Є ознаки → **going to**."
+          },
+          {
+            "type": "choice",
+            "q": "I ___ see you tonight.",
+            "options": [
+              "'ll definitely",
+              "definitely will to",
+              "will definitely to"
+            ],
+            "answer": 0,
+            "explain": "**'ll definitely**"
+          },
+          {
+            "type": "choice",
+            "q": "I ___ have an early night tonight.",
+            "options": [
+              "'m probably going to",
+              "'m going probably to",
+              "probably am to"
+            ],
+            "answer": 0,
+            "explain": "**'m probably going to**"
+          }
+        ]
+      },
+      {
+        "title": "Граматика: виправ помилку",
+        "intro": "Напиши правильне речення.",
+        "items": [
+          {
+            "type": "gap",
+            "q": "I'm sure you play well tomorrow.",
+            "hint": "",
+            "answer": [
+              "I'm sure you'll play well tomorrow.",
+              "I'm sure you will play well tomorrow."
+            ],
+            "explain": "you**'ll** play"
+          },
+          {
+            "type": "gap",
+            "q": "You probably might get a message from Jon later.",
+            "hint": "",
+            "answer": [
+              "You might get a message from Jon later.",
+              "You'll probably get a message from Jon later."
+            ],
+            "explain": "Не поєднуй probably і might."
+          },
+          {
+            "type": "gap",
+            "q": "It won't probably be warm enough to swim.",
+            "hint": "",
+            "answer": [
+              "It probably won't be warm enough to swim."
+            ],
+            "explain": "**probably won't**"
+          },
+          {
+            "type": "gap",
+            "q": "There might definitely be a storm tonight.",
+            "hint": "",
+            "answer": [
+              "There might be a storm tonight."
+            ],
+            "explain": "might + definitely не поєднуються."
+          }
+        ]
+      },
+      {
+        "title": "Граматика: допиши прогноз",
+        "intro": "Використай слова в дужках.",
+        "items": [
+          {
+            "type": "gap",
+            "q": "I ___ know my results until August. (probably / will / not)",
+            "hint": "",
+            "answer": [
+              "probably won't",
+              "probably will not"
+            ],
+            "explain": "**probably won't**"
+          },
+          {
+            "type": "gap",
+            "q": "They ___ to New York next year. (move / might)",
+            "hint": "",
+            "answer": [
+              "might move"
+            ],
+            "explain": "**might move**"
+          },
+          {
+            "type": "gap",
+            "q": "He has done no work, so he ___ pass his exams! (definitely / not / going)",
+            "hint": "",
+            "answer": [
+              "'s definitely not going to",
+              "is definitely not going to"
+            ],
+            "explain": "**'s definitely not going to**"
+          },
+          {
+            "type": "gap",
+            "q": "I think the environment ___ an issue. (definitely / going / be)",
+            "hint": "",
+            "answer": [
+              "is definitely going to be",
+              "'s definitely going to be"
+            ],
+            "explain": "**is definitely going to be**"
+          },
+          {
+            "type": "gap",
+            "q": "It's very popular, so we ___ be able to get tickets. (not / might)",
+            "hint": "",
+            "answer": [
+              "might not"
+            ],
+            "explain": "**might not**"
+          }
+        ]
+      },
+      {
+        "title": "Лексика: новини",
+        "intro": "Обери правильне слово.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "I think ___ media like newspapers will disappear.",
+            "options": [
+              "print",
+              "social",
+              "fake"
+            ],
+            "answer": 0,
+            "explain": "**print media**"
+          },
+          {
+            "type": "choice",
+            "q": "___ are going to be more prominent in the news.",
+            "options": [
+              "Celebrities",
+              "Subscribers",
+              "Adverts"
+            ],
+            "answer": 0,
+            "explain": "**Celebrities**"
+          },
+          {
+            "type": "choice",
+            "q": "Click here to ___ to our app.",
+            "options": [
+              "subscribe",
+              "advertise",
+              "publish"
+            ],
+            "answer": 0,
+            "explain": "**subscribe**"
+          },
+          {
+            "type": "choice",
+            "q": "It's hard to tell real news from ___ news.",
+            "options": [
+              "fake",
+              "print",
+              "local"
+            ],
+            "answer": 0,
+            "explain": "**fake news**"
+          },
+          {
+            "type": "choice",
+            "q": "We won't use ___ — no adverts in our app.",
+            "options": [
+              "advertising",
+              "influencers",
+              "celebrities"
+            ],
+            "answer": 0,
+            "explain": "**advertising**"
+          },
+          {
+            "type": "choice",
+            "q": "Users will be ___ to share their own stories.",
+            "options": [
+              "able",
+              "going",
+              "probably"
+            ],
+            "answer": 0,
+            "explain": "will be **able** to"
+          }
+        ]
+      }
+    ],
+    "speaking": {
+      "intro": "Відповідай уголос. Роби прогнози з will, might, going to, probably, definitely.",
+      "questions": [
+        "What kind of news interests you the most?",
+        "How do you think news will change in the future?",
+        "Will print media disappear? Why / why not?",
+        "Where do you get your news from?",
+        "Plan a news app: what will it be called? What will it include? Who will use it?",
+        "What will your life be like in ten years?",
+        "What will English lessons be like in the future?",
+        "Will people still read books in 50 years?"
+      ],
+      "phrases": [
+        "It will definitely have …",
+        "It's going to …",
+        "It probably won't have …",
+        "Users will be able to …",
+        "It might have …",
+        "People will probably use it …"
+      ]
+    }
+  }
 ];
 
 /* Знайти повторення за назвою уроку: «B2 Lesson 1B», «B2 1B», «1B». */

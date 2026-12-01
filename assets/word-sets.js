@@ -1910,6 +1910,689 @@ const WORD_SETS = [
       }
     ]
   }
+  ,
+  {
+    "level": "B1",
+    "lesson": "3B",
+    "title": "B1 · 3B Decisions",
+    "parts": [
+      {
+        "title": "Рішення",
+        "words": [
+          {
+            "en": "make up your mind",
+            "ua": "вирішити, визначитися",
+            "example": "I can't make up your mind for you — it's your choice."
+          },
+          {
+            "en": "make a decision",
+            "ua": "прийняти рішення",
+            "example": "I need to make a decision by Friday."
+          },
+          {
+            "en": "choose",
+            "ua": "обирати",
+            "example": "Why did you choose the blue dress?"
+          },
+          {
+            "en": "choice",
+            "ua": "вибір",
+            "example": "You made the right choice."
+          },
+          {
+            "en": "option",
+            "ua": "варіант",
+            "example": "There are three options: pizza, sushi or burgers."
+          },
+          {
+            "en": "consider",
+            "ua": "обдумувати, розглядати",
+            "example": "We considered all the options before we booked."
+          },
+          {
+            "en": "focus on",
+            "ua": "зосередитися на",
+            "example": "Let's focus on the main problem."
+          },
+          {
+            "en": "make sense",
+            "ua": "мати сенс",
+            "example": "It doesn't make sense to wait. Let's book now."
+          },
+          {
+            "en": "advantages",
+            "ua": "переваги",
+            "example": "Think about the advantages and disadvantages."
+          },
+          {
+            "en": "disadvantages",
+            "ua": "недоліки",
+            "example": "What are the disadvantages of living in the city?"
+          },
+          {
+            "en": "select",
+            "ua": "обирати (офіційно)",
+            "example": "Please select one answer from the list."
+          }
+        ]
+      },
+      {
+        "title": "Плани на майбутнє",
+        "words": [
+          {
+            "en": "I'm going to",
+            "ua": "я збираюся",
+            "example": "I'm going to start university next year."
+          },
+          {
+            "en": "I'm meeting",
+            "ua": "я зустрічаюся (домовлено)",
+            "example": "I'm meeting Anna at 7 tonight."
+          },
+          {
+            "en": "I might",
+            "ua": "можливо, я",
+            "example": "I might go out later."
+          },
+          {
+            "en": "I think I'll",
+            "ua": "думаю, я (рішення зараз)",
+            "example": "I'm tired. I think I'll go to bed."
+          },
+          {
+            "en": "I haven't decided yet",
+            "ua": "я ще не вирішив",
+            "example": "I haven't decided yet. We'll see."
+          },
+          {
+            "en": "It depends on",
+            "ua": "це залежить від",
+            "example": "It depends on the weather."
+          }
+        ]
+      }
+    ]
+  }
+  ,
+  {
+    "level": "B1",
+    "lesson": "4B",
+    "title": "B1 · 4B Famous firsts",
+    "parts": [
+      {
+        "title": "Технології: стійкі вирази",
+        "words": [
+          {
+            "en": "launch a website",
+            "ua": "запустити вебсайт",
+            "example": "When we launch a website, we hope people will visit it."
+          },
+          {
+            "en": "go viral",
+            "ua": "швидко поширитися в мережі",
+            "example": "Some of her videos go viral and get millions of views."
+          },
+          {
+            "en": "send a message",
+            "ua": "надіслати повідомлення",
+            "example": "I'll send a message to Jenny."
+          },
+          {
+            "en": "make a call",
+            "ua": "зателефонувати",
+            "example": "Can I borrow your phone? I need to make a call."
+          },
+          {
+            "en": "go live",
+            "ua": "запрацювати, з'явитися онлайн",
+            "example": "My new website will go live tomorrow!"
+          },
+          {
+            "en": "take a photo",
+            "ua": "зробити фото",
+            "example": "The food looked amazing, so I had to take a photo."
+          },
+          {
+            "en": "receive a message",
+            "ua": "отримати повідомлення",
+            "example": "Did you receive a message from the bank?"
+          },
+          {
+            "en": "create an account",
+            "ua": "створити обліковий запис",
+            "example": "It's easy to create an account on their website."
+          },
+          {
+            "en": "set up a website",
+            "ua": "створити вебсайт",
+            "example": "I'm going to set up a website to sell my products."
+          },
+          {
+            "en": "find information",
+            "ua": "знаходити інформацію",
+            "example": "I use this website to find information about history."
+          },
+          {
+            "en": "share videos",
+            "ua": "ділитися відео",
+            "example": "I share videos with my friends on Instagram."
+          },
+          {
+            "en": "download an app",
+            "ua": "завантажити застосунок",
+            "example": "Why don't you download an app to track your fitness?"
+          }
+        ]
+      },
+      {
+        "title": "Утворення слів",
+        "words": [
+          {
+            "en": "invention",
+            "ua": "винахід (invent)",
+            "example": "The invention weighed more than 1 kg."
+          },
+          {
+            "en": "inventor",
+            "ua": "винахідник",
+            "example": "My uncle is an inventor."
+          },
+          {
+            "en": "creator",
+            "ua": "творець (create)",
+            "example": "Tim Berners-Lee was the creator of the first webpage."
+          },
+          {
+            "en": "education",
+            "ua": "освіта (educate)",
+            "example": "I've spent fifteen years in education."
+          },
+          {
+            "en": "introduction",
+            "ua": "знайомство, вступ (introduce)",
+            "example": "Thanks for the introduction!"
+          },
+          {
+            "en": "development",
+            "ua": "розвиток (develop)",
+            "example": "The new development grew quickly."
+          },
+          {
+            "en": "developer",
+            "ua": "розробник",
+            "example": "She works as a software developer."
+          },
+          {
+            "en": "discovery",
+            "ua": "відкриття (discover)",
+            "example": "It was an important discovery."
+          },
+          {
+            "en": "leader",
+            "ua": "лідер (lead)",
+            "example": "Our president is a good leader."
+          },
+          {
+            "en": "success",
+            "ua": "успіх (succeed)",
+            "example": "The party was a success."
+          },
+          {
+            "en": "employee",
+            "ua": "працівник (employ)",
+            "example": "Martin Cooper was an employee of Motorola."
+          },
+          {
+            "en": "competitor",
+            "ua": "конкурент (compete)",
+            "example": "He made a call to a competitor."
+          }
+        ]
+      }
+    ]
+  }
+  ,
+  {
+    "level": "B1",
+    "lesson": "4C",
+    "title": "B1 · 4C Sports and games",
+    "parts": [
+      {
+        "title": "Спорт та ігри",
+        "words": [
+          {
+            "en": "take part in",
+            "ua": "брати участь у",
+            "example": "Do you take part in any sports?"
+          },
+          {
+            "en": "video games",
+            "ua": "відеоігри",
+            "example": "What video games do you play?"
+          },
+          {
+            "en": "fan",
+            "ua": "фанат, вболівальник",
+            "example": "Are you a fan of any teams?"
+          },
+          {
+            "en": "support",
+            "ua": "вболівати за",
+            "example": "I support Manchester United."
+          },
+          {
+            "en": "win",
+            "ua": "перемагати, вигравати",
+            "example": "Does your favourite team usually win?"
+          },
+          {
+            "en": "lose",
+            "ua": "програвати",
+            "example": "We hate it when we lose."
+          },
+          {
+            "en": "rules",
+            "ua": "правила",
+            "example": "I don't understand the rules of rugby."
+          },
+          {
+            "en": "score points",
+            "ua": "набирати очки",
+            "example": "How do you score points in this game?"
+          },
+          {
+            "en": "board games",
+            "ua": "настільні ігри",
+            "example": "Do you have any board games at home?"
+          },
+          {
+            "en": "team sports",
+            "ua": "командні види спорту",
+            "example": "I love team sports and I play basketball."
+          },
+          {
+            "en": "champions",
+            "ua": "чемпіони",
+            "example": "We're the champions!"
+          }
+        ]
+      },
+      {
+        "title": "Спорт: обладнання, люди, місця",
+        "words": [
+          {
+            "en": "bat",
+            "ua": "бита",
+            "example": "In baseball, you hit the ball with a bat."
+          },
+          {
+            "en": "racquet",
+            "ua": "ракетка",
+            "example": "In tennis, you hit the ball with a racquet."
+          },
+          {
+            "en": "stick",
+            "ua": "ключка",
+            "example": "In hockey, every player uses a stick."
+          },
+          {
+            "en": "goalkeeper",
+            "ua": "воротар",
+            "example": "The goalkeeper stopped the ball."
+          },
+          {
+            "en": "referee",
+            "ua": "суддя",
+            "example": "The referee stopped the match."
+          },
+          {
+            "en": "court",
+            "ua": "корт, майданчик",
+            "example": "Basketball is played on a court."
+          },
+          {
+            "en": "pitch",
+            "ua": "футбольне поле",
+            "example": "The players ran onto the pitch."
+          },
+          {
+            "en": "draw",
+            "ua": "нічия",
+            "example": "The match ended in a draw."
+          },
+          {
+            "en": "shoot",
+            "ua": "бити по воротах",
+            "example": "Anyone in the team can shoot."
+          },
+          {
+            "en": "pass",
+            "ua": "пас; передавати",
+            "example": "Pass the ball to me!"
+          }
+        ]
+      },
+      {
+        "title": "Пояснити правила",
+        "words": [
+          {
+            "en": "The aim of the game is to",
+            "ua": "мета гри —",
+            "example": "The aim of the game is to score goals."
+          },
+          {
+            "en": "It is played",
+            "ua": "у неї грають",
+            "example": "It is played on a court."
+          },
+          {
+            "en": "It lasts",
+            "ua": "вона триває",
+            "example": "It lasts one hour."
+          },
+          {
+            "en": "You score by",
+            "ua": "очки отримуєш, коли",
+            "example": "You score by shooting the ball into the goal."
+          },
+          {
+            "en": "You mustn't",
+            "ua": "не можна",
+            "example": "You mustn't touch the ball with your hands."
+          }
+        ]
+      }
+    ]
+  }
+  ,
+  {
+    "level": "B1",
+    "lesson": "4D",
+    "title": "B1 · 4D Memorable journeys",
+    "parts": [
+      {
+        "title": "Подорож",
+        "words": [
+          {
+            "en": "journey",
+            "ua": "поїздка, подорож",
+            "example": "It was a difficult journey with lots of traffic."
+          },
+          {
+            "en": "memorable",
+            "ua": "незабутній",
+            "example": "It was memorable because the views were amazing."
+          },
+          {
+            "en": "bumpy",
+            "ua": "вибоїстий",
+            "example": "Outside the city the roads are bumpy."
+          },
+          {
+            "en": "get stuck",
+            "ua": "застрягти",
+            "example": "His car can get stuck in the water."
+          },
+          {
+            "en": "camp",
+            "ua": "ставати табором, ночувати в наметі",
+            "example": "They camp for the night."
+          },
+          {
+            "en": "road trip",
+            "ua": "подорож автомобілем",
+            "example": "We went on a road trip across Spain."
+          },
+          {
+            "en": "hikes",
+            "ua": "піші походи",
+            "example": "We accept stories about all kinds of journeys: road trips, hikes, flights."
+          },
+          {
+            "en": "run out of",
+            "ua": "закінчитися (про запас)",
+            "example": "We'd run out of gas."
+          },
+          {
+            "en": "got lost",
+            "ua": "заблукали",
+            "example": "We got lost several times."
+          }
+        ]
+      },
+      {
+        "title": "Найкращий досвід",
+        "words": [
+          {
+            "en": "the best",
+            "ua": "найкращий (… I've ever …)",
+            "example": "This is the best holiday I've ever had!"
+          },
+          {
+            "en": "the worst",
+            "ua": "найгірший (… I've ever …)",
+            "example": "It's the worst road I've ever driven on."
+          },
+          {
+            "en": "the most memorable",
+            "ua": "найбільш незабутній",
+            "example": "The most memorable journey I've ever been on was to Nepal."
+          },
+          {
+            "en": "It was my first time",
+            "ua": "це був мій перший раз",
+            "example": "It was my first time in Asia."
+          },
+          {
+            "en": "The journey took",
+            "ua": "подорож тривала",
+            "example": "The journey took three days."
+          }
+        ]
+      }
+    ]
+  }
+  ,
+  {
+    "level": "B1",
+    "lesson": "5C",
+    "title": "B1 · 5C Good news, bad news",
+    "parts": [
+      {
+        "title": "Події",
+        "words": [
+          {
+            "en": "pass your exams",
+            "ua": "скласти іспити",
+            "example": "I hope you pass your exams!"
+          },
+          {
+            "en": "fail your exams",
+            "ua": "провалити іспити",
+            "example": "Don't worry if you fail your exams — you can try again."
+          },
+          {
+            "en": "have a baby",
+            "ua": "народити дитину",
+            "example": "My sister is going to have a baby."
+          },
+          {
+            "en": "get promoted",
+            "ua": "отримати підвищення",
+            "example": "I want to get promoted this year."
+          },
+          {
+            "en": "get engaged",
+            "ua": "заручитися",
+            "example": "They want to get engaged in the summer."
+          },
+          {
+            "en": "get married",
+            "ua": "одружитися",
+            "example": "We're going to get married in June."
+          },
+          {
+            "en": "celebrate",
+            "ua": "святкувати",
+            "example": "How did you celebrate your last birthday?"
+          },
+          {
+            "en": "graduate",
+            "ua": "закінчити університет",
+            "example": "She will graduate from university next year."
+          },
+          {
+            "en": "move house",
+            "ua": "переїхати",
+            "example": "I'm going to move house tomorrow."
+          },
+          {
+            "en": "lose your job",
+            "ua": "втратити роботу",
+            "example": "Don't worry, you won't lose your job."
+          },
+          {
+            "en": "break your phone",
+            "ua": "розбити телефон",
+            "example": "Have you ever had to break your phone? I did it by accident!"
+          },
+          {
+            "en": "have an argument",
+            "ua": "посваритися",
+            "example": "I don't want to have an argument with you."
+          },
+          {
+            "en": "win a competition",
+            "ua": "виграти конкурс",
+            "example": "Have you ever won a competition? I want to win a competition this year."
+          }
+        ]
+      },
+      {
+        "title": "Повідомити новини і відреагувати",
+        "words": [
+          {
+            "en": "Guess what",
+            "ua": "уяви собі",
+            "example": "Guess what! I'm moving house tomorrow."
+          },
+          {
+            "en": "I've got some amazing news",
+            "ua": "у мене чудові новини",
+            "example": "I've got some amazing news: I'm going to have a baby!"
+          },
+          {
+            "en": "Bad news, I'm afraid",
+            "ua": "на жаль, погані новини",
+            "example": "Bad news, I'm afraid. I lost my wallet."
+          },
+          {
+            "en": "You won't believe this",
+            "ua": "ти не повіриш",
+            "example": "You won't believe this, but I got a promotion!"
+          },
+          {
+            "en": "I'm so pleased for you",
+            "ua": "я так за тебе радий",
+            "example": "That's wonderful news! I'm so pleased for you."
+          },
+          {
+            "en": "Congratulations",
+            "ua": "вітаю",
+            "example": "Congratulations! Well done!"
+          },
+          {
+            "en": "What a shame",
+            "ua": "як шкода",
+            "example": "You failed? What a shame."
+          },
+          {
+            "en": "I'm sorry to hear that",
+            "ua": "мені шкода це чути",
+            "example": "You lost your job? I'm sorry to hear that."
+          }
+        ]
+      }
+    ]
+  }
+  ,
+  {
+    "level": "B1",
+    "lesson": "5D",
+    "title": "B1 · 5D News in the future",
+    "parts": [
+      {
+        "title": "Новини",
+        "words": [
+          {
+            "en": "print media",
+            "ua": "друковані ЗМІ",
+            "example": "I think print media will disappear."
+          },
+          {
+            "en": "celebrities",
+            "ua": "знаменитості",
+            "example": "Celebrities are going to be more prominent in the news."
+          },
+          {
+            "en": "influencers",
+            "ua": "інфлюенсери",
+            "example": "Influencers will probably share more news."
+          },
+          {
+            "en": "local news",
+            "ua": "місцеві новини",
+            "example": "I'm really interested in local news."
+          },
+          {
+            "en": "subscribe",
+            "ua": "підписатися",
+            "example": "Click here to subscribe."
+          },
+          {
+            "en": "fake news",
+            "ua": "фейкові новини",
+            "example": "It's hard to distinguish real news from fake news."
+          },
+          {
+            "en": "advertising",
+            "ua": "реклама",
+            "example": "We won't use advertising."
+          }
+        ]
+      },
+      {
+        "title": "Прогнози",
+        "words": [
+          {
+            "en": "will definitely",
+            "ua": "точно буде",
+            "example": "It will definitely have a section for sport."
+          },
+          {
+            "en": "probably won't",
+            "ua": "мабуть, не",
+            "example": "It probably won't have adverts."
+          },
+          {
+            "en": "might",
+            "ua": "можливо",
+            "example": "It might have a quiz every day."
+          },
+          {
+            "en": "going to",
+            "ua": "збирається (є ознаки)",
+            "example": "Look at those clouds — it's going to rain!"
+          },
+          {
+            "en": "Users will be able to",
+            "ua": "користувачі зможуть",
+            "example": "Users will be able to share stories."
+          }
+        ]
+      }
+    ]
+  }
 ];
 
 /* Ключ набору: «A2 6B» */
