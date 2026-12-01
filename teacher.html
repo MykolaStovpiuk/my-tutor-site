@@ -330,7 +330,7 @@ function lessonFormHtml(l){
       <div class="field"><label>Тема</label><input name="topic" value="${esc(l.topic)}" placeholder="Past Simple: regular verbs"></div>
     </div>
     <div class="row">
-      <div class="field"><label>Дата</label><input type="date" name="lesson_date" value="${esc(l.lesson_date || '')}"></div>
+      <div class="field"><label>Дата <button type="button" class="link-btn" data-nodate style="font-size:12px;font-weight:400;margin-left:6px;background:none;border:0;padding:0;color:inherit;text-decoration:underline;cursor:pointer;opacity:.75">без дати</button></label><input type="date" name="lesson_date" value="${esc(l.lesson_date || '')}"></div>
       <div class="field"><label>Статус</label>
         <select name="status"><option value="done" ${l.status==='done'?'selected':''}>Пройдено</option><option value="planned" ${l.status!=='done'?'selected':''}>Заплановано</option></select></div>
     </div>
@@ -372,7 +372,6 @@ function tabLessons(c){
     e.preventDefault();
     const row = readLessonForm(e.target);
     if(!row.title) return;
-    if(row.status === 'done' && !row.lesson_date) row.lesson_date = todayStr();
     const parts = checkedParts(e.target);
     const { data, error } = await sb.from('cabinet_lessons').insert({ ...row, student_id: T.current.id }).select().single();
     if(error){ console.error(error); toast('Не вдалося зберегти урок'); return; }
@@ -803,6 +802,7 @@ function tabSettings(c){
 }
 
 start();
+document.addEventListener('click', e => { const b = e.target.closest('[data-nodate]'); if(!b) return; e.preventDefault(); const i = b.closest('.field').querySelector('input[type=date]'); if(i){ i.value = ''; i.focus(); } });
 </script>
 </body>
 </html>
