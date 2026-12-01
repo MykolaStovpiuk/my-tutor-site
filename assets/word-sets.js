@@ -6358,6 +6358,410 @@ const WORD_SETS = [
       }
     ]
   }
+  ,
+  {
+    "level": "A2",
+    "lesson": "6A",
+    "title": "A2 · 6A Meet me in town",
+    "parts": [
+      {
+        "title": "Одяг (clothes)",
+        "words": [
+          {
+            "en": "jumper",
+            "ua": "светр",
+            "example": "One man is wearing a pink jumper."
+          },
+          {
+            "en": "T-shirt",
+            "ua": "футболка",
+            "example": "I'm wearing a red T-shirt."
+          },
+          {
+            "en": "shirt",
+            "ua": "сорочка",
+            "example": "One child is wearing a checked shirt."
+          },
+          {
+            "en": "jacket",
+            "ua": "куртка, піджак",
+            "example": "She's wearing a black jacket."
+          },
+          {
+            "en": "jeans",
+            "ua": "джинси",
+            "example": "I usually wear jeans at home."
+          },
+          {
+            "en": "trousers",
+            "ua": "штани",
+            "example": "He's wearing grey trousers."
+          },
+          {
+            "en": "suit",
+            "ua": "костюм",
+            "example": "He wears a suit to work."
+          },
+          {
+            "en": "tie",
+            "ua": "краватка",
+            "example": "Do you wear a tie at work?"
+          },
+          {
+            "en": "skirt",
+            "ua": "спідниця",
+            "example": "She's wearing her favourite skirt and top."
+          },
+          {
+            "en": "dress",
+            "ua": "сукня",
+            "example": "She's wearing a long dress."
+          },
+          {
+            "en": "shorts",
+            "ua": "шорти",
+            "example": "The children are wearing shorts."
+          },
+          {
+            "en": "coat",
+            "ua": "пальто",
+            "example": "It's cold. Wear your coat!"
+          },
+          {
+            "en": "socks",
+            "ua": "шкарпетки",
+            "example": "Where are my socks?"
+          },
+          {
+            "en": "top",
+            "ua": "топ, кофтинка",
+            "example": "She's wearing a white top."
+          }
+        ]
+      },
+      {
+        "title": "Зовнішність (appearance)",
+        "words": [
+          {
+            "en": "tall",
+            "ua": "високий",
+            "example": "He's tall and he's got a beard."
+          },
+          {
+            "en": "short",
+            "ua": "низький; короткий",
+            "example": "The boy with his mother is short."
+          },
+          {
+            "en": "straight hair",
+            "ua": "пряме волосся",
+            "example": "She's got long straight hair."
+          },
+          {
+            "en": "curly hair",
+            "ua": "кучеряве волосся",
+            "example": "He's got curly hair."
+          },
+          {
+            "en": "blonde hair",
+            "ua": "світле волосся",
+            "example": "She's got long blonde hair."
+          },
+          {
+            "en": "dark hair",
+            "ua": "темне волосся",
+            "example": "My brother has got dark hair."
+          },
+          {
+            "en": "bald",
+            "ua": "лисий",
+            "example": "My grandad is bald."
+          },
+          {
+            "en": "beard",
+            "ua": "борода",
+            "example": "He's got a beard and a moustache."
+          },
+          {
+            "en": "moustache",
+            "ua": "вуса",
+            "example": "My dad has got a moustache."
+          },
+          {
+            "en": "smiling",
+            "ua": "усміхається",
+            "example": "She's smiling at the photographer."
+          },
+          {
+            "en": "making a joke",
+            "ua": "жартує",
+            "example": "I think he's making a joke."
+          }
+        ]
+      }
+    ]
+  }
+  ,
+  {
+    "level": "A2",
+    "lesson": "6C",
+    "title": "A2 · 6C Getting around",
+    "parts": [
+      {
+        "title": "Місця в місті (places)",
+        "words": [
+          {
+            "en": "crossroads",
+            "ua": "перехрестя",
+            "example": "At the crossroads, go straight on."
+          },
+          {
+            "en": "pedestrian bridge",
+            "ua": "пішохідний міст",
+            "example": "Cross the pedestrian bridge. The park is just after that."
+          },
+          {
+            "en": "corner",
+            "ua": "ріг (вулиці)",
+            "example": "Turn left at the next corner."
+          },
+          {
+            "en": "square",
+            "ua": "площа",
+            "example": "Cross the square and the statue is in front of you."
+          },
+          {
+            "en": "statue",
+            "ua": "статуя",
+            "example": "There are lots of statues in Dublin."
+          },
+          {
+            "en": "traffic lights",
+            "ua": "світлофор",
+            "example": "Turn right at the traffic lights."
+          },
+          {
+            "en": "car park",
+            "ua": "автостоянка",
+            "example": "Go past the car park and the café is on your right."
+          },
+          {
+            "en": "bus stop",
+            "ua": "автобусна зупинка",
+            "example": "The bus stop is on the right."
+          },
+          {
+            "en": "the end of the road",
+            "ua": "кінець дороги",
+            "example": "Go to the end of the road."
+          },
+          {
+            "en": "sights",
+            "ua": "визначні місця",
+            "example": "Why not walk and enjoy the sights?"
+          },
+          {
+            "en": "places of interest",
+            "ua": "цікаві місця",
+            "example": "What places of interest do you pass?"
+          }
+        ]
+      },
+      {
+        "title": "Як пояснити дорогу (directions)",
+        "words": [
+          {
+            "en": "How do I get to",
+            "ua": "Як мені дістатися до…?",
+            "example": "How do I get to Ha'penny Bridge from here?"
+          },
+          {
+            "en": "Can you tell me the way",
+            "ua": "Підкажете дорогу…?",
+            "example": "Can you tell me the way to the station?"
+          },
+          {
+            "en": "go straight on",
+            "ua": "іти прямо",
+            "example": "Go straight on here."
+          },
+          {
+            "en": "turn left",
+            "ua": "повернути ліворуч",
+            "example": "Then turn left onto Parliament Street."
+          },
+          {
+            "en": "turn right",
+            "ua": "повернути праворуч",
+            "example": "Turn right just after the traffic lights."
+          },
+          {
+            "en": "cross the road",
+            "ua": "перейти дорогу",
+            "example": "Just before the traffic lights, cross the road."
+          },
+          {
+            "en": "walk along the river",
+            "ua": "іти вздовж річки",
+            "example": "Then walk along the river for about five minutes."
+          },
+          {
+            "en": "go past",
+            "ua": "пройти повз",
+            "example": "Go past the supermarket."
+          },
+          {
+            "en": "on your right",
+            "ua": "праворуч від вас",
+            "example": "The café is on your right."
+          },
+          {
+            "en": "in front of you",
+            "ua": "перед вами",
+            "example": "The station is in front of you. You can't miss it."
+          },
+          {
+            "en": "on the corner of",
+            "ua": "на розі (вулиць)",
+            "example": "The statue is on the corner of First and Second Street."
+          }
+        ]
+      }
+    ]
+  }
+  ,
+  {
+    "level": "A2",
+    "lesson": "6D",
+    "title": "A2 · 6D Cities: nature's new wild",
+    "parts": [
+      {
+        "title": "Рух (prepositions of movement)",
+        "words": [
+          {
+            "en": "up",
+            "ua": "вгору",
+            "example": "If you walk up the hill, you can see the sea."
+          },
+          {
+            "en": "down",
+            "ua": "вниз",
+            "example": "I love riding a bike fast down a big hill."
+          },
+          {
+            "en": "into",
+            "ua": "в, всередину",
+            "example": "This penguin's going into a house."
+          },
+          {
+            "en": "out of",
+            "ua": "з, назовні",
+            "example": "I walked out of my building."
+          },
+          {
+            "en": "across",
+            "ua": "через, на інший бік",
+            "example": "She walked across the square."
+          },
+          {
+            "en": "along",
+            "ua": "вздовж",
+            "example": "Go along this road for 500 metres."
+          },
+          {
+            "en": "past",
+            "ua": "повз",
+            "example": "She walked straight past me in the street."
+          },
+          {
+            "en": "through",
+            "ua": "крізь",
+            "example": "We can't get the sofa through the door."
+          },
+          {
+            "en": "towards",
+            "ua": "у напрямку до",
+            "example": "It walked towards me."
+          },
+          {
+            "en": "away from",
+            "ua": "геть від",
+            "example": "He walked away from me and didn't say goodbye."
+          },
+          {
+            "en": "over",
+            "ua": "над, через (зверху)",
+            "example": "We are now flying over Baku."
+          },
+          {
+            "en": "under",
+            "ua": "під",
+            "example": "I walked under a bridge."
+          },
+          {
+            "en": "get off the bus",
+            "ua": "вийти з автобуса",
+            "example": "Get off the bus at the third stop."
+          },
+          {
+            "en": "get out of the taxi",
+            "ua": "вийти з таксі",
+            "example": "I saw you when you got out of the taxi. Please get out of the taxi here."
+          },
+          {
+            "en": "come back",
+            "ua": "повертатися",
+            "example": "She's waiting for him to come back."
+          }
+        ]
+      },
+      {
+        "title": "Природа в місті (nature in the city)",
+        "words": [
+          {
+            "en": "wild animals",
+            "ua": "дикі тварини",
+            "example": "Are there any wild animals in your city?"
+          },
+          {
+            "en": "penguin",
+            "ua": "пінгвін",
+            "example": "This female African penguin lives near Cape Town."
+          },
+          {
+            "en": "safer",
+            "ua": "безпечніше",
+            "example": "It's safer to travel together."
+          },
+          {
+            "en": "partner for life",
+            "ua": "партнер на все життя",
+            "example": "African penguins choose one partner for life."
+          },
+          {
+            "en": "nature",
+            "ua": "природа",
+            "example": "Animals are moving out of nature and into the cities."
+          },
+          {
+            "en": "suddenly",
+            "ua": "раптом",
+            "example": "Suddenly I saw a big dog at the end of the road."
+          },
+          {
+            "en": "turn the corner",
+            "ua": "завернути за ріг",
+            "example": "Then it turned the corner and was gone. Watch it turn the corner!"
+          },
+          {
+            "en": "scared",
+            "ua": "наляканий",
+            "example": "I was safe inside my car, but I was very scared."
+          }
+        ]
+      }
+    ]
+  }
 ];
 
 /* Ключ набору: «A2 6B» */

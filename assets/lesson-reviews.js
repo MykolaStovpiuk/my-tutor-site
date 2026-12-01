@@ -17111,6 +17111,899 @@ const LESSON_REVIEWS = [
       ]
     }
   }
+  ,
+  {
+    "level": "A2",
+    "lesson": "6A",
+    "title": "A2 · 6A Meet me in town",
+    "rules": [
+      {
+        "title": "Present continuous",
+        "text": "Те, що відбувається **зараз**: **am / is / are + дієслово-ing**.",
+        "examples": [
+          "*I**'m using** Becky's phone.*",
+          "*Her phone **isn't working**.*",
+          "***Are** you **driving**?* · *What**'s** she **wearing**?*"
+        ]
+      },
+      {
+        "title": "Правопис -ing",
+        "text": "Зазвичай **+ing** (wear → wearing). На -e: **come → coming**. Приголосна-голосна-приголосна: **run → running**. На -y, -w, -x: без подвоєння (relax → relaxing).",
+        "examples": [
+          "*sit → sitting* · *get → getting* · *write → writing*"
+        ]
+      },
+      {
+        "title": "Не вживаємо з дієсловами стану",
+        "text": "**know, like, love, want, understand** — зазвичай без -ing.",
+        "examples": [
+          "*I **know** him.* ❌ *I'm knowing him*",
+          "*I **like** music.* ❌ *I'm liking music*",
+          "*Is she driving? — Yes, she **is**. / No, she **isn't**.*"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "title": "Граматика: обери правильно",
+        "intro": "Present continuous.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "I ___ Becky's phone.",
+            "options": [
+              "'m using",
+              "use",
+              "using"
+            ],
+            "answer": 0,
+            "explain": "Зараз → **'m using**."
+          },
+          {
+            "type": "choice",
+            "q": "Her phone ___ working.",
+            "options": [
+              "isn't",
+              "doesn't",
+              "aren't"
+            ],
+            "answer": 0,
+            "explain": "**isn't working**."
+          },
+          {
+            "type": "choice",
+            "q": "___ you driving?",
+            "options": [
+              "Do",
+              "Are",
+              "Is"
+            ],
+            "answer": 1,
+            "explain": "**Are you driving?**"
+          },
+          {
+            "type": "choice",
+            "q": "What ___ she wearing?",
+            "options": [
+              "is",
+              "does",
+              "are"
+            ],
+            "answer": 0,
+            "explain": "**What's she wearing?**"
+          },
+          {
+            "type": "choice",
+            "q": "I ___ him. He's my neighbour.",
+            "options": [
+              "'m knowing",
+              "know"
+            ],
+            "answer": 1,
+            "explain": "Дієслово стану → **know**."
+          },
+          {
+            "type": "choice",
+            "q": "Is it raining? — Yes, it ___.",
+            "options": [
+              "is",
+              "does",
+              "rains"
+            ],
+            "answer": 0,
+            "explain": "**Yes, it is.**"
+          }
+        ]
+      },
+      {
+        "title": "Вона зараз зайнята",
+        "intro": "Напиши дієслово в present continuous.",
+        "items": [
+          {
+            "type": "gap",
+            "q": "I'm afraid she's not available. She ___ to the manager. (talk)",
+            "hint": "talk",
+            "answer": [
+              "'s talking",
+              "’s talking",
+              "is talking"
+            ],
+            "explain": "**'s talking**."
+          },
+          {
+            "type": "gap",
+            "q": "She ___ a client. (meet)",
+            "hint": "meet",
+            "answer": [
+              "'s meeting",
+              "’s meeting",
+              "is meeting"
+            ],
+            "explain": "**'s meeting**."
+          },
+          {
+            "type": "gap",
+            "q": "She ___ from home today. (work)",
+            "hint": "work",
+            "answer": [
+              "'s working",
+              "’s working",
+              "is working"
+            ],
+            "explain": "**'s working**."
+          },
+          {
+            "type": "gap",
+            "q": "They aren't here. They ___ football. (play)",
+            "hint": "play",
+            "answer": [
+              "'re playing",
+              "’re playing",
+              "are playing"
+            ],
+            "explain": "**'re playing**."
+          },
+          {
+            "type": "gap",
+            "q": "They ___ in the park. (run)",
+            "hint": "run",
+            "answer": [
+              "'re running",
+              "’re running",
+              "are running"
+            ],
+            "explain": "**'re running**."
+          },
+          {
+            "type": "gap",
+            "q": "I ___ at a table outside the café. (sit)",
+            "hint": "sit",
+            "answer": [
+              "'m sitting",
+              "’m sitting",
+              "am sitting"
+            ],
+            "explain": "**'m sitting**."
+          }
+        ]
+      },
+      {
+        "title": "Лексика: одяг",
+        "intro": "Обери слово.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "You wear it on your feet, under your shoes.",
+            "options": [
+              "socks",
+              "tie",
+              "top"
+            ],
+            "answer": 0,
+            "explain": "**socks**."
+          },
+          {
+            "type": "choice",
+            "q": "Short trousers for summer.",
+            "options": [
+              "shorts",
+              "jeans",
+              "suit"
+            ],
+            "answer": 0,
+            "explain": "**shorts**."
+          },
+          {
+            "type": "choice",
+            "q": "A man often wears it with a suit.",
+            "options": [
+              "tie",
+              "skirt",
+              "dress"
+            ],
+            "answer": 0,
+            "explain": "**tie**."
+          },
+          {
+            "type": "choice",
+            "q": "A warm thing you wear over your shirt.",
+            "options": [
+              "jumper",
+              "socks",
+              "shorts"
+            ],
+            "answer": 0,
+            "explain": "**jumper**."
+          },
+          {
+            "type": "choice",
+            "q": "You wear it outside when it's very cold.",
+            "options": [
+              "coat",
+              "T-shirt",
+              "top"
+            ],
+            "answer": 0,
+            "explain": "**coat**."
+          }
+        ]
+      },
+      {
+        "title": "Лексика: зовнішність",
+        "intro": "He's / She's чи He's got / She's got?",
+        "items": [
+          {
+            "type": "choice",
+            "q": "He ___ a beard and a moustache.",
+            "options": [
+              "'s",
+              "'s got"
+            ],
+            "answer": 1,
+            "explain": "**He's got a beard.**"
+          },
+          {
+            "type": "choice",
+            "q": "She ___ tall.",
+            "options": [
+              "'s",
+              "'s got"
+            ],
+            "answer": 0,
+            "explain": "**She's tall.**"
+          },
+          {
+            "type": "choice",
+            "q": "She ___ long blonde hair.",
+            "options": [
+              "'s",
+              "'s got"
+            ],
+            "answer": 1,
+            "explain": "**She's got long hair.**"
+          },
+          {
+            "type": "choice",
+            "q": "My grandad ___ bald.",
+            "options": [
+              "is",
+              "has got"
+            ],
+            "answer": 0,
+            "explain": "**He's bald.**"
+          },
+          {
+            "type": "choice",
+            "q": "Hair that isn't straight is ___.",
+            "options": [
+              "curly",
+              "bald",
+              "dark"
+            ],
+            "answer": 0,
+            "explain": "**curly**."
+          }
+        ]
+      }
+    ],
+    "speaking": {
+      "intro": "Опиши людей на фото (або людей навколо тебе) уголос: що вони зараз роблять і що на них одягнено.",
+      "questions": [
+        "What are you wearing today?",
+        "What clothes do you wear at work or in class? And at home?",
+        "What do you wear to a wedding or a formal dinner?",
+        "Describe someone in your family: hair, height, clothes.",
+        "Look out of the window. What are people doing right now?",
+        "Describe a group photo of your family or friends."
+      ],
+      "phrases": [
+        "This person is a woman. She's tall and she's wearing …",
+        "He's got short dark hair and a beard.",
+        "She's smiling at the photographer.",
+        "He's making a joke.",
+        "She's standing behind my dad.",
+        "I'm wearing … today.",
+        "What are you doing? — I'm waiting for a bus."
+      ]
+    }
+  }
+  ,
+  {
+    "level": "A2",
+    "lesson": "6C",
+    "title": "A2 · 6C Getting around",
+    "rules": [
+      {
+        "title": "Як запитати дорогу",
+        "text": "**How do I get to …? / Can (Could) you tell me the way to …? / What's the best way to …? / How far is it?**",
+        "examples": [
+          "*Excuse me. How do I get to the station?*",
+          "*Could you tell me the way to the museum?*"
+        ]
+      },
+      {
+        "title": "Як пояснити дорогу",
+        "text": "Наказовий спосіб: **Turn left / right. Go / Walk / Continue straight on. Cross the road. Go past the statue.**",
+        "examples": [
+          "*Turn right **at** the crossroads / **at the end of** the road.*",
+          "*Turn left **onto** College Street.*",
+          "*Walk **along** the road / **up** the hill.*"
+        ]
+      },
+      {
+        "title": "Де це?",
+        "text": "**on the right / on your left · on the corner of X and Y · in front of you · just before / just after …**",
+        "examples": [
+          "*The museum is **on the corner of** X and Y.*",
+          "*The station is **in front of** you.* ❌ *in front to you*",
+          "*Turn left just **after** the bridge.*"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "title": "Обери прийменник",
+        "intro": "Directions.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "Go straight ___.",
+            "options": [
+              "on",
+              "onto"
+            ],
+            "answer": 0,
+            "explain": "**straight on**."
+          },
+          {
+            "type": "choice",
+            "q": "Turn right just ___ the station.",
+            "options": [
+              "before",
+              "in front"
+            ],
+            "answer": 0,
+            "explain": "**just before**."
+          },
+          {
+            "type": "choice",
+            "q": "Turn left just ___ the bridge.",
+            "options": [
+              "along",
+              "after"
+            ],
+            "answer": 1,
+            "explain": "**just after**."
+          },
+          {
+            "type": "choice",
+            "q": "Walk to the end ___ the road.",
+            "options": [
+              "after",
+              "of"
+            ],
+            "answer": 1,
+            "explain": "**the end of the road**."
+          },
+          {
+            "type": "choice",
+            "q": "Turn left ___ North Road.",
+            "options": [
+              "onto",
+              "on"
+            ],
+            "answer": 0,
+            "explain": "**onto North Road**."
+          },
+          {
+            "type": "choice",
+            "q": "Continue straight on ___ the traffic lights.",
+            "options": [
+              "in",
+              "at"
+            ],
+            "answer": 1,
+            "explain": "**at the traffic lights**."
+          },
+          {
+            "type": "choice",
+            "q": "The swimming pool is in front ___ you.",
+            "options": [
+              "to",
+              "of"
+            ],
+            "answer": 1,
+            "explain": "**in front of**."
+          },
+          {
+            "type": "choice",
+            "q": "The statue is ___ the corner of First and Second Street.",
+            "options": [
+              "in",
+              "on"
+            ],
+            "answer": 1,
+            "explain": "**on the corner of**."
+          }
+        ]
+      },
+      {
+        "title": "Склади речення",
+        "intro": "Напиши речення з цих слів.",
+        "items": [
+          {
+            "type": "gap",
+            "q": "I / do / to / How / park / get / the?",
+            "hint": "питання",
+            "answer": [
+              "How do I get to the park"
+            ],
+            "explain": "**How do I get to the park?**"
+          },
+          {
+            "type": "gap",
+            "q": "right / the / at / Turn / road. / end / of / the",
+            "hint": "речення",
+            "answer": [
+              "Turn right at the end of the road"
+            ],
+            "explain": "**Turn right at the end of the road.**"
+          },
+          {
+            "type": "gap",
+            "q": "straight / the / on / up / hill. / Walk",
+            "hint": "речення",
+            "answer": [
+              "Walk straight on up the hill"
+            ],
+            "explain": "**Walk straight on up the hill.**"
+          },
+          {
+            "type": "gap",
+            "q": "the / past / go / You / statue.",
+            "hint": "речення",
+            "answer": [
+              "You go past the statue"
+            ],
+            "explain": "**You go past the statue.**"
+          },
+          {
+            "type": "gap",
+            "q": "in / is / you. / of / The / building / front",
+            "hint": "речення",
+            "answer": [
+              "The building is in front of you"
+            ],
+            "explain": "**The building is in front of you.**"
+          }
+        ]
+      },
+      {
+        "title": "Дорога до вокзалу",
+        "intro": "Одне слово в кожен пропуск.",
+        "items": [
+          {
+            "type": "gap",
+            "q": "Let me think. You ___ straight on here.",
+            "hint": "1 слово",
+            "answer": [
+              "go"
+            ],
+            "explain": "**You go straight on.**"
+          },
+          {
+            "type": "gap",
+            "q": "And walk ___ this road for about five minutes.",
+            "hint": "1 слово",
+            "answer": [
+              "along"
+            ],
+            "explain": "**walk along**."
+          },
+          {
+            "type": "gap",
+            "q": "Then ___ the big crossroads, turn right.",
+            "hint": "1 слово",
+            "answer": [
+              "at"
+            ],
+            "explain": "**at the crossroads**."
+          },
+          {
+            "type": "gap",
+            "q": "Then turn left at the end ___ the road.",
+            "hint": "1 слово",
+            "answer": [
+              "of"
+            ],
+            "explain": "**the end of the road**."
+          },
+          {
+            "type": "gap",
+            "q": "Then you walk ___ the supermarket.",
+            "hint": "1 слово",
+            "answer": [
+              "past"
+            ],
+            "explain": "**walk past**."
+          },
+          {
+            "type": "gap",
+            "q": "Then the station is ___ front of you. You can't miss it.",
+            "hint": "1 слово",
+            "answer": [
+              "in"
+            ],
+            "explain": "**in front of you**."
+          }
+        ]
+      },
+      {
+        "title": "Читання: Travelling around Dublin",
+        "intro": "Від Millennium Bridge до статуї Моллі Мелоун пішки трохи швидше, ніж автобусом. До Дублінського замку автобус не швидший за прогулянку — обидва варіанти близько 10 хвилин, тож краще йти пішки.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "From Millennium Bridge to the Molly Malone statue, walking is ___ the bus.",
+            "options": [
+              "a little faster than",
+              "slower than"
+            ],
+            "answer": 0,
+            "explain": "**a little faster on foot**."
+          },
+          {
+            "type": "choice",
+            "q": "How long is the journey to Dublin Castle?",
+            "options": [
+              "about 10 minutes",
+              "about an hour"
+            ],
+            "answer": 0,
+            "explain": "**both are about 10 minutes**."
+          },
+          {
+            "type": "choice",
+            "q": "Where should you stop and take selfies?",
+            "options": [
+              "on Ha'penny Bridge",
+              "at the bus stop"
+            ],
+            "answer": 0,
+            "explain": "**take selfies on Ha'penny Bridge**."
+          }
+        ]
+      }
+    ],
+    "speaking": {
+      "intro": "Поясни дорогу вголос: від твого дому до автобусної зупинки або від школи/роботи до кафе.",
+      "questions": [
+        "In your town, is it better to walk, drive or take public transport? Why?",
+        "Which places are there in your town: statues, a pedestrian bridge, a big square?",
+        "Give directions from the bus stop to your home.",
+        "Give directions from your home to your favourite café.",
+        "A tourist asks you the way to the station. What do you say?",
+        "Someone gives you the wrong street name. Correct them politely."
+      ],
+      "phrases": [
+        "Excuse me. How do I get to …?",
+        "Go straight on / Turn left at the crossroads.",
+        "Walk along the river for about five minutes.",
+        "Go past the car park.",
+        "It's on your right / on the corner of … and …",
+        "It's in front of you. You can't miss it.",
+        "Sorry, could you say that again? — Actually no, it's …"
+      ]
+    }
+  }
+  ,
+  {
+    "level": "A2",
+    "lesson": "6D",
+    "title": "A2 · 6D Cities: nature's new wild",
+    "rules": [
+      {
+        "title": "Прийменники руху",
+        "text": "**up / down · into / out of · onto / off · towards / away from · over / under · across · along · around · past · through**",
+        "examples": [
+          "*walk **up** the hill · go **down** the steps*",
+          "*go **into** a house · walk **out of** the station*",
+          "*walk **across** the square · go **along** the road · walk **past** a shop*"
+        ]
+      },
+      {
+        "title": "Транспорт",
+        "text": "Машина й таксі: **get into / get out of**. Автобус, потяг, літак, велосипед: **get on / get off**.",
+        "examples": [
+          "*Quick, **get in**!* · *I **got into** the taxi.*",
+          "***Get off** the bus at the next stop.*"
+        ]
+      },
+      {
+        "title": "Прийменник чи прислівник?",
+        "text": "Прийменник — з іменником (*walk up the steps*). Прислівник — без нього (*Come back! Go away! Look up!*).",
+        "examples": [
+          "*She's waiting for him to come **back**.*",
+          "*We drove **away**.*"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "title": "Граматика: обери правильно",
+        "intro": "Прийменники руху.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "I saw you earlier when you got ___ the taxi.",
+            "options": [
+              "out of",
+              "off"
+            ],
+            "answer": 0,
+            "explain": "Таксі → **out of**."
+          },
+          {
+            "type": "choice",
+            "q": "She walked ___ the square.",
+            "options": [
+              "over",
+              "across"
+            ],
+            "answer": 1,
+            "explain": "**across** the square."
+          },
+          {
+            "type": "choice",
+            "q": "If you walk ___ the hill, you can see the sea.",
+            "options": [
+              "into",
+              "up"
+            ],
+            "answer": 1,
+            "explain": "**up** the hill."
+          },
+          {
+            "type": "choice",
+            "q": "Get ___ the bus at the third stop.",
+            "options": [
+              "off",
+              "out of"
+            ],
+            "answer": 0,
+            "explain": "Автобус → **off**."
+          },
+          {
+            "type": "choice",
+            "q": "We are now flying ___ Baku.",
+            "options": [
+              "up",
+              "over"
+            ],
+            "answer": 1,
+            "explain": "**over**."
+          },
+          {
+            "type": "choice",
+            "q": "Go ___ this road for 500 metres.",
+            "options": [
+              "along",
+              "away from"
+            ],
+            "answer": 0,
+            "explain": "**along**."
+          },
+          {
+            "type": "choice",
+            "q": "The children play ___ the bridge.",
+            "options": [
+              "under",
+              "off"
+            ],
+            "answer": 0,
+            "explain": "**under**."
+          },
+          {
+            "type": "choice",
+            "q": "I can't get ___ there, there's not enough space.",
+            "options": [
+              "on",
+              "through"
+            ],
+            "answer": 1,
+            "explain": "**through**."
+          }
+        ]
+      },
+      {
+        "title": "Lost in the city",
+        "intro": "Обери слово для кожного пропуску.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "I got ___ the train and walked out of the station.",
+            "options": [
+              "off",
+              "out of",
+              "into"
+            ],
+            "answer": 0,
+            "explain": "**got off the train**."
+          },
+          {
+            "type": "choice",
+            "q": "I walked ___ a bridge and went past a big shop.",
+            "options": [
+              "under",
+              "into",
+              "off"
+            ],
+            "answer": 0,
+            "explain": "**under a bridge**."
+          },
+          {
+            "type": "choice",
+            "q": "I went ___ to the bridge and phoned Jim.",
+            "options": [
+              "back",
+              "away",
+              "past"
+            ],
+            "answer": 0,
+            "explain": "**went back**."
+          },
+          {
+            "type": "choice",
+            "q": "'Quick, get in!' he said. I got ___ the taxi.",
+            "options": [
+              "into",
+              "on",
+              "off"
+            ],
+            "answer": 0,
+            "explain": "**into the taxi**."
+          },
+          {
+            "type": "choice",
+            "q": "…and we drove ___.",
+            "options": [
+              "away",
+              "back",
+              "past"
+            ],
+            "answer": 0,
+            "explain": "**drove away**."
+          }
+        ]
+      },
+      {
+        "title": "Що кажемо?",
+        "intro": "Обери команду.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "A dog runs away from you. You want it to return.",
+            "options": [
+              "Come back!",
+              "Go away!",
+              "Look up!"
+            ],
+            "answer": 0,
+            "explain": "**Come back!**"
+          },
+          {
+            "type": "choice",
+            "q": "A big bird is in the sky above your friend.",
+            "options": [
+              "Get in.",
+              "Look up!",
+              "Get down!"
+            ],
+            "answer": 1,
+            "explain": "**Look up!**"
+          },
+          {
+            "type": "choice",
+            "q": "Your child is standing on the table.",
+            "options": [
+              "Get down!",
+              "Come back!",
+              "Look around."
+            ],
+            "answer": 0,
+            "explain": "**Get down!**"
+          },
+          {
+            "type": "choice",
+            "q": "A stranger is in your garden and you're angry.",
+            "options": [
+              "Go away!",
+              "Come back!",
+              "Get in."
+            ],
+            "answer": 0,
+            "explain": "**Go away!**"
+          }
+        ]
+      },
+      {
+        "title": "Читання: Cities — nature's new wild",
+        "intro": "Міста ростуть, і тварини переселяються з природи до міст: там більше їжі й безпечніші місця для сімей. Африканські пінгвіни біля Кейптауна йдуть повз будинки; разом подорожувати безпечніше; вони обирають одного партнера на все життя.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "Why are animals moving into cities?",
+            "options": [
+              "more food and safer places",
+              "they like tourists"
+            ],
+            "answer": 0,
+            "explain": "**more food and safer places for their families**."
+          },
+          {
+            "type": "choice",
+            "q": "Why do the penguins travel together?",
+            "options": [
+              "It's safer.",
+              "It's faster."
+            ],
+            "answer": 0,
+            "explain": "**it's safer to travel together**."
+          },
+          {
+            "type": "choice",
+            "q": "African penguins choose one partner ___.",
+            "options": [
+              "for a year",
+              "for life"
+            ],
+            "answer": 1,
+            "explain": "**for life**."
+          }
+        ]
+      }
+    ],
+    "speaking": {
+      "intro": "Розкажи вголос історію про незвичну пригоду в місті (загубився, побачив дику тварину, сів не на той автобус).",
+      "questions": [
+        "Which wild animals do you find in your city?",
+        "Can people and animals live together in cities? Which animals are OK in cities?",
+        "Describe your way from home to work or school. Use at least four movement words.",
+        "When did it happen? Where were you?",
+        "What happened suddenly? How did you feel?",
+        "How did the story end?"
+      ],
+      "phrases": [
+        "This happened last year, early in the morning.",
+        "I walked out of my building and along the road.",
+        "I got off the bus and walked across the square.",
+        "Suddenly, I saw …",
+        "It walked towards me, then it ran away.",
+        "I was very scared / surprised.",
+        "Then it turned the corner and was gone. It was just like in a film!"
+      ]
+    }
+  }
 ];
 
 /* Знайти повторення за назвою уроку: «B2 Lesson 1B», «B2 1B», «1B». */
