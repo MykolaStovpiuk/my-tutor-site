@@ -2837,6 +2837,147 @@ const LESSON_REVIEWS = [
       ]
     }
   }
+  ,
+  {
+    level: 'B1',
+    lesson: '3C',
+    title: 'B1 · 3C Study abroad',
+    rules: [
+      {
+        title: 'Непрямі запитання (indirect questions)',
+        text: 'Щоб запитати **ввічливо**, починаємо з фрази: **Could you tell me…? Can you tell me…? Do you know…? I\'d like to know… Can I ask…?**',
+        examples: [
+          '*Where is the swimming pool? → **Can you tell me** where the swimming pool is?*',
+          '*What time does the gym close? → **I\'d like to know** what time the gym closes.*'
+        ]
+      },
+      {
+        title: 'Порядок слів як у ствердженні',
+        text: 'Після вступної фрази — **підмет + дієслово**, як у звичайному реченні. **Без do / does / did** і без інверсії.',
+        examples: [
+          '*Can you tell me what time the train **leaves**?* (не *does the train leave*)',
+          '*Do you know when the shops **open**?* (не *when do the shops open*)',
+          '*Could you tell me where the sports centre **is**?* (не *where is the sports centre*)'
+        ]
+      },
+      {
+        title: 'Yes/No питання → if / whether',
+        text: 'Якщо пряме питання починається з **Is / Do / Can…**, у непрямому вживаємо **if** або **whether**.',
+        examples: [
+          '*Do I need a visa? → Can you tell me **if I need** a visa?*',
+          '*Is there free wifi? → I\'d like to know **whether there is** free wifi.*',
+          '*Can I use the gym? → Could you tell me **if I can** use the gym?*'
+        ]
+      },
+      {
+        title: 'Типові помилки',
+        text: '**tell me**, а не *tell to me*. **I\'d like to know**, а не *I\'d like know*. **Can you tell me**, а не *Can you telling me*.',
+        examples: [
+          '*Could you tell **me** if this is the way to the employment office?*',
+          '*I\'d like **to know** what time the flight arrives.*'
+        ]
+      }
+    ],
+    sections: [
+      {
+        title: 'Граматика: обери правильне питання',
+        intro: 'Обери правильний варіант непрямого питання.',
+        items: [
+          { type:'choice', q:'Which question is correct?', options:['Could you tell me where is the sports centre?','Could you tell me where the sports centre is?'], answer:1, explain:'Порядок як у ствердженні: where the sports centre **is**.' },
+          { type:'choice', q:'Which question is correct?', options:['Do you know what time the library opens?','Do you know what time does the library open?'], answer:0, explain:'Без does: what time the library **opens**.' },
+          { type:'choice', q:'Which question is correct?', options:['I\'d like to know if the accommodation is near the beach.','I\'d like to know if is the accommodation near the beach.'], answer:0, explain:'if + **підмет + дієслово**.' },
+          { type:'choice', q:'Which question is correct?', options:['Can you tell me do I need a visa?','Can you tell me if I need a visa?'], answer:1, explain:'Yes/No → **if** I need.' },
+          { type:'choice', q:'Which question is correct?', options:['Do you know whether is the cinema open?','Do you know whether the cinema is open?'], answer:1, explain:'whether **the cinema is** open.' },
+          { type:'choice', q:'Which question is correct?', options:['Can I ask if you know what time the gallery opens?','Can I ask if do you know what time the gallery opens?'], answer:0, explain:'Правильно: Can I ask if **you know**…' }
+        ]
+      },
+      {
+        title: 'Граматика: зроби питання ввічливим',
+        intro: 'Перепиши питання як непряме. Використай фразу в дужках.',
+        items: [
+          { type:'gap', q:'Where is the swimming pool? → ___', hint:'Can you tell me…', answer:['Can you tell me where the swimming pool is?'], explain:'Can you tell me where the swimming pool **is**?' },
+          { type:'gap', q:'What time does the accommodation office close? → ___', hint:'I\'d like to know…', answer:['I\'d like to know what time the accommodation office closes.','I would like to know what time the accommodation office closes.'], explain:'…what time the accommodation office **closes**.' },
+          { type:'gap', q:'What time does the bus leave? → ___', hint:'Can I ask…', answer:['Can I ask what time the bus leaves?'], explain:'Can I ask what time the bus **leaves**?' },
+          { type:'gap', q:'Is there free wifi? → ___', hint:'I\'d like to know whether…', answer:['I\'d like to know whether there is free wifi.','I\'d like to know whether there\'s free wifi.','I would like to know whether there is free wifi.'], explain:'…whether **there is** free wifi.' },
+          { type:'gap', q:'Can I use the gym? → ___', hint:'Could you tell me if…', answer:['Could you tell me if I can use the gym?'], explain:'…if **I can** use the gym?' },
+          { type:'gap', q:'Do I need a visa? → ___', hint:'Do you know if…', answer:['Do you know if I need a visa?'], explain:'…if **I need** a visa?' },
+          { type:'gap', q:'Where is the university campus? → ___', hint:'Can you tell me…', answer:['Can you tell me where the university campus is?'], explain:'…where the university campus **is**?' },
+          { type:'gap', q:'How can I apply for a job? → ___', hint:'I\'d like to know how…', answer:['I\'d like to know how I can apply for a job.','I would like to know how I can apply for a job.'], explain:'…how **I can** apply for a job.' }
+        ]
+      },
+      {
+        title: 'Граматика: розстав слова в правильному порядку',
+        intro: 'Напиши питання повністю. Розділові знаки можна не ставити.',
+        items: [
+          { type:'gap', q:'you / know / I / where / do / find / can — the tourist information office?', hint:'Do you…', answer:['Do you know where I can find the tourist information office?','Do / you / know / where / I / can / find'], explain:'**Do / you / know / where / I / can / find** the tourist information office?' },
+          { type:'gap', q:'you / tell / is / me / far / how / it / could — to the airport from here?', hint:'Could you…', answer:['Could you tell me how far it is to the airport from here?','Could / you / tell / me / how / far / it / is'], explain:'**Could / you / tell / me / how / far / it / is** to the airport from here?' },
+          { type:'gap', q:'you / tell / is / can / market / me / the / where', hint:'Can you…', answer:['Can you tell me where the market is?','Can / you / tell / me / where / the / market / is'], explain:'**Can / you / tell / me / where / the / market / is?**' },
+          { type:'gap', q:'know / you / whether / can / do / I — use these facilities?', hint:'Do you…', answer:['Do you know whether I can use these facilities?','Do / you / know / whether / I / can'], explain:'**Do / you / know / whether / I / can** use these facilities?' }
+        ]
+      },
+      {
+        title: 'Граматика: виправ помилку',
+        intro: 'Напиши правильне питання.',
+        items: [
+          { type:'gap', q:'Could you tell to me if this is the way to the employment office?', hint:'', answer:['Could you tell me if this is the way to the employment office?'], explain:'tell **me** — без to.' },
+          { type:'gap', q:'I\'d like to know if do I need my student card.', hint:'', answer:['I\'d like to know if I need my student card.','I would like to know if I need my student card.'], explain:'if **I need** — без do.' },
+          { type:'gap', q:'Can you telling me where the nearest petrol station is?', hint:'', answer:['Can you tell me where the nearest petrol station is?'], explain:'Can you **tell** me…' },
+          { type:'gap', q:'I\'d like know what time the flight arrives.', hint:'', answer:['I\'d like to know what time the flight arrives.','I would like to know what time the flight arrives.'], explain:'I\'d like **to know**.' }
+        ]
+      },
+      {
+        title: 'Лексика: зручності в університеті',
+        intro: 'Впиши слово: campus, employment, gym, halls, language, library, sports, study, theatres.',
+        items: [
+          { type:'gap', q:'Our university ___ sits on the south side of the city.', hint:'', answer:['campus'], explain:'**campus**' },
+          { type:'gap', q:'There is a large ___ with all the usual books and computers.', hint:'', answer:['library'], explain:'**library**' },
+          { type:'gap', q:'There are several ___ areas for students to work quietly.', hint:'', answer:['study'], explain:'**study** areas' },
+          { type:'gap', q:'The staff in the ___ office help students find work.', hint:'', answer:['employment'], explain:'**employment** office' },
+          { type:'gap', q:'Our university has ___ of residence for first-year students.', hint:'', answer:['halls'], explain:'**halls** of residence' },
+          { type:'gap', q:'There is also a ___ centre with exercise classes.', hint:'', answer:['sports'], explain:'**sports** centre' },
+          { type:'gap', q:'…and a ___ with running machines and weights.', hint:'', answer:['gym'], explain:'**gym**' },
+          { type:'gap', q:'There are several ___ schools where students can take extra English lessons.', hint:'', answer:['language'], explain:'**language** schools' }
+        ]
+      },
+      {
+        title: 'Лексика: місця в місті',
+        intro: 'Куди підеш? Обери місце.',
+        items: [
+          { type:'choice', q:'to find a taxi', options:['taxi rank','car rental office','cycle lane'], answer:0, explain:'**taxi rank**' },
+          { type:'choice', q:'to hire a car', options:['petrol station','car rental office','garage'], answer:1, explain:'**car rental office**' },
+          { type:'choice', q:'to buy medicines', options:['doctor\'s surgery','chemist','guesthouse'], answer:1, explain:'**chemist** (UK) / pharmacy (US)' },
+          { type:'choice', q:'to see a doctor', options:['doctor\'s surgery','police station','stadium'], answer:0, explain:'**doctor\'s surgery**' },
+          { type:'choice', q:'to report a crime', options:['town square','police station','museum'], answer:1, explain:'**police station**' },
+          { type:'choice', q:'to stay for a night', options:['guesthouse','shopping mall','theatre'], answer:0, explain:'**guesthouse**' },
+          { type:'choice', q:'to buy fuel for your car', options:['petrol station','taxi rank','bus station'], answer:0, explain:'**petrol station**' },
+          { type:'choice', q:'to ride your bike safely', options:['cycle lane','town square','stadium'], answer:0, explain:'**cycle lane**' },
+          { type:'choice', q:'to watch a sports event', options:['theatre','stadium','museum'], answer:1, explain:'**stadium**' },
+          { type:'choice', q:'to find information about the city', options:['tourist information centre','employment office','library'], answer:0, explain:'**tourist information centre**' }
+        ]
+      }
+    ],
+    speaking: {
+      intro: 'Відповідай уголос. У рольових ситуаціях став тільки непрямі (ввічливі) запитання.',
+      questions: [
+        'Have you ever worked or studied abroad? Would you like to? Why / why not?',
+        'Where would you choose to go to study or work? Why?',
+        'What are the advantages and disadvantages of studying in another country?',
+        'When was the last time you went to a stadium, a shopping mall or a police station? Why did you go there?',
+        'What facilities are there in your town? What is missing?',
+        'Roleplay: you are at a language school. Ask politely: how many hours you study a day, if you get a certificate, if there is free wifi.',
+        'Roleplay: you are at a sports centre. Ask politely about opening times, prices and the swimming pool.',
+        'Give a friend advice about where to study English: in your country or abroad?'
+      ],
+      phrases: [
+        'Could you tell me where …?',
+        'Do you know if / whether …?',
+        'I\'d like to know how much …',
+        'Can I ask what time …?',
+        'Can you tell me if I need …?',
+        'Is there a … near here?'
+      ]
+    }
+  }
 ];
 
 /* Знайти повторення за назвою уроку: «B2 Lesson 1B», «B2 1B», «1B». */

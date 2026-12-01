@@ -1054,6 +1054,59 @@ const WORD_SETS = [
       }
     ]
   }
+  ,
+  {
+    level: 'B1',
+    lesson: '3C',
+    title: 'B1 · 3C Study abroad',
+    parts: [
+      {
+        title: 'Університет і зручності (facilities)',
+        words: [
+          { en: 'facilities', ua: 'зручності, інфраструктура', example: 'The university campus offers all the facilities you need.' },
+          { en: 'campus', ua: 'кампус, територія університету', example: 'The university campus is on the south side of the city.' },
+          { en: 'language schools', ua: 'мовні школи', example: 'You can register for a course at one of the many language schools.' },
+          { en: 'employment office', ua: 'служба зайнятості', example: 'You need to apply for a work permit from the employment office.' },
+          { en: 'theatres', ua: 'лекційні зали; театри', example: 'Lecture theatres are located in beautiful, historical buildings.' },
+          { en: 'study areas', ua: 'зони для навчання', example: 'There are outside study areas where students can study together.' },
+          { en: 'library', ua: 'бібліотека', example: 'The main library has a huge selection of books.' },
+          { en: 'halls of residence', ua: 'гуртожиток', example: 'You can stay in university halls of residence.' },
+          { en: 'sports centre', ua: 'спортивний центр', example: 'The campus also has a sports centre with a swimming pool.' },
+          { en: 'gym', ua: 'спортзал', example: 'You can join the university gym.' },
+          { en: 'register for', ua: 'записатися на', example: 'Can I register for an English course?' },
+          { en: 'work permit', ua: 'дозвіл на роботу', example: 'People from outside the EU need to apply for a work permit.' }
+        ]
+      },
+      {
+        title: 'Місця в місті',
+        words: [
+          { en: 'tourist information centre', ua: 'туристичний інформаційний центр', example: 'Go to the tourist information centre to find information about the city.' },
+          { en: 'taxi rank', ua: 'стоянка таксі', example: 'You can find a taxi at the taxi rank.' },
+          { en: 'stadium', ua: 'стадіон', example: 'We went to the stadium to watch a football match.' },
+          { en: 'shopping mall', ua: 'торговий центр', example: 'Let\'s go to the shopping mall — it has lots of shops.' },
+          { en: 'car rental office', ua: 'пункт прокату авто', example: 'You can hire a car at the car rental office.' },
+          { en: 'doctor\'s surgery', ua: 'кабінет лікаря, амбулаторія', example: 'Is there a doctor\'s surgery around here?' },
+          { en: 'police station', ua: 'поліцейська дільниця', example: 'Go to the police station to report a crime.' },
+          { en: 'petrol station', ua: 'заправка', example: 'If you get to the petrol station, you\'ve gone too far!' },
+          { en: 'guesthouse', ua: 'гостьовий будинок', example: 'We stayed for a night in a small guesthouse.' },
+          { en: 'chemist', ua: 'аптека (UK)', example: 'You can buy medicines at the chemist\'s.' },
+          { en: 'town square', ua: 'центральна площа', example: 'Let\'s meet our friends in the town square.' },
+          { en: 'cycle lane', ua: 'велодоріжка', example: 'Keep going along this cycle lane.' }
+        ]
+      },
+      {
+        title: 'Ввічливі запитання',
+        words: [
+          { en: 'Could you tell me', ua: 'Чи не могли б ви сказати', example: 'Could you tell me where the sports centre is?' },
+          { en: 'Can you tell me', ua: 'Можете сказати', example: 'Can you tell me what time the gym closes?' },
+          { en: 'Do you know', ua: 'Ви не знаєте', example: 'Do you know what time the library opens?' },
+          { en: 'I\'d like to know', ua: 'Я хотів би дізнатися', example: 'I\'d like to know if the facilities are free.' },
+          { en: 'Can I ask', ua: 'Можна запитати', example: 'Can I ask if you\'re going to register for an English course?' },
+          { en: 'whether', ua: 'чи', example: 'Do you know whether I can pay by credit card?' }
+        ]
+      }
+    ]
+  }
 ];
 
 /* Ключ набору: «A2 6B» */
