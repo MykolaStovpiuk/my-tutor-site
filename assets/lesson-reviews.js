@@ -13889,6 +13889,1345 @@ const LESSON_REVIEWS = [
       ]
     }
   }
+  ,
+  {
+    "level": "A2",
+    "lesson": "3A",
+    "title": "A2 · 3A Come in",
+    "rules": [
+      {
+        "title": "this, that, these, those",
+        "text": "**this / these** — поруч зі мною (here). **that / those** — далі від мене (there). **this / that** — однина й U; **these / those** — множина.",
+        "examples": [
+          "***This** map doesn't have the information. Let's look in **that** book.*",
+          "***These** plates are dirty. Are **those** plates clean?*",
+          "*This **pasta** is really good.* (U — як однина)"
+        ]
+      },
+      {
+        "title": "Без іменника",
+        "text": "Можна вживати й без іменника після них.",
+        "examples": [
+          "***This** is the living room.* · *What's **that** in English?*",
+          "*I don't usually like chocolates, but I like **these**.*",
+          "*Can I have one of **those**, please?*"
+        ]
+      },
+      {
+        "title": "here і there",
+        "text": "**here** — тут, поруч. **there / over there** — там.",
+        "examples": [
+          "*These two keys **here** are for the front door.*",
+          "*Do you see those towels, **over there**?*"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "title": "Граматика: this, that, these, those",
+        "intro": "Обери правильне слово.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "You enter the code here, and ___ little door opens.",
+            "options": [
+              "this",
+              "these",
+              "those"
+            ],
+            "answer": 0,
+            "explain": "Поруч, однина → **this**."
+          },
+          {
+            "type": "choice",
+            "q": "___ two keys here are for the front door.",
+            "options": [
+              "This",
+              "These",
+              "That"
+            ],
+            "answer": 1,
+            "explain": "Поруч, множина → **These**."
+          },
+          {
+            "type": "choice",
+            "q": "And do you see ___ towels, over there?",
+            "options": [
+              "these",
+              "those",
+              "that"
+            ],
+            "answer": 1,
+            "explain": "Там, множина → **those**."
+          },
+          {
+            "type": "choice",
+            "q": "And ___ desk over there is where I work.",
+            "options": [
+              "this",
+              "that",
+              "those"
+            ],
+            "answer": 1,
+            "explain": "Там, однина → **that**."
+          },
+          {
+            "type": "choice",
+            "q": "Is ___ coffee hot? (on the other side of the table)",
+            "options": [
+              "this",
+              "that"
+            ],
+            "answer": 1,
+            "explain": "Далеко → **that**."
+          },
+          {
+            "type": "choice",
+            "q": "Those strawberries are delicious. — Yes, ___ are from my garden.",
+            "options": [
+              "this",
+              "they"
+            ],
+            "answer": 1,
+            "explain": "**they are** (не this are)."
+          },
+          {
+            "type": "choice",
+            "q": "And ___ cake is wonderful.",
+            "options": [
+              "these",
+              "this"
+            ],
+            "answer": 1,
+            "explain": "cake — однина → **this**."
+          },
+          {
+            "type": "choice",
+            "q": "Are ___ tomatoes from your garden?",
+            "options": [
+              "this",
+              "these"
+            ],
+            "answer": 1,
+            "explain": "Множина → **these**."
+          }
+        ]
+      },
+      {
+        "title": "here чи there?",
+        "intro": "Обери слово.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "Where's the bathroom? — It's over ___, on the other side of the room.",
+            "options": [
+              "here",
+              "there"
+            ],
+            "answer": 1,
+            "explain": "**over there**."
+          },
+          {
+            "type": "choice",
+            "q": "These keys ___ are for you. Put them in your bag.",
+            "options": [
+              "here",
+              "there"
+            ],
+            "answer": 0,
+            "explain": "Поруч → **here**."
+          },
+          {
+            "type": "choice",
+            "q": "I can't see my suitcase. — Is this it, ___?",
+            "options": [
+              "here",
+              "there"
+            ],
+            "answer": 0,
+            "explain": "**Is this it, here?**"
+          },
+          {
+            "type": "choice",
+            "q": "___ is your room. Number 207.",
+            "options": [
+              "This",
+              "These"
+            ],
+            "answer": 0,
+            "explain": "**This is your room.**"
+          }
+        ]
+      },
+      {
+        "title": "Лексика: яка кімната?",
+        "intro": "Де це зазвичай буває?",
+        "items": [
+          {
+            "type": "choice",
+            "q": "fridge, oven, sink",
+            "options": [
+              "kitchen",
+              "bedroom",
+              "garage"
+            ],
+            "answer": 0,
+            "explain": "**kitchen**."
+          },
+          {
+            "type": "choice",
+            "q": "bed, wardrobe, lamp",
+            "options": [
+              "bedroom",
+              "hall",
+              "dining room"
+            ],
+            "answer": 0,
+            "explain": "**bedroom**."
+          },
+          {
+            "type": "choice",
+            "q": "shower, washbasin, mirror",
+            "options": [
+              "bathroom",
+              "living room",
+              "home office"
+            ],
+            "answer": 0,
+            "explain": "**bathroom**."
+          },
+          {
+            "type": "choice",
+            "q": "sofa, armchair, TV",
+            "options": [
+              "living room",
+              "garage",
+              "kitchen"
+            ],
+            "answer": 0,
+            "explain": "**living room**."
+          },
+          {
+            "type": "choice",
+            "q": "desk, laptop, shelves with books",
+            "options": [
+              "home office",
+              "bathroom",
+              "hall"
+            ],
+            "answer": 0,
+            "explain": "**home office / study**."
+          },
+          {
+            "type": "choice",
+            "q": "You keep clothes in a ___.",
+            "options": [
+              "cupboard",
+              "wardrobe",
+              "fridge"
+            ],
+            "answer": 1,
+            "explain": "**wardrobe**."
+          }
+        ]
+      },
+      {
+        "title": "Лексика: де це?",
+        "intro": "Обери прийменник.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "There's a window ___ the sink. (вище)",
+            "options": [
+              "above",
+              "under",
+              "between"
+            ],
+            "answer": 0,
+            "explain": "**above**."
+          },
+          {
+            "type": "choice",
+            "q": "The TV is ___ the two windows.",
+            "options": [
+              "between",
+              "behind",
+              "opposite"
+            ],
+            "answer": 0,
+            "explain": "**between**."
+          },
+          {
+            "type": "choice",
+            "q": "The chair is ___ the desk. (поруч)",
+            "options": [
+              "next to",
+              "under",
+              "above"
+            ],
+            "answer": 0,
+            "explain": "**next to**."
+          },
+          {
+            "type": "choice",
+            "q": "The picture is ___ the mirror. (навпроти)",
+            "options": [
+              "in front of",
+              "opposite",
+              "behind"
+            ],
+            "answer": 1,
+            "explain": "**opposite**."
+          },
+          {
+            "type": "choice",
+            "q": "Some papers are ___ the laptop. (позаду)",
+            "options": [
+              "behind",
+              "in front of",
+              "on"
+            ],
+            "answer": 0,
+            "explain": "**behind**."
+          }
+        ]
+      },
+      {
+        "title": "Читання: опис квартири",
+        "intro": "«Enjoy your stay in this traditional, very clean apartment, close to the centre of Paris. It sleeps 3 people and is perfect for guests who want a weekend break in this romantic city.»",
+        "items": [
+          {
+            "type": "choice",
+            "q": "Where does the text come from?",
+            "options": [
+              "a website with apartments for visitors",
+              "a social media post"
+            ],
+            "answer": 0,
+            "explain": "Це опис житла для гостей."
+          },
+          {
+            "type": "choice",
+            "q": "How many people can sleep there?",
+            "options": [
+              "two",
+              "three",
+              "five"
+            ],
+            "answer": 1,
+            "explain": "**It sleeps 3 people.**"
+          },
+          {
+            "type": "choice",
+            "q": "The apartment is ___ the centre of Paris.",
+            "options": [
+              "close to",
+              "far from"
+            ],
+            "answer": 0,
+            "explain": "**close to the centre**."
+          }
+        ]
+      }
+    ],
+    "speaking": {
+      "intro": "Опиши свою квартиру або будинок уголос, ніби показуєш її гостям.",
+      "questions": [
+        "Describe your home. How many rooms are there? Which rooms are upstairs or downstairs?",
+        "Describe your living room. What's on the wall? What's in front of the window?",
+        "What's your favourite room? Why?",
+        "When you stay in a holiday apartment, what is most important: extra keys, a local map, the wifi password…?",
+        "Show a guest around: 'This is the kitchen. These are the keys…'",
+        "Write a short online description of a home for visitors."
+      ],
+      "phrases": [
+        "Come in! This is the living room.",
+        "These keys here are for the front door.",
+        "Do you see that desk over there?",
+        "The towels are in the wardrobe, next to the mirror.",
+        "The bathroom is upstairs, opposite the bedroom.",
+        "The wifi password is on the fridge.",
+        "Enjoy your stay!"
+      ]
+    }
+  }
+  ,
+  {
+    "level": "A2",
+    "lesson": "3B",
+    "title": "A2 · 3B Too much stuff",
+    "rules": [
+      {
+        "title": "have got",
+        "text": "**have got = have** (мати). I/you/we/they **'ve got**; he/she/it **'s got**.",
+        "examples": [
+          "*I**'ve got** a small flat.* · *She**'s got** a cat.*",
+          "*I **haven't got** a car.* · *He **hasn't got** any money.*",
+          "***Have** you **got** a pet?* — *Yes, I **have**. / No, I **haven't**.* ❌ *Yes, I have got.*"
+        ]
+      },
+      {
+        "title": "'s = is чи has?",
+        "text": "**He's got** = he **has** got. **He's tall** = he **is** tall.",
+        "examples": [
+          "*It**'s** got wifi.* (has) · *It**'s** new.* (is)",
+          "*It's got the price on the box!* (has)"
+        ]
+      },
+      {
+        "title": "any з have got",
+        "text": "У запереченнях і питаннях — **any**.",
+        "examples": [
+          "*We **haven't got any** milk.*",
+          "*Have you **got any** scissors?*"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "title": "Граматика: форма have got",
+        "intro": "Обери правильно.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "My sister ___ a new laptop.",
+            "options": [
+              "have got",
+              "has got",
+              "got"
+            ],
+            "answer": 1,
+            "explain": "she → **has got**."
+          },
+          {
+            "type": "choice",
+            "q": "We ___ any milk. Can you buy some?",
+            "options": [
+              "haven't got",
+              "hasn't got",
+              "don't got"
+            ],
+            "answer": 0,
+            "explain": "**haven't got**."
+          },
+          {
+            "type": "choice",
+            "q": "___ you got a pen?",
+            "options": [
+              "Has",
+              "Do",
+              "Have"
+            ],
+            "answer": 2,
+            "explain": "**Have you got …?**"
+          },
+          {
+            "type": "choice",
+            "q": "___ your phone got a good camera?",
+            "options": [
+              "Has",
+              "Have",
+              "Is"
+            ],
+            "answer": 0,
+            "explain": "**Has** + it."
+          },
+          {
+            "type": "choice",
+            "q": "A: Has Tom got a car? B: No, he ___.",
+            "options": [
+              "hasn't got",
+              "haven't",
+              "hasn't"
+            ],
+            "answer": 2,
+            "explain": "**No, he hasn't.**"
+          },
+          {
+            "type": "choice",
+            "q": "A: Have you got any brothers? B: Yes, I ___.",
+            "options": [
+              "have",
+              "have got",
+              "has"
+            ],
+            "answer": 0,
+            "explain": "**Yes, I have.**"
+          },
+          {
+            "type": "choice",
+            "q": "How many online friends ___?",
+            "options": [
+              "you have got",
+              "have you got",
+              "has you got"
+            ],
+            "answer": 1,
+            "explain": "**have you got**."
+          }
+        ]
+      },
+      {
+        "title": "'s = is чи has?",
+        "intro": "Що означає 's у виділеному слові?",
+        "items": [
+          {
+            "type": "choice",
+            "q": "**It's** new and really fast.",
+            "options": [
+              "is",
+              "has"
+            ],
+            "answer": 0,
+            "explain": "It **is** new."
+          },
+          {
+            "type": "choice",
+            "q": "**It's** got wifi.",
+            "options": [
+              "is",
+              "has"
+            ],
+            "answer": 1,
+            "explain": "It **has** got."
+          },
+          {
+            "type": "choice",
+            "q": "**She's** got big black eyes.",
+            "options": [
+              "is",
+              "has"
+            ],
+            "answer": 1,
+            "explain": "**has** got."
+          },
+          {
+            "type": "choice",
+            "q": "**He's** late again!",
+            "options": [
+              "is",
+              "has"
+            ],
+            "answer": 0,
+            "explain": "He **is** late."
+          }
+        ]
+      },
+      {
+        "title": "Напиши форму have got",
+        "intro": "+ ствердження, − заперечення, ? питання. Можна скорочено (I've got) або повністю.",
+        "items": [
+          {
+            "type": "gap",
+            "q": "I ___ a very soft sofa in my room. (+)",
+            "hint": "+",
+            "answer": [
+              "'ve got",
+              "’ve got",
+              "have got"
+            ],
+            "explain": "**'ve got**."
+          },
+          {
+            "type": "gap",
+            "q": "My flatmate Ola ___ a lot of plants. (+)",
+            "hint": "+",
+            "answer": [
+              "'s got",
+              "’s got",
+              "has got"
+            ],
+            "explain": "**'s got**."
+          },
+          {
+            "type": "gap",
+            "q": "We ___ a TV. (−)",
+            "hint": "−",
+            "answer": [
+              "haven't got",
+              "have not got"
+            ],
+            "explain": "**haven't got**."
+          },
+          {
+            "type": "gap",
+            "q": "___ your flat got a garden? (?)",
+            "hint": "?",
+            "answer": [
+              "Has"
+            ],
+            "explain": "**Has** your flat got …?"
+          },
+          {
+            "type": "gap",
+            "q": "Yes, it ___. It's small but very quiet.",
+            "hint": "коротка відповідь",
+            "answer": [
+              "has"
+            ],
+            "explain": "**Yes, it has.**"
+          }
+        ]
+      },
+      {
+        "title": "Лексика: антоніми",
+        "intro": "Обери протилежне.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "quiet ↔",
+            "options": [
+              "loud",
+              "soft",
+              "short"
+            ],
+            "answer": 0,
+            "explain": "**loud**."
+          },
+          {
+            "type": "choice",
+            "q": "soft ↔",
+            "options": [
+              "hard",
+              "easy",
+              "large"
+            ],
+            "answer": 0,
+            "explain": "**hard**."
+          },
+          {
+            "type": "choice",
+            "q": "easy ↔",
+            "options": [
+              "difficult",
+              "small",
+              "long"
+            ],
+            "answer": 0,
+            "explain": "**difficult**."
+          },
+          {
+            "type": "choice",
+            "q": "different ↔",
+            "options": [
+              "the same",
+              "quiet",
+              "short"
+            ],
+            "answer": 0,
+            "explain": "**the same**."
+          },
+          {
+            "type": "choice",
+            "q": "long ↔",
+            "options": [
+              "short",
+              "large",
+              "soft"
+            ],
+            "answer": 0,
+            "explain": "**short**."
+          },
+          {
+            "type": "choice",
+            "q": "small ↔",
+            "options": [
+              "large",
+              "hard",
+              "loud"
+            ],
+            "answer": 0,
+            "explain": "**large**."
+          }
+        ]
+      },
+      {
+        "title": "Лексика: прибираємо безлад",
+        "intro": "Обери слово з тексту.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "Please ___ your rubbish from the floor.",
+            "options": [
+              "pick up",
+              "turn off",
+              "miss"
+            ],
+            "answer": 0,
+            "explain": "**pick up**."
+          },
+          {
+            "type": "choice",
+            "q": "After breakfast I always ___ the milk in the fridge.",
+            "options": [
+              "keep",
+              "put away",
+              "pick up"
+            ],
+            "answer": 1,
+            "explain": "**put away**."
+          },
+          {
+            "type": "choice",
+            "q": "It's eight o'clock. Don't ___ the bus!",
+            "options": [
+              "miss",
+              "keep",
+              "turn off"
+            ],
+            "answer": 0,
+            "explain": "**miss**."
+          },
+          {
+            "type": "choice",
+            "q": "Please ___ your phone in the library.",
+            "options": [
+              "put away",
+              "pick up",
+              "turn off"
+            ],
+            "answer": 2,
+            "explain": "**turn off**."
+          },
+          {
+            "type": "choice",
+            "q": "I want to ___ this book and read it later.",
+            "options": [
+              "miss",
+              "keep",
+              "turn off"
+            ],
+            "answer": 1,
+            "explain": "**keep**."
+          },
+          {
+            "type": "choice",
+            "q": "Spend a short time every day: little and ___ is best.",
+            "options": [
+              "often",
+              "long",
+              "soft"
+            ],
+            "answer": 0,
+            "explain": "**little and often**."
+          }
+        ]
+      }
+    ],
+    "speaking": {
+      "intro": "Відповідай уголос (можна записати на телефон). Використовуй have got і прикметники.",
+      "questions": [
+        "Describe your bedroom. What have you got in it? What haven't you got?",
+        "Is it easy to find things in your bag, on your desk, in your bedroom?",
+        "Have you got a lot of clutter? Where?",
+        "You can keep only five things from your home. What are they? Why?",
+        "Find someone who has got: a bicycle, a pet, a garden, a friend from another country.",
+        "Describe the home of a friend or family member. What has it got?"
+      ],
+      "phrases": [
+        "I've got … / I haven't got any …",
+        "Have you got …? — Yes, I have. / No, I haven't.",
+        "It's quite / very / really …",
+        "I'd like to keep the … because it's very useful.",
+        "I don't need the … because I always use my phone.",
+        "Let's keep it. / It needs to go.",
+        "I agree. / I'm not sure. I love it!"
+      ]
+    }
+  }
+  ,
+  {
+    "level": "A2",
+    "lesson": "3C",
+    "title": "A2 · 3C What can I bring?",
+    "rules": [
+      {
+        "title": "Запрошуємо",
+        "text": "**Would you like to** + дієслово? Відповідь: **I'd love to!** або **I'm sorry, I can't. / I'd love to, but …**",
+        "examples": [
+          "*Would you like to come to dinner on Friday?* — *I'd love to! What time?*",
+          "*I'd love to, but I'm busy on Friday.*"
+        ]
+      },
+      {
+        "title": "Пропонуємо (offers)",
+        "text": "**Can I get you …? / Would you like …? / Let me + дієслово.**",
+        "examples": [
+          "*Can I get you something to drink?* — *Yes, please. Some water, please.*",
+          "*Would you like some more cake?* — *No thanks, I'm full.*",
+          "*Let me take your coat.*"
+        ]
+      },
+      {
+        "title": "Як відповісти на фрази",
+        "text": "Типові пари реплік у гостях.",
+        "examples": [
+          "*Sorry I'm late.* — *No problem.*",
+          "*Great to see you.* — *You too.*",
+          "*These are for you.* — *Oh, thank you. How nice of you!*",
+          "*Have a safe journey home.* — *Thank you for a lovely evening!*"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "title": "Що відповісти?",
+        "intro": "Обери найкращу відповідь.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "Sorry I'm late.",
+            "options": [
+              "No problem. Come in!",
+              "You too.",
+              "Glad you liked it!"
+            ],
+            "answer": 0,
+            "explain": "**No problem.**"
+          },
+          {
+            "type": "choice",
+            "q": "Great to see you!",
+            "options": [
+              "You too!",
+              "I'm full.",
+              "No problem."
+            ],
+            "answer": 0,
+            "explain": "**You too!**"
+          },
+          {
+            "type": "choice",
+            "q": "These are for you.",
+            "options": [
+              "Oh, thank you. How nice of you!",
+              "Have a safe journey.",
+              "I'm fine."
+            ],
+            "answer": 0,
+            "explain": "**How nice of you!**"
+          },
+          {
+            "type": "choice",
+            "q": "I'm full. That was delicious!",
+            "options": [
+              "Glad you liked it!",
+              "You too!",
+              "Sorry I'm late."
+            ],
+            "answer": 0,
+            "explain": "**Glad you liked it!**"
+          },
+          {
+            "type": "choice",
+            "q": "Have a safe journey home.",
+            "options": [
+              "Thank you for a lovely evening!",
+              "These are for you.",
+              "Come in!"
+            ],
+            "answer": 0,
+            "explain": "**Thank you for a lovely evening!**"
+          },
+          {
+            "type": "choice",
+            "q": "Would you like to come for dinner on Saturday?",
+            "options": [
+              "I'd love to! What time?",
+              "Yes, I would like.",
+              "I'm full."
+            ],
+            "answer": 0,
+            "explain": "**I'd love to!**"
+          },
+          {
+            "type": "choice",
+            "q": "Can I get you something to drink?",
+            "options": [
+              "Yes, please. Some water, please.",
+              "Yes, I can.",
+              "You too."
+            ],
+            "answer": 0,
+            "explain": "**Yes, please.**"
+          }
+        ]
+      },
+      {
+        "title": "Хто це каже?",
+        "intro": "Господар (host) чи гість (guest)?",
+        "items": [
+          {
+            "type": "choice",
+            "q": "Sorry I'm late.",
+            "options": [
+              "host",
+              "guest"
+            ],
+            "answer": 1,
+            "explain": "Гість."
+          },
+          {
+            "type": "choice",
+            "q": "Let me take your coat.",
+            "options": [
+              "host",
+              "guest"
+            ],
+            "answer": 0,
+            "explain": "Господар."
+          },
+          {
+            "type": "choice",
+            "q": "These are for you.",
+            "options": [
+              "host",
+              "guest"
+            ],
+            "answer": 1,
+            "explain": "Гість дарує."
+          },
+          {
+            "type": "choice",
+            "q": "Have a safe journey home.",
+            "options": [
+              "host",
+              "guest"
+            ],
+            "answer": 0,
+            "explain": "Господар."
+          },
+          {
+            "type": "choice",
+            "q": "I'm full. That was delicious!",
+            "options": [
+              "host",
+              "guest"
+            ],
+            "answer": 1,
+            "explain": "Гість."
+          }
+        ]
+      },
+      {
+        "title": "Доповни фрази",
+        "intro": "Одне слово в кожен пропуск.",
+        "items": [
+          {
+            "type": "gap",
+            "q": "Would you ___ to come for dinner on Friday?",
+            "hint": "1 слово",
+            "answer": [
+              "like"
+            ],
+            "explain": "**Would you like to …?**"
+          },
+          {
+            "type": "gap",
+            "q": "Thanks for the invitation! I'd ___ to.",
+            "hint": "1 слово",
+            "answer": [
+              "love"
+            ],
+            "explain": "**I'd love to.**"
+          },
+          {
+            "type": "gap",
+            "q": "Come in! ___ me take your coat.",
+            "hint": "1 слово",
+            "answer": [
+              "Let"
+            ],
+            "explain": "**Let me …**"
+          },
+          {
+            "type": "gap",
+            "q": "Can I ___ you something to drink?",
+            "hint": "1 слово",
+            "answer": [
+              "get"
+            ],
+            "explain": "**Can I get you …?**"
+          },
+          {
+            "type": "gap",
+            "q": "No thanks, I'm ___.",
+            "hint": "1 слово",
+            "answer": [
+              "fine"
+            ],
+            "explain": "**I'm fine.**"
+          },
+          {
+            "type": "gap",
+            "q": "Flowers! How ___ of you!",
+            "hint": "1 слово",
+            "answer": [
+              "nice",
+              "kind"
+            ],
+            "explain": "**How nice of you!**"
+          },
+          {
+            "type": "gap",
+            "q": "Thank you for a ___ evening!",
+            "hint": "1 слово",
+            "answer": [
+              "lovely",
+              "great",
+              "nice"
+            ],
+            "explain": "**a lovely evening**."
+          }
+        ]
+      },
+      {
+        "title": "Хороший гість: що ввічливіше?",
+        "intro": "Обери ввічливішу відповідь.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "Your host asks: 'Is there anything you don't eat?' You hate mushrooms.",
+            "options": [
+              "I hate mushrooms.",
+              "Sorry, but I don't eat mushrooms."
+            ],
+            "answer": 1,
+            "explain": "**Sorry, but I don't eat …**"
+          },
+          {
+            "type": "choice",
+            "q": "Your host has no shoes on.",
+            "options": [
+              "Shall I take off my shoes?",
+              "Say nothing and keep your shoes on."
+            ],
+            "answer": 0,
+            "explain": "Краще спитати."
+          },
+          {
+            "type": "choice",
+            "q": "It's 10 p.m. and you want to go.",
+            "options": [
+              "Bye.",
+              "It's late. I need to go. Thank you for a lovely evening!"
+            ],
+            "answer": 1,
+            "explain": "Подякуй господарям."
+          },
+          {
+            "type": "choice",
+            "q": "You arrive 20 minutes late.",
+            "options": [
+              "Hi. What's for dinner?",
+              "Sorry I'm late! The traffic was terrible."
+            ],
+            "answer": 1,
+            "explain": "**Sorry I'm late.**"
+          }
+        ]
+      }
+    ],
+    "speaking": {
+      "intro": "Розіграй вечерю в гостях уголос: ти гість (або господар).",
+      "questions": [
+        "How often do you invite people to your home? For a meal, coffee or something else?",
+        "What do you usually bring when you visit someone?",
+        "The invitation says 7 p.m. When do you arrive? Why?",
+        "In your country, do guests take off their shoes?",
+        "What do you say when you don't like the food?",
+        "Invite a friend for dinner. Then be the host: welcome the guest, offer a drink, say goodbye."
+      ],
+      "phrases": [
+        "Would you like to come to dinner on Friday? — I'd love to!",
+        "Hi! Great to see you! — You too.",
+        "These are for you. — How nice of you!",
+        "Let me take your coat. / Can I get you something to drink?",
+        "No thanks, I'm fine. / I'm full. That was delicious!",
+        "Thank you for a lovely evening! — Have a safe journey home."
+      ]
+    }
+  }
+  ,
+  {
+    "level": "A2",
+    "lesson": "3D",
+    "title": "A2 · 3D Your neighbourhood",
+    "rules": [
+      {
+        "title": "There is / There are",
+        "text": "Кажемо, що щось **є** або **немає**. **There's** + однина / U; **There are** + множина.",
+        "examples": [
+          "*There**'s** a cinema, but there **isn't** a car park.*",
+          "*There **are** a lot of good cafés close by.*",
+          "*There **aren't** many shops near us.*"
+        ]
+      },
+      {
+        "title": "some, any, much, many",
+        "text": "Ствердження: **some, a lot of, lots of**. Заперечення: **any, a lot of; many** (C), **much** (U).",
+        "examples": [
+          "*There's **a lot of** traffic.* (U → is)",
+          "*There **isn't much** noise.* · *There **aren't many** buses.*",
+          "*There's **no** station.* = There isn't a station."
+        ]
+      },
+      {
+        "title": "Питання і короткі відповіді",
+        "text": "**Is there …? / Are there …?** — **Yes, there is / are. No, there isn't / aren't.**",
+        "examples": [
+          "***Is there** a supermarket near here?* — *Yes, there **is**.*",
+          "***Are there** any restaurants near you?* — *No, there **aren't**.*"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "title": "Граматика: обери правильно",
+        "intro": "'s, are, isn't чи aren't?",
+        "items": [
+          {
+            "type": "choice",
+            "q": "There ___ any restaurants.",
+            "options": [
+              "isn't",
+              "aren't"
+            ],
+            "answer": 1,
+            "explain": "restaurants → **aren't**."
+          },
+          {
+            "type": "choice",
+            "q": "There ___ a park close by.",
+            "options": [
+              "'s",
+              "are"
+            ],
+            "answer": 0,
+            "explain": "a park → **'s**."
+          },
+          {
+            "type": "choice",
+            "q": "There ___ very much traffic.",
+            "options": [
+              "isn't",
+              "aren't"
+            ],
+            "answer": 0,
+            "explain": "traffic — U → **isn't**."
+          },
+          {
+            "type": "choice",
+            "q": "There ___ lots of shops.",
+            "options": [
+              "'s",
+              "are"
+            ],
+            "answer": 1,
+            "explain": "shops → **are**."
+          },
+          {
+            "type": "choice",
+            "q": "There isn't ___ noise.",
+            "options": [
+              "many",
+              "much"
+            ],
+            "answer": 1,
+            "explain": "noise — U → **much**."
+          },
+          {
+            "type": "choice",
+            "q": "There aren't ___ buses.",
+            "options": [
+              "much",
+              "many"
+            ],
+            "answer": 1,
+            "explain": "buses — C → **many**."
+          }
+        ]
+      },
+      {
+        "title": "Is there чи Are there?",
+        "intro": "Обери початок питання.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "___ a park in your neighbourhood?",
+            "options": [
+              "Is there",
+              "Are there"
+            ],
+            "answer": 0,
+            "explain": "**Is there a park?**"
+          },
+          {
+            "type": "choice",
+            "q": "___ any cafés?",
+            "options": [
+              "Is there",
+              "Are there"
+            ],
+            "answer": 1,
+            "explain": "**Are there any cafés?**"
+          },
+          {
+            "type": "choice",
+            "q": "___ much traffic on your street?",
+            "options": [
+              "Is there",
+              "Are there"
+            ],
+            "answer": 0,
+            "explain": "U → **Is there**."
+          },
+          {
+            "type": "choice",
+            "q": "Is there a station? — Yes, ___.",
+            "options": [
+              "there is",
+              "it is",
+              "there are"
+            ],
+            "answer": 0,
+            "explain": "**Yes, there is.**"
+          },
+          {
+            "type": "choice",
+            "q": "Are there any schools? — No, ___.",
+            "options": [
+              "there isn't",
+              "there aren't",
+              "they aren't"
+            ],
+            "answer": 1,
+            "explain": "**No, there aren't.**"
+          }
+        ]
+      },
+      {
+        "title": "Скажи інакше",
+        "intro": "Почни речення з There.",
+        "items": [
+          {
+            "type": "gap",
+            "q": "We've got six eggs in the fridge. → There ___ six eggs in the fridge.",
+            "hint": "1 слово",
+            "answer": [
+              "are"
+            ],
+            "explain": "**There are**."
+          },
+          {
+            "type": "gap",
+            "q": "We've got some bread in the cupboard. → There ___ some bread in the cupboard.",
+            "hint": "1 слово",
+            "answer": [
+              "is",
+              "'s"
+            ],
+            "explain": "U → **There is**."
+          },
+          {
+            "type": "gap",
+            "q": "Have we got any apples? → ___ there any apples?",
+            "hint": "1 слово",
+            "answer": [
+              "Are"
+            ],
+            "explain": "**Are there …?**"
+          },
+          {
+            "type": "gap",
+            "q": "We haven't got any rice. → There ___ any rice.",
+            "hint": "1 слово",
+            "answer": [
+              "isn't",
+              "is not"
+            ],
+            "explain": "**There isn't any rice.**"
+          },
+          {
+            "type": "gap",
+            "q": "We haven't got many oranges. → There ___ many oranges.",
+            "hint": "1 слово",
+            "answer": [
+              "aren't",
+              "are not"
+            ],
+            "explain": "**There aren't many oranges.**"
+          }
+        ]
+      },
+      {
+        "title": "Читання: лист Джейлен",
+        "intro": "«I'm in my new apartment in Istanbul, about two kilometres from the centre. There are buses every five minutes. There's a small food store close by and a big supermarket ten minutes' walk away. There's a lot of traffic — sometimes it's loud and I can't sleep. There's a great market on Sundays. My neighbours are friendly and quiet.»",
+        "items": [
+          {
+            "type": "choice",
+            "q": "How often are the buses to the centre?",
+            "options": [
+              "every five minutes",
+              "every hour"
+            ],
+            "answer": 0,
+            "explain": "**every five minutes**."
+          },
+          {
+            "type": "choice",
+            "q": "What does Jaylen NOT like?",
+            "options": [
+              "the neighbours",
+              "the loud traffic"
+            ],
+            "answer": 1,
+            "explain": "**The only problem is that sometimes the traffic is loud.**"
+          },
+          {
+            "type": "choice",
+            "q": "When is the market?",
+            "options": [
+              "on Sundays",
+              "every day"
+            ],
+            "answer": 0,
+            "explain": "**on Sundays**."
+          },
+          {
+            "type": "choice",
+            "q": "Her neighbours are ___.",
+            "options": [
+              "noisy",
+              "friendly and quiet"
+            ],
+            "answer": 1,
+            "explain": "**friendly and quiet**."
+          }
+        ]
+      }
+    ],
+    "speaking": {
+      "intro": "Розкажи вголос про свій район: що тобі подобається, а що ні.",
+      "questions": [
+        "Do you live in an apartment or a house? Where is it?",
+        "What can you see from your window?",
+        "Is there a park, a market or a cinema in your neighbourhood?",
+        "Is there a lot of traffic or noise?",
+        "What are your neighbours like?",
+        "What is one thing you like and one thing you don't like about your area? Write an email to a friend about it."
+      ],
+      "phrases": [
+        "It's very quiet / busy / loud / interesting.",
+        "There's a … close by.",
+        "There are lots of / a lot of …",
+        "There isn't much … / There aren't many …",
+        "It's got a / a lot of …",
+        "My neighbours are …",
+        "The only problem is that … / I don't like the …"
+      ]
+    }
+  }
 ];
 
 /* Знайти повторення за назвою уроку: «B2 Lesson 1B», «B2 1B», «1B». */

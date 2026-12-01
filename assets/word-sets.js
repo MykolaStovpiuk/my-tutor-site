@@ -5073,6 +5073,538 @@ const WORD_SETS = [
       }
     ]
   }
+  ,
+  {
+    "level": "A2",
+    "lesson": "3A",
+    "title": "A2 · 3A Come in",
+    "parts": [
+      {
+        "title": "Кімнати (rooms)",
+        "words": [
+          {
+            "en": "bathroom",
+            "ua": "ванна кімната",
+            "example": "Where's the bathroom? It's over there."
+          },
+          {
+            "en": "bedroom",
+            "ua": "спальня",
+            "example": "My glasses are in the bedroom."
+          },
+          {
+            "en": "dining room",
+            "ua": "їдальня",
+            "example": "We eat in the dining room on Sundays."
+          },
+          {
+            "en": "garage",
+            "ua": "гараж",
+            "example": "Our car is in the garage."
+          },
+          {
+            "en": "hall",
+            "ua": "передпокій",
+            "example": "Leave your shoes in the hall."
+          },
+          {
+            "en": "home office",
+            "ua": "домашній кабінет",
+            "example": "I work in my home office."
+          },
+          {
+            "en": "kitchen",
+            "ua": "кухня",
+            "example": "The bottles are on the counter in the kitchen."
+          },
+          {
+            "en": "living room",
+            "ua": "вітальня",
+            "example": "This is the living room."
+          },
+          {
+            "en": "upstairs",
+            "ua": "нагорі",
+            "example": "The bedrooms are upstairs."
+          },
+          {
+            "en": "downstairs",
+            "ua": "внизу",
+            "example": "The kitchen is downstairs."
+          }
+        ]
+      },
+      {
+        "title": "Меблі та речі (furniture)",
+        "words": [
+          {
+            "en": "armchair",
+            "ua": "крісло",
+            "example": "Sit in the armchair and relax."
+          },
+          {
+            "en": "carpet",
+            "ua": "килим (на всю підлогу)",
+            "example": "The bedroom has a blue carpet."
+          },
+          {
+            "en": "cupboard",
+            "ua": "шафа (кухонна)",
+            "example": "The cups are in the cupboard."
+          },
+          {
+            "en": "desk",
+            "ua": "письмовий стіл",
+            "example": "That desk over there is where I work."
+          },
+          {
+            "en": "fridge",
+            "ua": "холодильник",
+            "example": "Put the milk in the fridge."
+          },
+          {
+            "en": "mirror",
+            "ua": "дзеркало",
+            "example": "There's a picture opposite the mirror."
+          },
+          {
+            "en": "lamp",
+            "ua": "лампа",
+            "example": "There's a lamp next to the bed."
+          },
+          {
+            "en": "oven",
+            "ua": "духовка",
+            "example": "The pizza is in the oven."
+          },
+          {
+            "en": "shelves",
+            "ua": "полиці",
+            "example": "The books are on the shelves."
+          },
+          {
+            "en": "sink",
+            "ua": "мийка, раковина",
+            "example": "There's a window above the sink."
+          },
+          {
+            "en": "sofa",
+            "ua": "диван",
+            "example": "The TV remote is on the sofa."
+          },
+          {
+            "en": "wardrobe",
+            "ua": "шафа для одягу",
+            "example": "The towels are in the wardrobe."
+          },
+          {
+            "en": "towels",
+            "ua": "рушники",
+            "example": "Do you see those towels over there?"
+          }
+        ]
+      },
+      {
+        "title": "Де? (prepositions of place)",
+        "words": [
+          {
+            "en": "in front of",
+            "ua": "перед",
+            "example": "There's a chair in front of the window."
+          },
+          {
+            "en": "behind",
+            "ua": "позаду",
+            "example": "The papers are behind the laptop."
+          },
+          {
+            "en": "between",
+            "ua": "між",
+            "example": "The TV is between the windows."
+          },
+          {
+            "en": "next to",
+            "ua": "поруч із",
+            "example": "The chair is next to the desk."
+          },
+          {
+            "en": "opposite",
+            "ua": "навпроти",
+            "example": "The picture is opposite the mirror."
+          },
+          {
+            "en": "above",
+            "ua": "над",
+            "example": "The window is above the sink."
+          },
+          {
+            "en": "under",
+            "ua": "під",
+            "example": "The table is under the orange light."
+          }
+        ]
+      }
+    ]
+  }
+  ,
+  {
+    "level": "A2",
+    "lesson": "3B",
+    "title": "A2 · 3B Too much stuff",
+    "parts": [
+      {
+        "title": "Прикметники-антоніми (common adjectives)",
+        "words": [
+          {
+            "en": "soft",
+            "ua": "м'який",
+            "example": "Sit in a soft chair and relax."
+          },
+          {
+            "en": "hard",
+            "ua": "твердий",
+            "example": "This chair is very hard."
+          },
+          {
+            "en": "large",
+            "ua": "великий",
+            "example": "It's too large, and you haven't got any space for it."
+          },
+          {
+            "en": "small",
+            "ua": "маленький",
+            "example": "My flat is small but quiet."
+          },
+          {
+            "en": "difficult",
+            "ua": "складний",
+            "example": "It's difficult, but you CAN do it!"
+          },
+          {
+            "en": "easy",
+            "ua": "легкий",
+            "example": "It's easy to cook pasta."
+          },
+          {
+            "en": "loud",
+            "ua": "гучний",
+            "example": "Open the windows and play some loud music!"
+          },
+          {
+            "en": "quiet",
+            "ua": "тихий",
+            "example": "Our street is very quiet."
+          },
+          {
+            "en": "short",
+            "ua": "короткий",
+            "example": "So spend a short time every day."
+          },
+          {
+            "en": "long",
+            "ua": "довгий",
+            "example": "It's a long film."
+          },
+          {
+            "en": "the same",
+            "ua": "однаковий",
+            "example": "You have got two of the same thing."
+          },
+          {
+            "en": "different",
+            "ua": "різний",
+            "example": "My brother and I are very different."
+          }
+        ]
+      },
+      {
+        "title": "Прибираємо безлад (clutter)",
+        "words": [
+          {
+            "en": "clutter",
+            "ua": "безлад, мотлох",
+            "example": "Many people have a problem with clutter."
+          },
+          {
+            "en": "keep",
+            "ua": "залишати собі",
+            "example": "Keep one and give the other to a friend."
+          },
+          {
+            "en": "pick up",
+            "ua": "піднімати, прибирати",
+            "example": "Please pick up your rubbish."
+          },
+          {
+            "en": "put away",
+            "ua": "класти на місце",
+            "example": "Please put away your toys."
+          },
+          {
+            "en": "miss",
+            "ua": "пропустити, запізнитися на",
+            "example": "Don't miss the bus!"
+          },
+          {
+            "en": "turn off",
+            "ua": "вимикати",
+            "example": "Turn off your phone and always finish the job."
+          },
+          {
+            "en": "useful",
+            "ua": "корисний",
+            "example": "Is this useful? Do I love this?"
+          },
+          {
+            "en": "space",
+            "ua": "місце, простір",
+            "example": "You haven't got any space for it."
+          },
+          {
+            "en": "energy",
+            "ua": "енергія",
+            "example": "Choose a time when you've got a lot of energy."
+          },
+          {
+            "en": "a place for everything",
+            "ua": "місце для кожної речі",
+            "example": "Have a place for everything."
+          }
+        ]
+      }
+    ]
+  }
+  ,
+  {
+    "level": "A2",
+    "lesson": "3C",
+    "title": "A2 · 3C What can I bring?",
+    "parts": [
+      {
+        "title": "Запрошення та пропозиції",
+        "words": [
+          {
+            "en": "invitation",
+            "ua": "запрошення",
+            "example": "Thank you for the invitation!"
+          },
+          {
+            "en": "invite",
+            "ua": "запрошувати",
+            "example": "How often do you invite people to your home?"
+          },
+          {
+            "en": "host",
+            "ua": "господар (для гостей)",
+            "example": "Your host says, 'Don't bring anything!'"
+          },
+          {
+            "en": "guest",
+            "ua": "гість",
+            "example": "What is a good guest?"
+          },
+          {
+            "en": "Would you like to come",
+            "ua": "Хочеш прийти…?",
+            "example": "Would you like to come to dinner on Friday?"
+          },
+          {
+            "en": "I'd love to",
+            "ua": "Із задоволенням",
+            "example": "Thanks! I'd love to come."
+          },
+          {
+            "en": "Can I get you something to drink",
+            "ua": "Принести тобі щось попити?",
+            "example": "Come in! Can I get you something to drink?"
+          },
+          {
+            "en": "Let me take your coat",
+            "ua": "Дай я візьму твоє пальто",
+            "example": "Let me take your coat."
+          },
+          {
+            "en": "No thanks, I'm fine",
+            "ua": "Ні, дякую, все добре",
+            "example": "Would you like some tea? No thanks, I'm fine."
+          },
+          {
+            "en": "directions",
+            "ua": "як дістатися",
+            "example": "I'll message you with directions."
+          },
+          {
+            "en": "customs",
+            "ua": "звичаї",
+            "example": "It's a good idea to check their customs."
+          }
+        ]
+      },
+      {
+        "title": "Фрази в гостях (social phrases)",
+        "words": [
+          {
+            "en": "Sorry I'm late",
+            "ua": "Вибач, що запізнився",
+            "example": "Sorry I'm late. No problem."
+          },
+          {
+            "en": "Great to see you",
+            "ua": "Радий тебе бачити",
+            "example": "Great to see you! You too."
+          },
+          {
+            "en": "These are for you",
+            "ua": "Це тобі",
+            "example": "These are for you. Oh, thank you. How nice of you!"
+          },
+          {
+            "en": "How nice of you",
+            "ua": "Як мило з твого боку",
+            "example": "Flowers! How nice of you!"
+          },
+          {
+            "en": "I'm full",
+            "ua": "Я вже наївся",
+            "example": "I'm full. That was delicious!"
+          },
+          {
+            "en": "Glad you liked it",
+            "ua": "Радий, що сподобалось",
+            "example": "That was delicious! Glad you liked it!"
+          },
+          {
+            "en": "Thank you for a lovely evening",
+            "ua": "Дякую за чудовий вечір",
+            "example": "It's late. Thank you for a lovely evening!"
+          },
+          {
+            "en": "Have a safe journey home",
+            "ua": "Щасливої дороги додому",
+            "example": "Bye! Have a safe journey home."
+          },
+          {
+            "en": "take off your shoes",
+            "ua": "зняти взуття",
+            "example": "Shall I take off my shoes? Yes, please take off your shoes."
+          }
+        ]
+      }
+    ]
+  }
+  ,
+  {
+    "level": "A2",
+    "lesson": "3D",
+    "title": "A2 · 3D Your neighbourhood",
+    "parts": [
+      {
+        "title": "Дім (home)",
+        "words": [
+          {
+            "en": "apartment",
+            "ua": "квартира (амер.)",
+            "example": "I live in an apartment in South West London."
+          },
+          {
+            "en": "flat",
+            "ua": "квартира (брит.)",
+            "example": "It's a one-bedroom flat with a small kitchen."
+          },
+          {
+            "en": "ground floor",
+            "ua": "перший поверх",
+            "example": "We've got a kitchen on the ground floor."
+          },
+          {
+            "en": "lounge",
+            "ua": "вітальня",
+            "example": "It has a lounge, a big kitchen and four bedrooms."
+          },
+          {
+            "en": "garden at the back",
+            "ua": "сад позаду будинку",
+            "example": "There's a garden at the front and a garden at the back."
+          },
+          {
+            "en": "spacious",
+            "ua": "просторий",
+            "example": "It has a nice living room and a spacious bedroom."
+          }
+        ]
+      },
+      {
+        "title": "Район (neighbourhood)",
+        "words": [
+          {
+            "en": "neighbourhood",
+            "ua": "район, околиця",
+            "example": "Is there a park in your neighbourhood?"
+          },
+          {
+            "en": "neighbours",
+            "ua": "сусіди",
+            "example": "My neighbours are friendly and quiet."
+          },
+          {
+            "en": "local area",
+            "ua": "місцевість, район",
+            "example": "Write back and tell me about your local area."
+          },
+          {
+            "en": "close by",
+            "ua": "поруч",
+            "example": "There's a small food store close by."
+          },
+          {
+            "en": "open spaces",
+            "ua": "відкриті простори",
+            "example": "There are lots of open spaces."
+          },
+          {
+            "en": "traffic",
+            "ua": "рух транспорту",
+            "example": "It's a busy area. There's a lot of traffic."
+          },
+          {
+            "en": "noise",
+            "ua": "шум",
+            "example": "There isn't very much noise at night."
+          },
+          {
+            "en": "nightlife",
+            "ua": "нічне життя",
+            "example": "The nightlife here is great: cinemas, clubs and theatres."
+          },
+          {
+            "en": "playground",
+            "ua": "дитячий майданчик",
+            "example": "Is there a playground for the children?"
+          },
+          {
+            "en": "post office",
+            "ua": "пошта",
+            "example": "We've got a bank, a cinema and a post office."
+          },
+          {
+            "en": "market",
+            "ua": "ринок",
+            "example": "There's a great market on Sundays."
+          },
+          {
+            "en": "busy",
+            "ua": "жвавий, людний",
+            "example": "It's a busy area."
+          },
+          {
+            "en": "The only problem is",
+            "ua": "Єдина проблема в тому, що…",
+            "example": "The only problem is that the traffic is loud."
+          }
+        ]
+      }
+    ]
+  }
 ];
 
 /* Ключ набору: «A2 6B» */
