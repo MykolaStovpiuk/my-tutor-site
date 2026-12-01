@@ -18004,6 +18004,642 @@ const LESSON_REVIEWS = [
       ]
     }
   }
+  ,
+  {
+    "level": "A2",
+    "lesson": "7A",
+    "title": "A2 · 7A Odd jobs",
+    "rules": [
+      {
+        "title": "a / an",
+        "text": "Перед професією, перед однинною злічуваною (= один), з прикметником + однина.",
+        "examples": [
+          "*Tim is **a** toy breaker.* · *She's **an** art student.*",
+          "*I work in **a** shop.* · *It's **a** good job.*",
+          "*I had **a** meeting at nine.*"
+        ]
+      },
+      {
+        "title": "the",
+        "text": "Коли вже згадували, або зрозуміло, про що мова; у сталих фразах.",
+        "examples": [
+          "*I saw a woman with a child. **The** child was about five.*",
+          "*Can I speak to **the** manager?* · *Please close **the** door.*",
+          "*in **the** morning · at **the** weekend · in **the** city centre · on **the** internet*"
+        ]
+      },
+      {
+        "title": "Без артикля (zero article)",
+        "text": "Множина та U про щось загалом; сталі фрази.",
+        "examples": [
+          "***Apples** are good for you.* · *I love **rice**.*",
+          "*go to **work / school / bed** · at **home** · by **car** · on **foot***",
+          "*have **breakfast / lunch** · on **TV** · at **night***"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "title": "a, an, the чи без артикля?",
+        "intro": "Обери правильно (— = без артикля).",
+        "items": [
+          {
+            "type": "choice",
+            "q": "Tim is ___ toy breaker.",
+            "options": [
+              "a",
+              "the",
+              "—"
+            ],
+            "answer": 0,
+            "explain": "Професія → **a**."
+          },
+          {
+            "type": "choice",
+            "q": "I love ___ toys.",
+            "options": [
+              "a",
+              "the",
+              "—"
+            ],
+            "answer": 2,
+            "explain": "Загалом, множина → без артикля."
+          },
+          {
+            "type": "choice",
+            "q": "I write a blog for a hotel company and ___ company wants customers to know…",
+            "options": [
+              "a",
+              "the",
+              "—"
+            ],
+            "answer": 1,
+            "explain": "Вже згадали → **the**."
+          },
+          {
+            "type": "choice",
+            "q": "Rita got to ___ work at eight.",
+            "options": [
+              "a",
+              "the",
+              "—"
+            ],
+            "answer": 2,
+            "explain": "**get to work** — без артикля."
+          },
+          {
+            "type": "choice",
+            "q": "She's ___ pre-school teacher.",
+            "options": [
+              "a",
+              "an",
+              "the"
+            ],
+            "answer": 0,
+            "explain": "**a** teacher."
+          },
+          {
+            "type": "choice",
+            "q": "She got home at about two in ___ afternoon.",
+            "options": [
+              "a",
+              "the",
+              "—"
+            ],
+            "answer": 1,
+            "explain": "**in the afternoon**."
+          },
+          {
+            "type": "choice",
+            "q": "They went on ___ foot.",
+            "options": [
+              "a",
+              "the",
+              "—"
+            ],
+            "answer": 2,
+            "explain": "**on foot**."
+          },
+          {
+            "type": "choice",
+            "q": "Where is ___ my phone?",
+            "options": [
+              "the",
+              "—"
+            ],
+            "answer": 1,
+            "explain": "З my — без the."
+          }
+        ]
+      },
+      {
+        "title": "Лексика: вміння",
+        "intro": "Обери дієслово.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "She can ___ a lorry.",
+            "options": [
+              "drive",
+              "ride",
+              "make"
+            ],
+            "answer": 0,
+            "explain": "**drive a lorry**."
+          },
+          {
+            "type": "choice",
+            "q": "She can ___ a computer.",
+            "options": [
+              "fix",
+              "make",
+              "draw"
+            ],
+            "answer": 0,
+            "explain": "**fix a computer**."
+          },
+          {
+            "type": "choice",
+            "q": "He can ___ music.",
+            "options": [
+              "read",
+              "type",
+              "sell"
+            ],
+            "answer": 0,
+            "explain": "**read music**."
+          },
+          {
+            "type": "choice",
+            "q": "She can ___ a report.",
+            "options": [
+              "write",
+              "draw",
+              "play"
+            ],
+            "answer": 0,
+            "explain": "**write a report**."
+          },
+          {
+            "type": "choice",
+            "q": "He can ___ a plan.",
+            "options": [
+              "draw",
+              "fix",
+              "drive"
+            ],
+            "answer": 0,
+            "explain": "**draw a plan**."
+          },
+          {
+            "type": "choice",
+            "q": "She can ___ a musical instrument.",
+            "options": [
+              "play",
+              "make",
+              "read"
+            ],
+            "answer": 0,
+            "explain": "**play an instrument**."
+          }
+        ]
+      },
+      {
+        "title": "Лексика: якості",
+        "intro": "Доповни вираз.",
+        "items": [
+          {
+            "type": "gap",
+            "q": "be relaxed in ___ of people",
+            "hint": "1 слово",
+            "answer": [
+              "front"
+            ],
+            "explain": "**in front of people**."
+          },
+          {
+            "type": "gap",
+            "q": "work well ___ people",
+            "hint": "1 слово",
+            "answer": [
+              "with"
+            ],
+            "explain": "**work well with people**."
+          },
+          {
+            "type": "gap",
+            "q": "___ people's names",
+            "hint": "запам'ятовувати",
+            "answer": [
+              "remember"
+            ],
+            "explain": "**remember people's names**."
+          },
+          {
+            "type": "gap",
+            "q": "work ___ hours",
+            "hint": "довгі",
+            "answer": [
+              "long"
+            ],
+            "explain": "**work long hours**."
+          },
+          {
+            "type": "gap",
+            "q": "be good ___ animals / numbers / languages",
+            "hint": "1 слово",
+            "answer": [
+              "with"
+            ],
+            "explain": "**good with**."
+          },
+          {
+            "type": "gap",
+            "q": "work ___ (e.g. in the city streets)",
+            "hint": "на вулиці",
+            "answer": [
+              "outside"
+            ],
+            "explain": "**work outside**."
+          }
+        ]
+      },
+      {
+        "title": "Читання: незвичні професії",
+        "intro": "Стефано — професійний сплюх: тестує ліжка й пише звіти; іноді за ним усю ніч спостерігають науковці. Джулія — TV runner: робить каву, возить людей, друкує документи. Спочатку вона ненавиділа цю роботу, але тепер здебільшого любить.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "What does Stefano do?",
+            "options": [
+              "He tests beds.",
+              "He makes videos."
+            ],
+            "answer": 0,
+            "explain": "**he tests beds and writes a report**."
+          },
+          {
+            "type": "choice",
+            "q": "Is his job always easy?",
+            "options": [
+              "Yes",
+              "No"
+            ],
+            "answer": 1,
+            "explain": "**The job isn't always easy.**"
+          },
+          {
+            "type": "choice",
+            "q": "At the beginning, Julia ___ her job.",
+            "options": [
+              "loved",
+              "hated"
+            ],
+            "answer": 1,
+            "explain": "**In the beginning, I hated this job.**"
+          },
+          {
+            "type": "choice",
+            "q": "A TV runner is like a waiter, a taxi driver and a ___ at the same time.",
+            "options": [
+              "secretary",
+              "doctor"
+            ],
+            "answer": 0,
+            "explain": "**and a secretary**."
+          }
+        ]
+      }
+    ],
+    "speaking": {
+      "intro": "Проведи «співбесіду» вголос: обери професію і постав питання, щоб знайти правильну людину.",
+      "questions": [
+        "What job did you want to do when you were a child?",
+        "Would you like to be a professional sleeper or a TV runner? Why / Why not?",
+        "Are you good with people / animals / numbers / languages?",
+        "Can you work long hours? Do you like working alone or with people?",
+        "What can you do well? Can you type, drive, play an instrument?",
+        "Choose a job (shop assistant, hotel manager, translator…). What skills do you need for it?"
+      ],
+      "phrases": [
+        "Are you good with animals? — It depends. I'm good with cats.",
+        "Can you type? — Yes, but not very well.",
+        "Do you work well with people?",
+        "Would you like to work outside?",
+        "I'm a … / I work in a …",
+        "You need to be relaxed in front of people.",
+        "I think the best job for you is …"
+      ]
+    }
+  }
+  ,
+  {
+    "level": "A2",
+    "lesson": "7B",
+    "title": "A2 · 7B An extra day",
+    "rules": [
+      {
+        "title": "Present simple",
+        "text": "Звички, розклад, те, що правда завжди або довго; дієслова стану.",
+        "examples": [
+          "*He **works** from nine to five.*",
+          "*I **speak** English.* · *We **love** Mexican food.*",
+          "*What **do** you **do**?* = Ким ти працюєш?"
+        ]
+      },
+      {
+        "title": "Present continuous",
+        "text": "Те, що відбувається **зараз** або в цей період.",
+        "examples": [
+          "*At the moment he**'s eating** his lunch.*",
+          "*Today **I'm helping** Jim.*",
+          "*What **are** you **doing**?* = Що ти зараз робиш?"
+        ]
+      },
+      {
+        "title": "Дієслова стану",
+        "text": "**like, love, hate, want, know, understand, need** — зазвичай не вживаємо з -ing.",
+        "examples": [
+          "*I **like** swimming.* ❌ *I'm liking swimming*",
+          "*She **wants** to talk to you.* ❌ *She's wanting*",
+          "*I **know** the answer.*"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "title": "Simple чи continuous?",
+        "intro": "Обери правильну форму.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "I ___ for a bank.",
+            "options": [
+              "work",
+              "'m working"
+            ],
+            "answer": 0,
+            "explain": "Постійно → **work**."
+          },
+          {
+            "type": "choice",
+            "q": "Today I ___ Jim.",
+            "options": [
+              "help",
+              "'m helping"
+            ],
+            "answer": 1,
+            "explain": "Сьогодні → **'m helping**."
+          },
+          {
+            "type": "choice",
+            "q": "I can't speak at the moment. I ___ breakfast.",
+            "options": [
+              "have",
+              "'m having"
+            ],
+            "answer": 1,
+            "explain": "Зараз → **'m having**."
+          },
+          {
+            "type": "choice",
+            "q": "I usually ___ to work at 9.00.",
+            "options": [
+              "get",
+              "'m getting"
+            ],
+            "answer": 0,
+            "explain": "Звичка → **get**."
+          },
+          {
+            "type": "choice",
+            "q": "She ___ to talk to you about a job.",
+            "options": [
+              "wants",
+              "'s wanting"
+            ],
+            "answer": 0,
+            "explain": "Дієслово стану → **wants**."
+          },
+          {
+            "type": "choice",
+            "q": "The weather's bad. It ___ here.",
+            "options": [
+              "rains",
+              "'s raining"
+            ],
+            "answer": 1,
+            "explain": "Зараз → **'s raining**."
+          },
+          {
+            "type": "choice",
+            "q": "I never ___ golf in the rain!",
+            "options": [
+              "play",
+              "'m playing"
+            ],
+            "answer": 0,
+            "explain": "never → **play**."
+          },
+          {
+            "type": "choice",
+            "q": "What ___? — I'm a nurse.",
+            "options": [
+              "do you do",
+              "are you doing"
+            ],
+            "answer": 0,
+            "explain": "Про професію → **What do you do?**"
+          }
+        ]
+      },
+      {
+        "title": "Напиши правильну форму",
+        "intro": "Present simple або present continuous.",
+        "items": [
+          {
+            "type": "gap",
+            "q": "Look, there's Mr Jordan. Where ___? (he / go)",
+            "hint": "3 слова",
+            "answer": [
+              "is he going"
+            ],
+            "explain": "**Where is he going?**"
+          },
+          {
+            "type": "gap",
+            "q": "Nothing special. I ___ emails. (check)",
+            "hint": "зараз",
+            "answer": [
+              "'m checking",
+              "’m checking",
+              "am checking"
+            ],
+            "explain": "**I'm checking**."
+          },
+          {
+            "type": "gap",
+            "q": "We ___ a coffee break at 10.30 every day. (have)",
+            "hint": "звичка",
+            "answer": [
+              "have"
+            ],
+            "explain": "**have**."
+          },
+          {
+            "type": "gap",
+            "q": "Sometimes I come here and I ___ at the weekend. (help)",
+            "hint": "звичка",
+            "answer": [
+              "help"
+            ],
+            "explain": "**help**."
+          }
+        ]
+      },
+      {
+        "title": "Фразові дієслова",
+        "intro": "Доповни.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "Today most of us are cleaning ___ the woods.",
+            "options": [
+              "up",
+              "off",
+              "after"
+            ],
+            "answer": 0,
+            "explain": "**clean up**."
+          },
+          {
+            "type": "choice",
+            "q": "He's picking ___ rubbish.",
+            "options": [
+              "up",
+              "after",
+              "off"
+            ],
+            "answer": 0,
+            "explain": "**pick up**."
+          },
+          {
+            "type": "choice",
+            "q": "But you didn't give ___ your job?",
+            "options": [
+              "up",
+              "off",
+              "after"
+            ],
+            "answer": 0,
+            "explain": "**give up**."
+          },
+          {
+            "type": "choice",
+            "q": "The elephants come here and we look ___ them.",
+            "options": [
+              "up",
+              "after",
+              "off"
+            ],
+            "answer": 1,
+            "explain": "**look after**."
+          },
+          {
+            "type": "choice",
+            "q": "He wants to look ___ information on the internet.",
+            "options": [
+              "up",
+              "after",
+              "off"
+            ],
+            "answer": 0,
+            "explain": "**look up**."
+          },
+          {
+            "type": "choice",
+            "q": "Do you usually turn ___ your mobile in the evening?",
+            "options": [
+              "off",
+              "after",
+              "up"
+            ],
+            "answer": 0,
+            "explain": "**turn off**."
+          }
+        ]
+      },
+      {
+        "title": "Лексика: волонтерство",
+        "intro": "Обери слово.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "___ trees",
+            "options": [
+              "plant",
+              "serve",
+              "build"
+            ],
+            "answer": 0,
+            "explain": "**plant trees**."
+          },
+          {
+            "type": "choice",
+            "q": "___ food to homeless people",
+            "options": [
+              "serve",
+              "plant",
+              "train"
+            ],
+            "answer": 0,
+            "explain": "**serve food**."
+          },
+          {
+            "type": "choice",
+            "q": "___ a sports team",
+            "options": [
+              "train",
+              "build",
+              "serve"
+            ],
+            "answer": 0,
+            "explain": "**train a team**."
+          },
+          {
+            "type": "choice",
+            "q": "___ homes",
+            "options": [
+              "build",
+              "plant",
+              "train"
+            ],
+            "answer": 0,
+            "explain": "**build homes**."
+          }
+        ]
+      }
+    ],
+    "speaking": {
+      "intro": "Уяви, що в тебе є додатковий вільний день щотижня. Розкажи вголос, що б ти робив.",
+      "questions": [
+        "How many days is a working or school week in your country? Should it be shorter?",
+        "What would you like to do on an extra free day?",
+        "Which volunteer job would you like to do: plant trees, teach a skill, look after animals? Why?",
+        "Think of a person you know. What does he or she do? What is he or she doing now, do you think?",
+        "Where do you look up new words in English?",
+        "Do you ever look after someone's pet? Do you turn off your phone in the evening?"
+      ],
+      "phrases": [
+        "I usually work / study from … to …",
+        "On my extra day I'd like to …",
+        "I'm good with children / at sports, so …",
+        "This one is really important in my country.",
+        "I think he's working / she's sitting at home now.",
+        "What do you think? / What about you?"
+      ]
+    }
+  }
 ];
 
 /* Знайти повторення за назвою уроку: «B2 Lesson 1B», «B2 1B», «1B». */

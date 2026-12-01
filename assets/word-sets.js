@@ -6762,6 +6762,227 @@ const WORD_SETS = [
       }
     ]
   }
+  ,
+  {
+    "level": "A2",
+    "lesson": "7A",
+    "title": "A2 · 7A Odd jobs",
+    "parts": [
+      {
+        "title": "Вміння (skills)",
+        "words": [
+          {
+            "en": "play a musical instrument",
+            "ua": "грати на музичному інструменті",
+            "example": "Can you play a musical instrument?"
+          },
+          {
+            "en": "make clothes",
+            "ua": "шити одяг",
+            "example": "He can make clothes."
+          },
+          {
+            "en": "sell things",
+            "ua": "продавати речі",
+            "example": "A shop assistant needs to sell things."
+          },
+          {
+            "en": "design furniture",
+            "ua": "проєктувати меблі",
+            "example": "She can design furniture."
+          },
+          {
+            "en": "write a report",
+            "ua": "писати звіт",
+            "example": "Sometimes he has to write a report on each bed."
+          },
+          {
+            "en": "drive a lorry",
+            "ua": "водити вантажівку",
+            "example": "She can drive a lorry."
+          },
+          {
+            "en": "translate",
+            "ua": "перекладати",
+            "example": "A translator can translate documents."
+          },
+          {
+            "en": "type",
+            "ua": "друкувати на клавіатурі",
+            "example": "Can you type? Yes, but not very well."
+          },
+          {
+            "en": "fix a computer",
+            "ua": "лагодити комп'ютер",
+            "example": "She can fix a computer."
+          },
+          {
+            "en": "read music",
+            "ua": "читати ноти",
+            "example": "He can read music."
+          }
+        ]
+      },
+      {
+        "title": "Якості (qualities)",
+        "words": [
+          {
+            "en": "relaxed in front of people",
+            "ua": "спокійний перед людьми",
+            "example": "A singer needs to be relaxed in front of people."
+          },
+          {
+            "en": "work well with people",
+            "ua": "добре працювати з людьми",
+            "example": "Do you work well with people?"
+          },
+          {
+            "en": "remember people's names",
+            "ua": "запам'ятовувати імена людей",
+            "example": "A hotel manager should remember people's names."
+          },
+          {
+            "en": "work long hours",
+            "ua": "працювати довго",
+            "example": "Can you work long hours?"
+          },
+          {
+            "en": "work with your hands",
+            "ua": "працювати руками",
+            "example": "In this job you need to work with your hands."
+          },
+          {
+            "en": "work alone",
+            "ua": "працювати самостійно",
+            "example": "Would you like to work alone?"
+          },
+          {
+            "en": "good with animals",
+            "ua": "вміє поводитися з тваринами",
+            "example": "Are you good with animals?"
+          },
+          {
+            "en": "work outside",
+            "ua": "працювати на вулиці",
+            "example": "I'd like to work outside."
+          },
+          {
+            "en": "professional sleeper",
+            "ua": "професійний сплюх",
+            "example": "Stefano is a professional sleeper."
+          },
+          {
+            "en": "TV runner",
+            "ua": "помічник на телебаченні",
+            "example": "Being a TV runner is very different from making videos."
+          }
+        ]
+      }
+    ]
+  }
+  ,
+  {
+    "level": "A2",
+    "lesson": "7B",
+    "title": "A2 · 7B An extra day",
+    "parts": [
+      {
+        "title": "Фразові дієслова (phrasal verbs)",
+        "words": [
+          {
+            "en": "clean up",
+            "ua": "прибирати",
+            "example": "Today most of us are cleaning up the woods. Let's clean up the park."
+          },
+          {
+            "en": "pick up",
+            "ua": "збирати, піднімати",
+            "example": "Do you ever pick up rubbish on the beach?"
+          },
+          {
+            "en": "give up",
+            "ua": "кинути (роботу, звичку)",
+            "example": "What is a good reason to give up a good job?"
+          },
+          {
+            "en": "look after",
+            "ua": "доглядати",
+            "example": "The elephants come here and we look after them."
+          },
+          {
+            "en": "turn off",
+            "ua": "вимикати",
+            "example": "Do you usually turn off your mobile in the evening?"
+          },
+          {
+            "en": "turn on",
+            "ua": "вмикати",
+            "example": "Someone wanted to know how to turn on their new phone!"
+          },
+          {
+            "en": "look up",
+            "ua": "шукати (інформацію)",
+            "example": "Where do you look up new words in English?"
+          }
+        ]
+      },
+      {
+        "title": "Волонтерство (volunteering)",
+        "words": [
+          {
+            "en": "volunteer",
+            "ua": "волонтер",
+            "example": "We need a volunteer for just one day a week."
+          },
+          {
+            "en": "extra day",
+            "ua": "додатковий день",
+            "example": "What would you like to do on the extra day?"
+          },
+          {
+            "en": "working week",
+            "ua": "робочий тиждень",
+            "example": "How many days is a working week in your country?"
+          },
+          {
+            "en": "plant trees",
+            "ua": "садити дерева",
+            "example": "This weekend we plant trees in the park."
+          },
+          {
+            "en": "build homes",
+            "ua": "будувати житло",
+            "example": "Help build homes for families."
+          },
+          {
+            "en": "serve food",
+            "ua": "подавати їжу",
+            "example": "We serve food to homeless people."
+          },
+          {
+            "en": "homeless people",
+            "ua": "безхатьки",
+            "example": "Some volunteers help homeless people."
+          },
+          {
+            "en": "train a sports team",
+            "ua": "тренувати спортивну команду",
+            "example": "I'm good at sports, so I'd like to train a sports team."
+          },
+          {
+            "en": "day trips",
+            "ua": "одноденні поїздки",
+            "example": "Take old people on day trips."
+          },
+          {
+            "en": "forest fires",
+            "ua": "лісові пожежі",
+            "example": "There were terrible forest fires last year."
+          }
+        ]
+      }
+    ]
+  }
 ];
 
 /* Ключ набору: «A2 6B» */
