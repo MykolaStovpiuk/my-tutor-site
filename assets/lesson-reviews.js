@@ -10874,6 +10874,1611 @@ const LESSON_REVIEWS = [
       ]
     }
   }
+  ,
+  {
+    "level": "A2",
+    "lesson": "1A",
+    "title": "A2 · 1A Hi!",
+    "rules": [
+      {
+        "title": "Present simple: I, you, we, they",
+        "text": "Говоримо про те, що **завжди правда**, та про **звички**. Ствердження — дієслово без змін; заперечення — **don't** + дієслово.",
+        "examples": [
+          "*I **come** from Italy.* · *They **live** in Seoul.*",
+          "*We **get up** at 7 a.m.*",
+          "*I **don't work** on Saturdays.* (don't = do not)"
+        ]
+      },
+      {
+        "title": "Питання з do",
+        "text": "**Do** + підмет + дієслово. У wh-питаннях питальне слово стоїть на початку.",
+        "examples": [
+          "***Do you speak** Spanish?*",
+          "*Where **do you live**?* · *How **do they know** Teresa?*",
+          "❌ *You speak Spanish?* → ✅ ***Do you** speak Spanish?*"
+        ]
+      },
+      {
+        "title": "Короткі відповіді",
+        "text": "Відповідаємо **do / don't**, не повторюємо дієслово.",
+        "examples": [
+          "*Do you like cats?* — *Yes, I **do**.* / *No, I **don't**.*",
+          "❌ *Yes, I like.* · ❌ *No, we don't like.*"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "title": "Граматика: обери правильно",
+        "intro": "Present simple з I, you, we, they.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "___ you know Gabriele?",
+            "options": [
+              "Do",
+              "Are",
+              "Does"
+            ],
+            "answer": 0,
+            "explain": "**Do you know …?**"
+          },
+          {
+            "type": "choice",
+            "q": "No, I ___.",
+            "options": [
+              "don't",
+              "not",
+              "doesn't"
+            ],
+            "answer": 0,
+            "explain": "**No, I don't.**"
+          },
+          {
+            "type": "choice",
+            "q": "Do you work with Pietro? Yes, we ___ together.",
+            "options": [
+              "works",
+              "work",
+              "are work"
+            ],
+            "answer": 1,
+            "explain": "we + **work**."
+          },
+          {
+            "type": "choice",
+            "q": "How do you ___ each other?",
+            "options": [
+              "knows",
+              "know",
+              "knowing"
+            ],
+            "answer": 1,
+            "explain": "Після do — дієслово без змін."
+          },
+          {
+            "type": "choice",
+            "q": "Our children ___ to the same school.",
+            "options": [
+              "go",
+              "goes",
+              "are go"
+            ],
+            "answer": 0,
+            "explain": "they → **go**."
+          },
+          {
+            "type": "choice",
+            "q": "I ___ on Saturdays.",
+            "options": [
+              "don't work",
+              "not work",
+              "doesn't work"
+            ],
+            "answer": 0,
+            "explain": "**don't work**."
+          },
+          {
+            "type": "choice",
+            "q": "We use the present simple for things that are ___.",
+            "options": [
+              "always true",
+              "happening now"
+            ],
+            "answer": 0,
+            "explain": "Те, що завжди правда, і звички."
+          }
+        ]
+      },
+      {
+        "title": "Виправ відповідь",
+        "intro": "Обери правильну коротку відповідь.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "Do you like your English classes?",
+            "options": [
+              "Yes, I like.",
+              "Yes, I do.",
+              "Yes, I am."
+            ],
+            "answer": 1,
+            "explain": "**Yes, I do.**"
+          },
+          {
+            "type": "choice",
+            "q": "Do Mr and Mrs Brown live in New York?",
+            "options": [
+              "No, they don't live.",
+              "No, they don't.",
+              "No, they aren't."
+            ],
+            "answer": 1,
+            "explain": "**No, they don't.**"
+          },
+          {
+            "type": "choice",
+            "q": "Do Sonia and you know each other?",
+            "options": [
+              "Yes, we know.",
+              "Yes, we do.",
+              "Yes, we are."
+            ],
+            "answer": 1,
+            "explain": "**Yes, we do.**"
+          },
+          {
+            "type": "choice",
+            "q": "Are Ben and Janey married?",
+            "options": [
+              "No, they don't.",
+              "No, they aren't.",
+              "No, they not."
+            ],
+            "answer": 1,
+            "explain": "Питання з are → **No, they aren't.**"
+          },
+          {
+            "type": "choice",
+            "q": "Do you speak English at home?",
+            "options": [
+              "No, we aren't.",
+              "No, we don't.",
+              "No, we not speak."
+            ],
+            "answer": 1,
+            "explain": "**No, we don't.**"
+          }
+        ]
+      },
+      {
+        "title": "Склади питання",
+        "intro": "Напиши питання з цих слів (знак питання можна не ставити).",
+        "items": [
+          {
+            "type": "gap",
+            "q": "you / Do / classes? / like / English / your",
+            "hint": "питання",
+            "answer": [
+              "Do you like your English classes"
+            ],
+            "explain": "**Do you like your English classes?**"
+          },
+          {
+            "type": "gap",
+            "q": "Sonia / you / each / and / Do / know / other?",
+            "hint": "питання",
+            "answer": [
+              "Do you and Sonia know each other",
+              "Do Sonia and you know each other"
+            ],
+            "explain": "**Do you and Sonia know each other?**"
+          },
+          {
+            "type": "gap",
+            "q": "here? / come / you / near / Do / from",
+            "hint": "питання",
+            "answer": [
+              "Do you come from near here"
+            ],
+            "explain": "**Do you come from near here?**"
+          },
+          {
+            "type": "gap",
+            "q": "home? / you / Do / at / English / speak",
+            "hint": "питання",
+            "answer": [
+              "Do you speak English at home"
+            ],
+            "explain": "**Do you speak English at home?**"
+          },
+          {
+            "type": "gap",
+            "q": "do / Where / live? / you",
+            "hint": "питання",
+            "answer": [
+              "Where do you live"
+            ],
+            "explain": "**Where do you live?**"
+          },
+          {
+            "type": "gap",
+            "q": "you / do / What / do?",
+            "hint": "питання",
+            "answer": [
+              "What do you do"
+            ],
+            "explain": "**What do you do?** = Ким ти працюєш?"
+          }
+        ]
+      },
+      {
+        "title": "Лексика: роботи",
+        "intro": "Хто це?",
+        "items": [
+          {
+            "type": "choice",
+            "q": "My working life is finished. I'm ___.",
+            "options": [
+              "retired",
+              "unemployed",
+              "a student"
+            ],
+            "answer": 0,
+            "explain": "**retired** — на пенсії."
+          },
+          {
+            "type": "choice",
+            "q": "I don't have a job at the moment. I'm ___.",
+            "options": [
+              "retired",
+              "unemployed",
+              "a manager"
+            ],
+            "answer": 1,
+            "explain": "**unemployed** — безробітний."
+          },
+          {
+            "type": "choice",
+            "q": "She works in a hospital and helps doctors. She's a ___.",
+            "options": [
+              "nurse",
+              "lawyer",
+              "pilot"
+            ],
+            "answer": 0,
+            "explain": "**nurse**."
+          },
+          {
+            "type": "choice",
+            "q": "He flies planes. He's a ___.",
+            "options": [
+              "driver",
+              "pilot",
+              "engineer"
+            ],
+            "answer": 1,
+            "explain": "**pilot**."
+          },
+          {
+            "type": "choice",
+            "q": "football, tennis, basketball + ___",
+            "options": [
+              "player",
+              "driver",
+              "student"
+            ],
+            "answer": 0,
+            "explain": "**football player**."
+          },
+          {
+            "type": "choice",
+            "q": "bus, train, taxi + ___",
+            "options": [
+              "manager",
+              "driver",
+              "worker"
+            ],
+            "answer": 1,
+            "explain": "**bus driver**."
+          },
+          {
+            "type": "choice",
+            "q": "university, law, art + ___",
+            "options": [
+              "student",
+              "player",
+              "assistant"
+            ],
+            "answer": 0,
+            "explain": "**art student**."
+          },
+          {
+            "type": "choice",
+            "q": "She's ___ engineer.",
+            "options": [
+              "a",
+              "an",
+              "—"
+            ],
+            "answer": 1,
+            "explain": "Перед голосним звуком — **an**."
+          }
+        ]
+      },
+      {
+        "title": "Знайомство: що відповісти?",
+        "intro": "Обери природну відповідь.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "How are you?",
+            "options": [
+              "Fine, thanks. And you?",
+              "Nice to meet you.",
+              "I'm a waiter."
+            ],
+            "answer": 0,
+            "explain": "**Fine, thanks. And you?**"
+          },
+          {
+            "type": "choice",
+            "q": "Nice to meet you.",
+            "options": [
+              "And you.",
+              "I'm fine.",
+              "Yes, I do."
+            ],
+            "answer": 0,
+            "explain": "**And you. / Nice to meet you too.**"
+          },
+          {
+            "type": "choice",
+            "q": "How do you know each other?",
+            "options": [
+              "We work together.",
+              "I'm from Spain.",
+              "Yes, we do."
+            ],
+            "answer": 0,
+            "explain": "**We work together.**"
+          },
+          {
+            "type": "choice",
+            "q": "What do you do?",
+            "options": [
+              "I'm a nurse.",
+              "I'm fine.",
+              "I do my homework."
+            ],
+            "answer": 0,
+            "explain": "Питання про роботу → **I'm a nurse.**"
+          }
+        ]
+      }
+    ],
+    "speaking": {
+      "intro": "Уяви, що ти на вечірці. Відповідай уголос (можна записати на телефон).",
+      "questions": [
+        "Introduce yourself: your name, where you live, what you do.",
+        "What's your favourite café / colour / day of the week?",
+        "What do you do? Do you like your job or studies?",
+        "Which three jobs would you like to do? Why?",
+        "Think of a friend. How do you know each other?",
+        "Play 'Guess who': think of a famous person. What yes/no questions can people ask you?"
+      ],
+      "phrases": [
+        "Hi, my name's … / Hi, I'm …",
+        "Nice to meet you. — And you.",
+        "Where do you live? — I live in …",
+        "What do you do? — I'm a … / I work for … / I study …",
+        "How do you know each other? — We work together.",
+        "I'd like to be a … because …",
+        "Do you …? — Yes, I do. / No, I don't."
+      ]
+    }
+  }
+  ,
+  {
+    "level": "A2",
+    "lesson": "1B",
+    "title": "A2 · 1B Same but different",
+    "rules": [
+      {
+        "title": "Present simple: he, she, it",
+        "text": "Додаємо **-s / -es** до дієслова. Заперечення: **doesn't** + дієслово без -s.",
+        "examples": [
+          "*Sam **lives** in a small village.* · *He **teaches** drama students.*",
+          "*He **doesn't have** a lot of money.*",
+          "❌ *He doesn't has* → ✅ *He doesn't **have***"
+        ]
+      },
+      {
+        "title": "Правопис -s",
+        "text": "Більшість дієслів: **+s** (plays). -ch, -sh, -s, -x: **+es** (teaches, watches). Приголосна + y: **-ies** (studies). do → **does**, go → **goes**, have → **has**.",
+        "examples": [
+          "*work → works* · *finish → finishes* · *fly → flies*",
+          "*stop → stops* · *study → studies*"
+        ]
+      },
+      {
+        "title": "Питання і короткі відповіді",
+        "text": "**Does** + he/she/it + дієслово **без -s**.",
+        "examples": [
+          "***Does** your sister **live** near here?*",
+          "*What **does** ‘famous’ **mean**?*",
+          "*Yes, she **does**. / No, he **doesn't**.* ❌ *Yes, she works.*"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "title": "Граматика: обери правильно",
+        "intro": "he, she, it у present simple.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "Sam ___ in a small village.",
+            "options": [
+              "live",
+              "lives",
+              "living"
+            ],
+            "answer": 1,
+            "explain": "he → **lives**."
+          },
+          {
+            "type": "choice",
+            "q": "He also ___ drama students.",
+            "options": [
+              "teachs",
+              "teaches",
+              "teach"
+            ],
+            "answer": 1,
+            "explain": "-ch → **teaches**."
+          },
+          {
+            "type": "choice",
+            "q": "He ___ have a lot of money.",
+            "options": [
+              "don't",
+              "doesn't",
+              "isn't"
+            ],
+            "answer": 1,
+            "explain": "**doesn't have**."
+          },
+          {
+            "type": "choice",
+            "q": "After that he ___ Chinese for an hour.",
+            "options": [
+              "studys",
+              "studies",
+              "study"
+            ],
+            "answer": 1,
+            "explain": "приголосна + y → **studies**."
+          },
+          {
+            "type": "choice",
+            "q": "___ your sister live near here?",
+            "options": [
+              "Do",
+              "Does",
+              "Is"
+            ],
+            "answer": 1,
+            "explain": "**Does** + she."
+          },
+          {
+            "type": "choice",
+            "q": "Does Emma play tennis? — Yes, she ___.",
+            "options": [
+              "plays",
+              "does",
+              "is"
+            ],
+            "answer": 1,
+            "explain": "**Yes, she does.**"
+          },
+          {
+            "type": "choice",
+            "q": "What ___ Ken drive?",
+            "options": [
+              "does",
+              "do",
+              "is"
+            ],
+            "answer": 0,
+            "explain": "**What does Ken drive?**"
+          },
+          {
+            "type": "choice",
+            "q": "The train ___ to Central Station.",
+            "options": [
+              "doesn't go",
+              "don't go",
+              "doesn't goes"
+            ],
+            "answer": 0,
+            "explain": "**doesn't go**."
+          }
+        ]
+      },
+      {
+        "title": "Напиши форму he / she / it",
+        "intro": "Наприклад: work → works.",
+        "items": [
+          {
+            "type": "gap",
+            "q": "go → she ___",
+            "hint": "1 слово",
+            "answer": [
+              "goes"
+            ],
+            "explain": "**goes**."
+          },
+          {
+            "type": "gap",
+            "q": "watch → he ___",
+            "hint": "1 слово",
+            "answer": [
+              "watches"
+            ],
+            "explain": "**watches**."
+          },
+          {
+            "type": "gap",
+            "q": "have → it ___",
+            "hint": "1 слово",
+            "answer": [
+              "has"
+            ],
+            "explain": "**has**."
+          },
+          {
+            "type": "gap",
+            "q": "fly → she ___",
+            "hint": "1 слово",
+            "answer": [
+              "flies"
+            ],
+            "explain": "**flies**."
+          },
+          {
+            "type": "gap",
+            "q": "finish → he ___",
+            "hint": "1 слово",
+            "answer": [
+              "finishes"
+            ],
+            "explain": "**finishes**."
+          },
+          {
+            "type": "gap",
+            "q": "play → she ___",
+            "hint": "1 слово",
+            "answer": [
+              "plays"
+            ],
+            "explain": "Голосна + y → **plays**."
+          },
+          {
+            "type": "gap",
+            "q": "do → he ___",
+            "hint": "1 слово",
+            "answer": [
+              "does"
+            ],
+            "explain": "**does**."
+          }
+        ]
+      },
+      {
+        "title": "The couple that does it all",
+        "intro": "Слова: works, reads, teaches, drives, flies, doesn't like, relaxes. Напиши правильне слово.",
+        "items": [
+          {
+            "type": "gap",
+            "q": "In the mornings, Susie ___ as a shop assistant in a ski shop.",
+            "hint": "work",
+            "answer": [
+              "works"
+            ],
+            "explain": "**works**."
+          },
+          {
+            "type": "gap",
+            "q": "In the afternoons she ___ storybooks to children.",
+            "hint": "read",
+            "answer": [
+              "reads"
+            ],
+            "explain": "**reads**."
+          },
+          {
+            "type": "gap",
+            "q": "In the evenings she ___ Maths classes.",
+            "hint": "teach",
+            "answer": [
+              "teaches"
+            ],
+            "explain": "**teaches**."
+          },
+          {
+            "type": "gap",
+            "q": "Ken ___ a taxi, the school bus and a tourist boat.",
+            "hint": "drive",
+            "answer": [
+              "drives"
+            ],
+            "explain": "**drives**."
+          },
+          {
+            "type": "gap",
+            "q": "On Saturdays he ___ a small plane.",
+            "hint": "fly",
+            "answer": [
+              "flies"
+            ],
+            "explain": "**flies**."
+          },
+          {
+            "type": "gap",
+            "q": "Ken cooks lunch because Susie ___ cooking.",
+            "hint": "not like",
+            "answer": [
+              "doesn't like",
+              "does not like"
+            ],
+            "explain": "**doesn't like**."
+          },
+          {
+            "type": "gap",
+            "q": "She just sits and ___ in the garden.",
+            "hint": "relax",
+            "answer": [
+              "relaxes"
+            ],
+            "explain": "**relaxes**."
+          }
+        ]
+      },
+      {
+        "title": "Лексика: дієслівні вирази",
+        "intro": "Яке дієслово підходить до всіх трьох виразів?",
+        "items": [
+          {
+            "type": "choice",
+            "q": "___ in a theatre / for a company / from home",
+            "options": [
+              "work",
+              "live",
+              "study"
+            ],
+            "answer": 0,
+            "explain": "**work**."
+          },
+          {
+            "type": "choice",
+            "q": "___ early / at 11 / late",
+            "options": [
+              "get up",
+              "go",
+              "have"
+            ],
+            "answer": 0,
+            "explain": "**get up**."
+          },
+          {
+            "type": "choice",
+            "q": "___ in a village / with friends / alone",
+            "options": [
+              "live",
+              "play",
+              "teach"
+            ],
+            "answer": 0,
+            "explain": "**live**."
+          },
+          {
+            "type": "choice",
+            "q": "___ a car / a lot of money / two sisters",
+            "options": [
+              "have",
+              "go",
+              "work"
+            ],
+            "answer": 0,
+            "explain": "**have**."
+          },
+          {
+            "type": "choice",
+            "q": "___ Italian / hard / every day",
+            "options": [
+              "study",
+              "play",
+              "get up"
+            ],
+            "answer": 0,
+            "explain": "**study**."
+          },
+          {
+            "type": "choice",
+            "q": "___ out a lot / to bed late / running",
+            "options": [
+              "go",
+              "have",
+              "live"
+            ],
+            "answer": 0,
+            "explain": "**go**."
+          },
+          {
+            "type": "choice",
+            "q": "___ students / at a university / English",
+            "options": [
+              "teach",
+              "work",
+              "go"
+            ],
+            "answer": 0,
+            "explain": "**teach**."
+          },
+          {
+            "type": "choice",
+            "q": "___ the guitar / in a band / tennis",
+            "options": [
+              "play",
+              "study",
+              "have"
+            ],
+            "answer": 0,
+            "explain": "**play**."
+          }
+        ]
+      },
+      {
+        "title": "Читання: Identical twins?",
+        "intro": "Sam — актор, живе в селі, викладає драму, вегетаріанець, встає об 11, вчить китайську, грає джаз. Andy — бізнесмен, працює з дому, встає рано, ходить у ресторани. Правда чи ні?",
+        "items": [
+          {
+            "type": "choice",
+            "q": "Sam has a lot of money.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "answer": 1,
+            "explain": "He **doesn't have** a lot of money."
+          },
+          {
+            "type": "choice",
+            "q": "Sam studies Chinese for one hour a day.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "answer": 0,
+            "explain": "**He studies Chinese for an hour.**"
+          },
+          {
+            "type": "choice",
+            "q": "Sam cooks food with chicken in it.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "answer": 1,
+            "explain": "Sam is a **vegetarian**."
+          },
+          {
+            "type": "choice",
+            "q": "The brothers don't like each other.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "answer": 1,
+            "explain": "They are **really good friends**."
+          }
+        ]
+      }
+    ],
+    "speaking": {
+      "intro": "Подумай про людину, яку добре знаєш (друг, родич, колега). Розкажи про неї вголос хвилину.",
+      "questions": [
+        "Who is the person? How do you know him or her?",
+        "Where does he or she live? What does he or she do?",
+        "What time does he or she get up? What does he or she do in the evenings?",
+        "Say two things this person doesn't do.",
+        "What do you have in common? How are you different?",
+        "Ask about a friend's family member: Does he/she …? Where does he/she …?"
+      ],
+      "phrases": [
+        "My person is … I know him/her from work / school.",
+        "He/She lives in … and works for …",
+        "He/She gets up at … and goes to bed …",
+        "He/She doesn't have a car / like cooking.",
+        "We both like … / We have a lot in common.",
+        "He likes jazz, but I prefer rock.",
+        "Does she work? — Yes, she does. / No, she doesn't."
+      ]
+    }
+  }
+  ,
+  {
+    "level": "A2",
+    "lesson": "1C",
+    "title": "A2 · 1C Let's meet",
+    "rules": [
+      {
+        "title": "Пропозиції + дієслово",
+        "text": "**Let's / Can we / Would you like to** + дієслово.",
+        "examples": [
+          "***Let's have** a coffee.* (Let's = Let us)",
+          "***Can we meet** at half past seven?*",
+          "***Would you like to see** a film?* ❌ *Would you like see*"
+        ]
+      },
+      {
+        "title": "How about / What about + іменник або час",
+        "text": "Після **How about / What about** ставимо іменник або час.",
+        "examples": [
+          "***How about** a break?*",
+          "***What about** three o'clock?*"
+        ]
+      },
+      {
+        "title": "Як відповісти",
+        "text": "Так: **OK. / Sure. / Sure, that's fine. / Good idea. / Perfect! / I'd love to.** Ні: **I'm sorry, I can't. / Sorry, I'm busy then. / Another time?**",
+        "examples": [
+          "**Do you like** coffee? — питаємо, чи подобається взагалі.",
+          "**Would you like** a coffee? — пропонуємо зараз."
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "title": "Граматика: обери правильно",
+        "intro": "Пропозиції.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "___ we do something this evening?",
+            "options": [
+              "Can",
+              "Do"
+            ],
+            "answer": 0,
+            "explain": "**Can we …?**"
+          },
+          {
+            "type": "choice",
+            "q": "What ___ you like to do?",
+            "options": [
+              "do",
+              "would"
+            ],
+            "answer": 1,
+            "explain": "**What would you like to do?**"
+          },
+          {
+            "type": "choice",
+            "q": "___ meet at the cinema.",
+            "options": [
+              "Let's",
+              "Let me"
+            ],
+            "answer": 0,
+            "explain": "**Let's meet.**"
+          },
+          {
+            "type": "choice",
+            "q": "I have / am really hungry.",
+            "options": [
+              "I have really hungry.",
+              "I am really hungry."
+            ],
+            "answer": 1,
+            "explain": "**I'm hungry** — не have."
+          },
+          {
+            "type": "choice",
+            "q": "Yes. ___ three o'clock?",
+            "options": [
+              "What about",
+              "Would you like"
+            ],
+            "answer": 0,
+            "explain": "**What about** + час."
+          },
+          {
+            "type": "choice",
+            "q": "I feel very tired. ___ have a break?",
+            "options": [
+              "Would you like to",
+              "What about"
+            ],
+            "answer": 0,
+            "explain": "**Would you like to** + дієслово."
+          },
+          {
+            "type": "choice",
+            "q": "Good idea. ___ a coffee?",
+            "options": [
+              "How about",
+              "Let's"
+            ],
+            "answer": 0,
+            "explain": "**How about** + іменник."
+          },
+          {
+            "type": "choice",
+            "q": "Sorry, I ___. I'm busy.",
+            "options": [
+              "don't",
+              "can't"
+            ],
+            "answer": 1,
+            "explain": "**I can't.**"
+          }
+        ]
+      },
+      {
+        "title": "Do you like чи Would you like?",
+        "intro": "Взагалі чи пропозиція зараз?",
+        "items": [
+          {
+            "type": "choice",
+            "q": "___ coffee? I love it.",
+            "options": [
+              "Do you like",
+              "Would you like"
+            ],
+            "answer": 0,
+            "explain": "Взагалі → **Do you like**."
+          },
+          {
+            "type": "choice",
+            "q": "You look thirsty. ___ some water?",
+            "options": [
+              "Do you like",
+              "Would you like"
+            ],
+            "answer": 1,
+            "explain": "Пропозиція → **Would you like**."
+          },
+          {
+            "type": "choice",
+            "q": "___ to play chess on Saturday?",
+            "options": [
+              "Do you like",
+              "Would you like"
+            ],
+            "answer": 1,
+            "explain": "**Would you like to play …?**"
+          },
+          {
+            "type": "choice",
+            "q": "___ speaking Spanish? Is it difficult?",
+            "options": [
+              "Do you like",
+              "Would you like"
+            ],
+            "answer": 0,
+            "explain": "**Do you like speaking …?**"
+          }
+        ]
+      },
+      {
+        "title": "Розмова з Джиною",
+        "intro": "Одне слово в кожен пропуск.",
+        "items": [
+          {
+            "type": "gap",
+            "q": "Gina, would you like ___ play tennis tomorrow?",
+            "hint": "1 слово",
+            "answer": [
+              "to"
+            ],
+            "explain": "**would you like to**."
+          },
+          {
+            "type": "gap",
+            "q": "I'd ___ to. Where?",
+            "hint": "1 слово",
+            "answer": [
+              "love"
+            ],
+            "explain": "**I'd love to.**"
+          },
+          {
+            "type": "gap",
+            "q": "In the park. Can ___ meet at 11.00?",
+            "hint": "1 слово",
+            "answer": [
+              "we"
+            ],
+            "explain": "**Can we meet …?**"
+          },
+          {
+            "type": "gap",
+            "q": "Sure, that ___ fine.",
+            "hint": "1 слово",
+            "answer": [
+              "'s",
+              "’s",
+              "is"
+            ],
+            "explain": "**that's fine**."
+          },
+          {
+            "type": "gap",
+            "q": "Sorry, I can't now. ___ time?",
+            "hint": "1 слово",
+            "answer": [
+              "Another"
+            ],
+            "explain": "**Another time?**"
+          },
+          {
+            "type": "gap",
+            "q": "No problem. How ___ Saturday?",
+            "hint": "1 слово",
+            "answer": [
+              "about"
+            ],
+            "explain": "**How about Saturday?**"
+          },
+          {
+            "type": "gap",
+            "q": "___ idea!",
+            "hint": "1 слово",
+            "answer": [
+              "Good",
+              "Great"
+            ],
+            "explain": "**Good idea!**"
+          }
+        ]
+      },
+      {
+        "title": "Лексика: почуття",
+        "intro": "Як почувається людина?",
+        "items": [
+          {
+            "type": "choice",
+            "q": "Ihor didn't eat breakfast or lunch.",
+            "options": [
+              "hungry",
+              "thirsty",
+              "relaxed"
+            ],
+            "answer": 0,
+            "explain": "**hungry**."
+          },
+          {
+            "type": "choice",
+            "q": "It's 35 degrees and Nina has no water.",
+            "options": [
+              "thirsty",
+              "angry",
+              "bored"
+            ],
+            "answer": 0,
+            "explain": "**thirsty**."
+          },
+          {
+            "type": "choice",
+            "q": "Max worked for twelve hours today.",
+            "options": [
+              "bored",
+              "tired",
+              "ill"
+            ],
+            "answer": 1,
+            "explain": "**tired**."
+          },
+          {
+            "type": "choice",
+            "q": "There's nothing to do.",
+            "options": [
+              "bored",
+              "hungry",
+              "relaxed"
+            ],
+            "answer": 0,
+            "explain": "**bored**."
+          },
+          {
+            "type": "choice",
+            "q": "Olia is on the beach with a good book.",
+            "options": [
+              "angry",
+              "relaxed",
+              "ill"
+            ],
+            "answer": 1,
+            "explain": "**relaxed**."
+          },
+          {
+            "type": "choice",
+            "q": "Someone broke Dmytro's phone.",
+            "options": [
+              "angry",
+              "all right",
+              "thirsty"
+            ],
+            "answer": 0,
+            "explain": "**angry**."
+          }
+        ]
+      },
+      {
+        "title": "Лексика: часові вирази",
+        "intro": "at, on, this, next чи нічого (—)?",
+        "items": [
+          {
+            "type": "choice",
+            "q": "___ three o'clock",
+            "options": [
+              "at",
+              "on",
+              "—"
+            ],
+            "answer": 0,
+            "explain": "**at** + час."
+          },
+          {
+            "type": "choice",
+            "q": "___ Tuesday afternoon",
+            "options": [
+              "at",
+              "on",
+              "this"
+            ],
+            "answer": 1,
+            "explain": "**on** + день."
+          },
+          {
+            "type": "choice",
+            "q": "___ the weekend",
+            "options": [
+              "at",
+              "on",
+              "next"
+            ],
+            "answer": 0,
+            "explain": "**at the weekend**."
+          },
+          {
+            "type": "choice",
+            "q": "___ tomorrow",
+            "options": [
+              "on",
+              "at",
+              "—"
+            ],
+            "answer": 2,
+            "explain": "**tomorrow** — без прийменника."
+          },
+          {
+            "type": "choice",
+            "q": "What shall we do ___ evening (today)?",
+            "options": [
+              "this",
+              "on",
+              "at"
+            ],
+            "answer": 0,
+            "explain": "**this evening**."
+          },
+          {
+            "type": "choice",
+            "q": "Can we meet ___ tonight?",
+            "options": [
+              "—",
+              "at",
+              "on"
+            ],
+            "answer": 0,
+            "explain": "**tonight** — без прийменника."
+          }
+        ]
+      }
+    ],
+    "speaking": {
+      "intro": "Розіграй телефонну розмову вголос: домовся про зустріч із другом.",
+      "questions": [
+        "Say hi and ask 'How are things?'",
+        "Say how you feel today (tired, bored, hungry…).",
+        "Suggest doing something together.",
+        "Suggest a time. Your friend can't — suggest a different time.",
+        "Suggest a place and finish the call.",
+        "Which emojis do you use most in messages? Why?"
+      ],
+      "phrases": [
+        "How are things? — I'm all right, thanks. You?",
+        "I'm bored. Do you want to do something today?",
+        "Let's … / Can we …? / Would you like to …?",
+        "How about ten? / What about Saturday?",
+        "Sorry, I can't. Another time?",
+        "Sure, that's fine. / Perfect! / I'd love to!",
+        "See you there!"
+      ]
+    }
+  }
+  ,
+  {
+    "level": "A2",
+    "lesson": "1D",
+    "title": "A2 · 1D Family and friends",
+    "rules": [
+      {
+        "title": "'s — одна людина",
+        "text": "Про сім'ю та речі людини: **ім'я / людина + 's**.",
+        "examples": [
+          "*My **brother's** wife is from Poland.*",
+          "*Hanna is **my father's sister**.* ❌ *the sister of my father*",
+          "*Where are **Pete's** glasses?*"
+        ]
+      },
+      {
+        "title": "s' — дві людини й більше",
+        "text": "Множина на -s: **s'**. Неправильна множина: **'s**.",
+        "examples": [
+          "*My **parents'** house is near here.* (два батьки)",
+          "*This is the **children's** bedroom.* · *the **men's** toilets*",
+          "*This book isn't mine. It's **Kiera's**.* (без іменника)"
+        ]
+      },
+      {
+        "title": "'s = is? Речі — of",
+        "text": "З речами зазвичай **of**. 's може бути скороченням від **is**.",
+        "examples": [
+          "*a video **of** our holiday* · *the end **of** the film*",
+          "*Max is **Pippa's** husband* (присвійність) · ***Pippa's** at home* (= Pippa is)",
+          "*This is **Charles's** car.*"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "title": "Граматика: 's чи s'?",
+        "intro": "Одна людина чи кілька?",
+        "items": [
+          {
+            "type": "choice",
+            "q": "It's ___.",
+            "options": [
+              "the laptop of Pete",
+              "Pete's laptop"
+            ],
+            "answer": 1,
+            "explain": "**Pete's laptop**."
+          },
+          {
+            "type": "choice",
+            "q": "Are they ___ sunglasses?",
+            "options": [
+              "Jennifer's",
+              "Jennifers'"
+            ],
+            "answer": 0,
+            "explain": "Одна людина → **Jennifer's**."
+          },
+          {
+            "type": "choice",
+            "q": "This is my ___ bedroom. They're five and seven years old.",
+            "options": [
+              "boy's",
+              "boys'"
+            ],
+            "answer": 1,
+            "explain": "Двоє хлопців → **boys'**."
+          },
+          {
+            "type": "choice",
+            "q": "It's not my bag. It's ___.",
+            "options": [
+              "John's",
+              "Johns'"
+            ],
+            "answer": 0,
+            "explain": "**John's**."
+          },
+          {
+            "type": "choice",
+            "q": "Where are the ___ toilets?",
+            "options": [
+              "men's",
+              "mens'"
+            ],
+            "answer": 0,
+            "explain": "Неправильна множина → **men's**."
+          },
+          {
+            "type": "choice",
+            "q": "___ is sad.",
+            "options": [
+              "The end of the film",
+              "The film's end"
+            ],
+            "answer": 0,
+            "explain": "Речі → **of**."
+          },
+          {
+            "type": "choice",
+            "q": "My ___ names are Daniel and Monica.",
+            "options": [
+              "parent's",
+              "parents'"
+            ],
+            "answer": 1,
+            "explain": "Двоє → **parents'**."
+          }
+        ]
+      },
+      {
+        "title": "Присвійність чи is?",
+        "intro": "Що означає 's у виділеному слові?",
+        "items": [
+          {
+            "type": "choice",
+            "q": "Max is **Pippa's** husband.",
+            "options": [
+              "possessive",
+              "is"
+            ],
+            "answer": 0,
+            "explain": "Чий чоловік → присвійність."
+          },
+          {
+            "type": "choice",
+            "q": "**Greta's** a lawyer.",
+            "options": [
+              "possessive",
+              "is"
+            ],
+            "answer": 1,
+            "explain": "Greta **is** a lawyer."
+          },
+          {
+            "type": "choice",
+            "q": "Their **daughter's** name is Sofia.",
+            "options": [
+              "possessive",
+              "is"
+            ],
+            "answer": 0,
+            "explain": "Ім'я доньки → присвійність."
+          },
+          {
+            "type": "choice",
+            "q": "**She's** eight years old.",
+            "options": [
+              "possessive",
+              "is"
+            ],
+            "answer": 1,
+            "explain": "She **is**."
+          }
+        ]
+      },
+      {
+        "title": "Напиши з апострофом",
+        "intro": "Виправ слово: додай 's або s'.",
+        "items": [
+          {
+            "type": "gap",
+            "q": "No, they aren't Stefan. They're my books. → They aren't ___.",
+            "hint": "Stefan",
+            "answer": [
+              "Stefan's"
+            ],
+            "explain": "**Stefan's**."
+          },
+          {
+            "type": "gap",
+            "q": "No, it isn't. It's ___. (Chris)",
+            "hint": "Chris",
+            "answer": [
+              "Chris's",
+              "Chris'"
+            ],
+            "explain": "**Chris's**."
+          },
+          {
+            "type": "gap",
+            "q": "Is it your car? No, it's my ___. They live near here.",
+            "hint": "parents",
+            "answer": [
+              "parents'"
+            ],
+            "explain": "**parents'**."
+          },
+          {
+            "type": "gap",
+            "q": "Naomi is ___ daughter. (Anton)",
+            "hint": "Anton",
+            "answer": [
+              "Anton's"
+            ],
+            "explain": "**Anton's**."
+          },
+          {
+            "type": "gap",
+            "q": "My ___ names are Zayn, Malek and Amir. (brothers)",
+            "hint": "brothers",
+            "answer": [
+              "brothers'"
+            ],
+            "explain": "**brothers'**."
+          },
+          {
+            "type": "gap",
+            "q": "Eddie is the ___ father. (children)",
+            "hint": "children",
+            "answer": [
+              "children's"
+            ],
+            "explain": "**children's**."
+          }
+        ]
+      },
+      {
+        "title": "Лексика: хто це?",
+        "intro": "Обери слово.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "My mother's mother is my ___.",
+            "options": [
+              "aunt",
+              "grandmother",
+              "cousin"
+            ],
+            "answer": 1,
+            "explain": "**grandmother**."
+          },
+          {
+            "type": "choice",
+            "q": "My father's brother is my ___.",
+            "options": [
+              "uncle",
+              "nephew",
+              "cousin"
+            ],
+            "answer": 0,
+            "explain": "**uncle**."
+          },
+          {
+            "type": "choice",
+            "q": "My aunt's son is my ___.",
+            "options": [
+              "brother",
+              "nephew",
+              "cousin"
+            ],
+            "answer": 2,
+            "explain": "**cousin**."
+          },
+          {
+            "type": "choice",
+            "q": "My sister's daughter is my ___.",
+            "options": [
+              "niece",
+              "cousin",
+              "aunt"
+            ],
+            "answer": 0,
+            "explain": "**niece**."
+          },
+          {
+            "type": "choice",
+            "q": "My brother's son is my ___.",
+            "options": [
+              "cousin",
+              "nephew",
+              "uncle"
+            ],
+            "answer": 1,
+            "explain": "**nephew**."
+          },
+          {
+            "type": "choice",
+            "q": "I don't have brothers or sisters. I'm an ___.",
+            "options": [
+              "only child",
+              "single",
+              "relative"
+            ],
+            "answer": 0,
+            "explain": "**only child**."
+          },
+          {
+            "type": "choice",
+            "q": "Greta isn't married. She's ___.",
+            "options": [
+              "single",
+              "married",
+              "divorced"
+            ],
+            "answer": 0,
+            "explain": "**single**."
+          }
+        ]
+      },
+      {
+        "title": "Читання: лист Жасмін",
+        "intro": "Жасмін пише: батьки Patsy і Vince живуть за годину від неї; сестри Marcella (вчителька, заміжня, донька Sofia, 8 років) і Greta (юристка, незаміжня); щонеділі всі зустрічаються в батьків.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "Jasmine lives near her parents.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "answer": 1,
+            "explain": "They live **about an hour** from her."
+          },
+          {
+            "type": "choice",
+            "q": "Greta is married.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "answer": 1,
+            "explain": "She **isn't married**."
+          },
+          {
+            "type": "choice",
+            "q": "Sofia is Marcella's daughter.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "answer": 0,
+            "explain": "**Their daughter's name is Sofia.**"
+          },
+          {
+            "type": "choice",
+            "q": "The family meets every Sunday.",
+            "options": [
+              "True",
+              "False"
+            ],
+            "answer": 0,
+            "explain": "**We all meet every Sunday.**"
+          }
+        ]
+      }
+    ],
+    "speaking": {
+      "intro": "Напиши своє ім'я в центрі аркуша і п'ять імен людей зі свого життя навколо. Розкажи вголос про кожну людину.",
+      "questions": [
+        "Introduce yourself in one minute: name, nationality, where you live, job, family, hobbies.",
+        "Tell me about your family. What are your parents' names?",
+        "Who is the first person on your page? How do you know him or her?",
+        "Is he or she married or single? Any children?",
+        "Are you very good friends? How often do you meet?",
+        "Write a short email to a friend about your family, like Jasmine's."
+      ],
+      "phrases": [
+        "Arielle's my sister / a good friend / my manager.",
+        "Ellen is my brother's wife / a friend from work.",
+        "We're friends from work / school. / We're in a class together.",
+        "How do you know him/her?",
+        "My parents' names are … and …",
+        "She's married with two kids. / He's single.",
+        "She's my age. / He's two years older than me."
+      ]
+    }
+  }
 ];
 
 /* Знайти повторення за назвою уроку: «B2 Lesson 1B», «B2 1B», «1B». */

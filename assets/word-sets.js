@@ -4024,6 +4024,538 @@ const WORD_SETS = [
       }
     ]
   }
+  ,
+  {
+    "level": "A2",
+    "lesson": "1A",
+    "title": "A2 · 1A Hi!",
+    "parts": [
+      {
+        "title": "Роботи (jobs)",
+        "words": [
+          {
+            "en": "doctor",
+            "ua": "лікар",
+            "example": "My sister is a doctor in a big hospital."
+          },
+          {
+            "en": "nurse",
+            "ua": "медсестра / медбрат",
+            "example": "He works as a nurse at night."
+          },
+          {
+            "en": "actor",
+            "ua": "актор",
+            "example": "Sam is an actor and he works in a theatre."
+          },
+          {
+            "en": "police officer",
+            "ua": "поліцейський",
+            "example": "My uncle is a police officer."
+          },
+          {
+            "en": "shop assistant",
+            "ua": "продавець-консультант",
+            "example": "Susie works as a shop assistant in a ski shop."
+          },
+          {
+            "en": "engineer",
+            "ua": "інженер",
+            "example": "She's an engineer. She works for a big company."
+          },
+          {
+            "en": "lawyer",
+            "ua": "юрист",
+            "example": "My cousin is a lawyer in the city centre."
+          },
+          {
+            "en": "pilot",
+            "ua": "пілот",
+            "example": "On Saturdays he's a pilot and flies a small plane."
+          },
+          {
+            "en": "scientist",
+            "ua": "науковець",
+            "example": "A scientist works in a laboratory."
+          },
+          {
+            "en": "writer",
+            "ua": "письменник",
+            "example": "My favourite writer lives in London."
+          },
+          {
+            "en": "digital designer",
+            "ua": "цифровий дизайнер",
+            "example": "I'm a digital designer and I work from home."
+          },
+          {
+            "en": "retired",
+            "ua": "на пенсії",
+            "example": "My grandad is retired. He doesn't work now."
+          },
+          {
+            "en": "unemployed",
+            "ua": "безробітний",
+            "example": "I'm unemployed. I don't have a job at the moment."
+          }
+        ]
+      },
+      {
+        "title": "Слова-павутинки (word webs)",
+        "words": [
+          {
+            "en": "football player",
+            "ua": "футболіст",
+            "example": "He wants to be a football player."
+          },
+          {
+            "en": "hotel manager",
+            "ua": "менеджер готелю",
+            "example": "Xavier is a hotel manager."
+          },
+          {
+            "en": "bus driver",
+            "ua": "водій автобуса",
+            "example": "My dad is a bus driver."
+          },
+          {
+            "en": "taxi driver",
+            "ua": "таксист",
+            "example": "Maybe a taxi driver, not a train driver."
+          },
+          {
+            "en": "university student",
+            "ua": "студент університету",
+            "example": "I'm a university student. I study Law."
+          },
+          {
+            "en": "law student",
+            "ua": "студент-юрист",
+            "example": "My brother is a law student."
+          },
+          {
+            "en": "farm worker",
+            "ua": "працівник ферми",
+            "example": "A farm worker gets up very early."
+          }
+        ]
+      },
+      {
+        "title": "Знайомство (meeting people)",
+        "words": [
+          {
+            "en": "Nice to meet you",
+            "ua": "Приємно познайомитися",
+            "example": "Hi, I'm Anita. Nice to meet you."
+          },
+          {
+            "en": "How do you know each other",
+            "ua": "Звідки ви знаєте одне одного?",
+            "example": "How do you know each other? Our children go to the same school."
+          },
+          {
+            "en": "What do you do",
+            "ua": "Ким ти працюєш?",
+            "example": "What do you do? I'm a waiter."
+          },
+          {
+            "en": "work together",
+            "ua": "працювати разом",
+            "example": "Do you work with Pietro? Yes, we work together."
+          },
+          {
+            "en": "nationality",
+            "ua": "національність",
+            "example": "What's your nationality? I'm Ukrainian."
+          }
+        ]
+      }
+    ]
+  }
+  ,
+  {
+    "level": "A2",
+    "lesson": "1B",
+    "title": "A2 · 1B Same but different",
+    "parts": [
+      {
+        "title": "Дієслівні вирази (verb phrases)",
+        "words": [
+          {
+            "en": "work from home",
+            "ua": "працювати з дому",
+            "example": "I work from home, from my flat near the city centre."
+          },
+          {
+            "en": "work for a company",
+            "ua": "працювати в компанії",
+            "example": "Does she work for a company?"
+          },
+          {
+            "en": "get up early",
+            "ua": "рано вставати",
+            "example": "I get up early for video calls."
+          },
+          {
+            "en": "live alone",
+            "ua": "жити самому",
+            "example": "My grandma doesn't want to live alone."
+          },
+          {
+            "en": "live in a village",
+            "ua": "жити в селі",
+            "example": "I'd love to live in a village."
+          },
+          {
+            "en": "have a lot of money",
+            "ua": "мати багато грошей",
+            "example": "He doesn't have a lot of money."
+          },
+          {
+            "en": "study hard",
+            "ua": "старанно вчитися",
+            "example": "You need to study hard every day."
+          },
+          {
+            "en": "go out a lot",
+            "ua": "часто кудись ходити",
+            "example": "I go out a lot to local restaurants."
+          },
+          {
+            "en": "go to bed late",
+            "ua": "пізно лягати спати",
+            "example": "Students often go to bed late."
+          },
+          {
+            "en": "teach students",
+            "ua": "навчати студентів",
+            "example": "I teach students at a university."
+          },
+          {
+            "en": "play the guitar",
+            "ua": "грати на гітарі",
+            "example": "Can you play the guitar?"
+          },
+          {
+            "en": "play in a band",
+            "ua": "грати в гурті",
+            "example": "My brother wants to play in a band."
+          }
+        ]
+      },
+      {
+        "title": "Слова з тексту (twins)",
+        "words": [
+          {
+            "en": "twin",
+            "ua": "близнюк",
+            "example": "My twin brother and I are very different."
+          },
+          {
+            "en": "businessman",
+            "ua": "бізнесмен",
+            "example": "I'm the businessman in the family."
+          },
+          {
+            "en": "vegetarian",
+            "ua": "вегетаріанець",
+            "example": "Sam is a vegetarian and he cooks at home."
+          },
+          {
+            "en": "have in common",
+            "ua": "мати спільне",
+            "example": "What do they have in common?"
+          },
+          {
+            "en": "both",
+            "ua": "обидва",
+            "example": "We both like music."
+          },
+          {
+            "en": "each other",
+            "ua": "одне одного",
+            "example": "The brothers like each other."
+          },
+          {
+            "en": "crazy",
+            "ua": "божевільний",
+            "example": "I think his work is crazy."
+          },
+          {
+            "en": "prefer",
+            "ua": "надавати перевагу",
+            "example": "He likes jazz, but I prefer indie concerts."
+          }
+        ]
+      }
+    ]
+  }
+  ,
+  {
+    "level": "A2",
+    "lesson": "1C",
+    "title": "A2 · 1C Let's meet",
+    "parts": [
+      {
+        "title": "Почуття (adjectives for feelings)",
+        "words": [
+          {
+            "en": "all right",
+            "ua": "нормально, в порядку",
+            "example": "I'm all right, thanks. You?"
+          },
+          {
+            "en": "angry",
+            "ua": "злий, сердитий",
+            "example": "I'm really angry at my manager."
+          },
+          {
+            "en": "bored",
+            "ua": "якому нудно",
+            "example": "I'm bored. Do you want to do something today?"
+          },
+          {
+            "en": "hungry",
+            "ua": "голодний",
+            "example": "I'm really hungry. Let's have something to eat."
+          },
+          {
+            "en": "ill",
+            "ua": "хворий",
+            "example": "Greg is at the doctor's because he's ill."
+          },
+          {
+            "en": "relaxed",
+            "ua": "розслаблений",
+            "example": "I always feel relaxed after a hot bath."
+          },
+          {
+            "en": "thirsty",
+            "ua": "спраглий (хоче пити)",
+            "example": "Can I have some water? I'm thirsty."
+          },
+          {
+            "en": "tired",
+            "ua": "втомлений",
+            "example": "I feel really tired. What about tomorrow morning?"
+          }
+        ]
+      },
+      {
+        "title": "Часові вирази (time phrases)",
+        "words": [
+          {
+            "en": "at noon",
+            "ua": "опівдні",
+            "example": "Do we have a class today? Yes, it's at noon."
+          },
+          {
+            "en": "at the weekend",
+            "ua": "на вихідних",
+            "example": "Let's play football at the weekend."
+          },
+          {
+            "en": "on Saturday",
+            "ua": "у суботу",
+            "example": "Can we meet for a coffee on Saturday?"
+          },
+          {
+            "en": "this evening",
+            "ua": "сьогодні ввечері",
+            "example": "Can we do something this evening?"
+          },
+          {
+            "en": "next week",
+            "ua": "наступного тижня",
+            "example": "Do we have a class next week?"
+          },
+          {
+            "en": "tomorrow morning",
+            "ua": "завтра вранці",
+            "example": "I'm busy today. What about tomorrow morning?"
+          },
+          {
+            "en": "tonight",
+            "ua": "сьогодні ввечері / вночі",
+            "example": "I need to study for a test tonight."
+          }
+        ]
+      },
+      {
+        "title": "Пропозиції (suggestions)",
+        "words": [
+          {
+            "en": "Let's",
+            "ua": "Давай…",
+            "example": "Let's try that new café near me."
+          },
+          {
+            "en": "Can we",
+            "ua": "Можемо ми…?",
+            "example": "Can we meet for a coffee?"
+          },
+          {
+            "en": "Would you like to",
+            "ua": "Хочеш…?",
+            "example": "Would you like to see a film?"
+          },
+          {
+            "en": "How about",
+            "ua": "Як щодо…?",
+            "example": "What time? How about ten?"
+          },
+          {
+            "en": "What about",
+            "ua": "Як щодо…?",
+            "example": "Sorry, I'm busy. What about six o'clock?"
+          },
+          {
+            "en": "Sure, that's fine",
+            "ua": "Так, добре",
+            "example": "Sure, that's fine. See you there."
+          },
+          {
+            "en": "Another time",
+            "ua": "Іншим разом",
+            "example": "Sorry, I can't. Another time?"
+          },
+          {
+            "en": "I'd love to",
+            "ua": "Із задоволенням",
+            "example": "Would you like to play tennis? I'd love to!"
+          }
+        ]
+      }
+    ]
+  }
+  ,
+  {
+    "level": "A2",
+    "lesson": "1D",
+    "title": "A2 · 1D Family and friends",
+    "parts": [
+      {
+        "title": "Родина (family)",
+        "words": [
+          {
+            "en": "parents",
+            "ua": "батьки",
+            "example": "My parents' names are Daniel and Monica."
+          },
+          {
+            "en": "grandparents",
+            "ua": "бабуся й дідусь",
+            "example": "My grandparents live in a village."
+          },
+          {
+            "en": "grandmother",
+            "ua": "бабуся",
+            "example": "My grandmother is eighty years old."
+          },
+          {
+            "en": "grandfather",
+            "ua": "дідусь",
+            "example": "My grandfather is retired."
+          },
+          {
+            "en": "aunt",
+            "ua": "тітка",
+            "example": "Hanna is my father's sister, so she's my aunt."
+          },
+          {
+            "en": "uncle",
+            "ua": "дядько",
+            "example": "My uncle lives in Canada."
+          },
+          {
+            "en": "cousin",
+            "ua": "двоюрідний брат / сестра",
+            "example": "My cousin is my aunt's son."
+          },
+          {
+            "en": "nephew",
+            "ua": "племінник",
+            "example": "My sister's son is my nephew."
+          },
+          {
+            "en": "niece",
+            "ua": "племінниця",
+            "example": "My brother's daughter is my niece."
+          },
+          {
+            "en": "husband",
+            "ua": "чоловік (у шлюбі)",
+            "example": "Her husband's name is Marcel."
+          },
+          {
+            "en": "wife",
+            "ua": "дружина",
+            "example": "I'm married and my wife's name is Rachel."
+          },
+          {
+            "en": "kids",
+            "ua": "діти (розм.)",
+            "example": "My sister is married with two kids."
+          },
+          {
+            "en": "married",
+            "ua": "одружений, заміжня",
+            "example": "Marcella is married and has one child."
+          },
+          {
+            "en": "single",
+            "ua": "неодружений",
+            "example": "Greta is a lawyer and she's single."
+          },
+          {
+            "en": "only child",
+            "ua": "єдина дитина",
+            "example": "I don't have brothers or sisters. I'm an only child."
+          },
+          {
+            "en": "mother-in-law",
+            "ua": "свекруха / теща",
+            "example": "My mother-in-law cooks very well."
+          }
+        ]
+      },
+      {
+        "title": "Люди у твоєму житті",
+        "words": [
+          {
+            "en": "a good friend",
+            "ua": "хороший друг",
+            "example": "Arielle's a good friend. She's a doctor now."
+          },
+          {
+            "en": "a friend from work",
+            "ua": "друг з роботи",
+            "example": "Ellen is a friend from work."
+          },
+          {
+            "en": "manager",
+            "ua": "керівник",
+            "example": "Dan is my manager."
+          },
+          {
+            "en": "my age",
+            "ua": "мого віку",
+            "example": "How old is she? She's my age."
+          },
+          {
+            "en": "in a class together",
+            "ua": "в одному класі / групі",
+            "example": "We're in a class together."
+          },
+          {
+            "en": "originally from",
+            "ua": "родом з",
+            "example": "I'm originally from Poland, but I live in London."
+          }
+        ]
+      }
+    ]
+  }
 ];
 
 /* Ключ набору: «A2 6B» */
