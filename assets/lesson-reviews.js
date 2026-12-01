@@ -2689,6 +2689,154 @@ const LESSON_REVIEWS = [
       ]
     }
   }
+  ,
+  {
+    level: 'B1+',
+    lesson: '2C',
+    title: 'B1+ · 2C That\'s annoying!',
+    rules: [
+      {
+        title: 'Фрази: що мене дратує',
+        text: 'Після цих фраз часто йде **when + речення**.',
+        examples: [
+          '**I can\'t stand it / I can\'t bear it** *when people are late.*',
+          '**It really annoys me / It gets on my nerves** *when the bus doesn\'t come.*',
+          '**It bugs me / It drives me crazy (nuts, mad)** *when …* — розмовні.',
+          '**Don\'t get me started on** *people who never say thank you!*',
+          'Не забувай **it**: ❌ *I can\'t stand when …* → ✅ *I can\'t stand **it** when …*'
+        ]
+      },
+      {
+        title: 'Замість when: relative clause або -ing',
+        text: 'Можна одразу назвати людей чи дію.',
+        examples: [
+          '*Children **who** misbehave in restaurants really bug me.*',
+          '*I can\'t stand people **shortening** my name.*',
+          '*It gets on my nerves **— people talking** in the cinema.*'
+        ]
+      },
+      {
+        title: 'always / constantly / forever + continuous',
+        text: '**Present (або past) continuous** з **always, constantly, continually, forever** — про звичку, яка дратує.',
+        examples: [
+          '*You\'re **always losing** your keys!*',
+          '*My dad\'s **forever complaining** about the noise.*',
+          '*Our old car **was continually breaking** down.*',
+          'Іноді — позитивно: *Babies are so cute. They\'re **constantly laughing**!*'
+        ]
+      },
+      {
+        title: 'Як відреагувати',
+        text: 'Погодитися чи ні.',
+        examples: [
+          '**Згоден:** *Yes, so annoying! / Yes, that annoys me, too. / Yes, I hate that, too. / That gets on my nerves, too.*',
+          '**Не згоден:** *I don\'t mind that. / That doesn\'t bother me.*'
+        ]
+      }
+    ],
+    sections: [
+      {
+        title: 'Лексика: pet hates',
+        intro: 'Обери правильне слово.',
+        items: [
+          { type:'choice', q:'If you want to buy tickets, you\'ll need to ___ the queue over there.', options:['join','jump','lift'], answer:0, explain:'**join the queue** — стати в чергу.' },
+          { type:'choice', q:'It\'s so rude when people ___ the queue!', options:['join','jump','get'], answer:1, explain:'**jump the queue** — пролізти без черги.' },
+          { type:'choice', q:'Why do some people ___ litter in the park?', options:['drop','lift','behave'], answer:0, explain:'**drop litter**.' },
+          { type:'choice', q:'I hate it when people stand in the doorway and don\'t get out of my ___.', options:['road','way','path'], answer:1, explain:'**get out of the way**.' },
+          { type:'choice', q:'You need to get up earlier. You\'re always in a ___ in the morning.', options:['rush','problem','queue'], answer:0, explain:'**in a rush / in a hurry**.' },
+          { type:'choice', q:'So many people just ___ the public announcements.', options:['hear','ignore','reply'], answer:1, explain:'**ignore** — не звертати уваги.' },
+          { type:'choice', q:'The children behaved really ___ at the party — I was proud of them.', options:['well','rude','good'], answer:0, explain:'**behave well / badly** — прислівник.' },
+          { type:'choice', q:'Max is always ___ with someone on the phone. So loud!', options:['annoying','arguing','reacting'], answer:1, explain:'**argue with someone**.' },
+          { type:'choice', q:'Someone fell over, but nobody ___ to the situation.', options:['reacted','replied','ignored'], answer:0, explain:'**react to a situation**.' }
+        ]
+      },
+      {
+        title: 'Лексика: впиши слово',
+        intro: 'Слова: hurry, way, jump, badly, react, rude.',
+        items: [
+          { type:'gap', q:'I hate it when I\'m in a ___ and people walk really slowly.', hint:'1 слово', answer:['hurry'], explain:'**in a hurry**.' },
+          { type:'gap', q:'Tourists with selfie sticks always get in the ___.', hint:'1 слово', answer:['way'], explain:'**get in the way**.' },
+          { type:'gap', q:'It bugs me when people ___ the queue at the bus stop.', hint:'1 слово', answer:['jump'], explain:'**jump the queue**.' },
+          { type:'gap', q:'I can\'t stand it when children behave ___ in restaurants.', hint:'1 слово', answer:['badly'], explain:'**behave badly**.' },
+          { type:'gap', q:'… and their parents don\'t ___ at all!', hint:'1 слово', answer:['react'], explain:'**react** — реагувати.' },
+          { type:'gap', q:'Talking on the phone during a film is so ___.', hint:'грубо', answer:['rude'], explain:'**rude**.' }
+        ]
+      },
+      {
+        title: 'Фрази: що мене дратує',
+        intro: 'Обери правильний варіант.',
+        items: [
+          { type:'choice', q:'I can\'t ___ it when people eat with their mouths open.', options:['stand','annoy','mind'], answer:0, explain:'**I can\'t stand it when …**' },
+          { type:'choice', q:'It really gets ___ my nerves.', options:['in','on','at'], answer:1, explain:'**get on my nerves**.' },
+          { type:'choice', q:'Loud phone calls on the bus ___ me crazy!', options:['make','drive','get'], answer:1, explain:'**drive me crazy**.' },
+          { type:'choice', q:'And don\'t get me ___ on people who leave dirty dishes!', options:['started','starting','start'], answer:0, explain:'**Don\'t get me started on …**' },
+          { type:'choice', q:'— People who chew gum loudly! — Yes, ___ annoying!', options:['so','such','too'], answer:0, explain:'**So annoying!**' },
+          { type:'choice', q:'— Noisy neighbours? — Oh, that doesn\'t ___ me.', options:['bother','mind','stand'], answer:0, explain:'**That doesn\'t bother me.**' },
+          { type:'choice', q:'Which sentence is correct?', options:['I can\'t bear when the train is late.','I can\'t bear it when the train is late.'], answer:1, explain:'Потрібне **it**.' },
+          { type:'choice', q:'Which is informal?', options:['It really annoys me.','It bugs me.'], answer:1, explain:'**It bugs me / It drives me nuts** — розмовні.' }
+        ]
+      },
+      {
+        title: 'Граматика: always / constantly / forever',
+        intro: 'Обери форму, яка показує роздратування.',
+        items: [
+          { type:'choice', q:'My flatmate ___ his dirty dishes in the sink!', options:['always leaves','is always leaving'], answer:1, explain:'Дратує → **is always leaving**.' },
+          { type:'choice', q:'You ___ my charger without asking!', options:['are constantly taking','constantly take are'], answer:0, explain:'**are constantly taking**.' },
+          { type:'choice', q:'My old laptop ___ down. I was so happy to get a new one.', options:['was continually breaking','is continually breaking'], answer:0, explain:'Минуле → **was continually breaking**.' },
+          { type:'choice', q:'Oh no, I\'ve lost my earring again! I\'m ___ that.', options:['usually doing','always doing'], answer:1, explain:'**always** + continuous (не usually).' },
+          { type:'choice', q:'This light ___. It\'s so annoying!', options:['is constantly buzzing','constantly is buzz'], answer:0, explain:'**is constantly buzzing**.' }
+        ]
+      },
+      {
+        title: 'Граматика: виправ помилку',
+        intro: 'Напиши правильне слово.',
+        items: [
+          { type:'gap', q:'It gets ___ nerves when people play loud music. (виправ: It gets my nerves)', hint:'2 слова', answer:['on my'], explain:'**gets on my nerves**.' },
+          { type:'gap', q:'The guy next door is continually ___ along to his favourite songs.', hint:'sing', answer:['singing'], explain:'**is continually singing**.' },
+          { type:'gap', q:'This noise ___ me mad. (не is drives)', hint:'drive', answer:['drives'], explain:'**drives me mad**.' },
+          { type:'gap', q:'— It\'s constantly buzzing. — It doesn\'t ___ me. I\'ve stopped noticing.', hint:'1 слово', answer:['bother'], explain:'**It doesn\'t bother me.**' },
+          { type:'gap', q:'My brother is ___ complaining about his job.', hint:'вічно', answer:['forever','always','constantly'], explain:'**forever / always / constantly**.' },
+          { type:'gap', q:'And don\'t ___ me started on broken zips!', hint:'1 слово', answer:['get'], explain:'**Don\'t get me started on …**' }
+        ]
+      },
+      {
+        title: 'Діалог: доповни',
+        intro: 'Слова: bear, bugs, checking, crazy, forever, it, nerves, so.',
+        items: [
+          { type:'gap', q:'A: I can\'t ___ it when I\'m with a friend and they keep looking at their phone.', hint:'1 слово', answer:['bear','stand'], explain:'**I can\'t bear it when …**' },
+          { type:'gap', q:'B: Yes, it really ___ me, too.', hint:'1 слово', answer:['bugs','annoys'], explain:'**It bugs me**.' },
+          { type:'gap', q:'B: Last night my friend was constantly ___ her messages.', hint:'1 слово', answer:['checking'], explain:'**was constantly checking**.' },
+          { type:'gap', q:'A: That\'s ___ annoying!', hint:'1 слово', answer:['so'], explain:'**So annoying!**' },
+          { type:'gap', q:'A: And it drives me ___ when people photograph their food at dinner.', hint:'1 слово', answer:['crazy','mad','nuts'], explain:'**drives me crazy**.' },
+          { type:'gap', q:'B: My friend\'s ___ posting photos of her meals.', hint:'вічно', answer:['forever','always','constantly'], explain:'**She\'s forever posting …**' },
+          { type:'gap', q:'B: It really gets on my ___!', hint:'1 слово', answer:['nerves'], explain:'**gets on my nerves**.' },
+          { type:'gap', q:'A: I can\'t stand ___, either.', hint:'1 слово', answer:['it','that'], explain:'**I can\'t stand it**.' }
+        ]
+      }
+    ],
+    speaking: {
+      intro: 'Відповідай уголос, 1–2 хвилини на питання. Вживай фрази з уроку й always / constantly / forever + -ing.',
+      questions: [
+        'What\'s your biggest pet hate about people\'s behaviour in public?',
+        'What annoys you about people on public transport?',
+        'Talk about three things that annoy you on social media.',
+        'What gets on your nerves in a cinema or a restaurant?',
+        'Have you ever had a neighbour or flatmate who was always doing something annoying? What was it?',
+        'What annoys you on online video calls?',
+        'What bad habits do you have that might annoy other people?',
+        'Which "pet hates" don\'t bother you at all? Why not?'
+      ],
+      phrases: [
+        'I can\'t stand it when …',
+        'It really gets on my nerves when …',
+        'It drives me crazy when …',
+        'Don\'t get me started on …!',
+        'He\'s always / forever …ing …',
+        'Yes, so annoying! / That annoys me, too.',
+        'I don\'t mind that. / That doesn\'t bother me.'
+      ]
+    }
+  }
 ];
 
 /* Знайти повторення за назвою уроку: «B2 Lesson 1B», «B2 1B», «1B». */

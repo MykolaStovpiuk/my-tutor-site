@@ -1009,6 +1009,51 @@ const WORD_SETS = [
       }
     ]
   }
+  ,
+  {
+    level: 'B1+',
+    lesson: '2C',
+    title: 'B1+ · 2C That\'s annoying!',
+    parts: [
+      {
+        title: 'Pet hates: поведінка на людях',
+        words: [
+          { en: 'pet hate', ua: 'те, що найбільше дратує', example: 'My biggest pet hate is people who are always late.' },
+          { en: 'in a hurry', ua: 'поспішати, у поспіху', example: 'Sorry, I can\'t talk — I\'m in a hurry.' },
+          { en: 'in a rush', ua: 'поспішати, у метушні', example: 'I\'m always in a rush in the morning.' },
+          { en: 'get in the way', ua: 'заважати, ставати на заваді', example: 'Tourists with huge suitcases always get in the way.' },
+          { en: 'get out of the way', ua: 'відійти, звільнити дорогу', example: 'Please get out of the way — I need to pass!' },
+          { en: 'public announcements', ua: 'оголошення (на вокзалі, в аеропорту)', example: 'I can never understand public announcements at the station.' },
+          { en: 'ignore', ua: 'ігнорувати', example: 'Some people ignore the cashier and talk on the phone.' },
+          { en: 'jump the queue', ua: 'пролізти без черги', example: 'It drives me mad when people jump the queue.' },
+          { en: 'join the queue', ua: 'стати в чергу', example: 'If you want tickets, join the queue over there.' },
+          { en: 'drop litter', ua: 'кидати сміття на землю', example: 'Why do people drop litter right next to a bin?' },
+          { en: 'behave badly', ua: 'погано поводитися', example: 'The kids behave badly and their parents do nothing.' },
+          { en: 'react to', ua: 'реагувати на', example: 'Nobody seemed to react to the situation.' },
+          { en: 'respond to', ua: 'реагувати, відповідати на', example: 'She always tries to respond to problems calmly.' },
+          { en: 'argue with', ua: 'сперечатися з', example: 'He loves to argue with people on the internet.' },
+          { en: 'rude', ua: 'грубий, неввічливий', example: 'It\'s rude to look at your phone when someone is talking to you.' }
+        ]
+      },
+      {
+        title: 'Як сказати, що тебе дратує',
+        words: [
+          { en: 'I can\'t stand', ua: 'терпіти не можу', example: 'I can\'t stand it when people chew loudly.' },
+          { en: 'I can\'t bear', ua: 'не виношу', example: 'I can\'t bear it when the train is late.' },
+          { en: 'annoys me', ua: 'мене дратує', example: 'It really annoys me when people don\'t say thank you.' },
+          { en: 'gets on my nerves', ua: 'діє мені на нерви', example: 'Loud music late at night gets on my nerves.' },
+          { en: 'bugs me', ua: 'бісить мене (розм.)', example: 'It bugs me when people don\'t reply to messages.' },
+          { en: 'drives me crazy', ua: 'зводить мене з розуму', example: 'My neighbour\'s barking dog drives me crazy.' },
+          { en: 'don\'t get me started on', ua: 'краще не починай про … (мені є що сказати)', example: 'And don\'t get me started on people who talk in the cinema!' },
+          { en: 'so annoying', ua: 'так дратує!', example: 'Yes, that\'s so annoying!' },
+          { en: 'I don\'t mind', ua: 'я не проти, мене це не турбує', example: 'I don\'t mind waiting a few minutes.' },
+          { en: 'doesn\'t bother me', ua: 'мене не турбує', example: 'Noise in the office doesn\'t bother me.' },
+          { en: 'constantly', ua: 'постійно', example: 'He\'s constantly checking his phone.' },
+          { en: 'forever', ua: 'вічно (про дратівливу звичку)', example: 'My brother is forever borrowing my clothes.' }
+        ]
+      }
+    ]
+  }
 ];
 
 /* Ключ набору: «A2 6B» */
