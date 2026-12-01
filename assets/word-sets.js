@@ -1107,6 +1107,809 @@ const WORD_SETS = [
       }
     ]
   }
+  ,
+  {
+    "level": "B1",
+    "lesson": "1A",
+    "title": "B1 · 1A Who are you?",
+    "parts": [
+      {
+        "title": "Люди та стосунки",
+        "words": [
+          {
+            "en": "teammates",
+            "ua": "товариші по команді",
+            "example": "I get on well with my teammates."
+          },
+          {
+            "en": "colleagues",
+            "ua": "колеги",
+            "example": "I'm friendly with most of my colleagues."
+          },
+          {
+            "en": "manager",
+            "ua": "керівник",
+            "example": "I have a really good manager."
+          },
+          {
+            "en": "partner",
+            "ua": "партнер, кохана людина",
+            "example": "I would say my partner is my best friend."
+          },
+          {
+            "en": "close friends",
+            "ua": "близькі друзі",
+            "example": "I have a group of close friends."
+          },
+          {
+            "en": "grandparents",
+            "ua": "бабуся й дідусь",
+            "example": "My grandparents were very important to me."
+          },
+          {
+            "en": "get on well with",
+            "ua": "добре ладнати з",
+            "example": "I get on well with my teammates."
+          },
+          {
+            "en": "look up to",
+            "ua": "поважати, рівнятися на",
+            "example": "I look up to my manager."
+          },
+          {
+            "en": "stay in touch with",
+            "ua": "підтримувати зв'язок з",
+            "example": "I like to stay in touch with my parents by video call."
+          },
+          {
+            "en": "takes after",
+            "ua": "схожий на (батьків, родичів)",
+            "example": "My daughter takes after my mother."
+          }
+        ]
+      },
+      {
+        "title": "Риси характеру",
+        "words": [
+          {
+            "en": "easy-going",
+            "ua": "невимушений, спокійний",
+            "example": "My parents are pretty easy-going and relaxed."
+          },
+          {
+            "en": "generous",
+            "ua": "щедрий",
+            "example": "It's very generous of him to donate so much money."
+          },
+          {
+            "en": "rude",
+            "ua": "грубий",
+            "example": "Jack never says please or thank you. He's so rude!"
+          },
+          {
+            "en": "serious",
+            "ua": "серйозний",
+            "example": "My dad is a very serious man. He doesn't joke very much."
+          },
+          {
+            "en": "crazy",
+            "ua": "божевільний, шалений",
+            "example": "My parents thought I was crazy when I told them my plans."
+          },
+          {
+            "en": "patient",
+            "ua": "терплячий",
+            "example": "I'm not very patient. I hate waiting for things."
+          },
+          {
+            "en": "polite",
+            "ua": "ввічливий",
+            "example": "It isn't very polite to leave without saying thank you."
+          },
+          {
+            "en": "tidy",
+            "ua": "охайний",
+            "example": "My brother is really messy and I'm very tidy."
+          },
+          {
+            "en": "helpful",
+            "ua": "готовий допомогти",
+            "example": "The teacher was very helpful and gave me good advice."
+          },
+          {
+            "en": "noisy",
+            "ua": "галасливий",
+            "example": "My neighbours are too noisy."
+          },
+          {
+            "en": "kind",
+            "ua": "добрий",
+            "example": "She is such a kind lady."
+          },
+          {
+            "en": "bossy",
+            "ua": "владний, командир",
+            "example": "My sister is really bossy. She's always telling me what to do!"
+          },
+          {
+            "en": "funny",
+            "ua": "смішний, кумедний",
+            "example": "I laugh so much with Tom — he's really funny."
+          },
+          {
+            "en": "reliable",
+            "ua": "надійний",
+            "example": "If I ask Chloe to do the job, she will do it well. She's very reliable."
+          },
+          {
+            "en": "cheerful",
+            "ua": "життєрадісний",
+            "example": "She's always cheerful."
+          },
+          {
+            "en": "hard-working",
+            "ua": "працьовитий",
+            "example": "They are hard-working and very reliable."
+          }
+        ]
+      },
+      {
+        "title": "Частотність",
+        "words": [
+          {
+            "en": "hardly ever",
+            "ua": "майже ніколи",
+            "example": "I hardly ever eat out in a restaurant."
+          },
+          {
+            "en": "occasionally",
+            "ua": "іноді, зрідка",
+            "example": "I occasionally see my aunt."
+          },
+          {
+            "en": "once in a while",
+            "ua": "час від часу",
+            "example": "Once in a while he sends flowers."
+          },
+          {
+            "en": "nowadays",
+            "ua": "нині, сьогодні",
+            "example": "Nowadays I work from home."
+          }
+        ]
+      }
+    ]
+  }
+  ,
+  {
+    "level": "B1",
+    "lesson": "1B",
+    "title": "B1 · 1B Good people",
+    "parts": [
+      {
+        "title": "Професії",
+        "words": [
+          {
+            "en": "financial consultant",
+            "ua": "фінансовий консультант",
+            "example": "I'd like to be a financial consultant because they earn a good salary."
+          },
+          {
+            "en": "assistant",
+            "ua": "помічник, асистент",
+            "example": "She works as an assistant in a big company."
+          },
+          {
+            "en": "journalist",
+            "ua": "журналіст",
+            "example": "My brother is a journalist."
+          },
+          {
+            "en": "mechanic",
+            "ua": "механік",
+            "example": "The mechanic helped to repair my car."
+          },
+          {
+            "en": "musician",
+            "ua": "музикант",
+            "example": "He's a musician and plays in a band."
+          },
+          {
+            "en": "plumber",
+            "ua": "сантехнік",
+            "example": "We called a plumber to fix the shower."
+          },
+          {
+            "en": "chef",
+            "ua": "шеф-кухар",
+            "example": "A chef is responsible for planning the menu."
+          },
+          {
+            "en": "gardener",
+            "ua": "садівник",
+            "example": "The gardener looks after the park."
+          }
+        ]
+      },
+      {
+        "title": "Робота",
+        "words": [
+          {
+            "en": "part-time",
+            "ua": "неповний робочий день",
+            "example": "I have a part-time job in a supermarket."
+          },
+          {
+            "en": "full-time",
+            "ua": "повний робочий день",
+            "example": "It's a full-time job."
+          },
+          {
+            "en": "career",
+            "ua": "кар'єра",
+            "example": "I'd like a career as a banker one day."
+          },
+          {
+            "en": "wages",
+            "ua": "заробітна плата (тижнева)",
+            "example": "The wages are good."
+          },
+          {
+            "en": "salary",
+            "ua": "зарплата (місячна, річна)",
+            "example": "They earn a good salary."
+          },
+          {
+            "en": "run",
+            "ua": "керувати (компанією)",
+            "example": "I run a small company that makes furniture."
+          },
+          {
+            "en": "responsible for",
+            "ua": "відповідальний за",
+            "example": "I'm responsible for the designs."
+          },
+          {
+            "en": "out of work",
+            "ua": "без роботи",
+            "example": "Unfortunately, I'm out of work at the moment."
+          },
+          {
+            "en": "profession",
+            "ua": "професія",
+            "example": "Singing is a very difficult profession."
+          },
+          {
+            "en": "qualifications",
+            "ua": "кваліфікація, документи про освіту",
+            "example": "I have no qualifications because I left school early."
+          },
+          {
+            "en": "volunteer",
+            "ua": "волонтер; працювати волонтером",
+            "example": "I volunteer at a shelter for homeless people."
+          }
+        ]
+      },
+      {
+        "title": "Слова з тексту",
+        "words": [
+          {
+            "en": "kindness",
+            "ua": "доброта",
+            "example": "There is no money involved, only kindness."
+          },
+          {
+            "en": "income",
+            "ua": "дохід",
+            "example": "A lot of people in the city have low incomes."
+          },
+          {
+            "en": "catch on",
+            "ua": "стати популярним",
+            "example": "She hopes to see her idea catch on all over Australia."
+          },
+          {
+            "en": "make sure",
+            "ua": "переконатися, подбати",
+            "example": "She wants to make sure they always leave with a smile."
+          },
+          {
+            "en": "give away",
+            "ua": "віддавати безкоштовно",
+            "example": "She decided to give away the extra vegetables."
+          }
+        ]
+      }
+    ]
+  }
+  ,
+  {
+    "level": "B1",
+    "lesson": "2A",
+    "title": "B1 · 2A Personal stories",
+    "parts": [
+      {
+        "title": "Почуття: -ed / -ing",
+        "words": [
+          {
+            "en": "bored",
+            "ua": "якому нудно",
+            "example": "We were bored, so we went into the garage."
+          },
+          {
+            "en": "boring",
+            "ua": "нудний",
+            "example": "The film was really boring."
+          },
+          {
+            "en": "excited",
+            "ua": "схвильований (радісно)",
+            "example": "We were really excited when we found all the paints."
+          },
+          {
+            "en": "exciting",
+            "ua": "захопливий",
+            "example": "It was an exciting journey."
+          },
+          {
+            "en": "embarrassing",
+            "ua": "незручний, соромний",
+            "example": "He found it a bit embarrassing."
+          },
+          {
+            "en": "embarrassed",
+            "ua": "якому соромно",
+            "example": "I felt so embarrassed!"
+          },
+          {
+            "en": "annoyed",
+            "ua": "роздратований",
+            "example": "Your dad is going to be really annoyed!"
+          },
+          {
+            "en": "annoying",
+            "ua": "дратівливий",
+            "example": "What sorts of things do you find annoying?"
+          },
+          {
+            "en": "frightened",
+            "ua": "наляканий",
+            "example": "My sister and I were frightened."
+          },
+          {
+            "en": "surprised",
+            "ua": "здивований",
+            "example": "I'm surprised you chose blue."
+          },
+          {
+            "en": "amazing",
+            "ua": "дивовижний",
+            "example": "It's amazing that he was so calm."
+          },
+          {
+            "en": "disappointed",
+            "ua": "розчарований",
+            "example": "He was probably disappointed with us."
+          }
+        ]
+      },
+      {
+        "title": "Інші почуття",
+        "words": [
+          {
+            "en": "calm",
+            "ua": "спокійний",
+            "example": "By Sunday evening I felt very calm."
+          },
+          {
+            "en": "exhausted",
+            "ua": "виснажений",
+            "example": "I was exhausted after the long journey."
+          },
+          {
+            "en": "jealous",
+            "ua": "заздрісний, ревнивий",
+            "example": "He's probably just jealous of your success."
+          },
+          {
+            "en": "nervous",
+            "ua": "схвильований, нервовий",
+            "example": "She was so nervous about her exams that she couldn't sleep."
+          },
+          {
+            "en": "proud",
+            "ua": "гордий",
+            "example": "I'm so proud of you!"
+          },
+          {
+            "en": "silly",
+            "ua": "дурнуватий, легковажний",
+            "example": "He can be very silly sometimes."
+          },
+          {
+            "en": "sleepy",
+            "ua": "сонний",
+            "example": "I got up early, so I'm feeling a bit sleepy."
+          },
+          {
+            "en": "terrified",
+            "ua": "нажаханий",
+            "example": "I'm always terrified when I'm in the car with him!"
+          },
+          {
+            "en": "upset",
+            "ua": "засмучений",
+            "example": "Tim is upset because his team lost."
+          },
+          {
+            "en": "worried",
+            "ua": "стурбований",
+            "example": "She is very worried about her exam results."
+          },
+          {
+            "en": "in love",
+            "ua": "закоханий",
+            "example": "They are very much in love with each other."
+          }
+        ]
+      },
+      {
+        "title": "Слова для історії",
+        "words": [
+          {
+            "en": "At first",
+            "ua": "спочатку",
+            "example": "At first, I decided to visit one of the small islands."
+          },
+          {
+            "en": "One day",
+            "ua": "одного дня",
+            "example": "One day, I decided to visit a small island."
+          },
+          {
+            "en": "As soon as",
+            "ua": "щойно, як тільки",
+            "example": "As soon as we arrived, the driver left me on the beach."
+          },
+          {
+            "en": "While",
+            "ua": "поки, у той час як",
+            "example": "While I was walking around, I got lost."
+          },
+          {
+            "en": "By the time",
+            "ua": "на той час, коли",
+            "example": "By the time I found the right place, the driver had already left."
+          },
+          {
+            "en": "After that",
+            "ua": "після цього",
+            "example": "After that, I tried to call his mobile."
+          },
+          {
+            "en": "In the end",
+            "ua": "зрештою",
+            "example": "In the end, I was saved by a passing boat."
+          }
+        ]
+      }
+    ]
+  }
+  ,
+  {
+    "level": "B1",
+    "lesson": "2B",
+    "title": "B1 · 2B Films and stories",
+    "parts": [
+      {
+        "title": "Історії",
+        "words": [
+          {
+            "en": "plot",
+            "ua": "сюжет",
+            "example": "The plot is exciting from start to finish."
+          },
+          {
+            "en": "characters",
+            "ua": "персонажі",
+            "example": "I liked all the characters."
+          },
+          {
+            "en": "hero",
+            "ua": "головний герой",
+            "example": "The hero saves the city at the end."
+          },
+          {
+            "en": "ending",
+            "ua": "кінцівка",
+            "example": "I love a happy ending."
+          },
+          {
+            "en": "storyteller",
+            "ua": "оповідач",
+            "example": "My grandfather was a great storyteller."
+          },
+          {
+            "en": "fairytales",
+            "ua": "казки",
+            "example": "My grandmother read me fairytales every night."
+          },
+          {
+            "en": "performances",
+            "ua": "гра акторів, виступи",
+            "example": "The actors' performances were amazing."
+          },
+          {
+            "en": "TV shows",
+            "ua": "телешоу, серіали",
+            "example": "We watch a lot of TV shows at the weekend."
+          }
+        ]
+      },
+      {
+        "title": "Жанри фільмів",
+        "words": [
+          {
+            "en": "documentary",
+            "ua": "документальний фільм",
+            "example": "A documentary tells a true story."
+          },
+          {
+            "en": "comedy",
+            "ua": "комедія",
+            "example": "A comedy has jokes and makes us laugh."
+          },
+          {
+            "en": "horror film",
+            "ua": "фільм жахів",
+            "example": "A horror film is frightening."
+          },
+          {
+            "en": "adventure film",
+            "ua": "пригодницький фільм",
+            "example": "An adventure film often has heroes who travel."
+          },
+          {
+            "en": "drama",
+            "ua": "драма",
+            "example": "A drama is a serious film with realistic characters."
+          },
+          {
+            "en": "action film",
+            "ua": "бойовик",
+            "example": "An action film usually has fights, escapes and chases."
+          },
+          {
+            "en": "romantic comedy",
+            "ua": "романтична комедія",
+            "example": "A romantic comedy is a funny film about people falling in love."
+          },
+          {
+            "en": "mystery",
+            "ua": "детектив, містика",
+            "example": "A mystery has a big secret or a problem to solve."
+          },
+          {
+            "en": "biopic",
+            "ua": "фільм-біографія",
+            "example": "A biopic tells the true story of a famous person."
+          },
+          {
+            "en": "animation",
+            "ua": "мультфільм",
+            "example": "An animation is often for children."
+          }
+        ]
+      }
+    ]
+  }
+  ,
+  {
+    "level": "B1",
+    "lesson": "2C",
+    "title": "B1 · 2C Sorry I'm late",
+    "parts": [
+      {
+        "title": "Вибачення",
+        "words": [
+          {
+            "en": "Sorry to keep you waiting",
+            "ua": "вибач, що змусив чекати",
+            "example": "Sorry to keep you waiting! My train was delayed."
+          },
+          {
+            "en": "I apologise",
+            "ua": "перепрошую (офіційно)",
+            "example": "I apologise. It was our fault."
+          },
+          {
+            "en": "delayed",
+            "ua": "затриманий",
+            "example": "My train was delayed by thirty minutes."
+          },
+          {
+            "en": "cancelled",
+            "ua": "скасований",
+            "example": "My flight got cancelled."
+          },
+          {
+            "en": "fault",
+            "ua": "провина",
+            "example": "It was my fault."
+          },
+          {
+            "en": "as soon as possible",
+            "ua": "якнайшвидше",
+            "example": "I'll be there as soon as possible."
+          },
+          {
+            "en": "call you back",
+            "ua": "передзвонити",
+            "example": "I'll call you back."
+          },
+          {
+            "en": "Never mind",
+            "ua": "нічого страшного",
+            "example": "Never mind. You can come to the next one."
+          },
+          {
+            "en": "Don't worry",
+            "ua": "не хвилюйся",
+            "example": "Don't worry. Is everything OK?"
+          }
+        ]
+      },
+      {
+        "title": "Get і make",
+        "words": [
+          {
+            "en": "get lost",
+            "ua": "заблукати",
+            "example": "Sorry, I didn't want to get lost, but I did!"
+          },
+          {
+            "en": "get held up",
+            "ua": "затриматися",
+            "example": "I didn't want to get held up at work, but I did."
+          },
+          {
+            "en": "get off",
+            "ua": "виходити (з транспорту)",
+            "example": "Remember to get off at the next bus stop."
+          },
+          {
+            "en": "got the date wrong",
+            "ua": "переплутав дату",
+            "example": "I got the date wrong. I thought the party was next week."
+          },
+          {
+            "en": "make a mistake",
+            "ua": "зробити помилку",
+            "example": "Everybody can make a mistake with the time."
+          },
+          {
+            "en": "make a call",
+            "ua": "зателефонувати",
+            "example": "I need to make a call to my boss."
+          },
+          {
+            "en": "make plans",
+            "ua": "будувати плани",
+            "example": "Let's make plans for the weekend."
+          },
+          {
+            "en": "make a mess",
+            "ua": "влаштувати безлад",
+            "example": "Please don't make a mess in the kitchen."
+          }
+        ]
+      }
+    ]
+  }
+  ,
+  {
+    "level": "B1",
+    "lesson": "2D",
+    "title": "B1 · 2D Places then and now",
+    "parts": [
+      {
+        "title": "Прийменники часу",
+        "words": [
+          {
+            "en": "before",
+            "ua": "перед, до",
+            "example": "We need to be there before 6 p.m."
+          },
+          {
+            "en": "after",
+            "ua": "після",
+            "example": "After breakfast, she left for school."
+          },
+          {
+            "en": "during",
+            "ua": "протягом, під час",
+            "example": "The changes happened during the 1950s."
+          },
+          {
+            "en": "until",
+            "ua": "до (якогось моменту)",
+            "example": "She worked there until 2004."
+          },
+          {
+            "en": "between",
+            "ua": "між",
+            "example": "They lived in New York between 2005 and 2008."
+          },
+          {
+            "en": "in",
+            "ua": "у (місяць, рік, сезон; через)",
+            "example": "I'll see you in ten minutes."
+          },
+          {
+            "en": "at",
+            "ua": "о (час); на (вихідних)",
+            "example": "Let's go there at the weekend."
+          },
+          {
+            "en": "on",
+            "ua": "у (день, дата)",
+            "example": "My birthday is on 12 July."
+          }
+        ]
+      },
+      {
+        "title": "Розповідь про місце",
+        "words": [
+          {
+            "en": "well known for",
+            "ua": "відомий завдяки",
+            "example": "Cornwall is well known for its beaches and surfing."
+          },
+          {
+            "en": "has changed a lot",
+            "ua": "дуже змінився",
+            "example": "The city has changed a lot."
+          },
+          {
+            "en": "atmosphere",
+            "ua": "атмосфера",
+            "example": "It has a wonderful atmosphere."
+          },
+          {
+            "en": "has a lot to offer",
+            "ua": "може багато запропонувати",
+            "example": "The city has a lot to offer."
+          },
+          {
+            "en": "explore",
+            "ua": "досліджувати",
+            "example": "There are lots of places you can explore."
+          },
+          {
+            "en": "Nowadays",
+            "ua": "нині",
+            "example": "Nowadays, Cornwall is one of the most popular destinations."
+          },
+          {
+            "en": "recommend",
+            "ua": "рекомендувати",
+            "example": "I really recommend it for families."
+          },
+          {
+            "en": "tourist destinations",
+            "ua": "туристичні місця",
+            "example": "It's one of the most popular tourist destinations in the UK."
+          },
+          {
+            "en": "in advance",
+            "ua": "заздалегідь",
+            "example": "You have to book months in advance."
+          }
+        ]
+      }
+    ]
+  }
 ];
 
 /* Ключ набору: «A2 6B» */

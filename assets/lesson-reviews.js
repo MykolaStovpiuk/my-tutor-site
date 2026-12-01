@@ -2978,6 +2978,2653 @@ const LESSON_REVIEWS = [
       ]
     }
   }
+  ,
+  {
+    "level": "B1",
+    "lesson": "1A",
+    "title": "B1 · 1A Who are you?",
+    "rules": [
+      {
+        "title": "Present simple",
+        "text": "Факти, загальні істини, звички та розпорядок.",
+        "examples": [
+          "*My parents **live** back home in Poland.*",
+          "*We **usually cook** together in the evening.*",
+          "*She **doesn't work** at weekends.*"
+        ]
+      },
+      {
+        "title": "Present continuous",
+        "text": "Дія **зараз** або **тимчасова** ситуація навколо теперішнього часу: now, at the moment, currently, this month.",
+        "examples": [
+          "*I**'m studying** design and I love it!*",
+          "*I**'m living** with a few people from my course **at the moment**.*",
+          "***Are** you **living** with your parents at the moment?*"
+        ]
+      },
+      {
+        "title": "State verbs",
+        "text": "Дієслова стану (думки, почуття, відчуття) зазвичай **не вживаються** в continuous: be, believe, belong, forget, hate, know, like, love, mean, need, prefer, remember, seem, understand.",
+        "examples": [
+          "*I **know** the answer.* (не *I'm knowing*)",
+          "*She **loves** her job.* (не *She's loving*)",
+          "*Do you **understand**?*"
+        ]
+      },
+      {
+        "title": "Прислівники частотності",
+        "text": "always, usually, often, sometimes, occasionally, rarely, hardly ever, never. Стоять **перед основним дієсловом**, але **після be**. Вирази (every day, once in a while, twice a week) — на початку або в кінці речення.",
+        "examples": [
+          "*I **often** study in the evenings.*",
+          "*I'm **not usually** late.*",
+          "*We work together **every day**.*",
+          "***Once in a while** he sends flowers.*"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "title": "Граматика: present simple чи continuous?",
+        "intro": "Обери правильну форму.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "___ with your parents at the moment?",
+            "options": [
+              "Are you living",
+              "Do you live"
+            ],
+            "answer": 0,
+            "explain": "Тимчасово, at the moment → **Are you living**."
+          },
+          {
+            "type": "choice",
+            "q": "___ how to cook?",
+            "options": [
+              "Does your partner know",
+              "Is your partner knowing"
+            ],
+            "answer": 0,
+            "explain": "**know** — state verb, без -ing."
+          },
+          {
+            "type": "choice",
+            "q": "What song ___ to? I've never heard it before.",
+            "options": [
+              "are you listening",
+              "do you listen"
+            ],
+            "answer": 0,
+            "explain": "Зараз → **are you listening**."
+          },
+          {
+            "type": "choice",
+            "q": "How often ___ your family?",
+            "options": [
+              "do you see",
+              "are you seeing"
+            ],
+            "answer": 0,
+            "explain": "Як часто → звичка → **do you see**."
+          },
+          {
+            "type": "choice",
+            "q": "This month I ___ to finish this new project.",
+            "options": [
+              "'m trying",
+              "try"
+            ],
+            "answer": 0,
+            "explain": "this month — тимчасово → **'m trying**."
+          },
+          {
+            "type": "choice",
+            "q": "When we go to Rome, we usually ___ with my sister.",
+            "options": [
+              "stay",
+              "are staying"
+            ],
+            "answer": 0,
+            "explain": "usually → звичка → **stay**."
+          },
+          {
+            "type": "choice",
+            "q": "I ___ what you mean.",
+            "options": [
+              "understand",
+              "'m understanding"
+            ],
+            "answer": 0,
+            "explain": "**understand** — state verb."
+          },
+          {
+            "type": "choice",
+            "q": "Jo is very busy at work ___.",
+            "options": [
+              "at the moment",
+              "every day"
+            ],
+            "answer": 0,
+            "explain": "Present continuous + **at the moment**."
+          }
+        ]
+      },
+      {
+        "title": "Граматика: де стоїть прислівник?",
+        "intro": "Обери правильне речення.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "Which is correct?",
+            "options": [
+              "Our manager usually deals with problems.",
+              "Our manager deals usually with problems."
+            ],
+            "answer": 0,
+            "explain": "Перед основним дієсловом: **usually deals**."
+          },
+          {
+            "type": "choice",
+            "q": "Which is correct?",
+            "options": [
+              "I'm always late on Mondays.",
+              "I always am late on Mondays."
+            ],
+            "answer": 0,
+            "explain": "Після be: **I'm always**."
+          },
+          {
+            "type": "choice",
+            "q": "Which is correct?",
+            "options": [
+              "I get up early every day.",
+              "I every day get up early."
+            ],
+            "answer": 0,
+            "explain": "Вираз частотності — в кінці: **every day**."
+          },
+          {
+            "type": "choice",
+            "q": "Which is correct?",
+            "options": [
+              "I never work late at night.",
+              "Never I work late at night."
+            ],
+            "answer": 0,
+            "explain": "never не ставимо на початок."
+          },
+          {
+            "type": "choice",
+            "q": "Which is correct?",
+            "options": [
+              "We rarely see each other.",
+              "We see rarely each other."
+            ],
+            "answer": 0,
+            "explain": "**rarely** — перед дієсловом."
+          },
+          {
+            "type": "choice",
+            "q": "Which is correct?",
+            "options": [
+              "I hardly ever eat out.",
+              "I eat hardly ever out."
+            ],
+            "answer": 0,
+            "explain": "**hardly ever** — перед дієсловом."
+          }
+        ]
+      },
+      {
+        "title": "Граматика: розкрий дужки",
+        "intro": "Напиши дієслово в present simple або present continuous.",
+        "items": [
+          {
+            "type": "gap",
+            "q": "I ___ design at university and I love it! (study)",
+            "hint": "зараз, тимчасово",
+            "answer": [
+              "'m studying",
+              "am studying"
+            ],
+            "explain": "I**'m studying**…"
+          },
+          {
+            "type": "gap",
+            "q": "My parents ___ in Poland. (live)",
+            "hint": "факт",
+            "answer": [
+              "live"
+            ],
+            "explain": "My parents **live**…"
+          },
+          {
+            "type": "gap",
+            "q": "We usually ___ together in the evening. (cook)",
+            "hint": "звичка",
+            "answer": [
+              "cook"
+            ],
+            "explain": "usually **cook**"
+          },
+          {
+            "type": "gap",
+            "q": "Jo ___ very hard this month. (work)",
+            "hint": "тимчасово",
+            "answer": [
+              "is working",
+              "'s working"
+            ],
+            "explain": "**is working** this month"
+          },
+          {
+            "type": "gap",
+            "q": "She ___ her grandmother very much. (admire)",
+            "hint": "state verb",
+            "answer": [
+              "admires"
+            ],
+            "explain": "**admires** — state verb"
+          },
+          {
+            "type": "gap",
+            "q": "___ your grandparents often? (you / visit)",
+            "hint": "запитання, звичка",
+            "answer": [
+              "Do you visit"
+            ],
+            "explain": "**Do you visit**…?"
+          }
+        ]
+      },
+      {
+        "title": "Лексика: люди та стосунки",
+        "intro": "Обери правильне слово.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "I get ___ well with my teammates.",
+            "options": [
+              "on",
+              "up",
+              "after"
+            ],
+            "answer": 0,
+            "explain": "**get on well with** — добре ладнати."
+          },
+          {
+            "type": "choice",
+            "q": "I really respect my manager. I look ___ to her.",
+            "options": [
+              "up",
+              "after",
+              "on"
+            ],
+            "answer": 0,
+            "explain": "**look up to** — поважати."
+          },
+          {
+            "type": "choice",
+            "q": "I like to stay in ___ with my parents by video call.",
+            "options": [
+              "touch",
+              "contact with",
+              "call"
+            ],
+            "answer": 0,
+            "explain": "**stay in touch with**."
+          },
+          {
+            "type": "choice",
+            "q": "My daughter is very similar to my mother. She takes ___ her.",
+            "options": [
+              "after",
+              "up",
+              "on"
+            ],
+            "answer": 0,
+            "explain": "**take after** — бути схожим на родича."
+          },
+          {
+            "type": "choice",
+            "q": "I play football and I'm friends with all my ___.",
+            "options": [
+              "teammates",
+              "colleagues",
+              "grandparents"
+            ],
+            "answer": 0,
+            "explain": "**teammates** — товариші по команді."
+          },
+          {
+            "type": "choice",
+            "q": "At work I'm friendly with most of my ___.",
+            "options": [
+              "colleagues",
+              "teammates",
+              "partners"
+            ],
+            "answer": 0,
+            "explain": "**colleagues** — колеги."
+          }
+        ]
+      },
+      {
+        "title": "Лексика: риси характеру",
+        "intro": "Впиши прикметник: bossy, easy-going, generous, noisy, patient, polite, reliable, rude, tidy.",
+        "items": [
+          {
+            "type": "gap",
+            "q": "My parents are pretty ___ and relaxed. They don't mind if I stay out late.",
+            "hint": "",
+            "answer": [
+              "easy-going"
+            ],
+            "explain": "**easy-going**"
+          },
+          {
+            "type": "gap",
+            "q": "It's very ___ of him to donate so much money.",
+            "hint": "",
+            "answer": [
+              "generous"
+            ],
+            "explain": "**generous**"
+          },
+          {
+            "type": "gap",
+            "q": "Jack never says please or thank you. He's so ___!",
+            "hint": "",
+            "answer": [
+              "rude"
+            ],
+            "explain": "**rude**"
+          },
+          {
+            "type": "gap",
+            "q": "I'm not very ___. I hate waiting for things.",
+            "hint": "",
+            "answer": [
+              "patient"
+            ],
+            "explain": "**patient**"
+          },
+          {
+            "type": "gap",
+            "q": "My brother is really messy and I'm very ___.",
+            "hint": "",
+            "answer": [
+              "tidy"
+            ],
+            "explain": "**tidy**"
+          },
+          {
+            "type": "gap",
+            "q": "My neighbours are too ___. They play loud music all the time!",
+            "hint": "",
+            "answer": [
+              "noisy"
+            ],
+            "explain": "**noisy**"
+          },
+          {
+            "type": "gap",
+            "q": "My sister is really ___. She's always telling me what to do!",
+            "hint": "",
+            "answer": [
+              "bossy"
+            ],
+            "explain": "**bossy**"
+          },
+          {
+            "type": "gap",
+            "q": "If I ask Chloe to do the job, she will do it well. She's very ___.",
+            "hint": "",
+            "answer": [
+              "reliable"
+            ],
+            "explain": "**reliable**"
+          }
+        ]
+      },
+      {
+        "title": "Повторення уроку: особистий профіль",
+        "intro": "Обери правильну фразу-зв'язку: also, as well as, because, for example, too.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "I'm studying biology ___ I love learning about nature.",
+            "options": [
+              "because",
+              "too",
+              "for example"
+            ],
+            "answer": 0,
+            "explain": "**because** — причина."
+          },
+          {
+            "type": "choice",
+            "q": "I really enjoy surfing ___ skiing.",
+            "options": [
+              "as well as",
+              "because",
+              "too"
+            ],
+            "answer": 0,
+            "explain": "**as well as** — а також."
+          },
+          {
+            "type": "choice",
+            "q": "I sometimes do different jobs. ___, I work as a waiter and a lifeguard.",
+            "options": [
+              "For example",
+              "Also",
+              "Because"
+            ],
+            "answer": 0,
+            "explain": "**For example** — приклад."
+          },
+          {
+            "type": "choice",
+            "q": "I write articles for a newspaper, and contribute to their blog, ___.",
+            "options": [
+              "too",
+              "also",
+              "as well as"
+            ],
+            "answer": 0,
+            "explain": "**too** — в кінці речення."
+          },
+          {
+            "type": "choice",
+            "q": "One of my passions is cooking, but I ___ really enjoy music.",
+            "options": [
+              "also",
+              "too",
+              "because"
+            ],
+            "answer": 0,
+            "explain": "**also** — перед дієсловом."
+          }
+        ]
+      }
+    ],
+    "speaking": {
+      "intro": "Відповідай уголос повними реченнями. Використовуй present simple, present continuous і прислівники частотності.",
+      "questions": [
+        "What different groups of people are there in your life (work, college, family, hobbies)?",
+        "How often do you see each group? What do you do together?",
+        "Who do you look up to? Why?",
+        "Who do you take after in your family?",
+        "How good are you at staying in touch with old friends and family?",
+        "Describe three important people in your life: how do you know them, what are they like, what are you doing with them at the moment?",
+        "What do you usually do at the weekend? What are you doing this month that is different?",
+        "Which personality adjectives describe you best?"
+      ],
+      "phrases": [
+        "I get on really well with …",
+        "I look up to … because …",
+        "I hardly ever … / I occasionally …",
+        "At the moment, we're planning …",
+        "She's really funny and a bit crazy sometimes.",
+        "I see her every week, and we often …"
+      ]
+    }
+  }
+  ,
+  {
+    "level": "B1",
+    "lesson": "1B",
+    "title": "B1 · 1B Good people",
+    "rules": [
+      {
+        "title": "-ing як підмет",
+        "text": "Дієслово з **-ing** може бути підметом речення.",
+        "examples": [
+          "***Playing** outside is good for children.*",
+          "***Working** here is great — I love it!*",
+          "***Helping** people is what she does.*"
+        ]
+      },
+      {
+        "title": "Прийменник + -ing",
+        "text": "Після прийменників (after, before, apart from, by, about…) — **-ing**.",
+        "examples": [
+          "***After seeing** the film, he cried.*",
+          "***Before going** to bed, he had a shower.*",
+          "***Apart from feeding** people, she teaches.*"
+        ]
+      },
+      {
+        "title": "Дієслово + to + інфінітив",
+        "text": "agree, choose, decide, expect, help, hope, need, promise, seem, want, would like.",
+        "examples": [
+          "*I **hope to become** a doctor.*",
+          "*He **decided to buy** a new car.*",
+          "*I**'d like to go** on holiday.*"
+        ]
+      },
+      {
+        "title": "Дієслово + -ing",
+        "text": "avoid, don't mind, enjoy, finish, imagine, miss, spend time, stop.",
+        "examples": [
+          "*She **enjoys playing** tennis.*",
+          "*They **avoid travelling** by bus.*",
+          "*I **miss seeing** my friends.*"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "title": "Граматика: -ing чи to?",
+        "intro": "Обери правильну форму.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "The mechanic helped ___ my car.",
+            "options": [
+              "to repair",
+              "repairing"
+            ],
+            "answer": 0,
+            "explain": "help + **to**."
+          },
+          {
+            "type": "choice",
+            "q": "Would you like ___ out for dinner tonight?",
+            "options": [
+              "to go",
+              "going"
+            ],
+            "answer": 0,
+            "explain": "would like + **to**."
+          },
+          {
+            "type": "choice",
+            "q": "I can't imagine ___ in that house — it's so small!",
+            "options": [
+              "living",
+              "to live"
+            ],
+            "answer": 0,
+            "explain": "imagine + **-ing**."
+          },
+          {
+            "type": "choice",
+            "q": "They decided ___ football this morning.",
+            "options": [
+              "to play",
+              "playing"
+            ],
+            "answer": 0,
+            "explain": "decide + **to**."
+          },
+          {
+            "type": "choice",
+            "q": "Do you enjoy ___ in the sea?",
+            "options": [
+              "swimming",
+              "to swim"
+            ],
+            "answer": 0,
+            "explain": "enjoy + **-ing**."
+          },
+          {
+            "type": "choice",
+            "q": "I hope ___ my degree this year.",
+            "options": [
+              "to finish",
+              "finishing"
+            ],
+            "answer": 0,
+            "explain": "hope + **to**."
+          },
+          {
+            "type": "choice",
+            "q": "I really miss ___ my friends.",
+            "options": [
+              "seeing",
+              "to see"
+            ],
+            "answer": 0,
+            "explain": "miss + **-ing**."
+          },
+          {
+            "type": "choice",
+            "q": "___ in a foreign language can be difficult.",
+            "options": [
+              "Reading",
+              "To reading"
+            ],
+            "answer": 0,
+            "explain": "**-ing** як підмет."
+          },
+          {
+            "type": "choice",
+            "q": "Before ___ to bed, he had a shower.",
+            "options": [
+              "going",
+              "go"
+            ],
+            "answer": 0,
+            "explain": "прийменник + **-ing**."
+          },
+          {
+            "type": "choice",
+            "q": "They avoid ___ by bus.",
+            "options": [
+              "travelling",
+              "to travel"
+            ],
+            "answer": 0,
+            "explain": "avoid + **-ing**."
+          }
+        ]
+      },
+      {
+        "title": "Граматика: виправ помилку",
+        "intro": "Напиши правильне речення.",
+        "items": [
+          {
+            "type": "gap",
+            "q": "After leaving school, I decided do a plumbing course.",
+            "hint": "",
+            "answer": [
+              "After leaving school, I decided to do a plumbing course."
+            ],
+            "explain": "decided **to do**"
+          },
+          {
+            "type": "gap",
+            "q": "She hopes for become a chef.",
+            "hint": "",
+            "answer": [
+              "She hopes to become a chef."
+            ],
+            "explain": "hopes **to become**"
+          },
+          {
+            "type": "gap",
+            "q": "You need to speaking to a financial consultant.",
+            "hint": "",
+            "answer": [
+              "You need to speak to a financial consultant."
+            ],
+            "explain": "need **to speak**"
+          },
+          {
+            "type": "gap",
+            "q": "Before study to be a doctor, he worked as a volunteer.",
+            "hint": "",
+            "answer": [
+              "Before studying to be a doctor, he worked as a volunteer."
+            ],
+            "explain": "Before **studying**"
+          }
+        ]
+      },
+      {
+        "title": "Граматика: Helping me choose",
+        "intro": "Напиши дієслово в дужках у формі -ing або to + інфінітив.",
+        "items": [
+          {
+            "type": "gap",
+            "q": "When I was ten, I wanted ___ a pilot. (be)",
+            "hint": "",
+            "answer": [
+              "to be"
+            ],
+            "explain": "wanted **to be**"
+          },
+          {
+            "type": "gap",
+            "q": "I enjoyed ___ with Mrs Jones. (learn)",
+            "hint": "",
+            "answer": [
+              "learning"
+            ],
+            "explain": "enjoyed **learning**"
+          },
+          {
+            "type": "gap",
+            "q": "Before ___ her class, I hated science. (attend)",
+            "hint": "",
+            "answer": [
+              "attending"
+            ],
+            "explain": "Before **attending**"
+          },
+          {
+            "type": "gap",
+            "q": "I stopped ___ it because of her. (hate)",
+            "hint": "",
+            "answer": [
+              "hating"
+            ],
+            "explain": "stopped **hating**"
+          },
+          {
+            "type": "gap",
+            "q": "We spent lots of time ___ fun things. (do)",
+            "hint": "",
+            "answer": [
+              "doing"
+            ],
+            "explain": "spent time **doing**"
+          },
+          {
+            "type": "gap",
+            "q": "She seemed ___ teaching. (love)",
+            "hint": "",
+            "answer": [
+              "to love"
+            ],
+            "explain": "seemed **to love**"
+          },
+          {
+            "type": "gap",
+            "q": "___ became fun. (learn)",
+            "hint": "",
+            "answer": [
+              "Learning"
+            ],
+            "explain": "**Learning** became fun."
+          },
+          {
+            "type": "gap",
+            "q": "I decided ___ a teacher myself. (become)",
+            "hint": "",
+            "answer": [
+              "to become"
+            ],
+            "explain": "decided **to become**"
+          }
+        ]
+      },
+      {
+        "title": "Лексика: робота",
+        "intro": "Впиши слово: career, full-time, out of work, part-time, profession, qualifications, responsible for, run, volunteer, wages.",
+        "items": [
+          {
+            "type": "gap",
+            "q": "I'm a student, but I have a ___ job in a supermarket at weekends.",
+            "hint": "",
+            "answer": [
+              "part-time"
+            ],
+            "explain": "**part-time**"
+          },
+          {
+            "type": "gap",
+            "q": "I'd like a ___ as a banker one day.",
+            "hint": "",
+            "answer": [
+              "career"
+            ],
+            "explain": "**career**"
+          },
+          {
+            "type": "gap",
+            "q": "I think it's an interesting job and the ___ are good.",
+            "hint": "",
+            "answer": [
+              "wages"
+            ],
+            "explain": "**wages**"
+          },
+          {
+            "type": "gap",
+            "q": "I ___ a small company that makes furniture.",
+            "hint": "",
+            "answer": [
+              "run"
+            ],
+            "explain": "**run** a company"
+          },
+          {
+            "type": "gap",
+            "q": "I'm ___ the designs and for finding customers.",
+            "hint": "2 слова",
+            "answer": [
+              "responsible for"
+            ],
+            "explain": "**responsible for**"
+          },
+          {
+            "type": "gap",
+            "q": "Sometimes I work fourteen hours a day. It's a ___ job.",
+            "hint": "",
+            "answer": [
+              "full-time"
+            ],
+            "explain": "**full-time**"
+          },
+          {
+            "type": "gap",
+            "q": "I'm a singer. Unfortunately, I'm ___ at the moment.",
+            "hint": "3 слова",
+            "answer": [
+              "out of work"
+            ],
+            "explain": "**out of work**"
+          },
+          {
+            "type": "gap",
+            "q": "Singing is a very difficult ___.",
+            "hint": "",
+            "answer": [
+              "profession"
+            ],
+            "explain": "**profession**"
+          },
+          {
+            "type": "gap",
+            "q": "I have no ___ because I never did well in exams.",
+            "hint": "",
+            "answer": [
+              "qualifications"
+            ],
+            "explain": "**qualifications**"
+          },
+          {
+            "type": "gap",
+            "q": "When I'm not singing, I ___ at a shelter for homeless people.",
+            "hint": "",
+            "answer": [
+              "volunteer"
+            ],
+            "explain": "**volunteer**"
+          }
+        ]
+      },
+      {
+        "title": "Лексика: професії",
+        "intro": "Хто це?",
+        "items": [
+          {
+            "type": "choice",
+            "q": "Someone who repairs cars.",
+            "options": [
+              "mechanic",
+              "plumber",
+              "chef"
+            ],
+            "answer": 0,
+            "explain": "**mechanic**"
+          },
+          {
+            "type": "choice",
+            "q": "Someone who fixes water pipes and showers.",
+            "options": [
+              "plumber",
+              "gardener",
+              "journalist"
+            ],
+            "answer": 0,
+            "explain": "**plumber**"
+          },
+          {
+            "type": "choice",
+            "q": "Someone who writes news stories.",
+            "options": [
+              "journalist",
+              "assistant",
+              "musician"
+            ],
+            "answer": 0,
+            "explain": "**journalist**"
+          },
+          {
+            "type": "choice",
+            "q": "Someone who gives advice about money.",
+            "options": [
+              "financial consultant",
+              "chef",
+              "gardener"
+            ],
+            "answer": 0,
+            "explain": "**financial consultant**"
+          },
+          {
+            "type": "choice",
+            "q": "Someone who plans the menu and creates new dishes.",
+            "options": [
+              "chef",
+              "assistant",
+              "plumber"
+            ],
+            "answer": 0,
+            "explain": "**chef**"
+          },
+          {
+            "type": "choice",
+            "q": "Someone who looks after plants and gardens.",
+            "options": [
+              "gardener",
+              "mechanic",
+              "musician"
+            ],
+            "answer": 0,
+            "explain": "**gardener**"
+          }
+        ]
+      },
+      {
+        "title": "Повторення уроку: Food is Free",
+        "intro": "Обери правильний варіант за текстом про Lou Ridsdale.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "Lou Ridsdale grows ___ next to her home in Ballarat.",
+            "options": [
+              "vegetables",
+              "flowers",
+              "trees"
+            ],
+            "answer": 0,
+            "explain": "She grows **vegetables**."
+          },
+          {
+            "type": "choice",
+            "q": "She decided to ___ the extra vegetables.",
+            "options": [
+              "give away",
+              "sell",
+              "throw away"
+            ],
+            "answer": 0,
+            "explain": "**give away** — віддати безкоштовно."
+          },
+          {
+            "type": "choice",
+            "q": "A lot of people in the city have low ___.",
+            "options": [
+              "incomes",
+              "bills",
+              "kindness"
+            ],
+            "answer": 0,
+            "explain": "low **incomes**."
+          },
+          {
+            "type": "choice",
+            "q": "There is no food bill to pay, only ___.",
+            "options": [
+              "kindness",
+              "money",
+              "income"
+            ],
+            "answer": 0,
+            "explain": "only **kindness**."
+          },
+          {
+            "type": "choice",
+            "q": "She hopes to see her idea ___ all over Australia.",
+            "options": [
+              "catch on",
+              "give up",
+              "get on"
+            ],
+            "answer": 0,
+            "explain": "**catch on** — стати популярним."
+          }
+        ]
+      }
+    ],
+    "speaking": {
+      "intro": "Відповідай уголос. Використовуй дієслова з -ing і to: decide to, hope to, enjoy, need to, after/before + -ing.",
+      "questions": [
+        "Name five jobs that involve helping other people. Which jobs help people the most?",
+        "Which job would you like to do? Why?",
+        "What are you responsible for at work or at home?",
+        "Have you ever had a part-time job or worked as a volunteer?",
+        "Which person do you admire the most? Why?",
+        "What makes someone a good person?",
+        "Invent a news story: '100-year-old walks his dog and raises €1,000,000 for hospital'. Where, who, why, what problems?",
+        "What do you enjoy doing after work? What do you need to do this week?"
+      ],
+      "phrases": [
+        "I'd like to be a … because …",
+        "I'm responsible for …",
+        "After leaving school, I decided to …",
+        "I really enjoy …-ing",
+        "I hope to …",
+        "Helping people is …"
+      ]
+    }
+  }
+  ,
+  {
+    "level": "B1",
+    "lesson": "2A",
+    "title": "B1 · 2A Personal stories",
+    "rules": [
+      {
+        "title": "Past simple",
+        "text": "Головні події історії, завершені дії в минулому.",
+        "examples": [
+          "*I **left** university in 2015.*",
+          "*Suddenly, the train **stopped**.*",
+          "*How **did** you **meet** Harry?*"
+        ]
+      },
+      {
+        "title": "Past continuous",
+        "text": "**Фон** історії: що відбувалося в той момент. Часто переривається дією в past simple. З **while / as** — дві дії одночасно.",
+        "examples": [
+          "*The birds **were singing**. Children **were playing** football.*",
+          "*I **was reading** a book **when** the phone **rang**.*",
+          "*They were closing the café **as** we **were finishing** our coffee.*"
+        ]
+      },
+      {
+        "title": "Past perfect",
+        "text": "**had + past participle**. Дія, що сталася **раніше** за іншу дію в минулому. Часто після realise, remember, discover, think.",
+        "examples": [
+          "*Jane woke up on the railway track. She **had fallen** off the train.*",
+          "*I didn't have any money because I **had lost** my wallet.*",
+          "*When I got to work, I realised I**'d left** my laptop at home.*"
+        ]
+      },
+      {
+        "title": "-ed чи -ing?",
+        "text": "**-ed** — як людина **почувається**. **-ing** — що **викликає** почуття.",
+        "examples": [
+          "*I was **bored**. The film was **boring**.*",
+          "*We were **excited**. It was an **exciting** trip.*",
+          "*I felt **embarrassed**. It was **embarrassing**.*"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "title": "Граматика: обери правильну форму",
+        "intro": "Як у Grammar Bank.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "Fabio ___ to work when he fell off his bike.",
+            "options": [
+              "was cycling",
+              "cycled"
+            ],
+            "answer": 0,
+            "explain": "Фон, перервана дія → **was cycling**."
+          },
+          {
+            "type": "choice",
+            "q": "I couldn't walk properly because I ___ my knee the previous day.",
+            "options": [
+              "had damaged",
+              "was damaging"
+            ],
+            "answer": 0,
+            "explain": "Раніше → **had damaged**."
+          },
+          {
+            "type": "choice",
+            "q": "Jack was very surprised when he saw that I ___ the living room pink!",
+            "options": [
+              "had painted",
+              "painted"
+            ],
+            "answer": 0,
+            "explain": "Раніше → **had painted**."
+          },
+          {
+            "type": "choice",
+            "q": "I couldn't get into my flat because I ___ my keys.",
+            "options": [
+              "had forgotten",
+              "was forgetting"
+            ],
+            "answer": 0,
+            "explain": "**had forgotten**"
+          },
+          {
+            "type": "choice",
+            "q": "I ___ to Egypt before, so I was really excited.",
+            "options": [
+              "had never been",
+              "was never going"
+            ],
+            "answer": 0,
+            "explain": "**had never been**"
+          },
+          {
+            "type": "choice",
+            "q": "Our train was cancelled, so we ___ for the next one.",
+            "options": [
+              "were waiting",
+              "had waited"
+            ],
+            "answer": 0,
+            "explain": "Фон → **were waiting**."
+          },
+          {
+            "type": "choice",
+            "q": "I ___ through some old photos and I found this one of you.",
+            "options": [
+              "was looking",
+              "looked"
+            ],
+            "answer": 0,
+            "explain": "**was looking** … found"
+          },
+          {
+            "type": "choice",
+            "q": "When I got to the airport, I realised I ___ my passport at home.",
+            "options": [
+              "'d left",
+              "left"
+            ],
+            "answer": 0,
+            "explain": "realise + past perfect → **'d left**."
+          }
+        ]
+      },
+      {
+        "title": "Граматика: розкрий дужки",
+        "intro": "Напиши дієслово в past simple, past continuous або past perfect.",
+        "items": [
+          {
+            "type": "gap",
+            "q": "A few years ago, I ___ in Bangkok. (work)",
+            "hint": "фон",
+            "answer": [
+              "was working"
+            ],
+            "explain": "I **was working** in Bangkok."
+          },
+          {
+            "type": "gap",
+            "q": "The streets were wet because it ___ a lot the night before. (rain)",
+            "hint": "раніше",
+            "answer": [
+              "had rained",
+              "'d rained"
+            ],
+            "explain": "it **had rained**"
+          },
+          {
+            "type": "gap",
+            "q": "I ___ to catch the bus. (run)",
+            "hint": "фон",
+            "answer": [
+              "was running"
+            ],
+            "explain": "I **was running**"
+          },
+          {
+            "type": "gap",
+            "q": "I ___ flip-flops, which wasn't a good idea. (wear)",
+            "hint": "фон",
+            "answer": [
+              "was wearing"
+            ],
+            "explain": "I **was wearing**"
+          },
+          {
+            "type": "gap",
+            "q": "As I got onto the bus, one of my flip-flops ___ off. (come)",
+            "hint": "подія",
+            "answer": [
+              "came"
+            ],
+            "explain": "**came** off"
+          },
+          {
+            "type": "gap",
+            "q": "I ___ at the school with just one shoe. (arrive)",
+            "hint": "подія",
+            "answer": [
+              "arrived"
+            ],
+            "explain": "I **arrived**"
+          }
+        ]
+      },
+      {
+        "title": "Лексика: -ed чи -ing?",
+        "intro": "Обери правильний прикметник.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "What's the most ___ book you have read?",
+            "options": [
+              "amazing",
+              "amazed"
+            ],
+            "answer": 0,
+            "explain": "Що викликає → **amazing**."
+          },
+          {
+            "type": "choice",
+            "q": "Can you remember a time when you were really ___?",
+            "options": [
+              "bored",
+              "boring"
+            ],
+            "answer": 0,
+            "explain": "Як почуваєшся → **bored**."
+          },
+          {
+            "type": "choice",
+            "q": "What's the most ___ thing that has ever happened to you?",
+            "options": [
+              "embarrassing",
+              "embarrassed"
+            ],
+            "answer": 0,
+            "explain": "**embarrassing**"
+          },
+          {
+            "type": "choice",
+            "q": "What sorts of things do you find ___?",
+            "options": [
+              "annoying",
+              "annoyed"
+            ],
+            "answer": 0,
+            "explain": "**annoying**"
+          },
+          {
+            "type": "choice",
+            "q": "Have you ever been ___ on your birthday?",
+            "options": [
+              "surprised",
+              "surprising"
+            ],
+            "answer": 0,
+            "explain": "**surprised**"
+          },
+          {
+            "type": "choice",
+            "q": "When did you feel really ___ about something?",
+            "options": [
+              "excited",
+              "exciting"
+            ],
+            "answer": 0,
+            "explain": "**excited**"
+          },
+          {
+            "type": "choice",
+            "q": "Have you ever been very ___ by something?",
+            "options": [
+              "frightened",
+              "frightening"
+            ],
+            "answer": 0,
+            "explain": "**frightened**"
+          },
+          {
+            "type": "choice",
+            "q": "He was probably ___ with us, but he didn't show it.",
+            "options": [
+              "disappointed",
+              "disappointing"
+            ],
+            "answer": 0,
+            "explain": "**disappointed**"
+          }
+        ]
+      },
+      {
+        "title": "Лексика: почуття",
+        "intro": "Обери правильне слово.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "I organised a relaxing weekend and by Sunday evening I felt very ___.",
+            "options": [
+              "calm",
+              "jealous"
+            ],
+            "answer": 0,
+            "explain": "**calm**"
+          },
+          {
+            "type": "choice",
+            "q": "She is very ___ about her exam results.",
+            "options": [
+              "worried",
+              "in love"
+            ],
+            "answer": 0,
+            "explain": "**worried**"
+          },
+          {
+            "type": "choice",
+            "q": "Tim is ___ because his football team just lost.",
+            "options": [
+              "upset",
+              "proud"
+            ],
+            "answer": 0,
+            "explain": "**upset**"
+          },
+          {
+            "type": "choice",
+            "q": "Don't worry about him — he's probably just ___ of your success.",
+            "options": [
+              "jealous",
+              "sleepy"
+            ],
+            "answer": 0,
+            "explain": "**jealous** of"
+          },
+          {
+            "type": "choice",
+            "q": "I got up really early this morning, so I'm feeling a bit ___.",
+            "options": [
+              "sleepy",
+              "calm"
+            ],
+            "answer": 0,
+            "explain": "**sleepy**"
+          },
+          {
+            "type": "choice",
+            "q": "Sam is a really bad driver. I'm always ___ when I'm in the car with him!",
+            "options": [
+              "terrified",
+              "silly"
+            ],
+            "answer": 0,
+            "explain": "**terrified**"
+          },
+          {
+            "type": "choice",
+            "q": "She was so ___ about her exams that she couldn't sleep.",
+            "options": [
+              "nervous",
+              "calm"
+            ],
+            "answer": 0,
+            "explain": "**nervous**"
+          }
+        ]
+      },
+      {
+        "title": "Повторення уроку: особиста історія",
+        "intro": "Встав фразу-зв'язку: after that, as soon as, at first, by the time, in the end, one day, while.",
+        "items": [
+          {
+            "type": "gap",
+            "q": "This happened when I was travelling in Japan. ___, I decided to visit a small island.",
+            "hint": "2 слова",
+            "answer": [
+              "One day"
+            ],
+            "explain": "**One day** — початок історії."
+          },
+          {
+            "type": "gap",
+            "q": "___ we arrived, the driver left me on the beach.",
+            "hint": "3 слова",
+            "answer": [
+              "As soon as"
+            ],
+            "explain": "**As soon as** — одразу після."
+          },
+          {
+            "type": "gap",
+            "q": "___ I was walking around, I got lost.",
+            "hint": "1 слово",
+            "answer": [
+              "While"
+            ],
+            "explain": "**While** — одночасно."
+          },
+          {
+            "type": "gap",
+            "q": "___ I found the right place, the driver had already left.",
+            "hint": "3 слова",
+            "answer": [
+              "By the time"
+            ],
+            "explain": "**By the time** + past perfect."
+          },
+          {
+            "type": "gap",
+            "q": "___, I tried to call his mobile, but there was no signal.",
+            "hint": "2 слова",
+            "answer": [
+              "After that"
+            ],
+            "explain": "**After that** — далі."
+          },
+          {
+            "type": "gap",
+            "q": "___, I was saved by a passing boat.",
+            "hint": "3 слова",
+            "answer": [
+              "In the end"
+            ],
+            "explain": "**In the end** — зрештою."
+          }
+        ]
+      }
+    ],
+    "speaking": {
+      "intro": "Розкажи історію вголос. Використовуй past simple, past continuous, past perfect і фрази The next thing I knew…, And then…, In the end…",
+      "questions": [
+        "Do you share stories on social media? What types of story?",
+        "What stories do you enjoy telling friends and family?",
+        "What were you doing at this time yesterday?",
+        "How many places had you lived in by the time you were fifteen?",
+        "Talk about a time when you visited an amazing place.",
+        "Talk about a time when something went wrong (you lost or forgot something).",
+        "Talk about a time when you saw or met someone famous or interesting.",
+        "What's the most embarrassing thing that has ever happened to you?"
+      ],
+      "phrases": [
+        "This happened when I was …",
+        "I was … when suddenly …",
+        "I realised I had …",
+        "The next thing I knew, …",
+        "I felt really embarrassed / excited / frightened.",
+        "In the end, …"
+      ]
+    }
+  }
+  ,
+  {
+    "level": "B1",
+    "lesson": "2B",
+    "title": "B1 · 2B Films and stories",
+    "rules": [
+      {
+        "title": "Present perfect",
+        "text": "**have / has + past participle**. Досвід, коли **неважливо або невідомо, коли** це сталося; з ever / never; минула дія, важлива зараз; незавершений період (today, this week).",
+        "examples": [
+          "*I**'ve been** to Poland a few times.*",
+          "***Have** you **ever been** to New York?*",
+          "*I can't play tennis today. I**'ve hurt** my leg.*",
+          "*I**'ve run** six miles **today**.*"
+        ]
+      },
+      {
+        "title": "Past simple",
+        "text": "Дія в **конкретний час** у минулому: yesterday, last year, in 2019, ago.",
+        "examples": [
+          "*I **went** to Sweden in 2019.*",
+          "*I **ate** a hamburger yesterday.*",
+          "*I **ran** five kilometres **this morning**.*"
+        ]
+      },
+      {
+        "title": "Типова розмова",
+        "text": "Починаємо з **present perfect**, деталі — у **past simple**.",
+        "examples": [
+          "*A: I**'ve been** to Colombia. B: Really? Where **did** you **go**? A: I **went** to Medellín.*",
+          "*Не *I have seen this film yesterday*, а: I **saw** this film yesterday.*"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "title": "Граматика: past simple чи present perfect?",
+        "intro": "Обери правильну форму.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "I ___ that film three times. I love it!",
+            "options": [
+              "'ve seen",
+              "saw"
+            ],
+            "answer": 0,
+            "explain": "Досвід, без часу → **'ve seen**."
+          },
+          {
+            "type": "choice",
+            "q": "We ___ to the cinema last night.",
+            "options": [
+              "went",
+              "'ve been"
+            ],
+            "answer": 0,
+            "explain": "last night → **went**."
+          },
+          {
+            "type": "choice",
+            "q": "___ you ever ___ a book in English?",
+            "options": [
+              "Have … read",
+              "Did … read"
+            ],
+            "answer": 0,
+            "explain": "ever → **Have you ever read**."
+          },
+          {
+            "type": "choice",
+            "q": "She ___ her first book in 2018.",
+            "options": [
+              "published",
+              "has published"
+            ],
+            "answer": 0,
+            "explain": "in 2018 → **published**."
+          },
+          {
+            "type": "choice",
+            "q": "I can't come to the cinema. I ___ my leg.",
+            "options": [
+              "'ve hurt",
+              "hurt"
+            ],
+            "answer": 0,
+            "explain": "Важливо зараз → **'ve hurt**."
+          },
+          {
+            "type": "choice",
+            "q": "When ___ you ___ the book?",
+            "options": [
+              "did … finish",
+              "have … finished"
+            ],
+            "answer": 0,
+            "explain": "When → **did you finish**."
+          },
+          {
+            "type": "choice",
+            "q": "I ___ never ___ a horror film. I'm too scared!",
+            "options": [
+              "'ve … watched",
+              "did … watch"
+            ],
+            "answer": 0,
+            "explain": "never → **'ve never watched**."
+          },
+          {
+            "type": "choice",
+            "q": "A: Have you seen the new film? B: Yes, I ___ it on Sunday.",
+            "options": [
+              "saw",
+              "'ve seen"
+            ],
+            "answer": 0,
+            "explain": "on Sunday → **saw**."
+          }
+        ]
+      },
+      {
+        "title": "Граматика: розкрий дужки",
+        "intro": "Напиши дієслово в past simple або present perfect.",
+        "items": [
+          {
+            "type": "gap",
+            "q": "She ___ her first book in 2015. (publish)",
+            "hint": "",
+            "answer": [
+              "published"
+            ],
+            "explain": "**published**"
+          },
+          {
+            "type": "gap",
+            "q": "___ anything else since then? (she / write)",
+            "hint": "",
+            "answer": [
+              "Has she written"
+            ],
+            "explain": "**Has she written**"
+          },
+          {
+            "type": "gap",
+            "q": "Yes, she ___ me her second book a few months ago. (send)",
+            "hint": "",
+            "answer": [
+              "sent"
+            ],
+            "explain": "**sent**"
+          },
+          {
+            "type": "gap",
+            "q": "My partner ___ in a play last year. (act)",
+            "hint": "",
+            "answer": [
+              "acted"
+            ],
+            "explain": "**acted**"
+          },
+          {
+            "type": "gap",
+            "q": "I do most sports, but I ___ tennis. (never / play)",
+            "hint": "",
+            "answer": [
+              "'ve never played",
+              "have never played"
+            ],
+            "explain": "**'ve never played**"
+          },
+          {
+            "type": "gap",
+            "q": "___ Warsaw? (you / ever / visit)",
+            "hint": "",
+            "answer": [
+              "Have you ever visited"
+            ],
+            "explain": "**Have you ever visited**"
+          },
+          {
+            "type": "gap",
+            "q": "I ___ my best friend Natasha for over twenty years. (know)",
+            "hint": "",
+            "answer": [
+              "'ve known",
+              "have known"
+            ],
+            "explain": "**'ve known**"
+          },
+          {
+            "type": "gap",
+            "q": "We ___ close friends at school. (become)",
+            "hint": "",
+            "answer": [
+              "became"
+            ],
+            "explain": "**became**"
+          }
+        ]
+      },
+      {
+        "title": "Граматика: виправ помилку",
+        "intro": "Напиши правильне речення.",
+        "items": [
+          {
+            "type": "gap",
+            "q": "I have seen this film yesterday.",
+            "hint": "",
+            "answer": [
+              "I saw this film yesterday."
+            ],
+            "explain": "yesterday → **saw**"
+          },
+          {
+            "type": "gap",
+            "q": "Did you ever been to London?",
+            "hint": "",
+            "answer": [
+              "Have you ever been to London?"
+            ],
+            "explain": "**Have you ever been**"
+          },
+          {
+            "type": "gap",
+            "q": "She has read the book in 2020.",
+            "hint": "",
+            "answer": [
+              "She read the book in 2020."
+            ],
+            "explain": "in 2020 → **read**"
+          },
+          {
+            "type": "gap",
+            "q": "He hasn't saw the new series.",
+            "hint": "",
+            "answer": [
+              "He hasn't seen the new series.",
+              "He has not seen the new series."
+            ],
+            "explain": "hasn't **seen**"
+          }
+        ]
+      },
+      {
+        "title": "Лексика: історії",
+        "intro": "Впиши слово: characters, ending, fairytales, hero, performances, plot, storyteller.",
+        "items": [
+          {
+            "type": "gap",
+            "q": "I didn't understand the ___. Too many things happened!",
+            "hint": "",
+            "answer": [
+              "plot"
+            ],
+            "explain": "**plot**"
+          },
+          {
+            "type": "gap",
+            "q": "Harry Potter is the ___ of the books.",
+            "hint": "",
+            "answer": [
+              "hero"
+            ],
+            "explain": "**hero**"
+          },
+          {
+            "type": "gap",
+            "q": "The film has a sad ___. Everybody cried.",
+            "hint": "",
+            "answer": [
+              "ending"
+            ],
+            "explain": "**ending**"
+          },
+          {
+            "type": "gap",
+            "q": "There are too many ___ in this book. I can't remember their names.",
+            "hint": "",
+            "answer": [
+              "characters"
+            ],
+            "explain": "**characters**"
+          },
+          {
+            "type": "gap",
+            "q": "My grandmother read me ___ every night.",
+            "hint": "",
+            "answer": [
+              "fairytales"
+            ],
+            "explain": "**fairytales**"
+          },
+          {
+            "type": "gap",
+            "q": "The actors' ___ were amazing.",
+            "hint": "",
+            "answer": [
+              "performances"
+            ],
+            "explain": "**performances**"
+          },
+          {
+            "type": "gap",
+            "q": "My grandfather was a great ___.",
+            "hint": "",
+            "answer": [
+              "storyteller"
+            ],
+            "explain": "**storyteller**"
+          }
+        ]
+      },
+      {
+        "title": "Лексика: жанри фільмів",
+        "intro": "Що це за жанр?",
+        "items": [
+          {
+            "type": "choice",
+            "q": "Tells a true story or looks at important issues.",
+            "options": [
+              "documentary",
+              "drama",
+              "mystery"
+            ],
+            "answer": 0,
+            "explain": "**documentary**"
+          },
+          {
+            "type": "choice",
+            "q": "Has jokes and makes us laugh.",
+            "options": [
+              "comedy",
+              "horror film",
+              "biopic"
+            ],
+            "answer": 0,
+            "explain": "**comedy**"
+          },
+          {
+            "type": "choice",
+            "q": "Frightening, often with monsters.",
+            "options": [
+              "horror film",
+              "animation",
+              "drama"
+            ],
+            "answer": 0,
+            "explain": "**horror film**"
+          },
+          {
+            "type": "choice",
+            "q": "Fights, escapes and chases.",
+            "options": [
+              "action film",
+              "romantic comedy",
+              "documentary"
+            ],
+            "answer": 0,
+            "explain": "**action film**"
+          },
+          {
+            "type": "choice",
+            "q": "A funny film about people falling in love.",
+            "options": [
+              "romantic comedy",
+              "drama",
+              "mystery"
+            ],
+            "answer": 0,
+            "explain": "**romantic comedy**"
+          },
+          {
+            "type": "choice",
+            "q": "A big secret or a problem to solve.",
+            "options": [
+              "mystery",
+              "comedy",
+              "biopic"
+            ],
+            "answer": 0,
+            "explain": "**mystery**"
+          },
+          {
+            "type": "choice",
+            "q": "The true story of a famous person.",
+            "options": [
+              "biopic",
+              "adventure film",
+              "animation"
+            ],
+            "answer": 0,
+            "explain": "**biopic**"
+          },
+          {
+            "type": "choice",
+            "q": "Often for children, with cartoon pictures.",
+            "options": [
+              "animation",
+              "drama",
+              "action film"
+            ],
+            "answer": 0,
+            "explain": "**animation**"
+          }
+        ]
+      }
+    ],
+    "speaking": {
+      "intro": "Відповідай уголос: спершу present perfect (Yes, I have / No, I haven't), потім деталі в past simple.",
+      "questions": [
+        "Have you ever watched a really frightening horror film? When? What was it like?",
+        "Have you been to the cinema recently? What did you see?",
+        "What's the best book you've ever read?",
+        "Have you ever met a famous writer, actor or YouTuber?",
+        "Have you ever cried at the end of a film?",
+        "Can you think of an example of each type of film? Which types do you like best?",
+        "Tell me about a film you've seen more than once.",
+        "Did your family tell you fairytales when you were a child?"
+      ],
+      "phrases": [
+        "Yes, I have. I saw it last year.",
+        "No, I haven't. But I'd love to.",
+        "It's about …",
+        "The plot is really exciting.",
+        "It has a happy / sad ending.",
+        "I'd definitely recommend it."
+      ]
+    }
+  }
+  ,
+  {
+    "level": "B1",
+    "lesson": "2C",
+    "title": "B1 · 2C Sorry I'm late",
+    "rules": [
+      {
+        "title": "Вибачитися",
+        "text": "Sorry I'm late. · Sorry to keep you waiting. · I'm really sorry. · I apologise. · Sorry about that.",
+        "examples": [
+          "*Sorry **to keep** you waiting!* (не *for keep*)",
+          "*I **apologise**.* (не *I apologise you*)"
+        ]
+      },
+      {
+        "title": "Пояснити причину",
+        "text": "There was a delay / a problem with… · My train was delayed. · My flight got cancelled. · I got the date / time wrong. · The traffic was terrible. · I got lost.",
+        "examples": [
+          "*Sorry I'm late. **My train was delayed**.*",
+          "*I **got the date wrong**. I thought the party was next week.*"
+        ]
+      },
+      {
+        "title": "Визнати провину і що зробиш",
+        "text": "I made a mistake. · It was my / our fault. · I'll be there as soon as possible. · I'll call you back.",
+        "examples": [
+          "***It was my fault.** I'll be there **as soon as possible**.*"
+        ]
+      },
+      {
+        "title": "Прийняти вибачення",
+        "text": "Don't worry. · No problem. · It's / That's fine. · It's / That's OK. · Never mind.",
+        "examples": [
+          "*A: Sorry I'm late! B: **Don't worry.** You're here now.*"
+        ]
+      },
+      {
+        "title": "Get і make",
+        "text": "**get**: get lost, get held up, get off (a bus), get the date wrong. **make**: make a mistake, make a call, make plans, make a mess.",
+        "examples": [
+          "*I **got held up** in traffic.*",
+          "*I **made a mistake** with the address.*"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "title": "З'єднай половинки фраз",
+        "intro": "Як у Grammar Bank: обери закінчення.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "Sorry to keep ___",
+            "options": [
+              "you waiting.",
+              "you wait.",
+              "waiting you."
+            ],
+            "answer": 0,
+            "explain": "Sorry to keep **you waiting**."
+          },
+          {
+            "type": "choice",
+            "q": "I got the ___",
+            "options": [
+              "date wrong.",
+              "date mistake.",
+              "wrong date fault."
+            ],
+            "answer": 0,
+            "explain": "I got the **date wrong**."
+          },
+          {
+            "type": "choice",
+            "q": "My flight ___",
+            "options": [
+              "was delayed.",
+              "made late.",
+              "got wrong."
+            ],
+            "answer": 0,
+            "explain": "My flight **was delayed**."
+          },
+          {
+            "type": "choice",
+            "q": "It was my ___",
+            "options": [
+              "fault.",
+              "wrong.",
+              "mistake fault."
+            ],
+            "answer": 0,
+            "explain": "It was my **fault**."
+          },
+          {
+            "type": "choice",
+            "q": "I'll be there as ___",
+            "options": [
+              "soon as possible.",
+              "possible.",
+              "soon possible."
+            ],
+            "answer": 0,
+            "explain": "as **soon as possible**."
+          },
+          {
+            "type": "choice",
+            "q": "Never ___",
+            "options": [
+              "mind.",
+              "worry.",
+              "problem."
+            ],
+            "answer": 0,
+            "explain": "**Never mind.**"
+          }
+        ]
+      },
+      {
+        "title": "Допиши слово",
+        "intro": "Перша літера вже є.",
+        "items": [
+          {
+            "type": "gap",
+            "q": "Sorry to keep you w___! My train was delayed.",
+            "hint": "",
+            "answer": [
+              "waiting"
+            ],
+            "explain": "**waiting**"
+          },
+          {
+            "type": "gap",
+            "q": "My train was d___ by thirty minutes.",
+            "hint": "",
+            "answer": [
+              "delayed"
+            ],
+            "explain": "**delayed**"
+          },
+          {
+            "type": "gap",
+            "q": "I'll be there as soon as p___.",
+            "hint": "",
+            "answer": [
+              "possible"
+            ],
+            "explain": "**possible**"
+          },
+          {
+            "type": "gap",
+            "q": "Don't w___. Is everything OK?",
+            "hint": "",
+            "answer": [
+              "worry"
+            ],
+            "explain": "**worry**"
+          },
+          {
+            "type": "gap",
+            "q": "I g___ the date wrong.",
+            "hint": "",
+            "answer": [
+              "got"
+            ],
+            "explain": "**got**"
+          },
+          {
+            "type": "gap",
+            "q": "It was my f___.",
+            "hint": "",
+            "answer": [
+              "fault"
+            ],
+            "explain": "**fault**"
+          },
+          {
+            "type": "gap",
+            "q": "Oh no! Well, never m___.",
+            "hint": "",
+            "answer": [
+              "mind"
+            ],
+            "explain": "**mind**"
+          },
+          {
+            "type": "gap",
+            "q": "There was a delay, so I took a different route, but then I g___ lost!",
+            "hint": "",
+            "answer": [
+              "got"
+            ],
+            "explain": "**got** lost"
+          }
+        ]
+      },
+      {
+        "title": "Get чи make?",
+        "intro": "Обери правильне дієслово.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "Sorry I'm late. I ___ lost on the way here.",
+            "options": [
+              "got",
+              "made"
+            ],
+            "answer": 0,
+            "explain": "**get** lost"
+          },
+          {
+            "type": "choice",
+            "q": "I need to ___ an urgent phone call.",
+            "options": [
+              "make",
+              "get"
+            ],
+            "answer": 0,
+            "explain": "**make** a call"
+          },
+          {
+            "type": "choice",
+            "q": "I thought you didn't want to go out, so I ___ other plans.",
+            "options": [
+              "made",
+              "got"
+            ],
+            "answer": 0,
+            "explain": "**make** plans"
+          },
+          {
+            "type": "choice",
+            "q": "Sorry I'm late. I ___ held up by the traffic.",
+            "options": [
+              "got",
+              "made"
+            ],
+            "answer": 0,
+            "explain": "**get** held up"
+          },
+          {
+            "type": "choice",
+            "q": "My friends have ___ a mess in here.",
+            "options": [
+              "made",
+              "got"
+            ],
+            "answer": 0,
+            "explain": "**make** a mess"
+          },
+          {
+            "type": "choice",
+            "q": "I ___ off at the wrong train stop!",
+            "options": [
+              "got",
+              "made"
+            ],
+            "answer": 0,
+            "explain": "**get** off"
+          },
+          {
+            "type": "choice",
+            "q": "Everybody ___ mistakes. Don't worry!",
+            "options": [
+              "makes",
+              "gets"
+            ],
+            "answer": 0,
+            "explain": "**make** mistakes"
+          },
+          {
+            "type": "choice",
+            "q": "I'm so sorry — I ___ the date wrong!",
+            "options": [
+              "got",
+              "made"
+            ],
+            "answer": 0,
+            "explain": "**get** the date wrong"
+          }
+        ]
+      },
+      {
+        "title": "Виправ помилку",
+        "intro": "Напиши правильний варіант.",
+        "items": [
+          {
+            "type": "gap",
+            "q": "Sorry for keep you waiting.",
+            "hint": "",
+            "answer": [
+              "Sorry to keep you waiting."
+            ],
+            "explain": "Sorry **to keep**…"
+          },
+          {
+            "type": "gap",
+            "q": "I apologise you.",
+            "hint": "",
+            "answer": [
+              "I apologise."
+            ],
+            "explain": "**I apologise.**"
+          },
+          {
+            "type": "gap",
+            "q": "I made the date wrong.",
+            "hint": "",
+            "answer": [
+              "I got the date wrong."
+            ],
+            "explain": "**got** the date wrong"
+          },
+          {
+            "type": "gap",
+            "q": "I did a mistake.",
+            "hint": "",
+            "answer": [
+              "I made a mistake."
+            ],
+            "explain": "**made** a mistake"
+          },
+          {
+            "type": "gap",
+            "q": "I'll call back you.",
+            "hint": "",
+            "answer": [
+              "I'll call you back."
+            ],
+            "explain": "call **you back**"
+          }
+        ]
+      },
+      {
+        "title": "Що сказати?",
+        "intro": "Обери найкращу фразу.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "You arrive 15 minutes late for a meeting with your manager.",
+            "options": [
+              "Sorry to keep you waiting. My bus got held up in traffic.",
+              "Never mind. It's not my problem."
+            ],
+            "answer": 0,
+            "explain": "Вибачення + причина."
+          },
+          {
+            "type": "choice",
+            "q": "Your friend apologises for being late. You're not angry.",
+            "options": [
+              "Don't worry. You're here now.",
+              "It was my fault."
+            ],
+            "answer": 0,
+            "explain": "Прийняти вибачення."
+          },
+          {
+            "type": "choice",
+            "q": "You sent a client the wrong document.",
+            "options": [
+              "I apologise. It was our fault. I'll send the correct one today.",
+              "Sorry. Never mind."
+            ],
+            "answer": 0,
+            "explain": "Офіційно + дія."
+          },
+          {
+            "type": "choice",
+            "q": "The phone line is bad.",
+            "options": [
+              "Sorry, the line's really bad. I'll call you back.",
+              "Sorry, I got lost."
+            ],
+            "answer": 0,
+            "explain": "**I'll call you back.**"
+          }
+        ]
+      }
+    ],
+    "speaking": {
+      "intro": "Розіграй ситуації вголос: вибачся → поясни причину → визнай провину → скажи, що зробиш.",
+      "questions": [
+        "You're 20 minutes late for an English lesson. Apologise.",
+        "You forgot to send your teacher your homework.",
+        "You missed your friend's birthday party because you got the day wrong.",
+        "You can't hear your boss on the phone.",
+        "Your friend arrives late for dinner. Accept the apology and ask if everything is OK.",
+        "When was the last time you got lost? What happened?",
+        "What's the best excuse for being late you've ever heard?",
+        "What mistakes do you often make in English?"
+      ],
+      "phrases": [
+        "Sorry I'm late! My train was delayed.",
+        "I got the time wrong.",
+        "It was my fault.",
+        "I'll be there as soon as possible.",
+        "Don't worry. Is everything OK?",
+        "Never mind. You're here now."
+      ]
+    }
+  }
+  ,
+  {
+    "level": "B1",
+    "lesson": "2D",
+    "title": "B1 · 2D Places then and now",
+    "rules": [
+      {
+        "title": "before / after / during / until / between",
+        "text": "**before / after** — перед / після. **during** — протягом періоду. **until (till)** — до певного моменту, потім зупиняється. **between … and …** — між.",
+        "examples": [
+          "*We need to be there **before** 6 p.m.*",
+          "***During** the 1950s, a lot of people left.*",
+          "*She worked there **until** 2004.*",
+          "*They lived in New York **between** 2005 **and** 2008.*"
+        ]
+      },
+      {
+        "title": "in / at / on",
+        "text": "**in** — місяці, роки, десятиліття, століття, сезони; **через** (in ten minutes). **at** — точний час, at the weekend, at night. **on** — дні, дати.",
+        "examples": [
+          "*We're going on holiday **in** August.*",
+          "*I'll see you **in** ten minutes.*",
+          "*The film starts **at** 8 p.m.*",
+          "*My birthday is **on** 12 July.*"
+        ]
+      },
+      {
+        "title": "Розповідь про місце",
+        "text": "When I first visited …, it was … · … is well known for its … · The city has changed a lot. · It has a wonderful atmosphere. · The city has a lot to offer. · Nowadays, … · I really recommend it.",
+        "examples": [
+          "*Cornwall **is well known for** its beaches. **Nowadays**, it's one of the most popular destinations.*"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "title": "Граматика: обери прийменник",
+        "intro": "Як у Grammar Bank.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "They always travel to the Mediterranean ___ the summer holidays.",
+            "options": [
+              "during",
+              "at",
+              "on"
+            ],
+            "answer": 0,
+            "explain": "**during** — протягом."
+          },
+          {
+            "type": "choice",
+            "q": "We'll see you ___ the weekend.",
+            "options": [
+              "at",
+              "in",
+              "until"
+            ],
+            "answer": 0,
+            "explain": "**at** the weekend."
+          },
+          {
+            "type": "choice",
+            "q": "He visited Japan ___ February.",
+            "options": [
+              "in",
+              "at",
+              "on"
+            ],
+            "answer": 0,
+            "explain": "Місяць → **in**."
+          },
+          {
+            "type": "choice",
+            "q": "The best time to visit is ___ May and July.",
+            "options": [
+              "between",
+              "until",
+              "at"
+            ],
+            "answer": 0,
+            "explain": "**between** … and."
+          },
+          {
+            "type": "choice",
+            "q": "___ we start the meeting, let's make sure everyone is here.",
+            "options": [
+              "Before",
+              "Until",
+              "During"
+            ],
+            "answer": 0,
+            "explain": "**Before**"
+          },
+          {
+            "type": "choice",
+            "q": "I'll see you ___ a couple of weeks.",
+            "options": [
+              "in",
+              "on",
+              "at"
+            ],
+            "answer": 0,
+            "explain": "Через → **in**."
+          },
+          {
+            "type": "choice",
+            "q": "We weren't allowed to leave the country ___ the law changed.",
+            "options": [
+              "until",
+              "between",
+              "during"
+            ],
+            "answer": 0,
+            "explain": "**until**"
+          },
+          {
+            "type": "choice",
+            "q": "We're planning a trip ___ my birthday.",
+            "options": [
+              "on",
+              "in",
+              "at"
+            ],
+            "answer": 0,
+            "explain": "День → **on**."
+          }
+        ]
+      },
+      {
+        "title": "Граматика: допиши прийменник",
+        "intro": "Напиши один прийменник.",
+        "items": [
+          {
+            "type": "gap",
+            "q": "I usually stay in bed ___ Saturday mornings.",
+            "hint": "",
+            "answer": [
+              "on"
+            ],
+            "explain": "**on** Saturday mornings"
+          },
+          {
+            "type": "gap",
+            "q": "This morning I got up ___ 5 a.m.",
+            "hint": "",
+            "answer": [
+              "at"
+            ],
+            "explain": "**at** 5 a.m."
+          },
+          {
+            "type": "gap",
+            "q": "The last time I did it was ___ 2020.",
+            "hint": "",
+            "answer": [
+              "in"
+            ],
+            "explain": "**in** 2020"
+          },
+          {
+            "type": "gap",
+            "q": "We surfed for hours, ___ we were too hungry to carry on!",
+            "hint": "",
+            "answer": [
+              "until",
+              "till"
+            ],
+            "explain": "**until**"
+          },
+          {
+            "type": "gap",
+            "q": "___ breakfast at a café, we drove to some shops.",
+            "hint": "",
+            "answer": [
+              "After"
+            ],
+            "explain": "**After** breakfast"
+          },
+          {
+            "type": "gap",
+            "q": "I got home sometime ___ 5 and 6 p.m.",
+            "hint": "",
+            "answer": [
+              "between"
+            ],
+            "explain": "**between** … and"
+          },
+          {
+            "type": "gap",
+            "q": "I'm happy you're coming to see me ___ two months.",
+            "hint": "",
+            "answer": [
+              "in"
+            ],
+            "explain": "**in** two months"
+          },
+          {
+            "type": "gap",
+            "q": "We usually celebrate with fireworks ___ New Year's Eve.",
+            "hint": "",
+            "answer": [
+              "on"
+            ],
+            "explain": "**on** New Year's Eve"
+          }
+        ]
+      },
+      {
+        "title": "Повторення уроку: Matera",
+        "intro": "Обери правильний варіант.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "People lived in the caves in Matera ___ the 1950s.",
+            "options": [
+              "until",
+              "between",
+              "at"
+            ],
+            "answer": 0,
+            "explain": "**until** the 1950s"
+          },
+          {
+            "type": "choice",
+            "q": "The changes happened ___ the 1950s.",
+            "options": [
+              "during",
+              "until",
+              "at"
+            ],
+            "answer": 0,
+            "explain": "**during** the 1950s"
+          },
+          {
+            "type": "choice",
+            "q": "___ they moved into modern homes, families shared the caves with their animals.",
+            "options": [
+              "Before",
+              "During",
+              "Until"
+            ],
+            "answer": 0,
+            "explain": "**Before**"
+          },
+          {
+            "type": "choice",
+            "q": "Now, Matera is turning the caves into holiday homes and ___.",
+            "options": [
+              "hotels",
+              "farms",
+              "schools"
+            ],
+            "answer": 0,
+            "explain": "**hotels**"
+          }
+        ]
+      },
+      {
+        "title": "Лексика: розповідь про місце",
+        "intro": "Обери правильне слово.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "Cornwall is well known ___ its beaches and surfing.",
+            "options": [
+              "for",
+              "of",
+              "by"
+            ],
+            "answer": 0,
+            "explain": "well known **for**"
+          },
+          {
+            "type": "choice",
+            "q": "The city has ___ a lot. Before, it was very quiet.",
+            "options": [
+              "changed",
+              "changing",
+              "change"
+            ],
+            "answer": 0,
+            "explain": "has **changed** a lot"
+          },
+          {
+            "type": "choice",
+            "q": "It has a wonderful ___.",
+            "options": [
+              "atmosphere",
+              "nowadays",
+              "advance"
+            ],
+            "answer": 0,
+            "explain": "**atmosphere**"
+          },
+          {
+            "type": "choice",
+            "q": "The city has a lot to ___.",
+            "options": [
+              "offer",
+              "explore",
+              "recommend"
+            ],
+            "answer": 0,
+            "explain": "has a lot to **offer**"
+          },
+          {
+            "type": "choice",
+            "q": "You have to book months in ___.",
+            "options": [
+              "advance",
+              "before",
+              "time"
+            ],
+            "answer": 0,
+            "explain": "in **advance**"
+          },
+          {
+            "type": "choice",
+            "q": "I really ___ it for families.",
+            "options": [
+              "recommend",
+              "offer",
+              "visit"
+            ],
+            "answer": 0,
+            "explain": "**recommend**"
+          },
+          {
+            "type": "choice",
+            "q": "___, it's one of the most popular tourist destinations.",
+            "options": [
+              "Nowadays",
+              "Until",
+              "During"
+            ],
+            "answer": 0,
+            "explain": "**Nowadays**"
+          }
+        ]
+      }
+    ],
+    "speaking": {
+      "intro": "Розкажи вголос історію місця: яким воно було і яким є зараз. Використовуй прийменники часу і ключові фрази.",
+      "questions": [
+        "Do you know any places which have changed a lot? What is changing?",
+        "Talk about a place that is special to you: when did you first go there? What was it like then?",
+        "How has your town or city changed in the last ten years?",
+        "What is your city well known for?",
+        "What do you usually do at the weekend? In the summer? On your birthday?",
+        "Would you like to stay in a cave hotel like in Matera? Why / why not?",
+        "Which place in your country would you recommend to tourists? Why?",
+        "What did you do before this lesson? What are you doing after it?"
+      ],
+      "phrases": [
+        "When I first visited …, it was …",
+        "… is well known for its …",
+        "The city has changed a lot.",
+        "Before …, it was …",
+        "Nowadays, …",
+        "I really recommend it."
+      ]
+    }
+  }
 ];
 
 /* Знайти повторення за назвою уроку: «B2 Lesson 1B», «B2 1B», «1B». */
