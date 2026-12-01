@@ -356,11 +356,14 @@ function tabLessons(c){
       ${lessonFormHtml(null)}
     </form>
     <details class="card" style="margin-bottom:20px;">
-      <summary>Додати план курсу (кілька уроків одразу)</summary>
+      <summary>Додати кілька уроків одразу</summary>
       <form id="planForm">
         <div class="field"><label>Один урок на рядок: «Урок — тема»</label>
-          <textarea id="planText" rows="6" placeholder="9A — Present Perfect\n9B — Present Perfect vs Past Simple\n9C — Vocabulary: travel"></textarea></div>
-        <button class="btn secondary" type="submit">Додати як заплановані</button>
+          <textarea id="planText" rows="6" placeholder="B1 Lesson 1A — Who are you?\nB1 Lesson 1B — Good people\nB1 Lesson 1C — Let\'s talk!"></textarea></div>
+        <div class="field"><label>Як додати</label>
+          <select id="planStatus"><option value="done">Пройдені (без дати)</option><option value="planned">Заплановані</option></select></div>
+        <label id="planWordsWrap" style="display:flex;align-items:center;gap:8px;margin:0 0 14px;font-size:14px;cursor:pointer"><input type="checkbox" id="planWords" checked> Додати учневі слова цих уроків (якщо є на сайті)</label>
+        <button class="btn secondary" type="submit" id="planBtn">Додати уроки</button>
         <div class="form-msg" id="planMsg"></div>
       </form>
     </details>
@@ -390,16 +393,28 @@ function tabLessons(c){
     e.preventDefault();
     const lines = document.getElementById('planText').value.split('\n').map(x => x.trim()).filter(Boolean);
     if(!lines.length) return;
+    const planStatus = document.getElementById('planStatus').value;
     const rows = lines.map(line => {
       const m = line.split(/\s+[—–-]\s+|\t/);
-      return { student_id: T.current.id, title: m[0].trim(), topic: (m.slice(1).join(' — ') || '').trim(), status: 'planned' };
+      return { student_id: T.current.id, title: m[0].trim(), topic: (m.slice(1).join(' — ') || '').trim(), status: planStatus, lesson_date: null };
     });
+    const btn = document.getElementById('planBtn'); btn.disabled = true;
     const { data, error } = await sb.from('cabinet_lessons').insert(rows).select();
+    btn.disabled = false;
     if(error){ console.error(error); toast('Не вдалося зберегти'); return; }
     T.lessons.push(...data); sortLessons();
-    toast(`Додано ${data.length} ${plural(data.length,'урок','уроки','уроків')}`);
+    let words = 0;
+    if(planStatus === 'done' && document.getElementById('planWords').checked){
+      for(const l of data){
+        const set = findWordSet(l.title, T.current.level);
+        if(set && !T.words.some(w => w.lesson_id === l.id)) words += Math.max(0, await addSetWords(set, set.parts.map((_,i) => i), l.id));
+      }
+    }
+    toast(`Додано ${data.length} ${plural(data.length,'урок','уроки','уроків')}${words ? ` + ${words} ${plural(words,'слово','слова','слів')}` : ''}`);
     renderStudent();
   };
+  const ps = document.getElementById('planStatus');
+  ps.onchange = () => { document.getElementById('planWordsWrap').style.display = ps.value === 'done' ? 'flex' : 'none'; };
   bindLessonRows(c);
 }
 function sortLessons(){
