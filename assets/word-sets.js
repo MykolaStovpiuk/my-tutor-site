@@ -6983,6 +6983,528 @@ const WORD_SETS = [
       }
     ]
   }
+  ,
+  {
+    "level": "A2",
+    "lesson": "8A",
+    "title": "A2 · 8A Trip advice",
+    "parts": [
+      {
+        "title": "Опис місць (describing places)",
+        "words": [
+          {
+            "en": "hills",
+            "ua": "пагорби",
+            "example": "Sintra sits in the middle of beautiful hills."
+          },
+          {
+            "en": "west of",
+            "ua": "на захід від",
+            "example": "It's just 21 km west of Lisbon."
+          },
+          {
+            "en": "the coast",
+            "ua": "узбережжя",
+            "example": "It's 20 minutes from the coast."
+          },
+          {
+            "en": "the capital city",
+            "ua": "столиця",
+            "example": "Lisbon is the capital city of Portugal."
+          },
+          {
+            "en": "palace",
+            "ua": "палац",
+            "example": "There's the Pena Palace at the top of one of the hills."
+          },
+          {
+            "en": "castle",
+            "ua": "замок",
+            "example": "The Moorish Castle is nearby."
+          },
+          {
+            "en": "nearby",
+            "ua": "неподалік",
+            "example": "There's a lovely beach nearby."
+          },
+          {
+            "en": "ocean",
+            "ua": "океан",
+            "example": "You can see the Atlantic Ocean from up there."
+          },
+          {
+            "en": "forest",
+            "ua": "ліс",
+            "example": "You can walk in the forest past large rocks."
+          },
+          {
+            "en": "rocks",
+            "ua": "скелі, каміння",
+            "example": "There are rocks the size of a small house."
+          },
+          {
+            "en": "old town",
+            "ua": "старе місто",
+            "example": "Walk around the old town and stop for coffee."
+          },
+          {
+            "en": "pretty",
+            "ua": "гарненький",
+            "example": "The old town has pretty shops and cafés."
+          },
+          {
+            "en": "wonderful",
+            "ua": "чудовий",
+            "example": "There are lots of wonderful old buildings."
+          }
+        ]
+      },
+      {
+        "title": "Найвищий ступінь (superlatives)",
+        "words": [
+          {
+            "en": "the cheapest",
+            "ua": "найдешевший",
+            "example": "The train is the cheapest way to get to Sintra."
+          },
+          {
+            "en": "the most beautiful",
+            "ua": "найкрасивіший",
+            "example": "The Pena Palace is the most beautiful place in Sintra."
+          },
+          {
+            "en": "the best",
+            "ua": "найкращий",
+            "example": "What's the best thing to do near Lisbon?"
+          },
+          {
+            "en": "the worst",
+            "ua": "найгірший",
+            "example": "When is the worst time to visit?"
+          },
+          {
+            "en": "the quickest",
+            "ua": "найшвидший",
+            "example": "A taxi is the quickest way, but it's the most expensive."
+          },
+          {
+            "en": "the highest",
+            "ua": "найвищий",
+            "example": "It's the highest place in the old town!"
+          },
+          {
+            "en": "the easiest",
+            "ua": "найлегший",
+            "example": "That's the easiest thing to do."
+          },
+          {
+            "en": "the busiest",
+            "ua": "найжвавіший",
+            "example": "It's the busiest road in the area."
+          }
+        ]
+      }
+    ]
+  }
+  ,
+  {
+    "level": "A2",
+    "lesson": "8B",
+    "title": "A2 · 8B Surprise travel",
+    "parts": [
+      {
+        "title": "Активності в подорожі (travel activities)",
+        "words": [
+          {
+            "en": "taking photos",
+            "ua": "фотографувати",
+            "example": "I love taking photos when I travel."
+          },
+          {
+            "en": "visiting famous places",
+            "ua": "відвідування відомих місць",
+            "example": "Sightseeing means visiting famous places."
+          },
+          {
+            "en": "trying the local food",
+            "ua": "куштувати місцеву їжу",
+            "example": "Trying the local food is important to me."
+          },
+          {
+            "en": "doing a class",
+            "ua": "відвідувати заняття (курс)",
+            "example": "On holiday I like doing a class, for example cooking."
+          },
+          {
+            "en": "going on an organised tour",
+            "ua": "їхати на організовану екскурсію",
+            "example": "I don't enjoy going on an organised tour."
+          },
+          {
+            "en": "looking around the town",
+            "ua": "оглядати місто",
+            "example": "On day one they're looking around the town."
+          },
+          {
+            "en": "using a guidebook",
+            "ua": "користуватися путівником",
+            "example": "I like using a guidebook, and even getting lost."
+          },
+          {
+            "en": "going with a local guide",
+            "ua": "ходити з місцевим гідом",
+            "example": "I prefer going with a local guide."
+          },
+          {
+            "en": "sightseeing",
+            "ua": "огляд пам'яток",
+            "example": "What's important to you: shopping or sightseeing?"
+          },
+          {
+            "en": "nightlife",
+            "ua": "нічне життя",
+            "example": "I love the nightlife: clubs and dancing."
+          }
+        ]
+      },
+      {
+        "title": "Відпочинок (holidays)",
+        "words": [
+          {
+            "en": "surprise holiday",
+            "ua": "відпочинок-сюрприз",
+            "example": "What do you think a surprise holiday is?"
+          },
+          {
+            "en": "weekend break",
+            "ua": "відпочинок на вихідних",
+            "example": "Do you prefer a weekend break or a two-week holiday?"
+          },
+          {
+            "en": "island",
+            "ua": "острів",
+            "example": "Crete is an island in Greece."
+          },
+          {
+            "en": "five-star hotel",
+            "ua": "п'ятизірковий готель",
+            "example": "A simple room or a five-star hotel?"
+          },
+          {
+            "en": "boat trip",
+            "ua": "прогулянка на човні",
+            "example": "When you are there, you can take a boat trip."
+          },
+          {
+            "en": "hiking",
+            "ua": "піші походи",
+            "example": "Being active means hiking, surfing or skiing."
+          },
+          {
+            "en": "staycation",
+            "ua": "відпочинок удома / у своїй країні",
+            "example": "I'm going to have a staycation with a friend."
+          },
+          {
+            "en": "camp",
+            "ua": "жити в наметі",
+            "example": "We're not going to stay in hotels. We're going to camp."
+          }
+        ]
+      }
+    ]
+  }
+  ,
+  {
+    "level": "A2",
+    "lesson": "8C",
+    "title": "A2 · 8C At a hotel",
+    "parts": [
+      {
+        "title": "Мова готелю (hotel language)",
+        "words": [
+          {
+            "en": "book a room",
+            "ua": "забронювати номер",
+            "example": "First, you book a room online or by phone."
+          },
+          {
+            "en": "check in",
+            "ua": "заселитися",
+            "example": "Can I check in early?"
+          },
+          {
+            "en": "check out",
+            "ua": "виселитися",
+            "example": "Can I check out before I check in?"
+          },
+          {
+            "en": "order room service",
+            "ua": "замовити обслуговування в номер",
+            "example": "Can I order room service in the restaurant?"
+          },
+          {
+            "en": "pay your bill",
+            "ua": "оплатити рахунок",
+            "example": "You pay your bill when you check out."
+          },
+          {
+            "en": "keep something in the safe",
+            "ua": "тримати щось у сейфі",
+            "example": "I'd like to keep something in the safe: my passport."
+          },
+          {
+            "en": "take the lift",
+            "ua": "їхати ліфтом",
+            "example": "I always take the lift, not the stairs."
+          },
+          {
+            "en": "print your boarding pass",
+            "ua": "роздрукувати посадковий талон",
+            "example": "You can print your boarding pass at reception."
+          },
+          {
+            "en": "leave your luggage",
+            "ua": "залишити багаж",
+            "example": "You can leave your luggage at reception."
+          },
+          {
+            "en": "book an airport transfer",
+            "ua": "замовити трансфер до аеропорту",
+            "example": "Can you book an airport transfer for me?"
+          },
+          {
+            "en": "reception desk",
+            "ua": "стійка реєстрації",
+            "example": "Where's the reception desk?"
+          },
+          {
+            "en": "key card",
+            "ua": "ключ-картка",
+            "example": "Let me give you another key card."
+          }
+        ]
+      },
+      {
+        "title": "Номери та послуги (hotel rooms)",
+        "words": [
+          {
+            "en": "single room",
+            "ua": "одномісний номер",
+            "example": "I'd like a single room for two nights."
+          },
+          {
+            "en": "double room",
+            "ua": "номер з двоспальним ліжком",
+            "example": "We booked a double room."
+          },
+          {
+            "en": "twin room",
+            "ua": "номер з двома ліжками",
+            "example": "A twin room has two beds."
+          },
+          {
+            "en": "room with a balcony",
+            "ua": "номер з балконом",
+            "example": "Can I have a room with a balcony?"
+          },
+          {
+            "en": "view of the sea",
+            "ua": "вид на море",
+            "example": "Our room has a view of the sea."
+          },
+          {
+            "en": "air conditioning",
+            "ua": "кондиціонер",
+            "example": "The air conditioning makes a lot of noise."
+          },
+          {
+            "en": "car park",
+            "ua": "парковка",
+            "example": "Is there a car park at the hotel?"
+          },
+          {
+            "en": "gym",
+            "ua": "спортзал",
+            "example": "The hotel has a gym and a spa."
+          },
+          {
+            "en": "gift shop",
+            "ua": "сувенірна крамниця",
+            "example": "There's a gift shop near reception."
+          },
+          {
+            "en": "hairdresser's",
+            "ua": "перукарня",
+            "example": "Is there a hairdresser's in the hotel?"
+          },
+          {
+            "en": "swimming pool",
+            "ua": "басейн",
+            "example": "The swimming pool is open until 10 p.m."
+          }
+        ]
+      }
+    ]
+  }
+  ,
+  {
+    "level": "A2",
+    "lesson": "8D",
+    "title": "A2 · 8D Arctic Academy",
+    "parts": [
+      {
+        "title": "Експедиція (Arctic Academy)",
+        "words": [
+          {
+            "en": "explorer",
+            "ua": "дослідник",
+            "example": "Craig Mathieson is an Arctic explorer."
+          },
+          {
+            "en": "expedition",
+            "ua": "експедиція",
+            "example": "He takes them on a ten-day expedition to the Arctic."
+          },
+          {
+            "en": "life-changing experience",
+            "ua": "досвід, що змінює життя",
+            "example": "It is a life-changing experience for these teenagers."
+          },
+          {
+            "en": "backpack",
+            "ua": "рюкзак",
+            "example": "Put your water in your backpack."
+          },
+          {
+            "en": "skis",
+            "ua": "лижі",
+            "example": "They ski down the mountain on their skis."
+          },
+          {
+            "en": "sunglasses",
+            "ua": "сонцезахисні окуляри",
+            "example": "You need sunglasses in the snow."
+          },
+          {
+            "en": "tent",
+            "ua": "намет",
+            "example": "They sleep in a tent every night."
+          },
+          {
+            "en": "equipment",
+            "ua": "спорядження",
+            "example": "Each person is pulling 45 kilograms of equipment."
+          },
+          {
+            "en": "leader",
+            "ua": "керівник",
+            "example": "The teenagers are having a meeting with their leader."
+          },
+          {
+            "en": "camp",
+            "ua": "табір",
+            "example": "After eight hours, they finally arrive at their next camp."
+          }
+        ]
+      },
+      {
+        "title": "Розповідь про поїздку (key phrases)",
+        "words": [
+          {
+            "en": "scenery",
+            "ua": "краєвиди",
+            "example": "The best thing was the scenery."
+          },
+          {
+            "en": "hiker",
+            "ua": "турист (пішохід)",
+            "example": "The other hikers were very friendly."
+          },
+          {
+            "en": "guided tour",
+            "ua": "екскурсія з гідом",
+            "example": "People usually take a guided tour to the site."
+          },
+          {
+            "en": "rent a bicycle",
+            "ua": "взяти велосипед напрокат",
+            "example": "I decided to rent a bicycle near my hostel."
+          },
+          {
+            "en": "sunburn",
+            "ua": "сонячний опік",
+            "example": "I got terrible sunburn."
+          },
+          {
+            "en": "thirsty",
+            "ua": "спраглий",
+            "example": "I was thirsty all day."
+          },
+          {
+            "en": "reach",
+            "ua": "дістатися",
+            "example": "After a few hours I reached the site."
+          },
+          {
+            "en": "in the end",
+            "ua": "зрештою",
+            "example": "In the end, I enjoyed the experience."
+          },
+          {
+            "en": "I had some problems, though",
+            "ua": "Але в мене були проблеми",
+            "example": "The scenery was beautiful. I had some problems, though."
+          }
+        ]
+      },
+      {
+        "title": "Прислівники способу дії (adverbs of manner)",
+        "words": [
+          {
+            "en": "slowly",
+            "ua": "повільно",
+            "example": "They climb slowly."
+          },
+          {
+            "en": "safely",
+            "ua": "безпечно",
+            "example": "They arrive safely, tired but happy."
+          },
+          {
+            "en": "badly",
+            "ua": "погано",
+            "example": "For Kim, the day is starting badly."
+          },
+          {
+            "en": "quickly",
+            "ua": "швидко",
+            "example": "I drank my water quickly in the morning."
+          },
+          {
+            "en": "well",
+            "ua": "добре",
+            "example": "Do you speak Italian well?"
+          },
+          {
+            "en": "hard",
+            "ua": "наполегливо, важко",
+            "example": "I worked very hard all weekend."
+          },
+          {
+            "en": "loudly",
+            "ua": "голосно",
+            "example": "He speaks loudly."
+          },
+          {
+            "en": "quietly",
+            "ua": "тихо",
+            "example": "I'm speaking quietly because the baby is sleeping."
+          }
+        ]
+      }
+    ]
+  }
 ];
 
 /* Ключ набору: «A2 6B» */

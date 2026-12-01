@@ -18640,6 +18640,1294 @@ const LESSON_REVIEWS = [
       ]
     }
   }
+  ,
+  {
+    "level": "A2",
+    "lesson": "8A",
+    "title": "A2 · 8A Trip advice",
+    "rules": [
+      {
+        "title": "Найвищий ступінь: короткі прикметники",
+        "text": "**the + прикметник + -est**. Порівнюємо три й більше речей.",
+        "examples": [
+          "*cheap → **the cheapest*** · *nice → **the nicest***",
+          "*hot → **the hottest*** (подвоюємо) · *dry → **the driest*** (y → i)",
+          "*The coldest month here is January.*"
+        ]
+      },
+      {
+        "title": "Довгі прикметники",
+        "text": "**the most + прикметник**.",
+        "examples": [
+          "*beautiful → **the most beautiful***",
+          "*expensive → **the most expensive***",
+          "❌ *the beautifulest* · ❌ *the most cheapest*"
+        ]
+      },
+      {
+        "title": "Неправильні",
+        "text": "**good → the best · bad → the worst · far → the furthest**.",
+        "examples": [
+          "*What's **the best** thing to do near Lisbon?*",
+          "*It's **the worst** time to visit.*",
+          "*Завжди з **the**: This is **the** most beautiful view in Barcelona.*"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "title": "Граматика: напиши найвищий ступінь",
+        "intro": "Наприклад: cheap → the cheapest.",
+        "items": [
+          {
+            "type": "gap",
+            "q": "The train is ___ way to get to Sintra. (cheap)",
+            "hint": "cheap",
+            "answer": [
+              "the cheapest"
+            ],
+            "explain": "**the cheapest**."
+          },
+          {
+            "type": "gap",
+            "q": "The Pena Palace is ___ place in Sintra. (beautiful)",
+            "hint": "beautiful",
+            "answer": [
+              "the most beautiful"
+            ],
+            "explain": "**the most beautiful**."
+          },
+          {
+            "type": "gap",
+            "q": "What's ___ thing to do near Lisbon? (good)",
+            "hint": "good",
+            "answer": [
+              "the best"
+            ],
+            "explain": "**the best**."
+          },
+          {
+            "type": "gap",
+            "q": "What is ___ river in the world? (long)",
+            "hint": "long",
+            "answer": [
+              "the longest"
+            ],
+            "explain": "**the longest**."
+          },
+          {
+            "type": "gap",
+            "q": "What is ___ ocean in the world? (big)",
+            "hint": "big",
+            "answer": [
+              "the biggest"
+            ],
+            "explain": "Подвоюємо: **the biggest**."
+          },
+          {
+            "type": "gap",
+            "q": "What is ___ airport in the world? (busy)",
+            "hint": "busy",
+            "answer": [
+              "the busiest"
+            ],
+            "explain": "**the busiest**."
+          },
+          {
+            "type": "gap",
+            "q": "What is ___ animal in the world? (dangerous)",
+            "hint": "dangerous",
+            "answer": [
+              "the most dangerous"
+            ],
+            "explain": "**the most dangerous**."
+          },
+          {
+            "type": "gap",
+            "q": "Which is ___ planet from the sun? (far)",
+            "hint": "far",
+            "answer": [
+              "the furthest",
+              "the farthest"
+            ],
+            "explain": "**the furthest**."
+          }
+        ]
+      },
+      {
+        "title": "Знайди правильне речення",
+        "intro": "Тільки одне правильне.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "",
+            "options": [
+              "It's the most cheapest hotel.",
+              "It's the cheapest hotel."
+            ],
+            "answer": 1,
+            "explain": "**the cheapest**."
+          },
+          {
+            "type": "choice",
+            "q": "",
+            "options": [
+              "She's the best singer in the band.",
+              "She's the goodest singer in the band."
+            ],
+            "answer": 0,
+            "explain": "**the best**."
+          },
+          {
+            "type": "choice",
+            "q": "",
+            "options": [
+              "It's most expensive way.",
+              "It's the most expensive way."
+            ],
+            "answer": 1,
+            "explain": "Потрібне **the**."
+          },
+          {
+            "type": "choice",
+            "q": "",
+            "options": [
+              "It's the hotest day of the year.",
+              "It's the hottest day of the year."
+            ],
+            "answer": 1,
+            "explain": "**the hottest**."
+          }
+        ]
+      },
+      {
+        "title": "Лексика: опис місць",
+        "intro": "Обери слово.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "Sintra sits in the middle of beautiful ___.",
+            "options": [
+              "hills",
+              "oceans",
+              "coasts"
+            ],
+            "answer": 0,
+            "explain": "**hills**."
+          },
+          {
+            "type": "choice",
+            "q": "It's 21 km ___ of Lisbon.",
+            "options": [
+              "west",
+              "nearby",
+              "top"
+            ],
+            "answer": 0,
+            "explain": "**west of**."
+          },
+          {
+            "type": "choice",
+            "q": "Lisbon is the ___ city of Portugal.",
+            "options": [
+              "capital",
+              "old",
+              "pretty"
+            ],
+            "answer": 0,
+            "explain": "**capital city**."
+          },
+          {
+            "type": "choice",
+            "q": "A king or queen lives in a ___.",
+            "options": [
+              "palace",
+              "forest",
+              "coast"
+            ],
+            "answer": 0,
+            "explain": "**palace**."
+          },
+          {
+            "type": "choice",
+            "q": "The Moorish Castle is ___. (close)",
+            "options": [
+              "nearby",
+              "west",
+              "coast"
+            ],
+            "answer": 0,
+            "explain": "**nearby**."
+          }
+        ]
+      },
+      {
+        "title": "Читання: Sintra under 10 euros?",
+        "intro": "Ірек: Сінтра чудова, але палац і замок дорогі — краще більше часу в Лісабоні. Юсуф: поїзд ~5 євро туди й назад, найдешевший спосіб; гуляй старим містом. Мікі: палац Пена — найкрасивіше місце, туди можна дійти пішки. Сінді: таксі найдорожче, але найшвидше.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "What is the cheapest way to get to Sintra?",
+            "options": [
+              "the train",
+              "a taxi"
+            ],
+            "answer": 0,
+            "explain": "**the train … it's the cheapest way**."
+          },
+          {
+            "type": "choice",
+            "q": "Who thinks Tim should stay in Lisbon?",
+            "options": [
+              "Irek",
+              "Yusuf"
+            ],
+            "answer": 0,
+            "explain": "**I think you should spend more time in Lisbon.**"
+          },
+          {
+            "type": "choice",
+            "q": "For Miki, the most beautiful place in Sintra is ___.",
+            "options": [
+              "the Pena Palace",
+              "the beach"
+            ],
+            "answer": 0,
+            "explain": "**the Pena Palace**."
+          },
+          {
+            "type": "choice",
+            "q": "A taxi is the most expensive way, but it's ___.",
+            "options": [
+              "the quickest",
+              "the cheapest"
+            ],
+            "answer": 0,
+            "explain": "**the quickest**."
+          }
+        ]
+      }
+    ],
+    "speaking": {
+      "intro": "Обери місто, яке варто відвідати. Відповідай уголос, використовуючи найвищий ступінь.",
+      "questions": [
+        "When you plan to visit a new place, where do you get information?",
+        "What's the best time to visit your town? What's the worst time?",
+        "What's the most important thing to see there?",
+        "What's the easiest way to get there and to get around?",
+        "What's the best place to stay? Where's the best view?",
+        "Describe a place you know with five words from the lesson. Don't say its name."
+      ],
+      "phrases": [
+        "It's about a hundred kilometres west of here.",
+        "It's got a lovely beach and pretty shops.",
+        "The best time to visit is in …",
+        "The most beautiful building is …",
+        "The cheapest way to get there is by train.",
+        "I disagree. I think you should …",
+        "That's the easiest / nicest thing to do."
+      ]
+    }
+  }
+  ,
+  {
+    "level": "A2",
+    "lesson": "8B",
+    "title": "A2 · 8B Surprise travel",
+    "rules": [
+      {
+        "title": "be going to — плани",
+        "text": "**am / is / are + going to + дієслово** — наміри й плани.",
+        "examples": [
+          "*I**'m going to visit** my sister.*",
+          "*We**'re going to visit** some museums.*",
+          "*She **isn't going to stay** in her job.*"
+        ]
+      },
+      {
+        "title": "Питання і короткі відповіді",
+        "text": "**Am / Is / Are** + підмет + **going to** + дієслово?",
+        "examples": [
+          "*What **are** you **going to do** there?*",
+          "***Is** the company **going to move**?* — *Yes, it **is**. / No, it **isn't**.*"
+        ]
+      },
+      {
+        "title": "Часові вирази; go",
+        "text": "**today, this evening, tomorrow, this week, next month, next year**. З go можна не повторювати go.",
+        "examples": [
+          "*I'm going to go to the shops = I'm going to the shops this afternoon.*",
+          "*Next year I'm going to learn to swim.*"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "title": "Граматика: обери правильно",
+        "intro": "be going to.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "What ___ you going to do there?",
+            "options": [
+              "are",
+              "do",
+              "is"
+            ],
+            "answer": 0,
+            "explain": "**What are you going to do?**"
+          },
+          {
+            "type": "choice",
+            "q": "We're ___ visit some museums.",
+            "options": [
+              "going",
+              "going to",
+              "go to"
+            ],
+            "answer": 1,
+            "explain": "**going to visit**."
+          },
+          {
+            "type": "choice",
+            "q": "We ___ going to change our plans.",
+            "options": [
+              "don't",
+              "aren't",
+              "isn't"
+            ],
+            "answer": 1,
+            "explain": "**aren't going to**."
+          },
+          {
+            "type": "choice",
+            "q": "She ___ going to look for a new job.",
+            "options": [
+              "'s",
+              "'re",
+              "'m"
+            ],
+            "answer": 0,
+            "explain": "**She's going to**."
+          },
+          {
+            "type": "choice",
+            "q": "Are they going to camp? — Yes, they ___.",
+            "options": [
+              "are",
+              "do",
+              "going"
+            ],
+            "answer": 0,
+            "explain": "**Yes, they are.**"
+          },
+          {
+            "type": "choice",
+            "q": "Use be going to to talk about ___.",
+            "options": [
+              "a future plan",
+              "a present habit"
+            ],
+            "answer": 0,
+            "explain": "**a future plan**."
+          }
+        ]
+      },
+      {
+        "title": "Склади речення",
+        "intro": "Напиши речення з цих слів.",
+        "items": [
+          {
+            "type": "gap",
+            "q": "at / off / to / phone / I'm / turn / going / my / night.",
+            "hint": "речення",
+            "answer": [
+              "I'm going to turn off my phone at night",
+              "I'm going to turn my phone off at night"
+            ],
+            "explain": "**I'm going to turn off my phone at night.**"
+          },
+          {
+            "type": "gap",
+            "q": "going / happy! / You're / very / be / to",
+            "hint": "речення",
+            "answer": [
+              "You're going to be very happy"
+            ],
+            "explain": "**You're going to be very happy!**"
+          },
+          {
+            "type": "gap",
+            "q": "her / stay / Maria / to / in / job. / going / isn't",
+            "hint": "речення",
+            "answer": [
+              "Maria isn't going to stay in her job"
+            ],
+            "explain": "**Maria isn't going to stay in her job.**"
+          },
+          {
+            "type": "gap",
+            "q": "to / year / to / swim. / Next / going / I'm / learn",
+            "hint": "речення",
+            "answer": [
+              "Next year I'm going to learn to swim",
+              "I'm going to learn to swim next year"
+            ],
+            "explain": "**Next year I'm going to learn to swim.**"
+          }
+        ]
+      },
+      {
+        "title": "Summer plans",
+        "intro": "Напиши правильну форму be going to.",
+        "items": [
+          {
+            "type": "gap",
+            "q": "What ___ this summer? (you / do)",
+            "hint": "4 слова",
+            "answer": [
+              "are you going to do"
+            ],
+            "explain": "**are you going to do**."
+          },
+          {
+            "type": "gap",
+            "q": "___ a 'staycation' with a friend. (I / have)",
+            "hint": "I'm …",
+            "answer": [
+              "I'm going to have",
+              "I am going to have"
+            ],
+            "explain": "**I'm going to have**."
+          },
+          {
+            "type": "gap",
+            "q": "___ to another country. (We / not / go)",
+            "hint": "We …",
+            "answer": [
+              "We aren't going to go",
+              "We're not going to go",
+              "We are not going to go",
+              "We aren't going",
+              "We're not going"
+            ],
+            "explain": "**We aren't going to go**."
+          },
+          {
+            "type": "gap",
+            "q": "We're not going to stay in hotels. We ___. (camp)",
+            "hint": "3 слова",
+            "answer": [
+              "'re going to camp",
+              "’re going to camp",
+              "are going to camp"
+            ],
+            "explain": "**We're going to camp.**"
+          }
+        ]
+      },
+      {
+        "title": "Лексика: активності в подорожі",
+        "intro": "Обери дієслово.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "___ photos",
+            "options": [
+              "taking",
+              "doing",
+              "going"
+            ],
+            "answer": 0,
+            "explain": "**taking photos**."
+          },
+          {
+            "type": "choice",
+            "q": "___ famous places",
+            "options": [
+              "visiting",
+              "trying",
+              "using"
+            ],
+            "answer": 0,
+            "explain": "**visiting famous places**."
+          },
+          {
+            "type": "choice",
+            "q": "___ the local food",
+            "options": [
+              "trying",
+              "doing",
+              "looking"
+            ],
+            "answer": 0,
+            "explain": "**trying the local food**."
+          },
+          {
+            "type": "choice",
+            "q": "___ a class",
+            "options": [
+              "doing",
+              "going on",
+              "taking photos"
+            ],
+            "answer": 0,
+            "explain": "**doing a class**."
+          },
+          {
+            "type": "choice",
+            "q": "___ an organised tour",
+            "options": [
+              "going on",
+              "doing",
+              "trying"
+            ],
+            "answer": 0,
+            "explain": "**going on an organised tour**."
+          },
+          {
+            "type": "choice",
+            "q": "___ around the town",
+            "options": [
+              "looking",
+              "using",
+              "trying"
+            ],
+            "answer": 0,
+            "explain": "**looking around**."
+          },
+          {
+            "type": "choice",
+            "q": "___ an app or a guidebook",
+            "options": [
+              "using",
+              "going",
+              "visiting"
+            ],
+            "answer": 0,
+            "explain": "**using a guidebook**."
+          }
+        ]
+      }
+    ],
+    "speaking": {
+      "intro": "Розкажи вголос про свої плани на відпустку або спланюй подорож-сюрприз для друга.",
+      "questions": [
+        "Do you prefer a weekend break or a two-week holiday? A small island or a big city?",
+        "What's important to you on holiday: culture, shopping, sightseeing, food, nightlife, relaxing?",
+        "Which two holiday activities do you NOT enjoy? Why not?",
+        "What are you going to do this summer?",
+        "Plan a surprise trip for a friend. List five things they can do.",
+        "What are you going to do next weekend? Next year?"
+      ],
+      "phrases": [
+        "I'm going to … this summer.",
+        "We aren't going to stay in a hotel. We're going to camp.",
+        "When I'm on holiday, I don't enjoy … because …",
+        "I chose … for you. When you are there, you can …",
+        "That sounds great! The best three ideas are …",
+        "I like trying the local food and taking photos."
+      ]
+    }
+  }
+  ,
+  {
+    "level": "A2",
+    "lesson": "8C",
+    "title": "A2 · 8C At a hotel",
+    "rules": [
+      {
+        "title": "Прохання та відповіді",
+        "text": "Прохання: **I'd like to …, Can you …?, Could someone …?** Так: **Of course. Right away.** Ні: **I'm afraid that's not possible. I'm sorry, but … I do apologise** (формально).",
+        "examples": [
+          "*I'd like to order room service.* — *Of course. Right away.*",
+          "*Can you give me a new room?* — *I'm afraid that's not possible.*"
+        ]
+      },
+      {
+        "title": "Пропозиції",
+        "text": "**Let me …, I can … if you like, I'll …** Відповідь: **That's great, thank you. That's kind of you. Thank you, but I'm OK.**",
+        "examples": [
+          "*Let me get you another key.*",
+          "*I can carry that if you like.* — *That's kind of you.*"
+        ]
+      },
+      {
+        "title": "I'll — спонтанна пропозиція",
+        "text": "**I'll + дієслово** — коли пропонуємо допомогу зараз. У мовленні майже завжди **'ll**, не will.",
+        "examples": [
+          "*My phone's ringing.* — ***I'll answer it.***",
+          "*I'll carry your bags* — NOT *I will carry your bags*."
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "title": "Лексика: доповни фразу",
+        "intro": "Слова: airport transfer, bill, early, lift, luggage, pass, room, service, safe.",
+        "items": [
+          {
+            "type": "gap",
+            "q": "book a ___",
+            "hint": "кімната",
+            "answer": [
+              "room"
+            ],
+            "explain": "**book a room**."
+          },
+          {
+            "type": "gap",
+            "q": "order room ___",
+            "hint": "обслуговування",
+            "answer": [
+              "service"
+            ],
+            "explain": "**order room service**."
+          },
+          {
+            "type": "gap",
+            "q": "pay your ___",
+            "hint": "рахунок",
+            "answer": [
+              "bill"
+            ],
+            "explain": "**pay your bill**."
+          },
+          {
+            "type": "gap",
+            "q": "keep something in the ___",
+            "hint": "сейф",
+            "answer": [
+              "safe"
+            ],
+            "explain": "**in the safe**."
+          },
+          {
+            "type": "gap",
+            "q": "take the ___",
+            "hint": "ліфт",
+            "answer": [
+              "lift"
+            ],
+            "explain": "**take the lift**."
+          },
+          {
+            "type": "gap",
+            "q": "print your boarding ___",
+            "hint": "талон",
+            "answer": [
+              "pass"
+            ],
+            "explain": "**boarding pass**."
+          },
+          {
+            "type": "gap",
+            "q": "leave your ___",
+            "hint": "багаж",
+            "answer": [
+              "luggage"
+            ],
+            "explain": "**leave your luggage**."
+          },
+          {
+            "type": "gap",
+            "q": "book an ___",
+            "hint": "трансфер",
+            "answer": [
+              "airport transfer"
+            ],
+            "explain": "**book an airport transfer**."
+          }
+        ]
+      },
+      {
+        "title": "Пропозиції з I'll",
+        "intro": "Напиши пропозицію з I'll. Слова: answer it, bring another one, carry it, get some, open the window, say it again.",
+        "items": [
+          {
+            "type": "gap",
+            "q": "My phone's ringing. — ___.",
+            "hint": "I'll …",
+            "answer": [
+              "I'll answer it",
+              "I’ll answer it"
+            ],
+            "explain": "**I'll answer it.**"
+          },
+          {
+            "type": "gap",
+            "q": "This spoon isn't clean. — ___.",
+            "hint": "I'll …",
+            "answer": [
+              "I'll bring another one",
+              "I’ll bring another one"
+            ],
+            "explain": "**I'll bring another one.**"
+          },
+          {
+            "type": "gap",
+            "q": "It's hot in here. — ___.",
+            "hint": "I'll …",
+            "answer": [
+              "I'll open the window",
+              "I’ll open the window"
+            ],
+            "explain": "**I'll open the window.**"
+          },
+          {
+            "type": "gap",
+            "q": "This bag is heavy. — ___.",
+            "hint": "I'll …",
+            "answer": [
+              "I'll carry it",
+              "I’ll carry it"
+            ],
+            "explain": "**I'll carry it.**"
+          },
+          {
+            "type": "gap",
+            "q": "I don't understand. — ___.",
+            "hint": "I'll …",
+            "answer": [
+              "I'll say it again",
+              "I’ll say it again"
+            ],
+            "explain": "**I'll say it again.**"
+          },
+          {
+            "type": "gap",
+            "q": "I need some milk. — ___.",
+            "hint": "I'll …",
+            "answer": [
+              "I'll get some",
+              "I’ll get some"
+            ],
+            "explain": "**I'll get some.**"
+          }
+        ]
+      },
+      {
+        "title": "Діалоги на рецепції",
+        "intro": "Обери правильний варіант.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "I'd like to ___ my passport in the safe.",
+            "options": [
+              "keep",
+              "pay",
+              "take"
+            ],
+            "answer": 0,
+            "explain": "**keep** something in the safe."
+          },
+          {
+            "type": "choice",
+            "q": "I'll send someone up. — Thanks. That's ___ of you.",
+            "options": [
+              "kind",
+              "sorry",
+              "great"
+            ],
+            "answer": 0,
+            "explain": "**That's kind of you.**"
+          },
+          {
+            "type": "choice",
+            "q": "Could you print my boarding pass? — I'm really ___, but we're busy at the moment.",
+            "options": [
+              "sorry",
+              "kind",
+              "afraid of"
+            ],
+            "answer": 0,
+            "explain": "**I'm really sorry, but …**"
+          },
+          {
+            "type": "choice",
+            "q": "I can call you when we're quieter if you ___.",
+            "options": [
+              "like",
+              "want to",
+              "please"
+            ],
+            "answer": 0,
+            "explain": "**if you like**."
+          },
+          {
+            "type": "choice",
+            "q": "My room isn't clean. — I do ___. I'll give you a new room.",
+            "options": [
+              "apologise",
+              "sorry",
+              "afraid"
+            ],
+            "answer": 0,
+            "explain": "**I do apologise.**"
+          },
+          {
+            "type": "choice",
+            "q": "Could you give me a room for tomorrow? — I'm ___ that's not possible.",
+            "options": [
+              "afraid",
+              "sorry about",
+              "kind"
+            ],
+            "answer": 0,
+            "explain": "**I'm afraid that's not possible.**"
+          },
+          {
+            "type": "choice",
+            "q": "Can you book a taxi for me? — Of course. Right ___.",
+            "options": [
+              "away",
+              "now",
+              "on"
+            ],
+            "answer": 0,
+            "explain": "**Right away.**"
+          }
+        ]
+      },
+      {
+        "title": "Склади речення",
+        "intro": "Напиши речення з цих слів.",
+        "items": [
+          {
+            "type": "gap",
+            "q": "help / I / you? / Can",
+            "hint": "питання",
+            "answer": [
+              "Can I help you"
+            ],
+            "explain": "**Can I help you?**"
+          },
+          {
+            "type": "gap",
+            "q": "large / I / a / Could / pizza, / please? / have",
+            "hint": "питання",
+            "answer": [
+              "Could I have a large pizza, please",
+              "Could I have a large pizza please"
+            ],
+            "explain": "**Could I have a large pizza, please?**"
+          },
+          {
+            "type": "gap",
+            "q": "someone / I'll / up. / send",
+            "hint": "речення",
+            "answer": [
+              "I'll send someone up",
+              "I’ll send someone up"
+            ],
+            "explain": "**I'll send someone up.**"
+          },
+          {
+            "type": "gap",
+            "q": "anything / there / else? / Is",
+            "hint": "питання",
+            "answer": [
+              "Is there anything else"
+            ],
+            "explain": "**Is there anything else?**"
+          },
+          {
+            "type": "gap",
+            "q": "you / another / me / key card. / Let / give",
+            "hint": "речення",
+            "answer": [
+              "Let me give you another key card"
+            ],
+            "explain": "**Let me give you another key card.**"
+          }
+        ]
+      },
+      {
+        "title": "Номери та послуги",
+        "intro": "Обери правильне слово.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "A room for one person is a ___ room.",
+            "options": [
+              "single",
+              "double",
+              "twin"
+            ],
+            "answer": 0,
+            "explain": "**single room**."
+          },
+          {
+            "type": "choice",
+            "q": "A room with two separate beds is a ___ room.",
+            "options": [
+              "twin",
+              "double",
+              "single"
+            ],
+            "answer": 0,
+            "explain": "**twin room**."
+          },
+          {
+            "type": "choice",
+            "q": "It's very hot. Is there air ___ in the room?",
+            "options": [
+              "conditioning",
+              "service",
+              "transfer"
+            ],
+            "answer": 0,
+            "explain": "**air conditioning**."
+          },
+          {
+            "type": "choice",
+            "q": "Where can I leave my car? Is there a ___?",
+            "options": [
+              "car park",
+              "gym",
+              "spa"
+            ],
+            "answer": 0,
+            "explain": "**car park**."
+          },
+          {
+            "type": "choice",
+            "q": "I want a haircut. Is there a ___ in the hotel?",
+            "options": [
+              "hairdresser's",
+              "gift shop",
+              "swimming pool"
+            ],
+            "answer": 0,
+            "explain": "**hairdresser's**."
+          }
+        ]
+      }
+    ],
+    "speaking": {
+      "intro": "Розіграй уголос діалог «гість — адміністратор»: проблема в номері, прохання, пропозиція допомоги.",
+      "questions": [
+        "Which things do you usually do in a hotel: check in early, take the lift, order room service, pay in cash?",
+        "What's the most important thing for you in a hotel room?",
+        "Which hotel facilities do you use: gym, spa, swimming pool, restaurant?",
+        "Roleplay: there's no soap in your shower and the lamp is broken. Call reception.",
+        "Roleplay: ask reception to book an airport transfer for tomorrow at 6.30 in the morning.",
+        "Tell a story about a problem you had in a hotel."
+      ],
+      "phrases": [
+        "Hello, this is … in room 231.",
+        "I'd like to … / Could someone help me?",
+        "I'm sorry about that. I'll send someone up.",
+        "I'm afraid that's not possible.",
+        "That's kind of you. / That's great, thank you.",
+        "Is there anything else? — No, that's all, thanks."
+      ]
+    }
+  }
+  ,
+  {
+    "level": "A2",
+    "lesson": "8D",
+    "title": "A2 · 8D Arctic Academy",
+    "rules": [
+      {
+        "title": "Прислівники способу дії",
+        "text": "Кажуть **як** ми щось робимо. Стоять **після дієслова** або дієслівної фрази. Прикметник — перед іменником і після **be, feel, look**.",
+        "examples": [
+          "*She walked **slowly** along the road.*",
+          "*I understand your English **very well**.* — NOT *I very well understand*",
+          "*I don't like **loud** music.* / *He speaks **loudly**.*"
+        ]
+      },
+      {
+        "title": "Як утворити",
+        "text": "Зазвичай **+ly**: slow → slowly. **-y → -ily**: happy → happily, easy → easily. Неправильні: **good → well, fast → fast, hard → hard**.",
+        "examples": [
+          "*He drives **fast**.* (NOT *fastly*)",
+          "*She works **hard**.* (NOT *hardly*)"
+        ]
+      },
+      {
+        "title": "well: два значення",
+        "text": "**well** — прислівник (як?) або прикметник (здоровий). З прислівниками можна вживати **really, very, too, a bit, quite**.",
+        "examples": [
+          "*Do you speak Italian **well**?*",
+          "*I don't feel **well**.* (= I'm ill)",
+          "*She plays the guitar **really nicely**.*"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "title": "Утвори прислівник",
+        "intro": "Напиши прислівник від прикметника в дужках.",
+        "items": [
+          {
+            "type": "gap",
+            "q": "Can you say that ___, please? I don't understand. (slow)",
+            "hint": "прислівник",
+            "answer": [
+              "slowly"
+            ],
+            "explain": "**slowly**."
+          },
+          {
+            "type": "gap",
+            "q": "My son drives very ___. I don't like being in the car with him. (bad)",
+            "hint": "прислівник",
+            "answer": [
+              "badly"
+            ],
+            "explain": "**badly**."
+          },
+          {
+            "type": "gap",
+            "q": "I can't type ___. I didn't learn to type at school. (quick)",
+            "hint": "прислівник",
+            "answer": [
+              "quickly"
+            ],
+            "explain": "**quickly**."
+          },
+          {
+            "type": "gap",
+            "q": "Our art lessons are great. Mrs Taylor teaches ___. (good)",
+            "hint": "неправильна форма",
+            "answer": [
+              "well"
+            ],
+            "explain": "good → **well**."
+          },
+          {
+            "type": "gap",
+            "q": "The children played ___ in the garden. (happy)",
+            "hint": "-y → -ily",
+            "answer": [
+              "happily"
+            ],
+            "explain": "**happily**."
+          },
+          {
+            "type": "gap",
+            "q": "I'm speaking very ___ because the baby is sleeping. (quiet)",
+            "hint": "прислівник",
+            "answer": [
+              "quietly"
+            ],
+            "explain": "**quietly**."
+          }
+        ]
+      },
+      {
+        "title": "Прикметник чи прислівник?",
+        "intro": "Обери правильне слово.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "Ryan was very ___. He walked angrily out of the room.",
+            "options": [
+              "angry",
+              "angrily"
+            ],
+            "answer": 0,
+            "explain": "після **be** — прикметник: **angry**."
+          },
+          {
+            "type": "choice",
+            "q": "I know this is a fast car, but you're driving too ___!",
+            "options": [
+              "fast",
+              "fastly"
+            ],
+            "answer": 0,
+            "explain": "**fast** → **fast**."
+          },
+          {
+            "type": "choice",
+            "q": "I'm quite ___. Let's eat something.",
+            "options": [
+              "hungry",
+              "hungrily"
+            ],
+            "answer": 0,
+            "explain": "після **be** — прикметник."
+          },
+          {
+            "type": "choice",
+            "q": "Sam works really ___ with people.",
+            "options": [
+              "well",
+              "good"
+            ],
+            "answer": 0,
+            "explain": "як працює? — **well**."
+          },
+          {
+            "type": "choice",
+            "q": "Have a ___ journey home.",
+            "options": [
+              "safe",
+              "safely"
+            ],
+            "answer": 0,
+            "explain": "перед іменником — прикметник: **safe journey**."
+          },
+          {
+            "type": "choice",
+            "q": "I worked very ___ all weekend.",
+            "options": [
+              "hard",
+              "hardly"
+            ],
+            "answer": 0,
+            "explain": "**hard** → **hard**."
+          },
+          {
+            "type": "choice",
+            "q": "Thank you, but my pronunciation is ___.",
+            "options": [
+              "bad",
+              "badly"
+            ],
+            "answer": 0,
+            "explain": "після **be** — прикметник: **bad**."
+          },
+          {
+            "type": "choice",
+            "q": "I can understand you ___.",
+            "options": [
+              "easily",
+              "easy"
+            ],
+            "answer": 0,
+            "explain": "**easily**."
+          }
+        ]
+      },
+      {
+        "title": "Склади речення",
+        "intro": "Напиши речення з цих слів.",
+        "items": [
+          {
+            "type": "gap",
+            "q": "well / English / You / very / speak",
+            "hint": "речення",
+            "answer": [
+              "You speak English very well"
+            ],
+            "explain": "**You speak English very well.** (прислівник у кінці)"
+          },
+          {
+            "type": "gap",
+            "q": "slowly / climb / They",
+            "hint": "речення",
+            "answer": [
+              "They climb slowly"
+            ],
+            "explain": "**They climb slowly.**"
+          },
+          {
+            "type": "gap",
+            "q": "the guitar / nicely / She / really / plays",
+            "hint": "речення",
+            "answer": [
+              "She plays the guitar really nicely"
+            ],
+            "explain": "**She plays the guitar really nicely.**"
+          },
+          {
+            "type": "gap",
+            "q": "quite / did / homework / I / the / easily",
+            "hint": "речення",
+            "answer": [
+              "I did the homework quite easily"
+            ],
+            "explain": "**I did the homework quite easily.**"
+          }
+        ]
+      },
+      {
+        "title": "Arctic Academy та поїздка до Луксора",
+        "intro": "Обери правильну відповідь.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "How long is the expedition to the Arctic?",
+            "options": [
+              "ten days",
+              "ten weeks",
+              "two days"
+            ],
+            "answer": 0,
+            "explain": "a **ten-day** expedition."
+          },
+          {
+            "type": "choice",
+            "q": "Each person is pulling 45 kilograms of ___ behind them.",
+            "options": [
+              "equipment",
+              "food",
+              "water"
+            ],
+            "answer": 0,
+            "explain": "**equipment**."
+          },
+          {
+            "type": "choice",
+            "q": "In Luxor, the writer didn't take a guided tour. He ___.",
+            "options": [
+              "rented a bicycle",
+              "took a taxi",
+              "went by boat"
+            ],
+            "answer": 0,
+            "explain": "He **rented a bicycle**."
+          },
+          {
+            "type": "choice",
+            "q": "What were his two mistakes?",
+            "options": [
+              "only one small bottle of water and no hat",
+              "no map and no phone",
+              "no money and no bicycle"
+            ],
+            "answer": 0,
+            "explain": "little **water** and **no hat** → sunburn."
+          },
+          {
+            "type": "choice",
+            "q": "Which phrase starts the part about problems?",
+            "options": [
+              "I had some problems, though.",
+              "In the end, I enjoyed the experience.",
+              "First, the good things."
+            ],
+            "answer": 0,
+            "explain": "**I had some problems, though.**"
+          }
+        ]
+      }
+    ],
+    "speaking": {
+      "intro": "Розкажи вголос про важку поїздку: спочатку хороше, потім погане, наприкінці — чи сподобалось. Використай 2–3 прислівники.",
+      "questions": [
+        "Do you think the Arctic expedition was a good experience for the teenagers? Why/Why not?",
+        "Do you think it's good to try very difficult things?",
+        "Think of a difficult trip. Where did you go? Who with?",
+        "What were the good things? What was the best thing?",
+        "What problems did you have? What was the worst thing?",
+        "Would you like to do it again?"
+      ],
+      "phrases": [
+        "A few years ago I went on a trip to …",
+        "First, the good things …",
+        "The best thing was the scenery. The worst thing was the weather.",
+        "I had some problems, though.",
+        "In the end, I enjoyed the experience.",
+        "I'd love to do it again, but not …!"
+      ]
+    }
+  }
 ];
 
 /* Знайти повторення за назвою уроку: «B2 Lesson 1B», «B2 1B», «1B». */
