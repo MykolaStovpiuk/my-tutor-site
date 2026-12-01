@@ -5974,6 +5974,390 @@ const WORD_SETS = [
       }
     ]
   }
+  ,
+  {
+    "level": "A2",
+    "lesson": "5A",
+    "title": "A2 · 5A Then and now",
+    "parts": [
+      {
+        "title": "Правильні дієслова (regular verbs)",
+        "words": [
+          {
+            "en": "worked",
+            "ua": "працював(ла)",
+            "example": "She worked hard all her life."
+          },
+          {
+            "en": "cooked",
+            "ua": "готував(ла)",
+            "example": "As a teenager, she cooked and cleaned for all the family."
+          },
+          {
+            "en": "changed",
+            "ua": "змінився",
+            "example": "When she was seventy, her life changed completely."
+          },
+          {
+            "en": "posted",
+            "ua": "опублікував(ла)",
+            "example": "Yura posted her grandmother's holiday video on YouTube."
+          },
+          {
+            "en": "watched",
+            "ua": "дивився(лась)",
+            "example": "Three million people watched it!"
+          },
+          {
+            "en": "started",
+            "ua": "почав(ла)",
+            "example": "He started running regularly."
+          },
+          {
+            "en": "decided",
+            "ua": "вирішив(ла)",
+            "example": "He decided to become a serious runner."
+          },
+          {
+            "en": "studied",
+            "ua": "вчив(ла)",
+            "example": "I studied English every day."
+          },
+          {
+            "en": "stopped",
+            "ua": "зупинився",
+            "example": "Ken stopped in front of the café."
+          },
+          {
+            "en": "travelled",
+            "ua": "подорожував(ла)",
+            "example": "He travelled with his family."
+          },
+          {
+            "en": "stayed",
+            "ua": "зупинявся (в готелі)",
+            "example": "Last year I stayed in a hotel."
+          },
+          {
+            "en": "visited",
+            "ua": "відвідав(ла)",
+            "example": "I visited friends in another country."
+          }
+        ]
+      },
+      {
+        "title": "Часові вирази (time phrases 2)",
+        "words": [
+          {
+            "en": "all her life",
+            "ua": "усе життя",
+            "example": "She worked hard all her life."
+          },
+          {
+            "en": "when I was a teenager",
+            "ua": "коли я був підлітком",
+            "example": "I played football when I was a teenager."
+          },
+          {
+            "en": "from 4 a.m. to 10 p.m.",
+            "ua": "з 4 ранку до 10 вечора",
+            "example": "She worked from 4 a.m. to 10 p.m."
+          },
+          {
+            "en": "before he was twenty",
+            "ua": "до двадцяти років",
+            "example": "Before he was twenty, he played a lot of football."
+          },
+          {
+            "en": "two years later",
+            "ua": "через два роки",
+            "example": "About two years later, he started running."
+          },
+          {
+            "en": "for many years",
+            "ua": "протягом багатьох років",
+            "example": "He worked as a refuse collector for many years."
+          },
+          {
+            "en": "stay up all night",
+            "ua": "не спати всю ніч",
+            "example": "Do you ever stay up all night?"
+          },
+          {
+            "en": "subscribers",
+            "ua": "підписники",
+            "example": "She has over 1 million subscribers."
+          },
+          {
+            "en": "followers",
+            "ua": "підписники (фоловери)",
+            "example": "Her followers think she's very funny."
+          }
+        ]
+      }
+    ]
+  }
+  ,
+  {
+    "level": "A2",
+    "lesson": "5B",
+    "title": "A2 · 5B What went wrong?",
+    "parts": [
+      {
+        "title": "Події життя (life events)",
+        "words": [
+          {
+            "en": "get married",
+            "ua": "одружитися",
+            "example": "My sister's son got married last summer. They want to get married in May."
+          },
+          {
+            "en": "get a job",
+            "ua": "отримати роботу",
+            "example": "I want to get a job in a bank."
+          },
+          {
+            "en": "leave school",
+            "ua": "закінчити школу",
+            "example": "When did you leave school?"
+          },
+          {
+            "en": "leave a job",
+            "ua": "звільнитися з роботи",
+            "example": "It was a party because I wanted to leave a job I didn't like."
+          },
+          {
+            "en": "meet your best friend",
+            "ua": "познайомитися з найкращим другом",
+            "example": "Where did you meet your best friend?"
+          },
+          {
+            "en": "learn to drive",
+            "ua": "навчитися водити",
+            "example": "I learnt to drive when I was nineteen. When did you learn to drive?"
+          },
+          {
+            "en": "learn to swim",
+            "ua": "навчитися плавати",
+            "example": "Children often learn to swim at five or six."
+          },
+          {
+            "en": "become a doctor",
+            "ua": "стати лікарем",
+            "example": "Paola wanted to become a doctor."
+          },
+          {
+            "en": "pass your exams",
+            "ua": "скласти іспити",
+            "example": "Did you pass your exams?"
+          },
+          {
+            "en": "pass your driving test",
+            "ua": "скласти іспит з водіння",
+            "example": "We had a party when I passed my driving test. It's hard to pass your driving test."
+          },
+          {
+            "en": "was born",
+            "ua": "народився",
+            "example": "I was born on 8 August 1993."
+          },
+          {
+            "en": "childhood",
+            "ua": "дитинство",
+            "example": "I spent my childhood in that diner."
+          }
+        ]
+      },
+      {
+        "title": "Неправильні дієслова (irregular verbs)",
+        "words": [
+          {
+            "en": "went",
+            "ua": "пішов (go)",
+            "example": "Her husband went to the supermarket."
+          },
+          {
+            "en": "got",
+            "ua": "отримав, купив (get)",
+            "example": "He got some frozen desserts."
+          },
+          {
+            "en": "drove",
+            "ua": "їхав (drive)",
+            "example": "I drove all day to get to the party."
+          },
+          {
+            "en": "had",
+            "ua": "мав (have)",
+            "example": "My parents had a restaurant in the centre of town."
+          },
+          {
+            "en": "left",
+            "ua": "пішов, залишив (leave)",
+            "example": "We left the party at midnight."
+          },
+          {
+            "en": "said",
+            "ua": "сказав (say)",
+            "example": "People said goodbye to me."
+          },
+          {
+            "en": "took",
+            "ua": "взяв (take)",
+            "example": "We took a taxi to a small restaurant."
+          },
+          {
+            "en": "met",
+            "ua": "зустрів (meet)",
+            "example": "We met in an online game."
+          },
+          {
+            "en": "gave",
+            "ua": "дав, подарував (give)",
+            "example": "He gave me a present."
+          },
+          {
+            "en": "became",
+            "ua": "став (become)",
+            "example": "We became friends."
+          },
+          {
+            "en": "knew",
+            "ua": "знав (know)",
+            "example": "We only knew three people at the party."
+          },
+          {
+            "en": "surprise party",
+            "ua": "вечірка-сюрприз",
+            "example": "It was a surprise party for me."
+          }
+        ]
+      }
+    ]
+  }
+  ,
+  {
+    "level": "A2",
+    "lesson": "5C",
+    "title": "A2 · 5C Sorry I'm late",
+    "parts": [
+      {
+        "title": "Виправдання (excuses)",
+        "words": [
+          {
+            "en": "excuse",
+            "ua": "виправдання, відмовка",
+            "example": "'A dog ate my homework' was never a good excuse."
+          },
+          {
+            "en": "I missed my train",
+            "ua": "я запізнився на потяг",
+            "example": "Sorry, I missed my train."
+          },
+          {
+            "en": "My bus was late",
+            "ua": "мій автобус запізнився",
+            "example": "I'm so sorry. My bus was late."
+          },
+          {
+            "en": "My wifi was down",
+            "ua": "у мене не працював інтернет",
+            "example": "Sorry, my wifi was down."
+          },
+          {
+            "en": "I didn't hear my alarm",
+            "ua": "я не почув будильник",
+            "example": "I'm late because I didn't hear my alarm."
+          },
+          {
+            "en": "I lost all my work",
+            "ua": "я втратив усю роботу",
+            "example": "There was a problem with my computer and I lost all my work."
+          },
+          {
+            "en": "I left my bag in a taxi",
+            "ua": "я залишив сумку в таксі",
+            "example": "Oh no, I left my bag in a taxi!"
+          },
+          {
+            "en": "I had the wrong time",
+            "ua": "я переплутав час",
+            "example": "I'm so sorry. I had the wrong time!"
+          },
+          {
+            "en": "My daughter was ill",
+            "ua": "моя донька захворіла",
+            "example": "Sorry I wasn't there. My daughter was ill."
+          },
+          {
+            "en": "feel sorry for",
+            "ua": "співчувати",
+            "example": "Your friends will feel sorry for you."
+          }
+        ]
+      },
+      {
+        "title": "Вибачення (apologising)",
+        "words": [
+          {
+            "en": "I'm really sorry",
+            "ua": "мені дуже шкода",
+            "example": "I'm really sorry I'm late."
+          },
+          {
+            "en": "So sorry I'm late",
+            "ua": "вибач, що запізнився",
+            "example": "So sorry I'm late. The train was late."
+          },
+          {
+            "en": "That's all right",
+            "ua": "все гаразд",
+            "example": "I'm sorry. That's all right."
+          },
+          {
+            "en": "It's OK",
+            "ua": "нічого страшного",
+            "example": "It's OK. Come in."
+          },
+          {
+            "en": "No problem",
+            "ua": "без проблем",
+            "example": "No problem. Let's start."
+          }
+        ]
+      },
+      {
+        "title": "Котра година (saying the time)",
+        "words": [
+          {
+            "en": "seven o'clock",
+            "ua": "сьома година",
+            "example": "The meeting starts at seven o'clock."
+          },
+          {
+            "en": "quarter past",
+            "ua": "чверть на (… : 15)",
+            "example": "It's quarter past three."
+          },
+          {
+            "en": "half past",
+            "ua": "пів на (… : 30)",
+            "example": "It's half past four."
+          },
+          {
+            "en": "quarter to",
+            "ua": "за чверть (… : 45)",
+            "example": "It's quarter to eight."
+          },
+          {
+            "en": "ten to eleven",
+            "ua": "за десять одинадцята",
+            "example": "The bus leaves at ten to eleven."
+          }
+        ]
+      }
+    ]
+  }
 ];
 
 /* Ключ набору: «A2 6B» */

@@ -16174,6 +16174,943 @@ const LESSON_REVIEWS = [
       ]
     }
   }
+  ,
+  {
+    "level": "A2",
+    "lesson": "5A",
+    "title": "A2 · 5A Then and now",
+    "rules": [
+      {
+        "title": "Past simple: правильні дієслова",
+        "text": "Додаємо **-ed** або **-d**: work → worked, change → changed. Форма однакова для всіх осіб.",
+        "examples": [
+          "*She **worked** hard all her life.*",
+          "*The meeting **started** at ten o'clock.*",
+          "*I **loved** living by the sea.*"
+        ]
+      },
+      {
+        "title": "Правопис -ed",
+        "text": "На -e: **+d** (use → used). Приголосна-голосна-приголосна: **подвоюємо** (stop → stopped). Приголосна + y: **-ied** (study → studied). На -w, -x не подвоюємо (relax → relaxed). travel → **travelled**.",
+        "examples": [
+          "*plan → planned* · *try → tried* · *play → played*"
+        ]
+      },
+      {
+        "title": "Заперечення і питання — did",
+        "text": "**didn't** + дієслово без -ed. **Did** + підмет + дієслово?",
+        "examples": [
+          "*He **didn't enjoy** that race.* ❌ *didn't enjoyed*",
+          "***Did** he **enjoy** his day job?* — *Yes, he **did**. / No, he **didn't**.*",
+          "*When **did** you last **watch** a horror film?*"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "title": "Напиши past simple",
+        "intro": "Наприклад: look → looked.",
+        "items": [
+          {
+            "type": "gap",
+            "q": "stop → ___",
+            "hint": "1 слово",
+            "answer": [
+              "stopped"
+            ],
+            "explain": "**stopped**."
+          },
+          {
+            "type": "gap",
+            "q": "study → ___",
+            "hint": "1 слово",
+            "answer": [
+              "studied"
+            ],
+            "explain": "**studied**."
+          },
+          {
+            "type": "gap",
+            "q": "arrive → ___",
+            "hint": "1 слово",
+            "answer": [
+              "arrived"
+            ],
+            "explain": "**arrived**."
+          },
+          {
+            "type": "gap",
+            "q": "plan → ___",
+            "hint": "1 слово",
+            "answer": [
+              "planned"
+            ],
+            "explain": "**planned**."
+          },
+          {
+            "type": "gap",
+            "q": "play → ___",
+            "hint": "1 слово",
+            "answer": [
+              "played"
+            ],
+            "explain": "**played**."
+          },
+          {
+            "type": "gap",
+            "q": "relax → ___",
+            "hint": "1 слово",
+            "answer": [
+              "relaxed"
+            ],
+            "explain": "**relaxed**."
+          },
+          {
+            "type": "gap",
+            "q": "travel → ___",
+            "hint": "1 слово",
+            "answer": [
+              "travelled",
+              "traveled"
+            ],
+            "explain": "**travelled**."
+          },
+          {
+            "type": "gap",
+            "q": "try → ___",
+            "hint": "1 слово",
+            "answer": [
+              "tried"
+            ],
+            "explain": "**tried**."
+          }
+        ]
+      },
+      {
+        "title": "Граматика: обери правильно",
+        "intro": "Past simple.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "He ___ that race.",
+            "options": [
+              "didn't enjoyed",
+              "didn't enjoy",
+              "not enjoyed"
+            ],
+            "answer": 1,
+            "explain": "**didn't enjoy**."
+          },
+          {
+            "type": "choice",
+            "q": "___ he enjoy his day job?",
+            "options": [
+              "Does",
+              "Did",
+              "Was"
+            ],
+            "answer": 1,
+            "explain": "**Did he enjoy …?**"
+          },
+          {
+            "type": "choice",
+            "q": "Did you watch TV last night? — Yes, I ___.",
+            "options": [
+              "watched",
+              "did",
+              "was"
+            ],
+            "answer": 1,
+            "explain": "**Yes, I did.**"
+          },
+          {
+            "type": "choice",
+            "q": "Her father ___ want to send her to school.",
+            "options": [
+              "didn't",
+              "doesn't",
+              "wasn't"
+            ],
+            "answer": 0,
+            "explain": "**didn't want**."
+          },
+          {
+            "type": "choice",
+            "q": "When ___ you last listen to the news on the radio?",
+            "options": [
+              "do",
+              "did",
+              "were"
+            ],
+            "answer": 1,
+            "explain": "**When did you last …?**"
+          },
+          {
+            "type": "choice",
+            "q": "Yura ___ her grandmother's video on YouTube.",
+            "options": [
+              "post",
+              "posted",
+              "posts"
+            ],
+            "answer": 1,
+            "explain": "**posted**."
+          }
+        ]
+      },
+      {
+        "title": "Лексика: часові вирази",
+        "intro": "Обери слово.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "She worked hard ___ her life.",
+            "options": [
+              "all",
+              "for"
+            ],
+            "answer": 0,
+            "explain": "**all her life**."
+          },
+          {
+            "type": "choice",
+            "q": "She worked ___ 4 a.m. to 10 p.m.",
+            "options": [
+              "in",
+              "from"
+            ],
+            "answer": 1,
+            "explain": "**from … to …**"
+          },
+          {
+            "type": "choice",
+            "q": "___ he was twenty, he played a lot of football.",
+            "options": [
+              "Before",
+              "Before that"
+            ],
+            "answer": 0,
+            "explain": "**Before he was twenty**."
+          },
+          {
+            "type": "choice",
+            "q": "About two years ___ he started running.",
+            "options": [
+              "later",
+              "then"
+            ],
+            "answer": 0,
+            "explain": "**two years later**."
+          },
+          {
+            "type": "choice",
+            "q": "His work helped him ___ many years.",
+            "options": [
+              "for",
+              "from"
+            ],
+            "answer": 0,
+            "explain": "**for many years**."
+          },
+          {
+            "type": "choice",
+            "q": "___ I was nineteen, I lived in Spain.",
+            "options": [
+              "When",
+              "For"
+            ],
+            "answer": 0,
+            "explain": "**When I was nineteen**."
+          }
+        ]
+      },
+      {
+        "title": "Читання: Park Mak-rye і Solonei Rocha da Silva",
+        "intro": "Пак Макрє все життя важко працювала; у 70 років онука виклала її відео на YouTube — тепер у неї понад мільйон підписників. Да Сілва в юності грав у футбол, працював сміттярем (бігав до 15 км на день), а згодом став чемпіоном марафону.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "When Park Mak-rye was a teenager her life was ___.",
+            "options": [
+              "easy",
+              "hard"
+            ],
+            "answer": 1,
+            "explain": "**Her life was hard.**"
+          },
+          {
+            "type": "choice",
+            "q": "Yura's first post of her grandmother was ___.",
+            "options": [
+              "a cooking recipe",
+              "a holiday video"
+            ],
+            "answer": 1,
+            "explain": "**her grandmother's holiday video**."
+          },
+          {
+            "type": "choice",
+            "q": "As a teenager, Da Silva's favourite sport was ___.",
+            "options": [
+              "running",
+              "football"
+            ],
+            "answer": 1,
+            "explain": "**he played a lot of football**."
+          },
+          {
+            "type": "choice",
+            "q": "Was his job as a refuse collector useful for his running?",
+            "options": [
+              "Yes",
+              "No"
+            ],
+            "answer": 0,
+            "explain": "**it helped him to be a great runner**."
+          }
+        ]
+      }
+    ],
+    "speaking": {
+      "intro": "Відповідай уголос: тоді і зараз. Використовуй past simple та часові вирази.",
+      "questions": [
+        "Who were your favourite stars when you were a child?",
+        "How is your life different now from in the past?",
+        "Did you have a mobile when you were eight years old?",
+        "What school did you go to from five to twelve years old?",
+        "When did you last post a photo on social media? Do you often do it now?",
+        "When did you last cook for other people / play a board game / relax on a beach?"
+      ],
+      "phrases": [
+        "When I was a child, I …",
+        "I lived in … from 2015 to 2020.",
+        "Before I was twenty, I …",
+        "Two years later, I started …",
+        "When did you last …? — About a month ago.",
+        "I can't remember. / I didn't …",
+        "Now I usually … , but then I …"
+      ]
+    }
+  }
+  ,
+  {
+    "level": "A2",
+    "lesson": "5B",
+    "title": "A2 · 5B What went wrong?",
+    "rules": [
+      {
+        "title": "Неправильні дієслова",
+        "text": "Багато поширених дієслів мають особливу форму минулого часу — її треба вивчити.",
+        "examples": [
+          "*go → **went** · get → **got** · have → **had** · take → **took***",
+          "*meet → **met** · give → **gave** · say → **said** · leave → **left***",
+          "*Her husband **went** to the supermarket.*"
+        ]
+      },
+      {
+        "title": "Заперечення і питання",
+        "text": "Так само, як з правильними: **didn't** / **Did** + дієслово в початковій формі.",
+        "examples": [
+          "*They **didn't have** a party.* ❌ *didn't had*",
+          "***Did** you **go** to Italy?*",
+          "*I **didn't have** breakfast.* ❌ *I hadn't breakfast*"
+        ]
+      },
+      {
+        "title": "Wh-питання",
+        "text": "Питальне слово + **did** + підмет + дієслово.",
+        "examples": [
+          "*Why **did** the chef **phone**?*",
+          "*What **did** she **do** after college?*",
+          "*Але з be: *Where **was** he last month?**"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "title": "Напиши past simple",
+        "intro": "Неправильні дієслова.",
+        "items": [
+          {
+            "type": "gap",
+            "q": "go → ___",
+            "hint": "1 слово",
+            "answer": [
+              "went"
+            ],
+            "explain": "**went**."
+          },
+          {
+            "type": "gap",
+            "q": "take → ___",
+            "hint": "1 слово",
+            "answer": [
+              "took"
+            ],
+            "explain": "**took**."
+          },
+          {
+            "type": "gap",
+            "q": "meet → ___",
+            "hint": "1 слово",
+            "answer": [
+              "met"
+            ],
+            "explain": "**met**."
+          },
+          {
+            "type": "gap",
+            "q": "become → ___",
+            "hint": "1 слово",
+            "answer": [
+              "became"
+            ],
+            "explain": "**became**."
+          },
+          {
+            "type": "gap",
+            "q": "give → ___",
+            "hint": "1 слово",
+            "answer": [
+              "gave"
+            ],
+            "explain": "**gave**."
+          },
+          {
+            "type": "gap",
+            "q": "know → ___",
+            "hint": "1 слово",
+            "answer": [
+              "knew"
+            ],
+            "explain": "**knew**."
+          },
+          {
+            "type": "gap",
+            "q": "write → ___",
+            "hint": "1 слово",
+            "answer": [
+              "wrote"
+            ],
+            "explain": "**wrote**."
+          },
+          {
+            "type": "gap",
+            "q": "win → ___",
+            "hint": "1 слово",
+            "answer": [
+              "won"
+            ],
+            "explain": "**won**."
+          }
+        ]
+      },
+      {
+        "title": "Історія про Хунга",
+        "intro": "Напиши дієслово в past simple.",
+        "items": [
+          {
+            "type": "gap",
+            "q": "We ___ in an online game about three years ago. (meet)",
+            "hint": "meet",
+            "answer": [
+              "met"
+            ],
+            "explain": "**met**."
+          },
+          {
+            "type": "gap",
+            "q": "We often played together and we ___ friends. (become)",
+            "hint": "become",
+            "answer": [
+              "became"
+            ],
+            "explain": "**became**."
+          },
+          {
+            "type": "gap",
+            "q": "We ___ a lot in common. (have)",
+            "hint": "have",
+            "answer": [
+              "had"
+            ],
+            "explain": "**had**."
+          },
+          {
+            "type": "gap",
+            "q": "After about a year he ___ over here to the USA. (come)",
+            "hint": "come",
+            "answer": [
+              "came"
+            ],
+            "explain": "**came**."
+          },
+          {
+            "type": "gap",
+            "q": "He ___ me a present, his favourite comic book. (give)",
+            "hint": "give",
+            "answer": [
+              "gave"
+            ],
+            "explain": "**gave**."
+          },
+          {
+            "type": "gap",
+            "q": "I ___ him to my favourite restaurant for dinner. (take)",
+            "hint": "take",
+            "answer": [
+              "took"
+            ],
+            "explain": "**took**."
+          }
+        ]
+      },
+      {
+        "title": "Wh-питання",
+        "intro": "Обери правильне питання.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "Paola became a doctor three years ago.",
+            "options": [
+              "When did Paola become a doctor?",
+              "When Paola became a doctor?"
+            ],
+            "answer": 0,
+            "explain": "**When did Paola become …?**"
+          },
+          {
+            "type": "choice",
+            "q": "I met Jim at a dance.",
+            "options": [
+              "Where did you meet Jim?",
+              "Where you met Jim?"
+            ],
+            "answer": 0,
+            "explain": "**Where did you meet …?**"
+          },
+          {
+            "type": "choice",
+            "q": "William had toast for breakfast.",
+            "options": [
+              "What had William for breakfast?",
+              "What did William have for breakfast?"
+            ],
+            "answer": 1,
+            "explain": "**What did William have …?**"
+          },
+          {
+            "type": "choice",
+            "q": "I gave it to my sister because it was too small.",
+            "options": [
+              "Why did you give it to your sister?",
+              "Why you gave it to your sister?"
+            ],
+            "answer": 0,
+            "explain": "**Why did you give …?**"
+          },
+          {
+            "type": "choice",
+            "q": "She ___ at work yesterday.",
+            "options": [
+              "didn't be",
+              "wasn't"
+            ],
+            "answer": 1,
+            "explain": "be → **wasn't**."
+          }
+        ]
+      },
+      {
+        "title": "Лексика: події життя",
+        "intro": "Яке дієслово?",
+        "items": [
+          {
+            "type": "choice",
+            "q": "___ married / a job",
+            "options": [
+              "get",
+              "pass",
+              "learn"
+            ],
+            "answer": 0,
+            "explain": "**get married / get a job**."
+          },
+          {
+            "type": "choice",
+            "q": "___ school / a job",
+            "options": [
+              "leave",
+              "meet",
+              "become"
+            ],
+            "answer": 0,
+            "explain": "**leave school**."
+          },
+          {
+            "type": "choice",
+            "q": "___ your exams / your driving test",
+            "options": [
+              "pass",
+              "get",
+              "learn"
+            ],
+            "answer": 0,
+            "explain": "**pass your exams**."
+          },
+          {
+            "type": "choice",
+            "q": "___ to swim / to drive",
+            "options": [
+              "learn",
+              "pass",
+              "meet"
+            ],
+            "answer": 0,
+            "explain": "**learn to swim**."
+          },
+          {
+            "type": "choice",
+            "q": "___ a doctor / a teacher",
+            "options": [
+              "become",
+              "leave",
+              "pass"
+            ],
+            "answer": 0,
+            "explain": "**become a doctor**."
+          },
+          {
+            "type": "choice",
+            "q": "___ your best friend / your future wife",
+            "options": [
+              "meet",
+              "get",
+              "learn"
+            ],
+            "answer": 0,
+            "explain": "**meet**."
+          }
+        ]
+      }
+    ],
+    "speaking": {
+      "intro": "Розкажи вголос про важливу подію свого життя (вечірка, весілля, випускний, іспит з водіння).",
+      "questions": [
+        "Do you enjoy parties? Why / Why not?",
+        "When did you learn to drive / swim?",
+        "Where did you meet your best friend?",
+        "Choose an event in your life. What did you do? Who was there?",
+        "How did you feel? Did anything funny or interesting happen?",
+        "Write a short mini-bio about yourself with after that, then, next."
+      ],
+      "phrases": [
+        "I was born in … in …",
+        "I spent my childhood in …",
+        "I left school / passed my exams when I was …",
+        "Then I got a job as …",
+        "After that I met … / We got married in …",
+        "Really? When did you …?",
+        "It was a surprise! / Something went wrong …"
+      ]
+    }
+  }
+  ,
+  {
+    "level": "A2",
+    "lesson": "5C",
+    "title": "A2 · 5C Sorry I'm late",
+    "rules": [
+      {
+        "title": "Вибачаємося",
+        "text": "**I'm sorry / I'm very sorry / I'm so sorry / I'm really sorry (I'm late).** У розмовній мові можна без I'm.",
+        "examples": [
+          "*Sorry I'm late.* · *So sorry I'm late.*",
+          "❌ *Sorry for the late* → ✅ *Sorry I'm late*",
+          "❌ *I so sorry* → ✅ *I'm so sorry*"
+        ]
+      },
+      {
+        "title": "Пояснюємо причину (excuses)",
+        "text": "Past simple: **The bus was late. I missed the train. I had the wrong time. I left my bag at home.**",
+        "examples": [
+          "*There was a problem with my computer / wifi / car.*",
+          "❌ *I lost the bus* → ✅ *I **missed** the bus*",
+          "❌ *I forgot my phone in a taxi* → ✅ *I **left** my phone in a taxi*"
+        ]
+      },
+      {
+        "title": "Відповідаємо на вибачення",
+        "text": "**That's all right. / It's OK. / No problem.**",
+        "examples": [
+          "*I'm really sorry. — That's all right.*",
+          "❌ *That's a right* → ✅ *That's all right*"
+        ]
+      }
+    ],
+    "sections": [
+      {
+        "title": "Склади виправдання",
+        "intro": "Обери кінцівку.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "I left ___",
+            "options": [
+              "my bag in a taxi.",
+              "was late.",
+              "my alarm."
+            ],
+            "answer": 0,
+            "explain": "**I left my bag in a taxi.**"
+          },
+          {
+            "type": "choice",
+            "q": "I missed ___",
+            "options": [
+              "my train.",
+              "was down.",
+              "all my work."
+            ],
+            "answer": 0,
+            "explain": "**I missed my train.**"
+          },
+          {
+            "type": "choice",
+            "q": "My wifi ___",
+            "options": [
+              "was down.",
+              "my train.",
+              "time."
+            ],
+            "answer": 0,
+            "explain": "**My wifi was down.**"
+          },
+          {
+            "type": "choice",
+            "q": "I didn't hear ___",
+            "options": [
+              "my alarm.",
+              "was ill.",
+              "time."
+            ],
+            "answer": 0,
+            "explain": "**I didn't hear my alarm.**"
+          },
+          {
+            "type": "choice",
+            "q": "I lost ___",
+            "options": [
+              "all my work.",
+              "was late.",
+              "my alarm."
+            ],
+            "answer": 0,
+            "explain": "**I lost all my work.**"
+          },
+          {
+            "type": "choice",
+            "q": "I had the wrong ___",
+            "options": [
+              "time.",
+              "train.",
+              "alarm."
+            ],
+            "answer": 0,
+            "explain": "**I had the wrong time.**"
+          }
+        ]
+      },
+      {
+        "title": "Виправ помилку",
+        "intro": "Обери правильний варіант.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "",
+            "options": [
+              "Sorry for the late.",
+              "Sorry I'm late."
+            ],
+            "answer": 1,
+            "explain": "**Sorry I'm late.**"
+          },
+          {
+            "type": "choice",
+            "q": "",
+            "options": [
+              "Then I lost the bus.",
+              "Then I missed the bus."
+            ],
+            "answer": 1,
+            "explain": "**missed the bus**."
+          },
+          {
+            "type": "choice",
+            "q": "",
+            "options": [
+              "I forgot my phone in a taxi.",
+              "I left my phone in a taxi."
+            ],
+            "answer": 1,
+            "explain": "**left … in a taxi**."
+          },
+          {
+            "type": "choice",
+            "q": "",
+            "options": [
+              "Oh, I so sorry.",
+              "Oh, I'm so sorry."
+            ],
+            "answer": 1,
+            "explain": "**I'm so sorry.**"
+          },
+          {
+            "type": "choice",
+            "q": "",
+            "options": [
+              "I had the bad time!",
+              "I had the wrong time!"
+            ],
+            "answer": 1,
+            "explain": "**the wrong time**."
+          },
+          {
+            "type": "choice",
+            "q": "",
+            "options": [
+              "That's a right.",
+              "That's all right."
+            ],
+            "answer": 1,
+            "explain": "**That's all right.**"
+          }
+        ]
+      },
+      {
+        "title": "Вибачення чи відповідь?",
+        "intro": "Хто це каже?",
+        "items": [
+          {
+            "type": "choice",
+            "q": "I'm really sorry.",
+            "options": [
+              "apologising",
+              "accepting an apology"
+            ],
+            "answer": 0,
+            "explain": "Вибачення."
+          },
+          {
+            "type": "choice",
+            "q": "That's all right.",
+            "options": [
+              "apologising",
+              "accepting an apology"
+            ],
+            "answer": 1,
+            "explain": "Прийняти вибачення."
+          },
+          {
+            "type": "choice",
+            "q": "It's OK.",
+            "options": [
+              "apologising",
+              "accepting an apology"
+            ],
+            "answer": 1,
+            "explain": "Прийняти вибачення."
+          },
+          {
+            "type": "choice",
+            "q": "I'm so sorry I'm late.",
+            "options": [
+              "apologising",
+              "accepting an apology"
+            ],
+            "answer": 0,
+            "explain": "Вибачення."
+          }
+        ]
+      },
+      {
+        "title": "Котра година?",
+        "intro": "Обери правильно.",
+        "items": [
+          {
+            "type": "choice",
+            "q": "3:15",
+            "options": [
+              "quarter past three",
+              "quarter to three"
+            ],
+            "answer": 0,
+            "explain": "**quarter past three**."
+          },
+          {
+            "type": "choice",
+            "q": "4:30",
+            "options": [
+              "half past four",
+              "half to five"
+            ],
+            "answer": 0,
+            "explain": "**half past four**."
+          },
+          {
+            "type": "choice",
+            "q": "7:45",
+            "options": [
+              "quarter past eight",
+              "quarter to eight"
+            ],
+            "answer": 1,
+            "explain": "**quarter to eight**."
+          },
+          {
+            "type": "choice",
+            "q": "10:50",
+            "options": [
+              "ten to eleven",
+              "ten past eleven"
+            ],
+            "answer": 0,
+            "explain": "**ten to eleven**."
+          },
+          {
+            "type": "choice",
+            "q": "7:00",
+            "options": [
+              "seven o'clock",
+              "seven hours"
+            ],
+            "answer": 0,
+            "explain": "**seven o'clock**."
+          }
+        ]
+      }
+    ],
+    "speaking": {
+      "intro": "Розіграй ситуацію вголос: ти запізнився на зустріч із керівником чи викладачем. Вибачся й поясни причину.",
+      "questions": [
+        "Are you often late? Why / Why not?",
+        "Have you got a friend who is often late? How do you feel about that?",
+        "You are late for a meeting. Apologise and make an excuse.",
+        "You don't have your report. Apologise and make another excuse.",
+        "In your country, is it very bad to be late for a business meeting?",
+        "Think of a real situation when you made an excuse. What happened?"
+      ],
+      "phrases": [
+        "I'm so sorry I'm late.",
+        "The bus was late. / I missed the train.",
+        "I had the wrong time / room.",
+        "There was a problem with my computer.",
+        "I left my laptop at home.",
+        "That's all right. / It's OK. / No problem.",
+        "Can you send it to me by five o'clock?"
+      ]
+    }
+  }
 ];
 
 /* Знайти повторення за назвою уроку: «B2 Lesson 1B», «B2 1B», «1B». */
