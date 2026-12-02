@@ -567,15 +567,15 @@ WORD_SETS.push(
           { en: 'have breakfast', ua: 'снідати', example: 'She doesn\'t have breakfast.' },
           { en: 'leave home', ua: 'виходити з дому', example: 'I leave home at about 8 a.m.' },
           { en: 'go to work', ua: 'йти на роботу', example: 'I go to work by bus.' },
-          { en: 'start work', ua: 'починати роботу', example: 'She starts work at seven.' },
+          { en: 'start work', ua: 'починати роботу', example: 'I start work at nine.' },
           { en: 'have lunch', ua: 'обідати', example: 'I have lunch at about 1 p.m.' },
           { en: 'finish work', ua: 'закінчувати роботу', example: 'I finish work at 5 p.m.' },
-          { en: 'get home', ua: 'приходити додому', example: 'She gets home at about two.' },
+          { en: 'get home', ua: 'приходити додому', example: 'I get home at about six.' },
           { en: 'make dinner', ua: 'готувати вечерю', example: 'I make dinner at 7 and we eat together.' },
           { en: 'watch TV', ua: 'дивитися телевізор', example: 'After dinner, we watch TV.' },
           { en: 'go to bed', ua: 'лягати спати', example: 'I go to bed at 11.' },
-          { en: 'check emails', ua: 'перевіряти пошту', example: 'She checks her emails and messages.' },
-          { en: 'listen to music', ua: 'слухати музику', example: 'In the evening she listens to music.' },
+          { en: 'check emails', ua: 'перевіряти пошту', example: 'I check emails in the morning.' },
+          { en: 'listen to music', ua: 'слухати музику', example: 'In the evening I listen to music.' },
           { en: 'go on social media', ua: 'заходити в соцмережі', example: 'I usually go on social media in the morning.' }
         ]
       },
@@ -667,6 +667,676 @@ WORD_SETS.push(
           { en: 'indoors', ua: 'у приміщенні', example: 'Does he work indoors?' },
           { en: 'outdoors', ua: 'надворі', example: 'Billy works outdoors.' },
           { en: 'alone', ua: 'сам, наодинці', example: 'Does she work alone?' }
+        ]
+      }
+    ]
+  },
+  {
+    level: 'A1',
+    lesson: '5A',
+    title: 'A1 · 5A Good colleagues',
+    parts: [
+      {
+        title: 'Часті дієслова (common verbs 1)',
+        words: [
+          { en: 'call', ua: 'дзвонити', example: 'A good colleague doesn\'t call friends in work time.' },
+          { en: 'forget', ua: 'забувати', example: 'A good colleague doesn\'t forget important dates.' },
+          { en: 'get', ua: 'приносити, діставати', example: 'Every day one of us gets coffee for everyone.' },
+          { en: 'help', ua: 'допомагати', example: 'A good colleague helps people with their work problems.' },
+          { en: 'say', ua: 'казати', example: 'He always says \'good morning\' with a smile.' },
+          { en: 'send', ua: 'надсилати', example: 'He never sends us emails at the weekend.' },
+          { en: 'take', ua: 'брати', example: 'A good colleague doesn\'t take a two-hour lunch break.' },
+          { en: 'thank', ua: 'дякувати', example: 'Please thank them for their help.' },
+          { en: 'listen to', ua: 'слухати когось', example: 'A good colleague doesn\'t listen to music at work.' },
+          { en: 'leave', ua: 'йти (з роботи), виходити', example: 'I start work at nine and leave at five.' },
+          { en: 'want', ua: 'хотіти', example: 'Oh, I don\'t want a coffee today.' }
+        ]
+      },
+      {
+        title: 'Люди й робота',
+        words: [
+          { en: 'colleague', ua: 'колега', example: 'Rene is my colleague.' },
+          { en: 'classmate', ua: 'однокласник, одногрупник', example: 'Are they friends, classmates or colleagues?' },
+          { en: 'flatmate', ua: 'сусід по квартирі', example: 'My flatmate is from Spain.' },
+          { en: 'factory', ua: 'фабрика, завод', example: 'I work in a factory.' },
+          { en: 'furniture', ua: 'меблі', example: 'The factory makes furniture.' },
+          { en: 'lunch break', ua: 'обідня перерва', example: 'I have a one-hour lunch break.' },
+          { en: 'listener', ua: 'слухач', example: 'He\'s a very good listener.' },
+          { en: 'smile', ua: 'усмішка', example: 'She says \'good morning\' with a smile.' },
+          { en: 'idea', ua: 'ідея', example: 'He usually has good ideas.' },
+          { en: 'strange', ua: 'дивний', example: 'It\'s very strange.' }
+        ]
+      },
+      {
+        title: 'Займенники-додатки (object pronouns)',
+        words: [
+          { en: 'me', ua: 'мене, мені', example: 'He always asks me \'How are you?\'' },
+          { en: 'him', ua: 'його, йому', example: 'We all like him very much.' },
+          { en: 'her', ua: 'її, їй', example: 'She\'s friendly and I really like her.' },
+          { en: 'it', ua: 'його/її (про річ)', example: 'I get it on Tuesday.' },
+          { en: 'us', ua: 'нас, нам', example: 'A good colleague doesn\'t listen to music at work.' },
+          { en: 'them', ua: 'їх, їм', example: 'She always gets them something nice.' }
+        ]
+      }
+    ]
+  },
+  {
+    level: 'A1',
+    lesson: '5B',
+    title: 'A1 · 5B Yes, I can!',
+    parts: [
+      {
+        title: 'Дієслова вмінь (verbs of ability)',
+        words: [
+          { en: 'dance', ua: 'танцювати', example: 'Can you dance salsa?' },
+          { en: 'play the guitar', ua: 'грати на гітарі', example: 'I can play the guitar.' },
+          { en: 'play the piano', ua: 'грати на піаніно', example: 'I can play the piano.' },
+          { en: 'play tennis', ua: 'грати в теніс', example: 'Can you play tennis?' },
+          { en: 'read a map', ua: 'читати мапу', example: 'Sybil can\'t read a map, but I can.' },
+          { en: 'remember', ua: 'пам\'ятати, запам\'ятовувати', example: 'Can you remember people\'s birthdays?' },
+          { en: 'sleep', ua: 'спати', example: 'I can\'t sleep on buses.' },
+          { en: 'use', ua: 'користуватися', example: 'I can use this new app.' },
+          { en: 'swim', ua: 'плавати', example: 'Can you swim 1,000 metres?' },
+          { en: 'run', ua: 'бігати', example: 'Can you run five kilometres?' },
+          { en: 'draw', ua: 'малювати (олівцем)', example: 'Can you draw a person?' },
+          { en: 'sing', ua: 'співати', example: 'I can sing a song in English.' },
+          { en: 'cook', ua: 'готувати їжу', example: 'My brother can cook very well.' },
+          { en: 'drive', ua: 'водити авто', example: 'Can you drive?' },
+          { en: 'ride a bike', ua: 'їздити на велосипеді', example: 'My son can ride a bike.' },
+          { en: 'speak', ua: 'розмовляти (мовою)', example: 'I can speak Ukrainian and English.' },
+          { en: 'take a photo', ua: 'фотографувати', example: 'Can you take a photo of us?' },
+          { en: 'type', ua: 'друкувати (на клавіатурі)', example: 'Can you type with your eyes closed?' }
+        ]
+      },
+      {
+        title: 'Корисні слова',
+        words: [
+          { en: 'language', ua: 'мова', example: 'I can say \'thank you\' in seven different languages!' },
+          { en: 'not very well', ua: 'не дуже добре', example: 'Yes, I can, but not very well.' },
+          { en: 'That\'s interesting', ua: 'це цікаво', example: 'I can play the piano. — Can you? That\'s interesting.' },
+          { en: 'video call', ua: 'відеодзвінок', example: 'Can you make a video call on your phone?' }
+        ]
+      }
+    ]
+  },
+  {
+    level: 'A1',
+    lesson: '5C',
+    title: 'A1 · 5C Can you help me?',
+    parts: [
+      {
+        title: 'Прикметники-протилежності (common adjectives 2)',
+        words: [
+          { en: 'expensive', ua: 'дорогий', example: 'Steak is expensive!' },
+          { en: 'cheap', ua: 'дешевий', example: 'This pasta is cheap.' },
+          { en: 'right', ua: 'правильний', example: 'Is this sentence right?' },
+          { en: 'wrong', ua: 'неправильний', example: 'That\'s the wrong answer.' },
+          { en: 'open', ua: 'відчинений', example: 'Is the café open?' },
+          { en: 'closed', ua: 'зачинений', example: 'Oh no, the café is closed.' },
+          { en: 'early', ua: 'ранній, рано', example: 'I\'m early. It\'s quarter to nine.' },
+          { en: 'late', ua: 'пізній, запізно', example: 'I\'m sorry I\'m late.' }
+        ]
+      },
+      {
+        title: 'Прохання і пропозиції (requests and offers)',
+        words: [
+          { en: 'Could you', ua: 'не могли б ви…', example: 'Could you get some eggs?' },
+          { en: 'Can you', ua: 'можеш…', example: 'Can you get three big steaks?' },
+          { en: 'Can I', ua: 'можна мені…', example: 'Can I ask another question?' },
+          { en: 'Can I get you', ua: 'принести вам…?', example: 'Can I get you a cup of tea?' },
+          { en: 'Of course', ua: 'звичайно', example: 'Can I use your computer? — Of course.' },
+          { en: 'Sure', ua: 'звісно', example: 'Could you help me? — Sure.' },
+          { en: 'All right', ua: 'гаразд', example: 'Can you get three steaks? — All right.' },
+          { en: 'No problem', ua: 'без проблем', example: 'Yes, no problem. Give me two minutes.' },
+          { en: 'Thank you so much', ua: 'дуже дякую', example: 'Thank you so much.' },
+          { en: 'No thanks, I\'m fine', ua: 'ні, дякую, не треба', example: 'Can I make you a coffee? — No thanks, I\'m fine.' },
+          { en: 'Just a minute', ua: 'хвилинку', example: 'Yes! Just a minute.' },
+          { en: 'shopping list', ua: 'список покупок', example: 'I don\'t have the shopping list.' },
+          { en: 'report', ua: 'звіт', example: 'Could you finish the report?' },
+          { en: 'passenger', ua: 'пасажир', example: 'The passenger asks for a cup of tea.' },
+          { en: 'flight attendant', ua: 'бортпровідник', example: 'You are a flight attendant on a plane.' }
+        ]
+      }
+    ]
+  },
+  {
+    level: 'A1',
+    lesson: '5D',
+    title: 'A1 · 5D Birthday!',
+    parts: [
+      {
+        title: 'Місяці (months)',
+        words: [
+          { en: 'January', ua: 'січень', example: 'My birthday is in January.' },
+          { en: 'February', ua: 'лютий', example: 'February is a short month.' },
+          { en: 'March', ua: 'березень', example: 'His birthday is in March.' },
+          { en: 'April', ua: 'квітень', example: 'My birthday is today, the twenty-first of April.' },
+          { en: 'May', ua: 'травень', example: 'Is your birthday in March or May?' },
+          { en: 'June', ua: 'червень', example: 'My birthday is on the ninth of June.' },
+          { en: 'July', ua: 'липень', example: 'It\'s very hot in July.' },
+          { en: 'August', ua: 'серпень', example: 'We go on holiday in August.' },
+          { en: 'September', ua: 'вересень', example: 'My birthday is the fifteenth of September.' },
+          { en: 'October', ua: 'жовтень', example: 'Her birthday is in October.' },
+          { en: 'November', ua: 'листопад', example: 'My birthday is on the eighth of November.' },
+          { en: 'December', ua: 'грудень', example: 'My birthday is on the 10th of December.' }
+        ]
+      },
+      {
+        title: 'Порядкові числа (ordinal numbers)',
+        words: [
+          { en: 'first', ua: 'перший (1st)', example: 'It\'s the first of May.' },
+          { en: 'second', ua: 'другий (2nd)', example: 'My birthday is on the second of March.' },
+          { en: 'third', ua: 'третій (3rd)', example: 'My birthday is on the third of September.' },
+          { en: 'fourth', ua: 'четвертий (4th)', example: 'Today is the fourth of July.' },
+          { en: 'fifth', ua: 'п\'ятий (5th)', example: 'The party is on the fifth.' },
+          { en: 'eighth', ua: 'восьмий (8th)', example: 'My birthday is on the eighth of November.' },
+          { en: 'ninth', ua: 'дев\'ятий (9th)', example: 'My birthday is on the ninth of June.' },
+          { en: 'twelfth', ua: 'дванадцятий (12th)', example: 'Her birthday is on the twelfth of August.' },
+          { en: 'twentieth', ua: 'двадцятий (20th)', example: 'The exam is on the twentieth.' },
+          { en: 'twenty-first', ua: 'двадцять перший (21st)', example: 'It\'s the twenty-first of April.' }
+        ]
+      },
+      {
+        title: 'День народження (birthday)',
+        words: [
+          { en: 'presents', ua: 'подарунки', example: 'My friends give me presents.' },
+          { en: 'party', ua: 'вечірка', example: 'I sometimes have a party at my apartment.' },
+          { en: 'go out for a meal', ua: 'піти поїсти в ресторан', example: 'I always go out for a meal with my family.' },
+          { en: 'special', ua: 'особливий', example: 'I don\'t do anything special.' },
+          { en: 'normal', ua: 'звичайний', example: 'It\'s a normal day.' }
+        ]
+      }
+    ]
+  },
+  {
+    level: 'A1',
+    lesson: '6A',
+    title: 'A1 · 6A Lost',
+    parts: [
+      {
+        title: 'Кімнати (rooms)',
+        words: [
+          { en: 'bathroom', ua: 'ванна кімната', example: 'My keys are in the bathroom.' },
+          { en: 'bedroom', ua: 'спальня', example: 'My favourite room is my bedroom.' },
+          { en: 'kitchen', ua: 'кухня', example: 'We eat in the kitchen.' },
+          { en: 'living room', ua: 'вітальня', example: 'The TV is in the living room.' },
+          { en: 'dining room', ua: 'їдальня (кімната)', example: 'There\'s a big table in the dining room.' },
+          { en: 'hall', ua: 'коридор, передпокій', example: 'My coat is in the hall.' }
+        ]
+      },
+      {
+        title: 'Меблі (furniture)',
+        words: [
+          { en: 'armchair', ua: 'крісло', example: 'The cat is on the armchair.' },
+          { en: 'bed', ua: 'ліжко', example: 'It\'s under the bed.' },
+          { en: 'chair', ua: 'стілець', example: 'My bag is on the chair.' },
+          { en: 'desk', ua: 'письмовий стіл', example: 'Look on your desk, but really look.' },
+          { en: 'shelf', ua: 'полиця', example: 'Look on the shelf — look on all the shelves!' },
+          { en: 'sofa', ua: 'диван', example: 'Look under the sofa.' },
+          { en: 'table', ua: 'стіл', example: 'Look on the floor near your desk or table.' },
+          { en: 'television', ua: 'телевізор', example: 'The television is next to the window.' },
+          { en: 'cushion', ua: 'диванна подушка', example: 'Look between the cushions on the sofa.' },
+          { en: 'lamp', ua: 'лампа', example: 'There\'s a lamp next to the bed.' },
+          { en: 'wardrobe', ua: 'шафа для одягу', example: 'My jacket is in the wardrobe.' },
+          { en: 'floor', ua: 'підлога', example: 'Look on the floor.' },
+          { en: 'window', ua: 'вікно', example: 'The desk is in front of the window.' },
+          { en: 'door', ua: 'двері', example: 'Look behind doors.' }
+        ]
+      },
+      {
+        title: 'Прийменники місця (prepositions of place)',
+        words: [
+          { en: 'in', ua: 'в, у (всередині)', example: 'Do you have a box for \'things\'? Look in the box.' },
+          { en: 'on', ua: 'на (поверхні)', example: 'Look on the shelf.' },
+          { en: 'under', ua: 'під', example: 'It\'s under the bed.' },
+          { en: 'behind', ua: 'за, позаду', example: 'Look behind furniture.' },
+          { en: 'between', ua: 'між', example: 'Look between the cushions.' },
+          { en: 'next to', ua: 'поруч з', example: 'Look next to plants.' },
+          { en: 'near', ua: 'біля, недалеко', example: 'Look on the floor near your desk.' },
+          { en: 'in front of', ua: 'перед', example: 'Sometimes the thing is in front of you.' }
+        ]
+      },
+      {
+        title: 'Загублені речі',
+        words: [
+          { en: 'lose', ua: 'губити', example: 'Everybody loses things.' },
+          { en: 'look for', ua: 'шукати', example: 'Where do you usually look for your keys?' },
+          { en: 'find', ua: 'знаходити', example: 'Where do you usually find them?' },
+          { en: 'TV remote', ua: 'пульт від телевізора', example: 'I often lose the TV remote.' },
+          { en: 'passport', ua: 'паспорт', example: 'Do you have your passport?' }
+        ]
+      }
+    ]
+  },
+  {
+    level: 'A1',
+    lesson: '6B',
+    title: 'A1 · 6B A great place to live',
+    parts: [
+      {
+        title: 'Місця в місті (places in town 1)',
+        words: [
+          { en: 'supermarket', ua: 'супермаркет', example: 'There\'s a good supermarket near here.' },
+          { en: 'park', ua: 'парк', example: 'Is there a park?' },
+          { en: 'school', ua: 'школа', example: 'There\'s a very good school.' },
+          { en: 'cinema', ua: 'кінотеатр', example: 'Is there a cinema in the area?' },
+          { en: 'sports centre', ua: 'спортивний центр', example: 'It\'s opposite the sports centre.' },
+          { en: 'swimming pool', ua: 'басейн', example: 'No, there isn\'t a swimming pool in the area.' },
+          { en: 'post office', ua: 'пошта', example: 'There\'s a post office ten minutes from me.' },
+          { en: 'bank', ua: 'банк', example: 'Is there a bank near here?' },
+          { en: 'hospital', ua: 'лікарня', example: 'There\'s a hospital in the city centre.' },
+          { en: 'library', ua: 'бібліотека', example: 'There\'s a library next to the school.' },
+          { en: 'museum', ua: 'музей', example: 'There are two museums in my town.' },
+          { en: 'restaurant', ua: 'ресторан', example: 'Are there any good restaurants in Ealing?' },
+          { en: 'shopping centre', ua: 'торговий центр', example: 'Where\'s the shopping centre?' },
+          { en: 'train station', ua: 'залізничний вокзал', example: 'The train station is near my home.' }
+        ]
+      },
+      {
+        title: 'Люди й район',
+        words: [
+          { en: 'neighbours', ua: 'сусіди', example: 'I have nice neighbours.' },
+          { en: 'area', ua: 'район', example: 'Is there a park in the area?' },
+          { en: 'near here', ua: 'тут поруч', example: 'Are there any shops near here?' },
+          { en: 'village', ua: 'село', example: 'It\'s a village in a city.' },
+          { en: 'couple', ua: 'пара', example: 'They\'re a young couple with a dog.' },
+          { en: 'retired', ua: 'на пенсії', example: 'My parents are retired.' },
+          { en: 'everything', ua: 'все', example: 'It\'s a great place to live because it has everything.' }
+        ]
+      }
+    ]
+  },
+  {
+    level: 'A1',
+    lesson: '6C',
+    title: 'A1 · 6C Where are you?',
+    parts: [
+      {
+        title: 'Місця в місті (places in town 2)',
+        words: [
+          { en: 'building', ua: 'будівля', example: 'The station is a beautiful old building.' },
+          { en: 'bus stop', ua: 'автобусна зупинка', example: 'The bus stop is in front of the bank.' },
+          { en: 'car park', ua: 'парковка', example: 'The car park is behind the supermarket.' },
+          { en: 'cash machine', ua: 'банкомат', example: 'Is there a cash machine near here?' },
+          { en: 'clock', ua: 'годинник (настінний)', example: 'Meet me under the big clock.' },
+          { en: 'entrance', ua: 'вхід', example: 'Go in the main entrance.' },
+          { en: 'exit', ua: 'вихід', example: 'Where\'s the exit?' },
+          { en: 'seat', ua: 'місце для сидіння', example: 'There are seats in the station.' },
+          { en: 'sign', ua: 'знак, вивіска', example: 'I know this sign.' },
+          { en: 'street', ua: 'вулиця', example: 'They\'re on the street.' },
+          { en: 'lift', ua: 'ліфт', example: 'You can take the lift.' },
+          { en: 'stairs', ua: 'сходи', example: 'There are some stairs.' },
+          { en: 'floor', ua: 'поверх', example: 'I\'m on the first floor.' },
+          { en: 'toilets', ua: 'туалети', example: 'Where are the toilets?' }
+        ]
+      },
+      {
+        title: 'Де це? (ask where a place is)',
+        words: [
+          { en: 'opposite', ua: 'навпроти', example: 'It\'s opposite the sports centre.' },
+          { en: 'next to', ua: 'поруч з', example: 'It\'s next to the cinema.' },
+          { en: 'to the left of', ua: 'ліворуч від', example: 'It\'s to the left of the supermarket.' },
+          { en: 'to the right of', ua: 'праворуч від', example: 'It\'s to the right of the cinema.' },
+          { en: 'in front of', ua: 'перед', example: 'I\'m in front of the bookshop.' },
+          { en: 'on the right', ua: 'праворуч', example: 'The bookshop is on the right.' },
+          { en: 'on the left', ua: 'ліворуч', example: 'The café is on the left.' },
+          { en: 'How far is it?', ua: 'як далеко це?', example: 'How far is it? — About ten minutes.' },
+          { en: 'How do I get there?', ua: 'як туди дістатися?', example: 'Excuse me, how do I get there?' }
+        ]
+      }
+    ]
+  },
+  {
+    level: 'A1',
+    lesson: '6D',
+    title: 'A1 · 6D The Travel Show',
+    parts: [
+      {
+        title: 'Туризм (sightseeing)',
+        words: [
+          { en: 'tourist attraction', ua: 'туристична пам\'ятка', example: 'Rome has many tourist attractions.' },
+          { en: 'tour guide', ua: 'екскурсовод', example: 'Ade gets the help of a local tour guide.' },
+          { en: 'local', ua: 'місцевий', example: 'She\'s a local tour guide.' },
+          { en: 'ancient', ua: 'стародавній', example: 'It has ancient palaces and gardens.' },
+          { en: 'stadium', ua: 'стадіон', example: 'It\'s an ancient sports stadium.' },
+          { en: 'palace', ua: 'палац', example: 'There\'s an old palace on the hill.' },
+          { en: 'gardens', ua: 'сад, парк', example: 'The gardens are lovely at all times of the year.' },
+          { en: 'fountain', ua: 'фонтан', example: 'People throw money in the fountain.' },
+          { en: 'tower', ua: 'вежа', example: 'Your first stop is the Eiffel Tower.' },
+          { en: 'museum', ua: 'музей', example: 'It\'s a very famous museum.' },
+          { en: 'famous', ua: 'відомий', example: 'Here you can see pictures by famous artists.' },
+          { en: 'airport', ua: 'аеропорт', example: 'Then it\'s back to the airport.' },
+          { en: 'stop', ua: 'зупинка (в турі)', example: 'His first stop is the Circus Maximus.' },
+          { en: 'tour', ua: 'екскурсія, тур', example: 'Tell other students about your tour.' }
+        ]
+      },
+      {
+        title: 'Порядок дій (sequence)',
+        words: [
+          { en: 'First', ua: 'спочатку', example: 'First, buy a bus ticket.' },
+          { en: 'Next', ua: 'далі', example: 'Next, the bus goes to the Arc de Triomphe.' },
+          { en: 'Then', ua: 'потім', example: 'Then we have lunch.' },
+          { en: 'Finally', ua: 'нарешті, наостанок', example: 'Finally, we come back to our starting point.' }
+        ]
+      }
+    ]
+  },
+  {
+    level: 'A1',
+    lesson: '7A',
+    title: 'A1 · 7A The little things',
+    parts: [
+      {
+        title: 'Щоденні справи (everyday activities 2)',
+        words: [
+          { en: 'feed the cat', ua: 'годувати кота', example: 'I feed the cat every morning.' },
+          { en: 'feed the birds', ua: 'годувати птахів', example: 'My grandmother likes to feed the birds.' },
+          { en: 'spend', ua: 'проводити (час)', example: 'I spend an hour with my family every evening.' },
+          { en: 'visit', ua: 'відвідувати', example: 'I visit my grandmother on Sundays.' },
+          { en: 'clean', ua: 'прибирати, чистити', example: 'I clean my apartment on Saturday.' },
+          { en: 'do the shopping', ua: 'робити покупки', example: 'I do the shopping on Friday.' },
+          { en: 'do my homework', ua: 'робити домашнє завдання', example: 'I do my homework in the evening.' },
+          { en: 'do nothing', ua: 'нічого не робити', example: 'Sometimes I do nothing for five minutes.' },
+          { en: 'wash my hands', ua: 'мити руки', example: 'I always wash my hands before a meal.' },
+          { en: 'have a bath', ua: 'приймати ванну', example: 'I have a bath in the evening.' },
+          { en: 'have a shower', ua: 'приймати душ', example: 'I have a shower every morning.' },
+          { en: 'have a hot drink', ua: 'пити гарячий напій', example: 'I have a hot drink before bed.' },
+          { en: 'healthy', ua: 'здоровий', example: 'Hot water with lemon is very healthy.' },
+          { en: 'busy', ua: 'зайнятий', example: 'I\'m very busy. I don\'t have time.' },
+          { en: 'relaxed', ua: 'розслаблений', example: 'I feel really good. Really relaxed.' },
+          { en: 'feel', ua: 'почуватися', example: 'How do you feel after that?' }
+        ]
+      },
+      {
+        title: 'Питальні слова (wh- questions)',
+        words: [
+          { en: 'Who', ua: 'хто, кого', example: 'Who do you call?' },
+          { en: 'What', ua: 'що, який', example: 'What do you talk about?' },
+          { en: 'Where', ua: 'де, куди', example: 'Where does she live?' },
+          { en: 'When', ua: 'коли', example: 'When do you get home?' },
+          { en: 'How', ua: 'як', example: 'How do you feel after that?' },
+          { en: 'Why', ua: 'чому', example: 'Why do you drink hot water with lemon?' },
+          { en: 'Because', ua: 'тому що', example: 'Because it\'s good for you.' },
+          { en: 'What time', ua: 'о котрій', example: 'What time do you go to bed?' },
+          { en: 'How many', ua: 'скільки (злічуване)', example: 'How many hours do you sleep?' }
+        ]
+      }
+    ]
+  },
+  {
+    level: 'A1',
+    lesson: '7B',
+    title: 'A1 · 7B Heroes',
+    parts: [
+      {
+        title: 'Прикметники (common adjectives 3)',
+        words: [
+          { en: 'famous', ua: 'відомий', example: 'He\'s famous all around the world.' },
+          { en: 'the best', ua: 'найкращий', example: 'He\'s the best football player in the world.' },
+          { en: 'rich', ua: 'багатий', example: 'We weren\'t rich, but we were happy.' },
+          { en: 'poor', ua: 'бідний', example: 'His family was poor.' },
+          { en: 'positive', ua: 'позитивний', example: 'She\'s a very positive person.' },
+          { en: 'fast', ua: 'швидкий', example: 'She was fast and strong.' },
+          { en: 'slow', ua: 'повільний', example: 'I\'m a slow runner.' },
+          { en: 'strong', ua: 'сильний', example: 'She was fast and strong.' },
+          { en: 'amazing', ua: 'неймовірний', example: 'He was an amazing dancer.' },
+          { en: 'great', ua: 'великий, видатний', example: 'Two great sportspeople come from Rosario.' },
+          { en: 'happy', ua: 'щасливий', example: 'Were you a happy child?' },
+          { en: 'good at', ua: 'вправний у, добре вміє', example: 'She was good at sports in school.' }
+        ]
+      },
+      {
+        title: 'Слова з текстів',
+        words: [
+          { en: 'hero', ua: 'герой, кумир', example: 'Aymar was my hero.' },
+          { en: 'childhood', ua: 'дитинство', example: 'Who was your childhood hero?' },
+          { en: 'born', ua: 'народжений', example: 'I was born in 1990.' },
+          { en: 'dancer', ua: 'танцюрист', example: 'He was a ballet dancer.' },
+          { en: 'director', ua: 'директор, керівник', example: 'He\'s the director of a dance company.' },
+          { en: 'team', ua: 'команда', example: 'I was in my school hockey team.' },
+          { en: 'player', ua: 'гравець', example: 'I wasn\'t a very good player.' },
+          { en: 'retired', ua: 'на пенсії, завершив кар\'єру', example: 'Now she\'s retired.' },
+          { en: 'yesterday', ua: 'учора', example: 'Were you at home yesterday?' },
+          { en: 'last summer', ua: 'минулого літа', example: 'I was in a different country last summer.' }
+        ]
+      }
+    ]
+  },
+  {
+    level: 'A1',
+    lesson: '7C',
+    title: 'A1 · 7C What\'s wrong?',
+    parts: [
+      {
+        title: 'Частини тіла (parts of the body)',
+        words: [
+          { en: 'head', ua: 'голова', example: 'My head hurts.' },
+          { en: 'eyes', ua: 'очі', example: 'My eyes hurt. I just want to sleep.' },
+          { en: 'ear', ua: 'вухо', example: 'My ear hurts.' },
+          { en: 'nose', ua: 'ніс', example: 'I have a cold and my nose is red.' },
+          { en: 'mouth', ua: 'рот', example: 'Open your mouth, please.' },
+          { en: 'tooth', ua: 'зуб', example: 'My tooth hurts.' },
+          { en: 'teeth', ua: 'зуби', example: 'I clean my teeth twice a day.' },
+          { en: 'neck', ua: 'шия', example: 'My neck hurts after work.' },
+          { en: 'back', ua: 'спина', example: 'My back hurts.' },
+          { en: 'stomach', ua: 'живіт, шлунок', example: 'My stomach hurts.' },
+          { en: 'arm', ua: 'рука (від плеча)', example: 'Her arm hurts.' },
+          { en: 'hand', ua: 'кисть руки', example: 'Wash your hands.' },
+          { en: 'leg', ua: 'нога', example: 'My leg hurts after the run.' },
+          { en: 'foot', ua: 'ступня', example: 'When your foot hurts, put something cold on it.' },
+          { en: 'feet', ua: 'ступні', example: 'My feet are tired.' }
+        ]
+      },
+      {
+        title: 'Як сказати, що нездоровиться',
+        words: [
+          { en: 'headache', ua: 'головний біль', example: 'I\'ve got a really bad headache.' },
+          { en: 'toothache', ua: 'зубний біль', example: 'She\'s got toothache.' },
+          { en: 'stomachache', ua: 'біль у животі', example: 'He\'s got a stomachache.' },
+          { en: 'backache', ua: 'біль у спині', example: 'He\'s got backache.' },
+          { en: 'earache', ua: 'біль у вусі', example: 'She\'s got earache.' },
+          { en: 'a cold', ua: 'застуда', example: 'My son has got a cold.' },
+          { en: 'hurt', ua: 'боліти', example: 'My eyes hurt.' },
+          { en: 'I don\'t feel very well', ua: 'я погано почуваюся', example: 'I\'m sorry, I don\'t feel very well.' },
+          { en: 'What\'s wrong?', ua: 'що сталося?', example: 'Hi, Alex. What\'s wrong?' },
+          { en: 'What\'s the problem?', ua: 'в чому проблема?', example: 'What\'s the problem? — My son isn\'t well.' },
+          { en: 'Poor you!', ua: 'бідолашний!', example: 'I\'ve got a headache. — Oh, no! Poor you!' },
+          { en: 'Get well soon', ua: 'одужуй швидше', example: 'Go to bed. Get well soon.' },
+          { en: 'terrible', ua: 'жахливий, жахливо', example: 'I feel terrible.' },
+          { en: 'take aspirin', ua: 'прийняти аспірин', example: 'When I\'ve got a headache, I take aspirin.' },
+          { en: 'stay in bed', ua: 'залишатися в ліжку', example: 'I think it\'s a good idea to stay in bed.' },
+          { en: 'go to a doctor', ua: 'піти до лікаря', example: 'When my ear hurts, I go to a doctor.' }
+        ]
+      }
+    ]
+  },
+  {
+    level: 'A1',
+    lesson: '7D',
+    title: 'A1 · 7D Focus on fitness',
+    parts: [
+      {
+        title: 'Спорт і фізичні вправи (sports and exercise)',
+        words: [
+          { en: 'do yoga', ua: 'займатися йогою', example: 'I do yoga every day at home.' },
+          { en: 'go to the gym', ua: 'ходити в спортзал', example: 'I go to the gym most days.' },
+          { en: 'play tennis', ua: 'грати в теніс', example: 'I play tennis on Saturday.' },
+          { en: 'play football', ua: 'грати у футбол', example: 'I play football at the weekends.' },
+          { en: 'play basketball', ua: 'грати в баскетбол', example: 'My son likes to play basketball.' },
+          { en: 'go for a walk', ua: 'піти на прогулянку', example: 'I go for a walk every day.' },
+          { en: 'go for a run', ua: 'піти на пробіжку', example: 'I sometimes go for a run.' },
+          { en: 'go swimming', ua: 'ходити плавати', example: 'We go swimming on Sundays.' },
+          { en: 'go cycling', ua: 'кататися на велосипеді', example: 'I go cycling in the park.' },
+          { en: 'exercise', ua: 'займатися спортом, вправи', example: 'I don\'t do sport, but I exercise a lot.' },
+          { en: 'twice a week', ua: 'двічі на тиждень', example: 'I go for a walk twice a week.' },
+          { en: 'alone', ua: 'сам, наодинці', example: 'I go to the gym alone.' }
+        ]
+      },
+      {
+        title: 'Поради (top tips)',
+        words: [
+          { en: 'tip', ua: 'порада', example: 'What are your exercise tips?' },
+          { en: 'warm up', ua: 'розминатися', example: 'Always warm up before you start.' },
+          { en: 'wear', ua: 'носити (одяг)', example: 'Wear good shoes.' },
+          { en: 'practise', ua: 'практикуватися, тренуватися', example: 'Practise every day.' },
+          { en: 'running shoes', ua: 'кросівки для бігу', example: 'Buy good running shoes.' },
+          { en: 'healthy meal', ua: 'здорова їжа', example: 'Always eat a good healthy meal.' },
+          { en: 'Don\'t forget', ua: 'не забудь', example: 'Don\'t forget the tennis balls.' }
+        ]
+      }
+    ]
+  },
+  {
+    level: 'A1',
+    lesson: '8A',
+    title: 'A1 · 8A Weekend break',
+    parts: [
+      {
+        title: 'Часті дієслова (common verbs 2)',
+        words: [
+          { en: 'arrive', ua: 'прибувати, приїжджати', example: 'I leave home early so I can arrive early.' },
+          { en: 'book', ua: 'бронювати', example: 'I usually book my room online.' },
+          { en: 'change', ua: 'змінювати', example: 'I never change my plans.' },
+          { en: 'plan', ua: 'планувати', example: 'I plan every minute of my holidays.' },
+          { en: 'relax', ua: 'відпочивати, розслаблятися', example: 'I can relax best with no internet.' },
+          { en: 'stay', ua: 'зупинятися (в готелі), залишатися', example: 'I stay in a small hotel.' },
+          { en: 'travel', ua: 'подорожувати', example: 'I travel alone.' },
+          { en: 'try', ua: 'пробувати, намагатися', example: 'I always try different types of food.' },
+          { en: 'walk', ua: 'ходити пішки', example: 'On holiday I never drive. I always walk.' },
+          { en: 'want', ua: 'хотіти', example: 'We wanted a nice weekend by the sea.' },
+          { en: 'answer', ua: 'відповідати', example: 'I tried to phone the owner, but he didn\'t answer.' }
+        ]
+      },
+      {
+        title: 'Відпочинок на вихідних',
+        words: [
+          { en: 'weekend break', ua: 'короткий відпочинок на вихідні', example: 'Try a different kind of weekend break!' },
+          { en: 'go away', ua: 'їхати кудись', example: 'Do you sometimes go away at the weekend?' },
+          { en: 'tent', ua: 'намет', example: 'Stay in a beautiful tent.' },
+          { en: 'beach', ua: 'пляж', example: 'The house is next to the beach.' },
+          { en: 'view', ua: 'вид, краєвид', example: 'It has a perfect view of the sea.' },
+          { en: 'owner', ua: 'власник', example: 'The owner of the house wasn\'t there.' },
+          { en: 'code', ua: 'код', example: 'The code for the door was wrong.' },
+          { en: 'booking', ua: 'бронювання', example: 'You can change the date of your booking.' },
+          { en: 'last weekend', ua: 'минулих вихідних', example: 'What did you do last weekend?' },
+          { en: 'yesterday evening', ua: 'учора ввечері', example: 'Yesterday evening I cooked dinner at home.' }
+        ]
+      }
+    ]
+  },
+  {
+    level: 'A1',
+    lesson: '8B',
+    title: 'A1 · 8B Going out, staying in',
+    parts: [
+      {
+        title: 'Дозвілля (free-time activities)',
+        words: [
+          { en: 'have a barbecue', ua: 'влаштувати барбекю', example: 'Let\'s have a barbecue in the park on Sunday.' },
+          { en: 'go to a party', ua: 'піти на вечірку', example: 'I want to go to a party on Saturday.' },
+          { en: 'play a game', ua: 'грати в гру', example: 'Do you want to play a game?' },
+          { en: 'see a film', ua: 'подивитися фільм', example: 'Let\'s go to the cinema and see a film.' },
+          { en: 'meet a friend', ua: 'зустрітися з другом', example: 'I meet a friend every Saturday.' },
+          { en: 'buy clothes', ua: 'купувати одяг', example: 'I often buy clothes online.' },
+          { en: 'do a sport', ua: 'займатися спортом', example: 'Do you do a sport at the weekend?' },
+          { en: 'go out', ua: 'виходити розважатися', example: 'I usually go out on Saturday.' },
+          { en: 'stay in', ua: 'залишатися вдома', example: 'I\'m tired, so I want to stay in tonight.' }
+        ]
+      },
+      {
+        title: 'Неправильні дієслова (irregular verbs)',
+        words: [
+          { en: 'went', ua: 'пішов (go)', example: 'On Sunday I went to the shops.' },
+          { en: 'bought', ua: 'купив (buy)', example: 'I bought some food.' },
+          { en: 'did', ua: 'зробив (do)', example: 'I stayed in and did nothing.' },
+          { en: 'got', ua: 'отримав, дістався (get)', example: 'I got home late.' },
+          { en: 'had', ua: 'мав, їв (have)', example: 'We had a late breakfast.' },
+          { en: 'made', ua: 'зробив, приготував (make)', example: 'Pete made lunch for all of us.' },
+          { en: 'met', ua: 'зустрів (meet)', example: 'Last Saturday I met some friends.' },
+          { en: 'saw', ua: 'побачив (see)', example: 'We saw a film.' },
+          { en: 'didn\'t', ua: 'не (у минулому)', example: 'We didn\'t go out.' }
+        ]
+      },
+      {
+        title: 'Вирази часу (time phrases)',
+        words: [
+          { en: 'last Saturday', ua: 'минулої суботи', example: 'Last Saturday I met some friends.' },
+          { en: 'yesterday morning', ua: 'учора вранці', example: 'Yesterday morning we didn\'t get up early.' },
+          { en: 'on Sunday evening', ua: 'у неділю ввечері', example: 'On Sunday evening I played a video game.' },
+          { en: 'ago', ua: 'тому', example: 'I went there two months ago.' },
+          { en: 'last year', ua: 'минулого року', example: 'I went to a great party last year.' }
+        ]
+      }
+    ]
+  },
+  {
+    level: 'A1',
+    lesson: '8C',
+    title: 'A1 · 8C A ticket to … ?',
+    parts: [
+      {
+        title: 'Транспорт (transport)',
+        words: [
+          { en: 'car', ua: 'автомобіль', example: 'I go to work by car.' },
+          { en: 'bus', ua: 'автобус', example: 'I go to work by bus.' },
+          { en: 'train', ua: 'потяг', example: 'When\'s the next train to Cambridge?' },
+          { en: 'plane', ua: 'літак', example: 'A plane leaves from a gate.' },
+          { en: 'taxi', ua: 'таксі', example: 'Let\'s take a taxi.' },
+          { en: 'tram', ua: 'трамвай', example: 'There\'s a tram near my house.' },
+          { en: 'underground', ua: 'метро', example: 'I take the underground to work.' },
+          { en: 'motorbike', ua: 'мотоцикл', example: 'My brother has a motorbike.' },
+          { en: 'on foot', ua: 'пішки', example: 'I go to school on foot.' }
+        ]
+      },
+      {
+        title: 'Квитки (tickets)',
+        words: [
+          { en: 'passenger', ua: 'пасажир', example: 'On a train or bus you\'re a passenger.' },
+          { en: 'platform', ua: 'платформа', example: 'It leaves from platform six.' },
+          { en: 'gate', ua: 'вихід на посадку', example: 'Oxford buses leave from gate twenty-six.' },
+          { en: 'single', ua: 'квиток в один бік', example: 'Do you want a single or a return?' },
+          { en: 'return', ua: 'квиток туди й назад', example: 'Can I have a return ticket to Oxford, please?' },
+          { en: 'monthly pass', ua: 'місячний проїзний', example: 'I travel every day, so I buy a monthly pass.' },
+          { en: 'ticket office', ua: 'квиткова каса', example: 'You can buy a ticket at the ticket office.' },
+          { en: 'ticket machine', ua: 'квитковий автомат', example: 'You can buy a ticket from a ticket machine.' },
+          { en: 'next', ua: 'наступний', example: 'When\'s the next train?' },
+          { en: 'leave', ua: 'відправлятися', example: 'The train leaves at quarter past twelve.' },
+          { en: 'get in', ua: 'прибувати (про транспорт)', example: 'When does it get in to Cambridge?' },
+          { en: 'pounds', ua: 'фунти (гроші)', example: 'That\'s forty-two pounds.' }
+        ]
+      }
+    ]
+  },
+  {
+    level: 'A1',
+    lesson: '8D',
+    title: 'A1 · 8D Kodo drummers',
+    parts: [
+      {
+        title: 'Слова з програми',
+        words: [
+          { en: 'drum', ua: 'барабан; грати на барабані', example: 'They try the drums for the first time.' },
+          { en: 'drummer', ua: 'барабанщик', example: 'Are Nish and Joel good drummers in the end?' },
+          { en: 'drumsticks', ua: 'барабанні палички', example: 'They make drumsticks.' },
+          { en: 'training', ua: 'навчання, тренування', example: 'Kodo drummers usually have years of training.' },
+          { en: 'performance', ua: 'виступ', example: 'This is the big performance!' },
+          { en: 'ready', ua: 'готовий', example: 'They\'re not ready.' },
+          { en: 'learn', ua: 'вчитися, вивчати', example: 'They want to learn taiko drumming.' },
+          { en: 'practise', ua: 'практикуватися', example: 'They practise drumming every day.' },
+          { en: 'in the end', ua: 'зрештою, наприкінці', example: 'In the end they play with the group.' }
+        ]
+      },
+      {
+        title: 'Бажання (want, would like)',
+        words: [
+          { en: 'want to', ua: 'хотіти (щось зробити)', example: 'I want to learn because I love music.' },
+          { en: 'would like to', ua: 'хотів би', example: 'I would like to swim every morning.' },
+          { en: 'I\'d like to', ua: 'я хотів би', example: 'I\'d like to learn to dance the tango.' },
+          { en: 'Would you like', ua: 'чи хотів би ти', example: 'Would you like to cook for yourself?' },
+          { en: 'try something new', ua: 'спробувати щось нове', example: 'I want to try something new.' },
+          { en: 'classes', ua: 'заняття, курси', example: 'There are some classes in town.' },
+          { en: 'a disaster', ua: 'катастрофа (про невміння)', example: 'I\'m really bad — a disaster!' },
+          { en: 'next month', ua: 'наступного місяця', example: 'The classes start next month.' }
         ]
       }
     ]

@@ -1331,13 +1331,13 @@ LESSON_REVIEWS.push(
         title: 'Граматика: додай -s / -es',
         intro: 'Напиши форму для he / she.',
         items: [
-          { type:'gap', q:'She (get) ___ up at six.', hint:'get', answer:['gets'], explain:'**gets**.' },
-          { type:'gap', q:'She (go) ___ to a café.', hint:'go', answer:['goes'], explain:'go → **goes**.' },
-          { type:'gap', q:'She (finish) ___ her video.', hint:'finish', answer:['finishes'], explain:'sh → **finishes**.' },
-          { type:'gap', q:'He (watch) ___ TV after dinner.', hint:'watch', answer:['watches'], explain:'ch → **watches**.' },
-          { type:'gap', q:'She (have) ___ lunch with two friends.', hint:'have', answer:['has'], explain:'have → **has**.' },
-          { type:'gap', q:'He (study) ___ English.', hint:'study', answer:['studies'], explain:'y → **studies**.' },
-          { type:'gap', q:'She (make) ___ videos about her life.', hint:'make', answer:['makes'], explain:'**makes**.' }
+          { type:'gap', q:'She (get) ___ up at six.', hint:'he / she', answer:['gets'], explain:'**gets**.' },
+          { type:'gap', q:'She (go) ___ to a café.', hint:'he / she', answer:['goes'], explain:'go → **goes**.' },
+          { type:'gap', q:'She (finish) ___ her video.', hint:'he / she', answer:['finishes'], explain:'sh → **finishes**.' },
+          { type:'gap', q:'He (watch) ___ TV after dinner.', hint:'he / she', answer:['watches'], explain:'ch → **watches**.' },
+          { type:'gap', q:'She (have) ___ lunch with two friends.', hint:'he / she', answer:['has'], explain:'have → **has**.' },
+          { type:'gap', q:'He (study) ___ English.', hint:'he / she', answer:['studies'], explain:'y → **studies**.' },
+          { type:'gap', q:'She (make) ___ videos about her life.', hint:'he / she', answer:['makes'], explain:'**makes**.' }
         ]
       },
       {
@@ -1557,6 +1557,1440 @@ LESSON_REVIEWS.push(
         'Let me see …',
         'You\'re right! / You\'re wrong. Guess again.',
         'Now it\'s my turn.'
+      ]
+    }
+  },
+  {
+    level: 'A1',
+    lesson: '5A',
+    title: 'A1 · 5A Good colleagues',
+    rules: [
+      {
+        title: 'Займенники-підмети і займенники-додатки',
+        text: 'Підмет стоїть **перед** дієсловом, додаток — **після** дієслова або прийменника.',
+        examples: [
+          '*I → **me***, *you → **you***, *he → **him***, *she → **her***',
+          '*it → **it***, *we → **us***, *they → **them***',
+          '***He** listens to **us**.* · ***We** all like **him**.*',
+          '❌ *He helps I.* → ✅ *He helps **me**.*'
+        ]
+      },
+      {
+        title: 'Дієслово + прийменник',
+        text: 'Деякі дієслова мають «свій» прийменник — вчи їх разом.',
+        examples: [
+          '*listen **to** someone* — *He listens **to** us.*',
+          '*help someone **with** something* — *She helps people **with** their problems.*',
+          '*get coffee **for** someone* — *One of us gets coffee **for** everyone.*',
+          '*thank someone **for** something* — *Thank people **for** their help.*'
+        ]
+      }
+    ],
+    sections: [
+      {
+        title: 'Граматика: обери займенник',
+        intro: 'Обери правильний варіант.',
+        items: [
+          { type:'choice', q:'Every day one of us gets coffee. I get ___ on Tuesday.', options:['her','it','them'], answer:1, explain:'coffee → **it**.' },
+          { type:'choice', q:'Rene is great. We all like ___.', options:['him','us','he'], answer:0, explain:'Rene → **him**.' },
+          { type:'choice', q:'He listens to ___. (нас)', options:['we','us','our'], answer:1, explain:'**us**.' },
+          { type:'choice', q:'She\'s friendly and I really like ___.', options:['him','her','she'], answer:1, explain:'**her**.' },
+          { type:'choice', q:'She never forgets birthdays and always gets ___ something nice.', options:['it','them','they'], answer:1, explain:'people → **them**.' },
+          { type:'choice', q:'Our new teacher is Mr Chung. We like ___.', options:['him','he','his'], answer:0, explain:'**him**.' },
+          { type:'choice', q:'Can you help ___? (мені)', options:['I','me','my'], answer:1, explain:'**me**.' }
+        ]
+      },
+      {
+        title: 'Граматика: заміни слова займенником',
+        intro: 'Впиши займенник замість виділених слів.',
+        items: [
+          { type:'gap', q:'I call **my mum** every day. → I call ___ every day.', hint:'займенник', answer:['her'], explain:'**her**.' },
+          { type:'gap', q:'I don\'t like **coffee**. → I don\'t like ___.', hint:'займенник', answer:['it'], explain:'**it**.' },
+          { type:'gap', q:'Please thank **your colleagues**. → Please thank ___.', hint:'займенник', answer:['them'], explain:'**them**.' },
+          { type:'gap', q:'He sends **my sister and me** emails. → He sends ___ emails.', hint:'займенник', answer:['us'], explain:'**us**.' },
+          { type:'gap', q:'I often help **my brother**. → I often help ___.', hint:'займенник', answer:['him'], explain:'**him**.' }
+        ]
+      },
+      {
+        title: 'Хороший колега: доповни',
+        intro: 'Слова: says, helps, gets, forget, thanks, sends, listens.',
+        items: [
+          { type:'gap', q:'A good colleague ___ \'good morning\' with a smile.', hint:'say', answer:['says'], explain:'**says**.' },
+          { type:'gap', q:'A good colleague ___ people with their work problems.', hint:'help', answer:['helps'], explain:'**helps**.' },
+          { type:'gap', q:'A good colleague ___ to their colleagues.', hint:'listen', answer:['listens'], explain:'**listens to**.' },
+          { type:'gap', q:'A good colleague sometimes ___ coffee for people.', hint:'get', answer:['gets'], explain:'**gets**.' },
+          { type:'gap', q:'A good colleague doesn\'t ___ important dates.', hint:'forget', answer:['forget'], explain:'Після doesn\'t — без -s: **forget**.' },
+          { type:'gap', q:'A good colleague ___ people for their help.', hint:'thank', answer:['thanks'], explain:'**thanks**.' },
+          { type:'gap', q:'A good colleague never ___ work emails at the weekend.', hint:'send', answer:['sends'], explain:'**sends**.' }
+        ]
+      },
+      {
+        title: 'Прийменники після дієслів',
+        intro: 'Обери прийменник.',
+        items: [
+          { type:'choice', q:'He listens ___ us.', options:['to','for','with'], answer:0, explain:'**listen to**.' },
+          { type:'choice', q:'She helps people ___ their problems.', options:['for','with','to'], answer:1, explain:'**help with**.' },
+          { type:'choice', q:'I get coffee ___ everyone.', options:['for','to','with'], answer:0, explain:'**get for**.' },
+          { type:'choice', q:'Thank them ___ their help.', options:['to','for','with'], answer:1, explain:'**thank for**.' }
+        ]
+      }
+    ],
+    speaking: {
+      intro: 'Розкажи вголос про хорошого колегу, однокласника або друга. Використовуй me, him, her, us, them.',
+      questions: [
+        'What does a good colleague do? What doesn\'t he/she do?',
+        'Think of a colleague or classmate. What\'s his/her name?',
+        'Does he/she help you? How?',
+        'Do you like him/her? Why?',
+        'What does a good parent / flatmate / manager do?',
+        'Think of a good friend. What does he/she do on your birthday?'
+      ],
+      phrases: [
+        'A good colleague helps people with their problems.',
+        'He always says \'good morning\' with a smile.',
+        'She listens to me.',
+        'We all like him very much.',
+        'He never sends us emails at the weekend.',
+        'On my birthday she always gets me something nice.'
+      ]
+    }
+  },
+  {
+    level: 'A1',
+    lesson: '5B',
+    title: 'A1 · 5B Yes, I can!',
+    rules: [
+      {
+        title: 'can — вміти, могти',
+        text: '**can / can\'t + дієслово** (без to, без -s). Однаково для всіх осіб.',
+        examples: [
+          '*I **can** sleep in hotels.* · *She **can** play the guitar.*',
+          '*I **can\'t** sleep on buses.*',
+          '❌ *She cans swim.* ❌ *I can to swim.*'
+        ]
+      },
+      {
+        title: 'Питання і короткі відповіді',
+        text: '**Can + підмет + дієслово?**',
+        examples: [
+          '***Can** you dance salsa?* — *Yes, I **can**. / No, I **can\'t**.*',
+          '***Can** he read a map?* — *No, he can\'t.*',
+          '*Yes, I can, but not very well.*'
+        ]
+      },
+      {
+        title: 'Вимова',
+        text: 'У ствердженні та питанні **can** — слабке /kən/. У короткій відповіді — сильне /kæn/. **can\'t** — /kɑːnt/, завжди чітко.',
+        examples: [
+          '*I /kən/ swim.* · *Yes, I /kæn/.* · *I /kɑːnt/ swim.*'
+        ]
+      }
+    ],
+    sections: [
+      {
+        title: 'Граматика: обери правильно',
+        intro: 'Обери правильний варіант.',
+        items: [
+          { type:'choice', q:'She ___ play the piano.', options:['can','cans','can to'], answer:0, explain:'**can play** — без -s і без to.' },
+          { type:'choice', q:'___ you read a map?', options:['Do','Can','Are'], answer:1, explain:'**Can you…?**' },
+          { type:'choice', q:'Can you dance salsa? — No, I ___.', options:['can\'t','don\'t','not'], answer:0, explain:'**No, I can\'t.**' },
+          { type:'choice', q:'Can he swim? — Yes, he ___.', options:['can','cans','swims'], answer:0, explain:'**Yes, he can.**' },
+          { type:'choice', q:'I can ___ people\'s names.', options:['remember','to remember','remembers'], answer:0, explain:'**can remember**.' },
+          { type:'choice', q:'Sybil ___ read a map, but I can.', options:['can\'t','doesn\'t can','not can'], answer:0, explain:'**can\'t**.' }
+        ]
+      },
+      {
+        title: 'Склади речення',
+        intro: 'Напиши речення з цих слів.',
+        items: [
+          { type:'gap', q:'can / I / the guitar / play', hint:'речення', answer:['I can play the guitar'], explain:'**I can play the guitar.**' },
+          { type:'gap', q:'sleep / can\'t / on buses / I', hint:'речення', answer:['I can\'t sleep on buses'], explain:'**I can\'t sleep on buses.**' },
+          { type:'gap', q:'you / can / swim', hint:'питання ?', answer:['Can you swim'], explain:'**Can you swim?**' },
+          { type:'gap', q:'can / dance / she / salsa', hint:'питання ?', answer:['Can she dance salsa'], explain:'**Can she dance salsa?**' },
+          { type:'gap', q:'Japanese / can / he / read', hint:'речення', answer:['He can read Japanese'], explain:'**He can read Japanese.**' }
+        ]
+      },
+      {
+        title: 'Лексика: яке дієслово?',
+        intro: 'Обери дієслово.',
+        items: [
+          { type:'choice', q:'___ the piano', options:['play','dance','read'], answer:0, explain:'**play the piano**.' },
+          { type:'choice', q:'___ the tango', options:['play','dance','use'], answer:1, explain:'**dance the tango**.' },
+          { type:'choice', q:'___ a map', options:['read','sleep','dance'], answer:0, explain:'**read a map**.' },
+          { type:'choice', q:'___ people\'s names', options:['remember','play','sleep'], answer:0, explain:'**remember names**.' },
+          { type:'choice', q:'___ a new app', options:['dance','use','swim'], answer:1, explain:'**use an app**.' },
+          { type:'choice', q:'___ a person (with a pencil)', options:['draw','drive','sing'], answer:0, explain:'**draw**.' },
+          { type:'choice', q:'___ five kilometres', options:['run','read','type'], answer:0, explain:'**run 5 km**.' }
+        ]
+      }
+    ],
+    speaking: {
+      intro: 'Пройди квіз уголос: відповідай Yes, I can / Yes, I can, but not very well / No, I can\'t і додавай деталі.',
+      questions: [
+        'Can you say \'thank you\' in five different languages?',
+        'Can you swim 1,000 metres? Can you run five kilometres?',
+        'Can you remember people\'s birthdays?',
+        'Can you draw a person? Can you sing a song in English?',
+        'Can you type with your eyes closed?',
+        'What other things can you do? What can\'t you do?'
+      ],
+      phrases: [
+        'Yes, I can. / No, I can\'t.',
+        'Yes, I can, but not very well.',
+        'I can say \'thank you\' in seven languages!',
+        'I can play the piano. — Can you? That\'s interesting.',
+        'My friend can … , but I can\'t.',
+        'I can\'t … , but I can … .'
+      ]
+    }
+  },
+  {
+    level: 'A1',
+    lesson: '5C',
+    title: 'A1 · 5C Can you help me?',
+    rules: [
+      {
+        title: 'Прохання',
+        text: 'Просимо когось щось зробити: **Can you…? / Could you…?** (could — ввічливіше). Просимо дозволу: **Can I…?**',
+        examples: [
+          '***Can you** get three big steaks?*',
+          '***Could you** get some eggs, please?*',
+          '***Can I** use your computer?*',
+          'Відповіді: *Of course. / Sure. / OK. / All right. / No problem.*'
+        ]
+      },
+      {
+        title: 'Пропозиції',
+        text: 'Пропонуємо допомогу: **Can I + дієслово + you…?**',
+        examples: [
+          '***Can I get you** a cup of tea?*',
+          '***Can I make you** a sandwich?*',
+          'Відповіді: *Yes, please. / Thank you so much.* — *No thanks, I\'m fine. / I\'m OK, thanks.*'
+        ]
+      },
+      {
+        title: 'Прикметники-протилежності',
+        text: 'Вчи парами.',
+        examples: [
+          '*expensive ↔ cheap*',
+          '*right ↔ wrong*',
+          '*open ↔ closed*',
+          '*early ↔ late*'
+        ]
+      }
+    ],
+    sections: [
+      {
+        title: 'Лексика: протилежність',
+        intro: 'Напиши протилежне слово.',
+        items: [
+          { type:'gap', q:'expensive ↔ ___', hint:'дешевий', answer:['cheap'], explain:'**cheap**.' },
+          { type:'gap', q:'right ↔ ___', hint:'неправильний', answer:['wrong'], explain:'**wrong**.' },
+          { type:'gap', q:'open ↔ ___', hint:'зачинений', answer:['closed'], explain:'**closed**.' },
+          { type:'gap', q:'early ↔ ___', hint:'пізно', answer:['late'], explain:'**late**.' }
+        ]
+      },
+      {
+        title: 'Лексика: обери прикметник',
+        intro: 'Обери слово, яке підходить.',
+        items: [
+          { type:'choice', q:'It\'s thirty euros for two steaks. It\'s ___!', options:['cheap','expensive','early'], answer:1, explain:'**expensive**.' },
+          { type:'choice', q:'Oh no, the café is ___. We can\'t get a coffee!', options:['open','closed','right'], answer:1, explain:'**closed**.' },
+          { type:'choice', q:'I\'m sorry I\'m ___. Dinner is cold now.', options:['late','early','wrong'], answer:0, explain:'**late**.' },
+          { type:'choice', q:'The capital of China isn\'t Shanghai. That\'s the ___ answer.', options:['right','wrong','cheap'], answer:1, explain:'**wrong**.' },
+          { type:'choice', q:'It\'s quarter to nine and the lesson starts at half past nine. I\'m ___.', options:['early','late','closed'], answer:0, explain:'**early**.' }
+        ]
+      },
+      {
+        title: 'Прохання чи пропозиція: доповни',
+        intro: 'Впиши одне слово.',
+        items: [
+          { type:'gap', q:'___ you get some eggs? (ввічливо)', hint:'ввічливе прохання', answer:['Could'], explain:'**Could you…?**' },
+          { type:'gap', q:'Can you get three big steaks? — All ___.', hint:'гаразд', answer:['right'], explain:'**All right.**' },
+          { type:'gap', q:'Susie, could you do it for ___? (мене)', hint:'займенник', answer:['me'], explain:'**for me**.' },
+          { type:'gap', q:'Yes, no ___. Give me two minutes.', hint:'проблема', answer:['problem'], explain:'**No problem.**' },
+          { type:'gap', q:'Thank you so ___.', hint:'дуже', answer:['much'], explain:'**Thank you so much.**' },
+          { type:'gap', q:'Can I ask another question? — Of ___.', hint:'звичайно', answer:['course'], explain:'**Of course.**' },
+          { type:'gap', q:'Can I make you a coffee? — No thanks, I\'m ___.', hint:'нормально', answer:['fine','OK','ok'], explain:'**No thanks, I\'m fine.**' }
+        ]
+      },
+      {
+        title: 'Склади питання',
+        intro: 'Напиши питання з цих слів.',
+        items: [
+          { type:'gap', q:'I / can / use / your / computer', hint:'питання ?', answer:['Can I use your computer'], explain:'**Can I use your computer?**' },
+          { type:'gap', q:'help / could / me / you', hint:'питання ?', answer:['Could you help me'], explain:'**Could you help me?**' },
+          { type:'gap', q:'get / can / you / I / a cup of tea', hint:'пропозиція ?', answer:['Can I get you a cup of tea'], explain:'**Can I get you a cup of tea?**' }
+        ]
+      }
+    ],
+    speaking: {
+      intro: 'Розіграй уголос ситуації: попроси про щось і запропонуй допомогу. Відповідай ввічливо.',
+      questions: [
+        'You\'re at work. Ask a colleague to help you with a report.',
+        'Ask to use your friend\'s phone.',
+        'Offer your friend a cup of tea.',
+        'You\'re on a plane. Ask the flight attendant for some water.',
+        'Your friend offers you a sandwich, but you aren\'t hungry. Answer.',
+        'Is food in your town cheap or expensive? Are shops open on Sunday?'
+      ],
+      phrases: [
+        'Could you help me, please?',
+        'Can I use your … ?',
+        'Can I get you a … ?',
+        'Of course. / Sure. / No problem.',
+        'Yes, please. Thank you so much.',
+        'No thanks, I\'m fine.'
+      ]
+    }
+  },
+  {
+    level: 'A1',
+    lesson: '5D',
+    title: 'A1 · 5D Birthday!',
+    rules: [
+      {
+        title: 'Порядкові числа',
+        text: 'Зазвичай додаємо **-th**. Винятки треба запам\'ятати.',
+        examples: [
+          '*1st **first**, 2nd **second**, 3rd **third***',
+          '*4th fourth, 6th sixth, 10th tenth*',
+          'Особливе написання: *5th **fifth**, 8th **eighth**, 9th **ninth**, 12th **twelfth**, 20th **twentieth***',
+          '*21st twenty-**first**, 22nd twenty-**second**, 23rd twenty-**third***'
+        ]
+      },
+      {
+        title: 'Дати',
+        text: 'Кажемо **the + порядкове + of + місяць**. Прийменник: **on** + дата, **in** + місяць.',
+        examples: [
+          '*My birthday is **on the fifteenth of September**.*',
+          '*Пишемо: 15th September — кажемо: the fifteenth of September*',
+          '*My birthday is **in** June.* · *… **on** the ninth of June.*',
+          'Місяці завжди з **великої** літери.'
+        ]
+      }
+    ],
+    sections: [
+      {
+        title: 'Порядкові числа: напиши',
+        intro: 'Напиши словами.',
+        items: [
+          { type:'gap', q:'1st', hint:'словами', answer:['first'], explain:'**first**.' },
+          { type:'gap', q:'2nd', hint:'словами', answer:['second'], explain:'**second**.' },
+          { type:'gap', q:'3rd', hint:'словами', answer:['third'], explain:'**third**.' },
+          { type:'gap', q:'5th', hint:'словами', answer:['fifth'], explain:'**fifth** — не fiveth.' },
+          { type:'gap', q:'8th', hint:'словами', answer:['eighth'], explain:'**eighth** — одна t.' },
+          { type:'gap', q:'9th', hint:'словами', answer:['ninth'], explain:'**ninth** — без e.' },
+          { type:'gap', q:'12th', hint:'словами', answer:['twelfth'], explain:'**twelfth**.' },
+          { type:'gap', q:'21st', hint:'словами', answer:['twenty-first','twenty first'], explain:'**twenty-first**.' }
+        ]
+      },
+      {
+        title: 'Дати: обери',
+        intro: 'Обери правильний варіант.',
+        items: [
+          { type:'choice', q:'My birthday is ___ June.', options:['in','on','at'], answer:0, explain:'Місяць → **in**.' },
+          { type:'choice', q:'My birthday is ___ the ninth of June.', options:['in','on','at'], answer:1, explain:'Дата → **on**.' },
+          { type:'choice', q:'15/09 — My birthday is the ___ of September.', options:['fifteen','fifteenth','fifteeth'], answer:1, explain:'**fifteenth**.' },
+          { type:'choice', q:'Місяць після березня:', options:['April','August','May'], answer:0, explain:'March → **April**.' },
+          { type:'choice', q:'Місяць перед грудням:', options:['October','November','September'], answer:1, explain:'**November** → December.' },
+          { type:'choice', q:'Перший місяць року:', options:['June','January','July'], answer:1, explain:'**January**.' },
+          { type:'choice', q:'Восьмий місяць року:', options:['August','April','October'], answer:0, explain:'**August**.' }
+        ]
+      },
+      {
+        title: 'День народження: доповни',
+        intro: 'Слова: give, party, meal, special, cake.',
+        items: [
+          { type:'gap', q:'My friends ___ me presents.', hint:'дарувати', answer:['give'], explain:'**give me presents**.' },
+          { type:'gap', q:'I sometimes have a ___ at my apartment.', hint:'вечірка', answer:['party'], explain:'**a party**.' },
+          { type:'gap', q:'I always go out for a ___ with my family.', hint:'їжа в ресторані', answer:['meal'], explain:'**go out for a meal**.' },
+          { type:'gap', q:'I don\'t do anything ___. It\'s a normal day.', hint:'особливий', answer:['special'], explain:'**anything special**.' },
+          { type:'gap', q:'I usually have a big ___ with my friends and family.', hint:'торт', answer:['cake'], explain:'**a big cake**.' }
+        ]
+      }
+    ],
+    speaking: {
+      intro: 'Розкажи вголос про свій день народження.',
+      questions: [
+        'When\'s your birthday? (Скажи повну дату.)',
+        'When are the birthdays of your family members?',
+        'What do you usually do on your birthday?',
+        'Who do you spend your birthday with?',
+        'Do people give you presents? What?',
+        'What\'s the date today?'
+      ],
+      phrases: [
+        'My birthday is on the … of … .',
+        'I usually have a big cake with my friends and family.',
+        'My friends give me presents.',
+        'I often go out for a meal with friends.',
+        'I sometimes have a party at my apartment.',
+        'I don\'t do anything special. It\'s a normal day.'
+      ]
+    }
+  },
+  {
+    level: 'A1',
+    lesson: '6A',
+    title: 'A1 · 6A Lost',
+    rules: [
+      {
+        title: 'Прийменники місця',
+        text: 'Кажуть, **де** річ.',
+        examples: [
+          '***in*** — всередині: *in the box, in the bathroom*',
+          '***on*** — на поверхні: *on the shelf, on the floor*',
+          '***under*** — під: *under the sofa*',
+          '***behind*** — позаду: *behind the door*',
+          '***between*** — між двома: *between the cushions*',
+          '***next to*** — поруч: *next to the plant*',
+          '***in front of*** — перед: *in front of you*',
+          '***near*** — недалеко: *near your desk*'
+        ]
+      },
+      {
+        title: 'Де мій…?',
+        text: 'Однина: **Where\'s my…? — It\'s…** Множина: **Where are my…? — They\'re…**',
+        examples: [
+          '*Where\'s my phone?* — *It\'s under the sofa.*',
+          '*Where are my keys?* — *They\'re on the shelf.*'
+        ]
+      }
+    ],
+    sections: [
+      {
+        title: 'Граматика: обери прийменник',
+        intro: 'Обери правильний варіант.',
+        items: [
+          { type:'choice', q:'We often lose small things ___ big things, like a sofa.', options:['under','on','between'], answer:0, explain:'**under**.' },
+          { type:'choice', q:'Look ___ the cushions on the sofa.', options:['between','next','in front'], answer:0, explain:'**between** — між.' },
+          { type:'choice', q:'Look ___ the shelf.', options:['on','under','between'], answer:0, explain:'**on** the shelf.' },
+          { type:'choice', q:'Look ___ furniture. Lost things are often in small places.', options:['behind','on','to'], answer:0, explain:'**behind** — позаду.' },
+          { type:'choice', q:'Look ___ plants.', options:['next to','next','near of'], answer:0, explain:'**next to**.' },
+          { type:'choice', q:'Sometimes the thing is ___ you and you don\'t see it.', options:['in front of','in front','front of'], answer:0, explain:'**in front of**.' },
+          { type:'choice', q:'The keys are ___ my bag.', options:['in','on','between'], answer:0, explain:'Всередині — **in**.' }
+        ]
+      },
+      {
+        title: 'Де це? Доповни',
+        intro: 'Впиши одне слово.',
+        items: [
+          { type:'gap', q:'___ my phone? — It\'s under the sofa.', hint:'де (однина)', answer:['Where\'s','Where is'], explain:'**Where\'s my phone?**' },
+          { type:'gap', q:'Where are my glasses? — ___ on the table.', hint:'вони є', answer:['They\'re','They are'], explain:'**They\'re on the table.**' },
+          { type:'gap', q:'The cat is ___ the bed. I can\'t see it.', hint:'під', answer:['under'], explain:'**under**.' },
+          { type:'gap', q:'The lamp is next ___ the bed.', hint:'прийменник', answer:['to'], explain:'**next to**.' },
+          { type:'gap', q:'The desk is in front ___ the window.', hint:'прийменник', answer:['of'], explain:'**in front of**.' }
+        ]
+      },
+      {
+        title: 'Лексика: кімнати і меблі',
+        intro: 'Обери слово.',
+        items: [
+          { type:'choice', q:'You cook here.', options:['the kitchen','the bedroom','the bathroom'], answer:0, explain:'**the kitchen**.' },
+          { type:'choice', q:'You sleep here.', options:['the living room','the bedroom','the kitchen'], answer:1, explain:'**the bedroom**.' },
+          { type:'choice', q:'You have a shower here.', options:['the bathroom','the hall','the kitchen'], answer:0, explain:'**the bathroom**.' },
+          { type:'choice', q:'A big soft seat for two or three people.', options:['a chair','a sofa','a shelf'], answer:1, explain:'**a sofa**.' },
+          { type:'choice', q:'A soft seat for one person.', options:['an armchair','a bed','a desk'], answer:0, explain:'**an armchair**.' },
+          { type:'choice', q:'You put books on it.', options:['a shelf','a cushion','a floor'], answer:0, explain:'**a shelf**.' },
+          { type:'choice', q:'Множина від shelf:', options:['shelfs','shelves','shelfes'], answer:1, explain:'**shelves**.' }
+        ]
+      }
+    ],
+    speaking: {
+      intro: 'Опиши вголос свою улюблену кімнату вдома. Використовуй прийменники місця.',
+      questions: [
+        'What\'s your favourite room at home? Why?',
+        'What furniture is in your bedroom / living room?',
+        'Where\'s your bed? Where\'s your desk?',
+        'What things do you often lose?',
+        'Where do you usually find them?',
+        'Where are your keys / phone now?'
+      ],
+      phrases: [
+        'My favourite room is … .',
+        'There\'s a sofa / a desk / a big bed.',
+        'The desk is in front of the window.',
+        'The lamp is next to the bed.',
+        'I often lose my keys. They\'re usually in my bag / under the sofa.',
+        'My phone is on the table.'
+      ]
+    }
+  },
+  {
+    level: 'A1',
+    lesson: '6B',
+    title: 'A1 · 6B A great place to live',
+    rules: [
+      {
+        title: 'there is / there are',
+        text: 'Кажемо, що **щось є** в якомусь місці. Однина → **There\'s (there is)**, множина → **There are**.',
+        examples: [
+          '***There\'s** a very good school.*',
+          '***There are** two cafés.*',
+          '❌ *It has a park in my town.* → ✅ ***There\'s** a park in my town.*'
+        ]
+      },
+      {
+        title: 'Заперечення і питання',
+        text: 'У запереченнях і питаннях з множиною — **any**.',
+        examples: [
+          '*There **isn\'t** a swimming pool in the area.*',
+          '*There **aren\'t any** cinemas.*',
+          '***Is there** a park?* — *Yes, there **is**. / No, there **isn\'t**.*',
+          '***Are there any** shops near here?* — *Yes, there **are**. / No, there **aren\'t**.*'
+        ]
+      }
+    ],
+    sections: [
+      {
+        title: 'Граматика: is чи are?',
+        intro: 'Обери правильний варіант.',
+        items: [
+          { type:'choice', q:'There ___ two cafés.', options:['is','are'], answer:1, explain:'Множина → **are**.' },
+          { type:'choice', q:'There ___ a very good school.', options:['is','are'], answer:0, explain:'Однина → **is**.' },
+          { type:'choice', q:'___ there any shops near here?', options:['Is','Are'], answer:1, explain:'**Are there any…?**' },
+          { type:'choice', q:'___ there a park?', options:['Is','Are'], answer:0, explain:'**Is there a…?**' },
+          { type:'choice', q:'Is there a park? — Yes, there ___.', options:['is','\'s','are'], answer:0, explain:'Без скорочення: **Yes, there is.**' },
+          { type:'choice', q:'No, there ___ a swimming pool in the area.', options:['isn\'t','aren\'t','not'], answer:0, explain:'**isn\'t**.' },
+          { type:'choice', q:'There aren\'t ___ cinemas in my town.', options:['some','any','a'], answer:1, explain:'Заперечення → **any**.' }
+        ]
+      },
+      {
+        title: 'Склади речення',
+        intro: 'Напиши речення з цих слів.',
+        items: [
+          { type:'gap', q:'any / are / there / shops / near here', hint:'питання ?', answer:['Are there any shops near here'], explain:'**Are there any shops near here?**' },
+          { type:'gap', q:'a / there\'s / post office / near me', hint:'речення', answer:['There\'s a post office near me'], explain:'**There\'s a post office near me.**' },
+          { type:'gap', q:'there / a / is / cinema', hint:'питання ?', answer:['Is there a cinema'], explain:'**Is there a cinema?**' },
+          { type:'gap', q:'any / aren\'t / there / restaurants', hint:'речення', answer:['There aren\'t any restaurants'], explain:'**There aren\'t any restaurants.**' }
+        ]
+      },
+      {
+        title: 'Лексика: куди піти?',
+        intro: 'Обери місце.',
+        items: [
+          { type:'choice', q:'You want to swim.', options:['a swimming pool','a library','a bank'], answer:0, explain:'**a swimming pool**.' },
+          { type:'choice', q:'You want to watch a film.', options:['a cinema','a post office','a school'], answer:0, explain:'**a cinema**.' },
+          { type:'choice', q:'You want to send a letter.', options:['a post office','a sports centre','a park'], answer:0, explain:'**a post office**.' },
+          { type:'choice', q:'You want to read books for free.', options:['a library','a supermarket','a bank'], answer:0, explain:'**a library**.' },
+          { type:'choice', q:'You want to buy food.', options:['a supermarket','a museum','a hospital'], answer:0, explain:'**a supermarket**.' },
+          { type:'choice', q:'People who live next to you are your ___.', options:['neighbours','colleagues','classmates'], answer:0, explain:'**neighbours**.' }
+        ]
+      }
+    ],
+    speaking: {
+      intro: 'Розкажи вголос про свій район. Використовуй There\'s / There are / Is there…?',
+      questions: [
+        'Where do you live? Is it a nice area?',
+        'Is there a supermarket near your home?',
+        'Are there any parks or cafés near you?',
+        'Is there a cinema or a sports centre in your area?',
+        'What isn\'t there in your area?',
+        'What is important to you in the place where you live? Why?'
+      ],
+      phrases: [
+        'I live in … . It\'s a great place to live.',
+        'There\'s a good supermarket ten minutes from me.',
+        'There are two parks and a lot of cafés.',
+        'There isn\'t a cinema, but there\'s a sports centre.',
+        'There aren\'t any … .',
+        'A school is important for our children.'
+      ]
+    }
+  },
+  {
+    level: 'A1',
+    lesson: '6C',
+    title: 'A1 · 6C Where are you?',
+    rules: [
+      {
+        title: 'Як пояснити, де місце',
+        text: 'Фрази з прийменниками. Зверни увагу на **of** і **to**.',
+        examples: [
+          '*It\'s **opposite** the sports centre.* (без of!)',
+          '*It\'s **next to** the cinema.*',
+          '*It\'s **to the left of / to the right of** the supermarket.*',
+          '*It\'s **in front of** the bookshop.*',
+          '*The bookshop is **on the right / on the left**.*',
+          '*I\'m **on the first floor**.*'
+        ]
+      },
+      {
+        title: 'Як спитати дорогу',
+        text: 'Ввічливо починаємо з **Excuse me**.',
+        examples: [
+          '*Excuse me, **is there** a good café **near here**?*',
+          '***Where\'s** the sports centre?*',
+          '***How far** is it?* — *About ten minutes.*',
+          '***How do I get** there?*'
+        ]
+      }
+    ],
+    sections: [
+      {
+        title: 'Граматика: обери прийменник',
+        intro: 'Обери правильний варіант.',
+        items: [
+          { type:'choice', q:'The bookshop is ___ the sports centre.', options:['opposite','opposite of','opposite to'], answer:0, explain:'**opposite** — без of/to.' },
+          { type:'choice', q:'It\'s next ___ the cinema.', options:['to','of','from'], answer:0, explain:'**next to**.' },
+          { type:'choice', q:'It\'s to the left ___ the supermarket.', options:['of','to','from'], answer:0, explain:'**to the left of**.' },
+          { type:'choice', q:'Go in the main entrance, and the bookshop is ___ the right.', options:['on','in','at'], answer:0, explain:'**on the right**.' },
+          { type:'choice', q:'I\'m ___ the first floor.', options:['in','on','at'], answer:1, explain:'**on the first floor**.' },
+          { type:'choice', q:'I\'m in front ___ the bookshop.', options:['to','of','from'], answer:1, explain:'**in front of**.' }
+        ]
+      },
+      {
+        title: 'Розмова: доповни',
+        intro: 'Впиши одне слово.',
+        items: [
+          { type:'gap', q:'___ me? Is there a good café near here?', hint:'перепрошую', answer:['Excuse'], explain:'**Excuse me?**' },
+          { type:'gap', q:'Is ___ a sports centre near here?', hint:'there', answer:['there'], explain:'**Is there…?**' },
+          { type:'gap', q:'___ \'s the shopping centre?', hint:'де', answer:['Where'], explain:'**Where\'s…?**' },
+          { type:'gap', q:'How ___ is it? — About ten minutes.', hint:'далеко', answer:['far'], explain:'**How far…?**' },
+          { type:'gap', q:'How do I ___ there?', hint:'дістатися', answer:['get'], explain:'**How do I get there?**' },
+          { type:'gap', q:'You can take the ___ or there are some stairs.', hint:'ліфт', answer:['lift'], explain:'**lift**.' }
+        ]
+      },
+      {
+        title: 'Лексика: що це?',
+        intro: 'Обери слово.',
+        items: [
+          { type:'choice', q:'You get money from it.', options:['a cash machine','a clock','a seat'], answer:0, explain:'**a cash machine**.' },
+          { type:'choice', q:'You go out of a building through it.', options:['the entrance','the exit','the lift'], answer:1, explain:'**the exit**.' },
+          { type:'choice', q:'You go into a building through it.', options:['the entrance','the exit','the car park'], answer:0, explain:'**the entrance**.' },
+          { type:'choice', q:'You wait for a bus here.', options:['a bus stop','a car park','a sign'], answer:0, explain:'**a bus stop**.' },
+          { type:'choice', q:'You leave your car here.', options:['a car park','a bus stop','a seat'], answer:0, explain:'**a car park**.' },
+          { type:'choice', q:'It tells you the time on the wall of a station.', options:['a clock','a sign','an exit'], answer:0, explain:'**a clock**.' }
+        ]
+      }
+    ],
+    speaking: {
+      intro: 'Розіграй уголос розмову: спитай, де місце, і поясни дорогу до реального місця у твоєму місті.',
+      questions: [
+        'Is there a nice park near your home? Where is it?',
+        'Where\'s the nearest bank or cash machine?',
+        'Is there a good café near here? How far is it?',
+        'Where\'s the post office in your town?',
+        'Describe the building where you work or study. Is there a lift?'
+      ],
+      phrases: [
+        'Excuse me? Is there a … near here?',
+        'Yes, there is. There\'s a good … .',
+        'It\'s opposite / next to / in front of the … .',
+        'It\'s to the left / right of the … .',
+        'How far is it? — About ten minutes.',
+        'How do I get there?'
+      ]
+    }
+  },
+  {
+    level: 'A1',
+    lesson: '6D',
+    title: 'A1 · 6D The Travel Show',
+    rules: [
+      {
+        title: 'a чи the',
+        text: '**a/an** — щось одне з багатьох, вперше згадуємо. **the** — конкретне, єдине або вже відоме.',
+        examples: [
+          '*Ade gets the help of **a** local tour guide.* (якийсь гід)',
+          '*It\'s now **a** park.*',
+          '*Then it\'s back to **the** airport.* (той самий аеропорт)',
+          '*There\'s just time for **a** photo.*'
+        ]
+      },
+      {
+        title: 'the з назвами',
+        text: '**the** ставимо перед назвами деяких пам\'яток, річок, морів. **Без the** — міста, країни, більшість вулиць.',
+        examples: [
+          '***the** Colosseum, **the** Trevi Fountain, **the** Eiffel Tower, **the** River Seine*',
+          '*Rome, Paris, Italy, Oxford Street* — без the',
+          'Винятки: ***the** UK, **the** USA*'
+        ]
+      }
+    ],
+    sections: [
+      {
+        title: 'Граматика: a чи the?',
+        intro: 'Обери правильний варіант.',
+        items: [
+          { type:'choice', q:'Ade gets the help of ___ local tour guide, Esther.', options:['a','the'], answer:0, explain:'Вперше згадуємо → **a**.' },
+          { type:'choice', q:'His first stop is ___ Circus Maximus.', options:['a','the'], answer:1, explain:'Назва пам\'ятки → **the**.' },
+          { type:'choice', q:'It\'s now ___ park.', options:['a','the'], answer:0, explain:'Один з багатьох парків → **a**.' },
+          { type:'choice', q:'___ Trevi Fountain is many tourists\' favourite place.', options:['A','The'], answer:1, explain:'**The** Trevi Fountain.' },
+          { type:'choice', q:'There\'s just time for ___ photo.', options:['a','the'], answer:0, explain:'**a** photo.' },
+          { type:'choice', q:'Then it\'s back to ___ airport.', options:['a','the'], answer:1, explain:'Той самий аеропорт → **the**.' },
+          { type:'choice', q:'I live in ___ Rome.', options:['the','—'], answer:1, explain:'Міста — без артикля.' },
+          { type:'choice', q:'We start at the Pont Neuf on ___ River Seine.', options:['a','the'], answer:1, explain:'Річки — з **the**.' }
+        ]
+      },
+      {
+        title: 'Тур Парижем: доповни',
+        intro: 'Слова: First, stop, time, Next, Finally, famous.',
+        items: [
+          { type:'gap', q:'___, I think it\'s a good idea to buy a bus ticket.', hint:'спочатку', answer:['First'], explain:'**First**.' },
+          { type:'gap', q:'Your first ___ is the Eiffel Tower.', hint:'зупинка', answer:['stop'], explain:'**first stop**.' },
+          { type:'gap', q:'You don\'t have ___ to climb it.', hint:'час', answer:['time'], explain:'**have time to…**' },
+          { type:'gap', q:'___ the bus goes to the Arc de Triomphe.', hint:'далі', answer:['Next','Then'], explain:'**Next**.' },
+          { type:'gap', q:'The Musée d\'Orsay is a very ___ museum.', hint:'відомий', answer:['famous'], explain:'**famous**.' },
+          { type:'gap', q:'___, we come back to our starting point.', hint:'наостанок', answer:['Finally'], explain:'**Finally**.' }
+        ]
+      },
+      {
+        title: 'Лексика: туризм',
+        intro: 'Обери слово.',
+        items: [
+          { type:'choice', q:'A person who shows tourists a city.', options:['a tour guide','a presenter','a passenger'], answer:0, explain:'**a tour guide**.' },
+          { type:'choice', q:'Very, very old (2000 years).', options:['ancient','famous','local'], answer:0, explain:'**ancient**.' },
+          { type:'choice', q:'Everybody knows it.', options:['famous','local','late'], answer:0, explain:'**famous**.' },
+          { type:'choice', q:'People throw money in it.', options:['a fountain','a palace','a stadium'], answer:0, explain:'**a fountain**.' },
+          { type:'choice', q:'Planes arrive here.', options:['an airport','a train station','a bus stop'], answer:0, explain:'**an airport**.' }
+        ]
+      }
+    ],
+    speaking: {
+      intro: 'Підготуй і розкажи вголос екскурсію на 6 годин містом, яке ти знаєш. Використовуй First, Next, Then, Finally.',
+      questions: [
+        'What city do you know well?',
+        'What are the tourist attractions there?',
+        'What\'s your first stop? Why?',
+        'Where can tourists have lunch?',
+        'What can they see in the afternoon?',
+        'What\'s your favourite place in the city?'
+      ],
+      phrases: [
+        'First, I think it\'s a good idea to buy a bus / metro ticket.',
+        'Your first stop is … .',
+        'You don\'t have time to go in, but you can take some great photos.',
+        'Next, … . Then, … .',
+        'Here you can see … .',
+        'Finally, … .'
+      ]
+    }
+  },
+  {
+    level: 'A1',
+    lesson: '7A',
+    title: 'A1 · 7A The little things',
+    rules: [
+      {
+        title: 'Питання з питальним словом',
+        text: 'Схема: **питальне слово + do/does + підмет + дієслово?**',
+        examples: [
+          '***Where does** she **live**?* — *She lives very near me.*',
+          '***What do** you **talk** about?* — *About the family, life, everything.*',
+          '***When do** you **get** home?* — *At seven or eight.*',
+          '***Who do** you **call**?* — *My sister or a friend.*',
+          '***Why do** you **drink** hot water with lemon?* — ***Because** it\'s good for you.*',
+          '***How do** you **feel** after that?* — *Really relaxed.*'
+        ]
+      },
+      {
+        title: 'do чи does?',
+        text: '**does** — з he, she, it. Після does дієслово **без -s**.',
+        examples: [
+          '*Where **does** she **live**?* ❌ *Where does she lives?* ❌ *Where she lives?*',
+          '*What time **do** you go to bed?*'
+        ]
+      },
+      {
+        title: 'Сталі вирази з do, have, feed',
+        text: 'Вчи цілими фразами.',
+        examples: [
+          '***do*** *the shopping, my homework, nothing*',
+          '***have*** *a bath, a hot drink, a meal*',
+          '***feed*** *the cat, the birds, the baby*',
+          '***spend*** *an hour, five minutes alone*'
+        ]
+      }
+    ],
+    sections: [
+      {
+        title: 'Граматика: питальне слово',
+        intro: 'Обери питальне слово до відповіді.',
+        items: [
+          { type:'choice', q:'___ does she live? — She lives very near me.', options:['Where','When','Who'], answer:0, explain:'Місце → **Where**.' },
+          { type:'choice', q:'___ do you talk about? — About the family, life.', options:['Who','What','How'], answer:1, explain:'**What**.' },
+          { type:'choice', q:'___ do you get home? — At seven or eight.', options:['When','Where','Why'], answer:0, explain:'Час → **When**.' },
+          { type:'choice', q:'___ do you call? — My sister or a friend.', options:['What','Who','How'], answer:1, explain:'Людина → **Who**.' },
+          { type:'choice', q:'___ do you drink hot water with lemon? — Because it\'s healthy.', options:['Why','How','What'], answer:0, explain:'Причина → **Why**.' },
+          { type:'choice', q:'___ do you feel after that? — Really good.', options:['What','How','Why'], answer:1, explain:'**How do you feel?**' },
+          { type:'choice', q:'___ hours do you sleep? — Seven or eight.', options:['How many','How much','What time'], answer:0, explain:'**How many hours**.' }
+        ]
+      },
+      {
+        title: 'Граматика: порядок слів у питанні',
+        intro: 'Склади питання.',
+        items: [
+          { type:'gap', q:'does / where / live / she', hint:'питання ?', answer:['Where does she live'], explain:'**Where does she live?**' },
+          { type:'gap', q:'you / who / call / do', hint:'питання ?', answer:['Who do you call'], explain:'**Who do you call?**' },
+          { type:'gap', q:'time / you / what / go to bed / do', hint:'питання ?', answer:['What time do you go to bed'], explain:'**What time do you go to bed?**' },
+          { type:'gap', q:'music / do / what / listen to / you', hint:'питання ?', answer:['What music do you listen to'], explain:'**What music do you listen to?**' },
+          { type:'gap', q:'he / does / why / walk to work', hint:'питання ?', answer:['Why does he walk to work'], explain:'**Why does he walk to work?**' }
+        ]
+      },
+      {
+        title: 'Лексика: яке дієслово?',
+        intro: 'do, have, feed чи clean?',
+        items: [
+          { type:'choice', q:'___ the cat', options:['feed','do','have'], answer:0, explain:'**feed the cat**.' },
+          { type:'choice', q:'___ the shopping', options:['have','do','feed'], answer:1, explain:'**do the shopping**.' },
+          { type:'choice', q:'___ a bath', options:['do','have','clean'], answer:1, explain:'**have a bath**.' },
+          { type:'choice', q:'___ my homework', options:['do','make','have'], answer:0, explain:'**do my homework**.' },
+          { type:'choice', q:'___ my apartment', options:['clean','feed','have'], answer:0, explain:'**clean my apartment**.' },
+          { type:'choice', q:'___ a hot drink', options:['do','have','feed'], answer:1, explain:'**have a hot drink**.' },
+          { type:'choice', q:'___ an hour together', options:['spend','do','feed'], answer:0, explain:'**spend an hour**.' }
+        ]
+      }
+    ],
+    speaking: {
+      intro: 'Відповідай уголос на питання подкасту про здорове і щасливе життя.',
+      questions: [
+        'What little things do you do every day to be healthy and happy?',
+        'What time do you go to bed? How many hours do you sleep?',
+        'What music do you listen to?',
+        'Who do you call in the evening? What do you talk about?',
+        'Where do you read? What do you read?',
+        'How do you feel at the end of the day? Why?'
+      ],
+      phrases: [
+        'Every day I … . It\'s good for me.',
+        'I go to bed at … . I sleep seven or eight hours.',
+        'I usually call my … . We talk about … .',
+        'I feel tired but happy.',
+        'Because it\'s healthy / relaxing.',
+        'I spend an hour with my family / five minutes alone.'
+      ]
+    }
+  },
+  {
+    level: 'A1',
+    lesson: '7B',
+    title: 'A1 · 7B Heroes',
+    rules: [
+      {
+        title: 'was / were — минулий час від be',
+        text: '**I, he, she, it → was**; **you, we, they → were**.',
+        examples: [
+          '*She **was** fast and strong.*',
+          '*We **weren\'t** rich, but we **were** happy.*',
+          '*I **wasn\'t** a very good player.*',
+          '*I **was born** in 1990.* — народитися завжди з was/were!'
+        ]
+      },
+      {
+        title: 'Питання і короткі відповіді',
+        text: '**Was/Were** ставимо на початок.',
+        examples: [
+          '***Were** you a happy child?* — *Yes, I **was**.*',
+          '***Were** your teachers good?* — *Yes, they **were**.*',
+          '*Where **were** you born?* — *I was born in Lviv.*',
+          '*Who **was** your childhood hero?*'
+        ]
+      }
+    ],
+    sections: [
+      {
+        title: 'Граматика: was чи were?',
+        intro: 'Обери правильний варіант.',
+        items: [
+          { type:'choice', q:'She ___ fast and strong.', options:['was','were'], answer:0, explain:'She → **was**.' },
+          { type:'choice', q:'We ___ rich, but we were happy.', options:['wasn\'t','weren\'t'], answer:1, explain:'We → **weren\'t**.' },
+          { type:'choice', q:'I ___ a very good player.', options:['wasn\'t','weren\'t'], answer:0, explain:'I → **wasn\'t**.' },
+          { type:'choice', q:'Where ___ you born?', options:['was','were'], answer:1, explain:'you → **were**.' },
+          { type:'choice', q:'I ___ born in 1990.', options:['am','was','were'], answer:1, explain:'**I was born**.' },
+          { type:'choice', q:'___ your teachers good? — Yes, they were.', options:['Was','Were'], answer:1, explain:'teachers → **Were**.' },
+          { type:'choice', q:'Were you a happy child? — Yes, I ___.', options:['was','were','did'], answer:0, explain:'**Yes, I was.**' },
+          { type:'choice', q:'Carlos ___ the eleventh of eleven children.', options:['was','were'], answer:0, explain:'**was**.' }
+        ]
+      },
+      {
+        title: 'Склади речення або питання',
+        intro: 'Напиши з цих слів.',
+        items: [
+          { type:'gap', q:'were / you / where / born', hint:'питання ?', answer:['Where were you born'], explain:'**Where were you born?**' },
+          { type:'gap', q:'was / born / I / in Kyiv', hint:'речення', answer:['I was born in Kyiv'], explain:'**I was born in Kyiv.**' },
+          { type:'gap', q:'hero / who / your / was / childhood', hint:'питання ?', answer:['Who was your childhood hero'], explain:'**Who was your childhood hero?**' },
+          { type:'gap', q:'at home / you / were / yesterday', hint:'питання ?', answer:['Were you at home yesterday'], explain:'**Were you at home yesterday?**' },
+          { type:'gap', q:'good at / she / sports / was', hint:'речення', answer:['She was good at sports'], explain:'**She was good at sports.**' }
+        ]
+      },
+      {
+        title: 'Лексика: прикметники',
+        intro: 'Обери прикметник.',
+        items: [
+          { type:'choice', q:'Everyone knows her. She\'s ___.', options:['famous','rich','fast'], answer:0, explain:'**famous**.' },
+          { type:'choice', q:'He has a lot of money. He\'s ___.', options:['positive','rich','strong'], answer:1, explain:'**rich**.' },
+          { type:'choice', q:'She always thinks life and people are good. She\'s ___.', options:['positive','fast','famous'], answer:0, explain:'**positive**.' },
+          { type:'choice', q:'She can run 100 metres in twelve seconds. She\'s ___.', options:['slow','fast','poor'], answer:1, explain:'**fast**.' },
+          { type:'choice', q:'He\'s number one in the world. He\'s ___.', options:['the best','the slow','the poor'], answer:0, explain:'**the best**.' },
+          { type:'choice', q:'Протилежне до rich:', options:['poor','strong','slow'], answer:0, explain:'**poor**.' }
+        ]
+      },
+      {
+        title: 'Тексти: правда чи ні?',
+        intro: 'Обери True або False.',
+        items: [
+          { type:'choice', q:'The writer and Carlos Acosta are both from Cuba.', options:['True','False'], answer:0, explain:'*We were both born in Cuba.*' },
+          { type:'choice', q:'Carlos Acosta is now the director of a dance company in the USA.', options:['True','False'], answer:1, explain:'Компанія — **in the UK**.' },
+          { type:'choice', q:'Luciana Aymar was a football player.', options:['True','False'], answer:1, explain:'Вона — **hockey player**.' },
+          { type:'choice', q:'Aymar is retired now.', options:['True','False'], answer:0, explain:'*Now she\'s retired.*' }
+        ]
+      }
+    ],
+    speaking: {
+      intro: 'Розкажи вголос про своє дитинство і про героя дитинства. Використовуй was / were.',
+      questions: [
+        'Where were you born? When were you born?',
+        'Were you a happy child?',
+        'Were your teachers at school good?',
+        'Were you good at sports in school?',
+        'Who was your childhood hero? Why?',
+        'Where were you yesterday at 1 p.m.? Where were you last summer?'
+      ],
+      phrases: [
+        'I was born in … in … .',
+        'Yes, I was. I was very happy.',
+        'They were amazing. / They weren\'t very good.',
+        'My childhood hero was … .',
+        'He / She was famous / fast / strong / very positive.',
+        'Sorry, where? / Sorry, when?'
+      ]
+    }
+  },
+  {
+    level: 'A1',
+    lesson: '7C',
+    title: 'A1 · 7C What\'s wrong?',
+    rules: [
+      {
+        title: 'Біль: -ache',
+        text: '**I\'ve got / She\'s got + назва болю**. З **a** — a headache, a stomachache, a cold. Без a — backache, toothache, earache (можна і з a).',
+        examples: [
+          '*I\'ve got **a** headache.* · *He\'s got **a** stomachache.*',
+          '*She\'s got toothache / earache.* · *He\'s got backache.*',
+          '*She\'s got **a cold**.* — застуда'
+        ]
+      },
+      {
+        title: 'hurt — боліти',
+        text: '**частина тіла + hurt(s)**. Одна частина → **hurts**, кілька → **hurt**.',
+        examples: [
+          '*Her arm **hurts**.* · *My head **hurts**.*',
+          '*His eyes **hurt**.* · *My feet **hurt**.*'
+        ]
+      },
+      {
+        title: 'Як говорити про хворобу',
+        text: 'Фрази для розмови.',
+        examples: [
+          '*What\'s wrong? / What\'s the problem?*',
+          '*I don\'t feel very well. / I feel terrible.*',
+          '*Oh, no! **Poor you!*** · ***Get well soon!***',
+          '*When I\'ve got a cold, I stay in bed.*',
+          '*When your foot hurts, **it\'s a good idea to** put something cold on it.*'
+        ]
+      }
+    ],
+    sections: [
+      {
+        title: 'Граматика: hurt чи hurts?',
+        intro: 'Обери правильний варіант.',
+        items: [
+          { type:'choice', q:'My eyes ___.', options:['hurt','hurts'], answer:0, explain:'Множина → **hurt**.' },
+          { type:'choice', q:'Her arm ___.', options:['hurt','hurts'], answer:1, explain:'Однина → **hurts**.' },
+          { type:'choice', q:'My head ___.', options:['hurt','hurts'], answer:1, explain:'**hurts**.' },
+          { type:'choice', q:'My feet ___ after the run.', options:['hurt','hurts'], answer:0, explain:'feet — множина → **hurt**.' },
+          { type:'choice', q:'I\'ve got ___ headache.', options:['a','—'], answer:0, explain:'**a headache**.' },
+          { type:'choice', q:'She\'s ___ a cold.', options:['got','have','get'], answer:0, explain:'**She\'s got**.' }
+        ]
+      },
+      {
+        title: 'Розмова: доповни',
+        intro: 'Слова: well, wrong, headache, Poor, eyes, problem.',
+        items: [
+          { type:'gap', q:'I can\'t come to the cinema tonight. I don\'t feel very ___.', hint:'добре', answer:['well'], explain:'**I don\'t feel very well.**' },
+          { type:'gap', q:'What\'s ___?', hint:'що сталося', answer:['wrong'], explain:'**What\'s wrong?**' },
+          { type:'gap', q:'I feel terrible. I\'ve got a really bad ___.', hint:'головний біль', answer:['headache'], explain:'**headache**.' },
+          { type:'gap', q:'Oh, no! ___ you!', hint:'бідолашний', answer:['Poor'], explain:'**Poor you!**' },
+          { type:'gap', q:'My ___ hurt. I just want to sleep.', hint:'очі', answer:['eyes'], explain:'**My eyes hurt.**' },
+          { type:'gap', q:'OK. Go to bed. Get ___ soon.', hint:'одужуй', answer:['well'], explain:'**Get well soon.**' },
+          { type:'gap', q:'What\'s the ___? — My son isn\'t well.', hint:'проблема', answer:['problem'], explain:'**What\'s the problem?**' }
+        ]
+      },
+      {
+        title: 'Лексика: що болить?',
+        intro: 'Обери слово.',
+        items: [
+          { type:'choice', q:'Біль у животі:', options:['a stomachache','a headache','backache'], answer:0, explain:'**a stomachache**.' },
+          { type:'choice', q:'Біль у зубі:', options:['earache','toothache','backache'], answer:1, explain:'**toothache**.' },
+          { type:'choice', q:'Біль у спині:', options:['backache','headache','earache'], answer:0, explain:'**backache**.' },
+          { type:'choice', q:'Множина від tooth:', options:['tooths','teeth','teeths'], answer:1, explain:'**teeth**.' },
+          { type:'choice', q:'Множина від foot:', options:['foots','feet','feets'], answer:1, explain:'**feet**.' },
+          { type:'choice', q:'You see with them.', options:['ears','eyes','hands'], answer:1, explain:'**eyes**.' }
+        ]
+      }
+    ],
+    speaking: {
+      intro: 'Розіграй уголос дзвінок другу: ти захворів і не можеш піти в кіно. Потім дай поради.',
+      questions: [
+        'How are you today?',
+        'Call a friend. Say you\'re not well and you can\'t go to the cinema.',
+        'What do you usually do when you\'ve got a cold?',
+        'What do you do when you\'ve got a headache?',
+        'What\'s a good idea when your back hurts?',
+        'When do you go to a doctor?'
+      ],
+      phrases: [
+        'I\'m really sorry, but I can\'t come tonight.',
+        'I don\'t feel very well. I\'ve got a bad headache.',
+        'My eyes hurt.',
+        'What\'s wrong? — Poor you! Get well soon.',
+        'When I\'ve got a cold, I stay in bed.',
+        'It\'s a good idea to take aspirin / go to a doctor.'
+      ]
+    }
+  },
+  {
+    level: 'A1',
+    lesson: '7D',
+    title: 'A1 · 7D Focus on fitness',
+    rules: [
+      {
+        title: 'Наказовий спосіб (imperatives)',
+        text: 'Для порад та інструкцій беремо **дієслово без підмета**. Заперечення — **Don\'t + дієслово**.',
+        examples: [
+          '***Drink** lots of water.* · ***Wear** good shoes.*',
+          '***Be** positive.*',
+          '***Don\'t forget** the tennis balls.* · ***Don\'t wear** jeans.*',
+          '***Always** warm up before you start.* · ***Never** eat a big meal before you run.*'
+        ]
+      },
+      {
+        title: 'play, go чи do?',
+        text: 'Спорт з м\'ячем — **play**, на -ing — **go**, інше — **do**.',
+        examples: [
+          '***play** football, tennis, basketball*',
+          '***go** swimming, running, cycling* · ***go to** the gym*',
+          '***do** yoga, exercise, sport*'
+        ]
+      }
+    ],
+    sections: [
+      {
+        title: 'Граматика: поради',
+        intro: 'Слова: Drink, Wear, Be, Don\'t, eat.',
+        items: [
+          { type:'gap', q:'___ lots of water.', hint:'пити', answer:['Drink'], explain:'**Drink lots of water.**' },
+          { type:'gap', q:'___ good shoes.', hint:'носити', answer:['Wear'], explain:'**Wear good shoes.**' },
+          { type:'gap', q:'___ positive.', hint:'будь', answer:['Be'], explain:'**Be positive.**' },
+          { type:'gap', q:'Always ___ a good healthy meal.', hint:'їсти', answer:['eat'], explain:'**eat**.' },
+          { type:'gap', q:'___ forget the tennis balls.', hint:'не', answer:['Don\'t','Do not'], explain:'**Don\'t forget…**' }
+        ]
+      },
+      {
+        title: 'Граматика: обери правильно',
+        intro: 'Обери правильний варіант.',
+        items: [
+          { type:'choice', q:'___ jeans for running.', options:['Don\'t wear','Not wear','No wear'], answer:0, explain:'**Don\'t wear**.' },
+          { type:'choice', q:'___ warm up before you start.', options:['Always','You always'], answer:0, explain:'Без підмета: **Always warm up.**' },
+          { type:'choice', q:'___ eat a big meal before you run.', options:['Never','Don\'t never'], answer:0, explain:'**Never eat…**' },
+          { type:'choice', q:'I ___ tennis on Saturday.', options:['play','go','do'], answer:0, explain:'**play tennis**.' },
+          { type:'choice', q:'I ___ yoga every day.', options:['play','go','do'], answer:2, explain:'**do yoga**.' },
+          { type:'choice', q:'We ___ swimming on Sundays.', options:['play','go','do'], answer:1, explain:'**go swimming**.' },
+          { type:'choice', q:'I ___ to the gym twice a week.', options:['go','play','do'], answer:0, explain:'**go to the gym**.' }
+        ]
+      },
+      {
+        title: 'Хороша чи погана порада?',
+        intro: 'Порада для бігу — Good чи Bad?',
+        items: [
+          { type:'choice', q:'Buy good running shoes.', options:['Good','Bad'], answer:0, explain:'Добра порада.' },
+          { type:'choice', q:'Clean your room first.', options:['Good','Bad'], answer:1, explain:'Не стосується бігу — погана.' },
+          { type:'choice', q:'Don\'t try and run 10 kilometres the first time.', options:['Good','Bad'], answer:0, explain:'Добра порада.' },
+          { type:'choice', q:'Don\'t wash your hair.', options:['Good','Bad'], answer:1, explain:'Погана порада.' },
+          { type:'choice', q:'Run with friends.', options:['Good','Bad'], answer:0, explain:'Добра порада.' }
+        ]
+      }
+    ],
+    speaking: {
+      intro: 'Розкажи вголос про свій спорт, а потім дай 5 порад (Top Tips) — наприклад, як почати бігати або вчити англійську.',
+      questions: [
+        'What sport or exercise do you do?',
+        'When do you do it? On weekdays or only at the weekend?',
+        'Where do you do it? In the park? At the gym?',
+        'Who do you do it with?',
+        'What are your exercise tips?',
+        'Give five tips for a hobby you like.'
+      ],
+      phrases: [
+        'I really like football / basketball.',
+        'I don\'t do sport, but I exercise a lot. For example, I do yoga.',
+        'I go for a walk every day / twice a week.',
+        'I only have time at the weekend.',
+        'I run in the park with a friend. / I go to the gym alone.',
+        'Drink lots of water. Don\'t forget … . Always … .'
+      ]
+    }
+  },
+  {
+    level: 'A1',
+    lesson: '8A',
+    title: 'A1 · 8A Weekend break',
+    rules: [
+      {
+        title: 'Past Simple: правильні дієслова',
+        text: 'Для всіх осіб додаємо **-ed**.',
+        examples: [
+          'Більшість: *want → want**ed**, walk → walk**ed**, stay → stay**ed***',
+          'Закінчення -e: *arrive → arriv**ed**, like → lik**ed***',
+          'Приголосний + y: *try → tr**ied**, study → stud**ied***',
+          '*We **wanted** a nice weekend by the sea.* · *An email **arrived** on Friday.*'
+        ]
+      },
+      {
+        title: 'Заперечення',
+        text: '**didn\'t + дієслово без -ed** (для всіх осіб).',
+        examples: [
+          '*He **didn\'t answer**.* ❌ *He didn\'t answered.*',
+          '*Last summer I **didn\'t travel** to Spain.*'
+        ]
+      },
+      {
+        title: 'Вимова -ed',
+        text: 'Три варіанти звучання.',
+        examples: [
+          '/t/ — *walk**ed**, wash**ed**, watch**ed***',
+          '/d/ — *arriv**ed**, play**ed**, stay**ed***',
+          '/ɪd/ — після t і d: *want**ed**, visit**ed**, start**ed***'
+        ]
+      }
+    ],
+    sections: [
+      {
+        title: 'Граматика: напиши форму в минулому',
+        intro: 'Напиши дієслово в Past Simple.',
+        items: [
+          { type:'gap', q:'We (want) ___ a nice weekend by the sea.', hint:'Past Simple', answer:['wanted'], explain:'**wanted**.' },
+          { type:'gap', q:'An email (arrive) ___ on Friday with the address.', hint:'Past Simple', answer:['arrived'], explain:'-e → **arrived**.' },
+          { type:'gap', q:'I (try) ___ to phone the owner.', hint:'Past Simple', answer:['tried'], explain:'y → **tried**.' },
+          { type:'gap', q:'This morning I (wash) ___ my hair.', hint:'Past Simple', answer:['washed'], explain:'**washed**.' },
+          { type:'gap', q:'Yesterday evening I (cook) ___ dinner at home.', hint:'Past Simple', answer:['cooked'], explain:'**cooked**.' },
+          { type:'gap', q:'We (stay) ___ in a beautiful house.', hint:'Past Simple', answer:['stayed'], explain:'голосна + y → просто -ed: **stayed**.' },
+          { type:'gap', q:'She (study) ___ English last year.', hint:'Past Simple', answer:['studied'], explain:'**studied**.' }
+        ]
+      },
+      {
+        title: 'Граматика: заперечення',
+        intro: 'Обери правильний варіант.',
+        items: [
+          { type:'choice', q:'I phoned the owner, but he ___.', options:['didn\'t answer','didn\'t answered','not answered'], answer:0, explain:'**didn\'t answer**.' },
+          { type:'choice', q:'Last summer I ___ to Spain.', options:['didn\'t travel','don\'t travelled','didn\'t travelled'], answer:0, explain:'**didn\'t travel**.' },
+          { type:'choice', q:'We ___ our plans.', options:['didn\'t change','didn\'t changed','not change'], answer:0, explain:'**didn\'t change**.' },
+          { type:'choice', q:'Yesterday I ___ TV.', options:['watched','watch','watches'], answer:0, explain:'Минуле → **watched**.' },
+          { type:'choice', q:'Last weekend we ___ to the sea.', options:['travelled','travel','travels'], answer:0, explain:'**travelled**.' }
+        ]
+      },
+      {
+        title: 'Лексика: дієслова',
+        intro: 'Слова: book, plan, stay, want, relax, arrive, try, travel.',
+        items: [
+          { type:'gap', q:'I usually ___ my room online, not by phone.', hint:'бронювати', answer:['book'], explain:'**book**.' },
+          { type:'gap', q:'I ___ every minute of my holidays.', hint:'планувати', answer:['plan'], explain:'**plan**.' },
+          { type:'gap', q:'I ___ in a small hotel.', hint:'зупинятися', answer:['stay'], explain:'**stay**.' },
+          { type:'gap', q:'I don\'t ___ wifi in my room.', hint:'хотіти', answer:['want'], explain:'**want**.' },
+          { type:'gap', q:'I can ___ best with no internet.', hint:'відпочивати', answer:['relax'], explain:'**relax**.' },
+          { type:'gap', q:'I leave home early so I can ___ early.', hint:'прибувати', answer:['arrive'], explain:'**arrive**.' },
+          { type:'gap', q:'I always ___ different types of food.', hint:'пробувати', answer:['try'], explain:'**try**.' },
+          { type:'gap', q:'I ___ alone. I can meet new people.', hint:'подорожувати', answer:['travel'], explain:'**travel**.' }
+        ]
+      }
+    ],
+    speaking: {
+      intro: 'Розкажи вголос про свої минулі вихідні або відпустку. Використовуй правильні дієслова з -ed і didn\'t.',
+      questions: [
+        'Do you sometimes go away at the weekend? Where?',
+        'What did you do yesterday evening?',
+        'Did you cook dinner yesterday? Did you watch TV?',
+        'What did you do last weekend?',
+        'Where did you travel last summer?',
+        'Do you book holidays online? Were there any problems?'
+      ],
+      phrases: [
+        'Yesterday evening, I cooked dinner at home.',
+        'Last weekend, I stayed at home and relaxed.',
+        'I walked in the park with my friend.',
+        'Last summer, I travelled to … .',
+        'I didn\'t travel / didn\'t watch TV.',
+        'We wanted a nice weekend, but … .'
+      ]
+    }
+  },
+  {
+    level: 'A1',
+    lesson: '8B',
+    title: 'A1 · 8B Going out, staying in',
+    rules: [
+      {
+        title: 'Past Simple: неправильні дієслова',
+        text: 'Форму минулого часу треба запам\'ятати.',
+        examples: [
+          '*go → **went**, buy → **bought**, do → **did***',
+          '*get → **got**, have → **had**, make → **made***',
+          '*meet → **met**, see → **saw***',
+          '*Last Saturday I **met** some friends and we **saw** a film.*'
+        ]
+      },
+      {
+        title: 'Заперечення неправильних дієслів',
+        text: 'Так само: **didn\'t + початкова форма**.',
+        examples: [
+          '*We **didn\'t go** out.* ❌ *We didn\'t went.*',
+          '*I **didn\'t sleep** very much.*',
+          '*We **didn\'t get** up early.*'
+        ]
+      },
+      {
+        title: 'Вирази часу в минулому',
+        text: '**last** + день/тиждень/рік, **yesterday** + частина доби, **… ago**, **on** + день.',
+        examples: [
+          '*last Saturday, last week, last year*',
+          '*yesterday morning / afternoon / evening* (але: *last night*)',
+          '*two days ago, three weeks ago*',
+          '*on Sunday evening*'
+        ]
+      }
+    ],
+    sections: [
+      {
+        title: 'Граматика: неправильні дієслова',
+        intro: 'Напиши форму в Past Simple.',
+        items: [
+          { type:'gap', q:'On Sunday I (go) ___ to the shops.', hint:'Past Simple', answer:['went'], explain:'**went**.' },
+          { type:'gap', q:'I (buy) ___ some food.', hint:'Past Simple', answer:['bought'], explain:'**bought**.' },
+          { type:'gap', q:'I stayed in and (do) ___ nothing.', hint:'Past Simple', answer:['did'], explain:'**did**.' },
+          { type:'gap', q:'Last Saturday I (meet) ___ some friends.', hint:'Past Simple', answer:['met'], explain:'**met**.' },
+          { type:'gap', q:'We went to the cinema and (see) ___ a film.', hint:'Past Simple', answer:['saw'], explain:'**saw**.' },
+          { type:'gap', q:'I (get) ___ home late.', hint:'Past Simple', answer:['got'], explain:'**got**.' },
+          { type:'gap', q:'We (have) ___ a family barbecue in the park.', hint:'Past Simple', answer:['had'], explain:'**had**.' },
+          { type:'gap', q:'Pete (make) ___ lunch for all of us.', hint:'Past Simple', answer:['made'], explain:'**made**.' }
+        ]
+      },
+      {
+        title: 'Граматика: обери правильно',
+        intro: 'Обери правильний варіант.',
+        items: [
+          { type:'choice', q:'We ___ out last weekend.', options:['didn\'t go','didn\'t went','don\'t went'], answer:0, explain:'**didn\'t go**.' },
+          { type:'choice', q:'I ___ very much.', options:['didn\'t slept','didn\'t sleep','not slept'], answer:1, explain:'**didn\'t sleep**.' },
+          { type:'choice', q:'I went there two months ___.', options:['ago','last','before'], answer:0, explain:'**two months ago**.' },
+          { type:'choice', q:'___ Saturday I met some friends.', options:['Last','Ago','Yesterday'], answer:0, explain:'**Last Saturday**.' },
+          { type:'choice', q:'___ morning we didn\'t get up early.', options:['Yesterday','Last','Ago'], answer:0, explain:'**Yesterday morning**.' },
+          { type:'choice', q:'___ Sunday evening I played a video game.', options:['On','In','At'], answer:0, explain:'**On Sunday evening**.' }
+        ]
+      },
+      {
+        title: 'Лексика: дозвілля',
+        intro: 'Обери дієслово.',
+        items: [
+          { type:'choice', q:'___ a barbecue', options:['have','play','see'], answer:0, explain:'**have a barbecue**.' },
+          { type:'choice', q:'___ to a party', options:['go','do','see'], answer:0, explain:'**go to a party**.' },
+          { type:'choice', q:'___ a film', options:['see','do','go'], answer:0, explain:'**see a film**.' },
+          { type:'choice', q:'___ a sport', options:['do','see','have'], answer:0, explain:'**do a sport**.' },
+          { type:'choice', q:'Залишатися вдома (не виходити):', options:['stay in','go out','get up'], answer:0, explain:'**stay in**.' },
+          { type:'choice', q:'Виходити розважатися:', options:['stay in','go out','get home'], answer:1, explain:'**go out**.' }
+        ]
+      }
+    ],
+    speaking: {
+      intro: 'Розкажи вголос про свої минулі вихідні. Використовуй неправильні дієслова і вирази часу.',
+      questions: [
+        'At the weekend, do you usually go out or stay in?',
+        'What did you do last Saturday?',
+        'What did you do on Sunday?',
+        'When was the last time you went to a really good party?',
+        'When was the last time you met someone new?',
+        'When was the last time you did nothing all day?'
+      ],
+      phrases: [
+        'Last Saturday I met some friends and we went to the cinema.',
+        'On Sunday I got up early and played tennis.',
+        'I stayed in and did nothing.',
+        'I didn\'t go out.',
+        'Two weeks ago / Last year I went to … .',
+        'Erm … Let me think. / Good question!'
+      ]
+    }
+  },
+  {
+    level: 'A1',
+    lesson: '8C',
+    title: 'A1 · 8C A ticket to … ?',
+    rules: [
+      {
+        title: 'Як купити квиток',
+        text: 'Фрази для вокзалу й автостанції.',
+        examples: [
+          '*Can I have a **single / return** ticket to Oxford, please?*',
+          '*Do you want a single or a return?*',
+          '*How much is it?* — *That\'s forty-two pounds fifty.*',
+          '*What **platform / gate** is it?* — *Platform six. / It leaves **from** gate twenty-six.*'
+        ]
+      },
+      {
+        title: 'Розклад',
+        text: 'Питаємо про час відправлення і прибуття.',
+        examples: [
+          '*When\'s the **next** train to Cambridge?* — *There\'s one at quarter past twelve.*',
+          '*When does it **get in** to Cambridge?* — *It gets in at half past one.*',
+          '*The train **leaves** at 11.45.*'
+        ]
+      },
+      {
+        title: 'Транспорт: by / on foot',
+        text: 'Як ти добираєшся: **by + транспорт** (без артикля), але **on foot**.',
+        examples: [
+          '*by bus, by train, by car, by plane*',
+          '*I go to work **on foot**.*'
+        ]
+      }
+    ],
+    sections: [
+      {
+        title: 'Лексика: квитки',
+        intro: 'Впиши слово.',
+        items: [
+          { type:'gap', q:'On a train or bus you\'re a ___.', hint:'пасажир', answer:['passenger'], explain:'**passenger**.' },
+          { type:'gap', q:'In a station a train leaves from a ___.', hint:'платформа', answer:['platform'], explain:'**platform**.' },
+          { type:'gap', q:'A bus and a plane leave from a ___.', hint:'вихід', answer:['gate'], explain:'**gate**.' },
+          { type:'gap', q:'You buy a ___ ticket to travel one way.', hint:'в один бік', answer:['single'], explain:'**single**.' },
+          { type:'gap', q:'You buy a ___ ticket to travel to a place and come back.', hint:'туди й назад', answer:['return'], explain:'**return**.' },
+          { type:'gap', q:'You travel every day for a month, so you buy a monthly ___.', hint:'проїзний', answer:['pass'], explain:'**monthly pass**.' },
+          { type:'gap', q:'You can buy a ticket from a person at a ticket ___.', hint:'каса', answer:['office'], explain:'**ticket office**.' }
+        ]
+      },
+      {
+        title: 'Розмови: доповни',
+        intro: 'Впиши одне слово.',
+        items: [
+          { type:'gap', q:'Do you ___ a single or a return?', hint:'хотіти', answer:['want'], explain:'**Do you want…?**' },
+          { type:'gap', q:'When\'s the ___ train to Cambridge?', hint:'наступний', answer:['next'], explain:'**next**.' },
+          { type:'gap', q:'Let me check. ___\'s one at quarter past twelve.', hint:'there', answer:['There'], explain:'**There\'s one…**' },
+          { type:'gap', q:'When does it get ___ to Cambridge?', hint:'прибуває', answer:['in'], explain:'**get in**.' },
+          { type:'gap', q:'___ I have a return ticket to Oxford, please?', hint:'можна', answer:['Can','Could'], explain:'**Can I have…?**' },
+          { type:'gap', q:'Oxford buses leave ___ gate twenty-six.', hint:'прийменник', answer:['from'], explain:'**leave from**.' }
+        ]
+      },
+      {
+        title: 'Ціни: обери',
+        intro: 'Як правильно прочитати ціну?',
+        items: [
+          { type:'choice', q:'£15.50', options:['fifteen pounds fifty','fifty pounds fifteen','fifteen fifty pounds'], answer:0, explain:'**fifteen pounds fifty**.' },
+          { type:'choice', q:'£42', options:['forty-two pounds','fourty-two pounds','forty-two pound'], answer:0, explain:'**forty-two pounds**.' },
+          { type:'choice', q:'€10.14', options:['ten euros fourteen','ten euros forty','fourteen euros ten'], answer:0, explain:'**ten euros fourteen**.' },
+          { type:'choice', q:'Я їду на роботу автобусом.', options:['I go to work by bus.','I go to work by the bus.','I go to work on bus.'], answer:0, explain:'**by bus**.' },
+          { type:'choice', q:'Я ходжу до школи пішки.', options:['I go to school by foot.','I go to school on foot.'], answer:1, explain:'**on foot**.' }
+        ]
+      }
+    ],
+    speaking: {
+      intro: 'Розіграй уголос купівлю квитка на вокзалі, а потім розкажи про транспорт у своєму житті.',
+      questions: [
+        'What\'s your favourite type of transport for a short distance? And for a long distance?',
+        'When was the last time you travelled by train or plane? How was it?',
+        'Buy a return ticket to a city in your country.',
+        'Ask when the next train leaves and when it gets in.',
+        'Ask about the platform and the price.',
+        'Do you buy tickets online, from a machine or at a ticket office?'
+      ],
+      phrases: [
+        'Can I have a single / return ticket to … , please?',
+        'When\'s the next train / bus to … ?',
+        'When does it get in?',
+        'What platform / gate is it?',
+        'How much is it? — That\'s … .',
+        'I usually go to work by bus / on foot.'
+      ]
+    }
+  },
+  {
+    level: 'A1',
+    lesson: '8D',
+    title: 'A1 · 8D Kodo drummers',
+    rules: [
+      {
+        title: 'want / would like',
+        text: 'Обидва — «хотіти». **would like** (\'d like) — ввічливіше. Після них дієслово з **to**.',
+        examples: [
+          '*They **want to learn** taiko drumming.*',
+          '*They**\'d like to play** with the group.*',
+          '*I**\'d like to learn** to dance the tango.*',
+          '❌ *I want learn.* ❌ *I\'d like learn.* → ✅ *I want **to** learn.*'
+        ]
+      },
+      {
+        title: 'Питання і заперечення',
+        text: '**want** — як звичайне дієслово (do/does). **would like** — would на початок.',
+        examples: [
+          '***Do** you **want to** come alone?* · *She **doesn\'t want to** cook.*',
+          '***Would** you **like to** cook for yourself?* — *Yes, I would. / No, thanks.*',
+          '***What would** you **like to** do every day?*',
+          '*I\'d like **a** coffee.* — would like + іменник теж можна.'
+        ]
+      }
+    ],
+    sections: [
+      {
+        title: 'Граматика: обери правильно',
+        intro: 'Обери правильний варіант.',
+        items: [
+          { type:'choice', q:'They\'d like ___ taiko drumming.', options:['learn','to learn','learning'], answer:1, explain:'**would like to learn**.' },
+          { type:'choice', q:'They want ___ the drums with all of the group.', options:['to play','play','playing'], answer:0, explain:'**want to play**.' },
+          { type:'choice', q:'___ you like to swim every day?', options:['Do','Would','Are'], answer:1, explain:'**Would you like…?**' },
+          { type:'choice', q:'___ you want to come alone?', options:['Do','Would','Are'], answer:0, explain:'**Do you want…?**' },
+          { type:'choice', q:'She ___ to cook. She wants to eat in the restaurant.', options:['doesn\'t want','don\'t want','wouldn\'t want'], answer:0, explain:'**doesn\'t want**.' },
+          { type:'choice', q:'I ___ like to try something new.', options:['\'d','\'m','do'], answer:0, explain:'**I\'d like** = I would like.' },
+          { type:'choice', q:'My husband ___ me to learn the piano.', options:['wants','want','would'], answer:0, explain:'He → **wants**.' }
+        ]
+      },
+      {
+        title: 'Склади речення',
+        intro: 'Напиши речення з цих слів.',
+        items: [
+          { type:'gap', q:'like / I\'d / to / learn / the piano', hint:'речення', answer:['I\'d like to learn the piano','I would like to learn the piano'], explain:'**I\'d like to learn the piano.**' },
+          { type:'gap', q:'want / I / try / to / something new', hint:'речення', answer:['I want to try something new'], explain:'**I want to try something new.**' },
+          { type:'gap', q:'would / what / like / to do / you', hint:'питання ?', answer:['What would you like to do'], explain:'**What would you like to do?**' },
+          { type:'gap', q:'want / do / you / to / learn / something new', hint:'питання ?', answer:['Do you want to learn something new'], explain:'**Do you want to learn something new?**' }
+        ]
+      },
+      {
+        title: 'Програма: правильний порядок',
+        intro: 'Що відбулося? Обери правильний варіант.',
+        items: [
+          { type:'choice', q:'Nish and Joel are ___.', options:['Kodo drummers','BBC presenters','teachers'], answer:1, explain:'**BBC presenters**.' },
+          { type:'choice', q:'They want to ___.', options:['learn drumming','be teachers','make films'], answer:0, explain:'**learn taiko drumming**.' },
+          { type:'choice', q:'Kodo drummers usually have years of training. Nish and Joel have ___.', options:['years','just days','a month'], answer:1, explain:'**just days**.' },
+          { type:'choice', q:'What did they do first?', options:['arrive at the Kodo school','go home','the big performance'], answer:0, explain:'Спочатку — **arrive at the school**.' },
+          { type:'choice', q:'What did they do last?', options:['make drumsticks','exercise','go home'], answer:2, explain:'Наприкінці — **go home**.' }
+        ]
+      }
+    ],
+    speaking: {
+      intro: 'Розкажи вголос про щось нове, що ти хочеш спробувати. Використовуй want to / would like to.',
+      questions: [
+        'What new activity would you like to try?',
+        'Why do you want to try it?',
+        'How and where can you try it?',
+        'When would you like to try it?',
+        'What would you like to do every day on holiday?',
+        'Would you like to stay in a no-wifi zone? Why / why not?'
+      ],
+      phrases: [
+        'I\'d like to learn to play the piano / dance the tango.',
+        'I want to learn because I love music.',
+        'I\'m not very good — a disaster!',
+        'There are some classes in town / near us.',
+        'They start next month.',
+        'I\'d like to swim every morning and go for a bike ride in the evening.'
       ]
     }
   }
