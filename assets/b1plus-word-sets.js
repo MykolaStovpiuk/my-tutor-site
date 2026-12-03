@@ -881,5 +881,158 @@ WORD_SETS.push(
         ]
       }
     ]
+  },
+  {
+    level: 'B1+',
+    lesson: '8A',
+    title: "B1+ · 8A Wise words",
+    parts: [
+      {
+        title: 'Поради (phrases of advice)',
+        words: [
+          { en: 'motto', ua: 'девіз', example: 'My motto is "Hope for the best and prepare for the worst".' },
+          { en: 'take risks', ua: 'ризикувати', example: 'Take risks. If you win, you\'ll be happy.' },
+          { en: 'Be careful not to', ua: 'Будь обережний, щоб не', example: 'Be careful not to always take the safest option.' },
+          { en: 'Stop worrying about', ua: 'Перестань хвилюватися через', example: 'Stop worrying about things you can\'t control.' },
+          { en: 'Take time to', ua: 'Не поспішай, знайди час', example: 'Take time to think before you give your opinion.' },
+          { en: 'make the most of', ua: 'максимально використати', example: 'Make the most of your schooldays.' },
+          { en: 'Don\'t be afraid to', ua: 'Не бійся', example: 'Don\'t be afraid to meet new people.' },
+          { en: 'Don\'t take life too seriously', ua: 'Не сприймай життя надто серйозно', example: 'Laugh a lot. Don\'t take life too seriously.' },
+          { en: 'Be ready to', ua: 'Будь готовий', example: 'Be ready to act even if it seems too late.' },
+          { en: 'Pay attention to', ua: 'Звертай увагу на', example: 'Pay attention to the world around you.' },
+          { en: 'ponder', ua: 'обмірковувати', example: 'Listen a hundred times, ponder a thousand times, speak once.' },
+          { en: 'wise', ua: 'мудрий', example: 'If you lose, you\'ll be wise.' }
+        ]
+      },
+      {
+        title: 'Про минуле: жаль і поради',
+        words: [
+          { en: 'should have', ua: 'треба було (а я не зробив)', example: 'I should have studied more.' },
+          { en: 'shouldn\'t have', ua: 'не треба було (а я зробив)', example: 'I shouldn\'t have paid so much attention to that.' },
+          { en: 'would have', ua: 'зробив би (у минулому)', example: 'If I\'d realised this, I would have had more fun.' },
+          { en: 'regret', ua: 'шкодувати', example: 'Take the more generous option. You\'ll never regret it.' },
+          { en: 'forgive', ua: 'пробачати', example: 'Forgive yourself and everyone else.' },
+          { en: 'get things wrong', ua: 'помилятися', example: 'We all get things wrong sometimes.' },
+          { en: 'be grateful', ua: 'бути вдячним', example: 'Be grateful for the little things.' },
+          { en: 'what-ifs', ua: '«а що якби»', example: 'Don\'t waste your energy on what-ifs.' },
+          { en: 'generation', ua: 'покоління', example: 'What can we learn from other generations?' },
+          { en: 'urgent', ua: 'терміновий', example: 'I\'m more relaxed when tasks aren\'t urgent.' }
+        ]
+      }
+    ]
+  },
+  {
+    level: 'B1+',
+    lesson: '8B',
+    title: "B1+ · 8B Life lessons",
+    parts: [
+      {
+        title: 'Навчання (learning)',
+        words: [
+          { en: 'lifelong passion', ua: 'пристрасть на все життя', example: 'Playing the piano has been my lifelong passion.' },
+          { en: 'encourage', ua: 'заохочувати', example: 'My grandmother always encouraged me to study hard.' },
+          { en: 'inspire', ua: 'надихати', example: 'I look at other people\'s work to inspire me.' },
+          { en: 'master', ua: 'опанувати досконало', example: 'I\'m trying to master the art of baking bread.' },
+          { en: 'deepen my interest', ua: 'поглибити інтерес', example: 'The trip helped deepen my interest in history.' },
+          { en: 'motivated by', ua: 'вмотивований чимось', example: 'In my work, I am motivated by wanting to help people.' },
+          { en: 'achieve', ua: 'отримувати, досягати', example: 'At school I usually worked hard and achieved good grades.' },
+          { en: 'make good progress', ua: 'добре просуватися', example: 'If you practise every day, you will make good progress.' },
+          { en: 'mentor', ua: 'наставник', example: 'What qualities are important in a mentor?' },
+          { en: 'longing', ua: 'сильне бажання', example: 'She had a powerful longing to write down her experiences.' },
+          { en: 'fascinated by', ua: 'захоплений чимось', example: 'She is fascinated by new technologies.' },
+          { en: 'it\'s never too late', ua: 'ніколи не пізно', example: 'It\'s never too late to learn.' }
+        ]
+      },
+      {
+        title: 'Фразові дієслова і would',
+        words: [
+          { en: 'dream up', ua: 'вигадати (ідею)', example: 'She hopes to inspire others to dream up new ideas.' },
+          { en: 'pass down', ua: 'передати (наступному поколінню)', example: 'She wanted to pass down her knowledge to the next generation.' },
+          { en: 'grow up', ua: 'вирости', example: 'I want to be a doctor when I grow up.' },
+          { en: 'turned up', ua: '(turn up) з\'явитися, знайтися', example: 'This coin turned up inside a sack from Santos.' },
+          { en: 'pick up', ua: 'підхопити, навчитися', example: 'Children pick up languages very quickly.' },
+          { en: 'give up', ua: 'кинути (заняття)', example: 'Japanese is hard, but I don\'t want to give up.' },
+          { en: 'He would', ua: 'він, бувало, (звичка в минулому)', example: 'He would tell me a story about every coin.' },
+          { en: 'We\'d always', ua: 'ми завжди (бувало)', example: 'We\'d always play games together.' },
+          { en: 'as a result of this', ua: 'внаслідок цього', example: 'They married, and as a result of this, she moved to Canada.' },
+          { en: 'consequently', ua: 'отже, як наслідок', example: 'She loved writing and consequently became a writer.' }
+        ]
+      }
+    ]
+  },
+  {
+    level: 'B1+',
+    lesson: '8C',
+    title: "B1+ · 8C One thing I know…",
+    parts: [
+      {
+        title: 'Презентації (presenting)',
+        words: [
+          { en: 'talk', ua: 'виступ, доповідь', example: 'A good talk always has a clear message.' },
+          { en: 'slides', ua: 'слайди', example: 'This presentation didn\'t use any slides.' },
+          { en: 'outline', ua: 'план (виступу)', example: 'Write a good outline with a beginning, middle and end.' },
+          { en: 'key points', ua: 'ключові моменти', example: 'He named his key points in the first few minutes.' },
+          { en: 'subject matter', ua: 'тема, зміст', example: 'He knew his subject matter well.' },
+          { en: 'field', ua: 'галузь', example: 'He was clearly an expert in his field.' },
+          { en: 'facts and figures', ua: 'факти й цифри', example: 'He didn\'t provide lots of facts and figures.' },
+          { en: 'delivery', ua: 'подача (манера виступу)', example: 'It was his delivery that was unforgettable.' },
+          { en: 'engage', ua: 'залучити (аудиторію)', example: 'He told jokes to engage his audience.' },
+          { en: 'illustrate', ua: 'проілюструвати', example: 'He told stories to illustrate his points.' },
+          { en: 'argument', ua: 'аргумент, основна думка', example: 'His main argument was that schools kill creativity.' },
+          { en: 'call to action', ua: 'заклик до дії', example: 'Include a call to action at the end.' }
+        ]
+      },
+      {
+        title: 'Фрази для презентації',
+        words: [
+          { en: 'Today I\'m going to talk about', ua: 'Сьогодні я розповім про', example: 'Today I\'m going to talk about presentations.' },
+          { en: 'a show of hands', ua: 'підніміть руки (голосування)', example: 'Can I just get a show of hands?' },
+          { en: 'This brings me to', ua: 'Це підводить мене до', example: 'This brings me to my first point.' },
+          { en: 'Moving on to', ua: 'Переходячи до', example: 'Moving on to my next point, …' },
+          { en: 'Turning now to', ua: 'Тепер перейдемо до', example: 'Turning now to the main problems, …' },
+          { en: 'As a final point', ua: 'І наостанок', example: 'As a final point, be passionate about your subject.' },
+          { en: 'To sum up', ua: 'Підсумовуючи', example: 'To sum up, the project has been a success.' },
+          { en: 'Just to recap', ua: 'Коротко повторю', example: 'Just to recap, keep your presentation short.' },
+          { en: 'Let me get back to you on that', ua: 'Я повернуся до цього пізніше (відповім)', example: 'Good question. Let me get back to you on that.' },
+          { en: 'That\'s a tricky question', ua: 'Це складне питання', example: 'Hmm, that\'s a tricky question.' }
+        ]
+      }
+    ]
+  },
+  {
+    level: 'B1+',
+    lesson: '8D',
+    title: "B1+ · 8D Dragons' Den",
+    parts: [
+      {
+        title: 'Бізнес та інвестиції',
+        words: [
+          { en: 'entrepreneurs', ua: 'підприємці', example: 'Entrepreneurs have three minutes to describe their idea.' },
+          { en: 'investors', ua: 'інвестори', example: 'They pitch to five wealthy investors.' },
+          { en: 'pitch', ua: 'презентація ідеї', example: 'After the pitch, the investors ask questions.' },
+          { en: 'make an offer', ua: 'зробити пропозицію', example: 'If an investor likes the idea, they make an offer.' },
+          { en: 'shares', ua: 'частки, акції', example: 'In return, the investor gets shares of the business.' },
+          { en: 'invest', ua: 'інвестувати', example: 'She decided to invest £75,000.' },
+          { en: 'turnover', ua: 'обіг', example: 'The business had a turnover of £1 million.' },
+          { en: 'expand', ua: 'розширювати', example: 'We\'d like to expand our business to cover Europe.' },
+          { en: 'long-term plan', ua: 'довгостроковий план', example: 'Our long-term plan is to open ten shops.' },
+          { en: 'The market for', ua: 'ринок (чогось)', example: 'The market for coconut water is worth millions.' },
+          { en: 'We run a business called', ua: 'У нас бізнес під назвою', example: 'We run a business called Café Botas.' },
+          { en: 'What\'s special about', ua: 'Що особливого в', example: 'What\'s special about our business is that we cook everything fresh.' },
+          { en: 'We\'re asking for', ua: 'Ми просимо', example: 'We\'re asking for 50,000 euros for a 10% share.' }
+        ]
+      },
+      {
+        title: 'Робочий лист з новинами',
+        words: [
+          { en: 'We are delighted to', ua: 'Ми раді', example: 'We are delighted to provide an update.' },
+          { en: 'I\'m pleased to announce', ua: 'Радий повідомити', example: 'I\'m pleased to announce that we accepted the offer.' },
+          { en: 'hire', ua: 'наймати', example: 'We need to hire two more waiters.' },
+          { en: 'update', ua: 'новини, оновлення', example: 'Here\'s an update on some exciting news.' },
+          { en: 'concerns', ua: 'занепокоєння, питання', example: 'Please let me know if you have any questions or concerns.' },
+          { en: 'follow-up', ua: 'подальші дії', example: 'Describe any follow-up actions, like meetings.' }
+        ]
+      }
+    ]
   }
 );

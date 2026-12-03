@@ -2599,5 +2599,433 @@ LESSON_REVIEWS.push(
         'Practice makes perfect.'
       ]
     }
+  },
+  {
+    level: 'B1+',
+    lesson: '8A',
+    title: "B1+ · 8A Wise words",
+    rules: [
+      {
+        title: 'Third conditional',
+        text: 'Уявна ситуація в **минулому** (її вже не змінити), часто — жаль. **If + past perfect, would have + 3-тя форма**.',
+        examples: [
+          '*If I **had woken up** on time, I **wouldn\'t have missed** the bus.*',
+          '*If I**\'d realised** this, I **would have had** more fun at school.*',
+          '*We **would have left** early if we**\'d known** about the traffic.*',
+          'Менш певно: **could have / might have**: *If I\'d known she was there, I **might have** come.*'
+        ]
+      },
+      {
+        title: 'should have / shouldn\'t have',
+        text: 'Жаль про минуле: треба було / не треба було.',
+        examples: [
+          '*I **should have studied** more.* (не вчився — шкодую)',
+          '*I **shouldn\'t have eaten** so much. Now I feel ill.*',
+          '*I **should have bought** my ticket yesterday.*'
+        ]
+      },
+      {
+        title: 'Вимова',
+        text: 'У швидкому мовленні **have** звучить слабко.',
+        examples: [
+          '*should have* → /ʃʊdəv/ («шудев»)',
+          '*would have* → /wʊdəv/; *wouldn\'t have* → /wʊdntəv/',
+          '*If I\'d known* — I\'d = I had'
+        ]
+      },
+      {
+        title: 'Фрази для порад',
+        text: 'Зі списку девізів.',
+        examples: [
+          '**Be careful not to** … / **Stop worrying about** … / **Don\'t be afraid to** … / **Don\'t take life too seriously.**',
+          '**Take time to** think … — не поспішай',
+          '**Pay attention to** … — зосередься',
+          '**Be ready to** … — будь готовий',
+          '**Make the most of** … — використай максимально'
+        ]
+      }
+    ],
+    sections: [
+      {
+        title: 'Лексика: поради',
+        intro: 'Обери правильне слово.',
+        items: [
+          { type:'choice', q:'Be careful ___ to always take the safest option.', options:['not','no','don\'t'], answer:0, explain:'**Be careful not to …**' },
+          { type:'choice', q:'Stop ___ about where you\'ll be in the future.', options:['worrying','to worry','worry'], answer:0, explain:'**stop + -ing**.' },
+          { type:'choice', q:'Take ___ to think before you give your opinions.', options:['time','care','a moment of'], answer:0, explain:'**Take time to …**' },
+          { type:'choice', q:'Make the ___ of your time on Earth.', options:['most','best of','more'], answer:0, explain:'**make the most of**.' },
+          { type:'choice', q:'Don\'t be ___ to do something new.', options:['afraid','scared of','fear'], answer:0, explain:'**Don\'t be afraid to …**' },
+          { type:'choice', q:'Don\'t take life too ___.', options:['seriously','serious','hard'], answer:0, explain:'**take life seriously**.' },
+          { type:'choice', q:'Be ___ to act even if it seems too late.', options:['ready','prepare','careful'], answer:0, explain:'**Be ready to …**' },
+          { type:'choice', q:'Pay ___ to the world around you.', options:['attention','interest','care'], answer:0, explain:'**pay attention to**.' }
+        ]
+      },
+      {
+        title: 'Граматика: third conditional',
+        intro: 'Обери правильну форму.',
+        items: [
+          { type:'choice', q:'You ___ your exams if you\'d studied more.', options:['would have passed','had passed'], answer:0, explain:'Результат → **would have passed**.' },
+          { type:'choice', q:'If they ___ to their parents, they wouldn\'t have got into trouble.', options:['had listened','listened'], answer:0, explain:'Після if → **had listened**.' },
+          { type:'choice', q:'If I\'d known where you were, I ___ worried!', options:['wouldn\'t have been','didn\'t be'], answer:0, explain:'**wouldn\'t have been**.' },
+          { type:'choice', q:'If you ___ the job offer, what would you have done?', options:['had received','would have received'], answer:0, explain:'**had received**.' },
+          { type:'choice', q:'They ___ if she hadn\'t told them.', options:['wouldn\'t have known','knew'], answer:0, explain:'**wouldn\'t have known**.' },
+          { type:'choice', q:'If I ___ my keys, I would have been home earlier.', options:['hadn\'t lost','didn\'t lose'], answer:0, explain:'**hadn\'t lost**.' },
+          { type:'choice', q:'She ___ that car if she\'d had enough money.', options:['might have bought','had bought'], answer:0, explain:'**might have bought**.' },
+          { type:'choice', q:'If we\'d known you needed help, we ___ earlier.', options:['could have come','could come'], answer:0, explain:'**could have come**.' }
+        ]
+      },
+      {
+        title: 'Граматика: should have',
+        intro: 'Впиши одне слово.',
+        items: [
+          { type:'gap', q:'You didn\'t listen to the teacher. → You should have ___ to the teacher\'s advice.', hint:'listen', answer:['listened'], explain:'**should have listened**.' },
+          { type:'gap', q:'I\'m tired. I went to bed at 4 a.m. → I ___ have gone to bed so late.', hint:'1 слово', answer:['shouldn\'t','should not'], explain:'**shouldn\'t have gone**.' },
+          { type:'gap', q:'If I ___ been awake, I would have seen the wave coming.', hint:'1 слово', answer:['had','\'d'], explain:'**If I had been …**' },
+          { type:'gap', q:'I shouldn\'t ___ taken that book to the beach.', hint:'1 слово', answer:['have'], explain:'**shouldn\'t have taken**.' },
+          { type:'gap', q:'If I\'d got her earlier, she ___ have been such a bad dog.', hint:'1 слово', answer:['wouldn\'t','would not'], explain:'**wouldn\'t have been**.' },
+          { type:'gap', q:'If I\'d known it would get so cold, I ___ have brought the plants inside.', hint:'1 слово', answer:['would','\'d'], explain:'**would have brought**.' }
+        ]
+      },
+      {
+        title: 'Поради різних поколінь',
+        intro: 'Обери слово з тексту.',
+        items: [
+          { type:'choice', q:'John (19): Make the ___ of your schooldays.', options:['most','best','more'], answer:0, explain:'**make the most of**.' },
+          { type:'choice', q:'Indira (28): Spend less time ___ about stuff.', options:['worrying','worry','to worry'], answer:0, explain:'**spend time + -ing**.' },
+          { type:'choice', q:'Alexandra (40): You don\'t have to ___ every argument.', options:['win','won','beat'], answer:0, explain:'**win an argument**.' },
+          { type:'choice', q:'Lisbeth (65): Be ___ and don\'t compare your life to others.', options:['grateful','great','gratitude'], answer:0, explain:'**be grateful**.' },
+          { type:'choice', q:'Lee (100): ___ yourself and everyone else.', options:['Forgive','Forget','Regret'], answer:0, explain:'**Forgive**.' },
+          { type:'choice', q:'Lee: Don\'t waste your energy on ___.', options:['what-ifs','regrets of','would-haves'], answer:0, explain:'**what-ifs**.' }
+        ]
+      }
+    ],
+    speaking: {
+      intro: 'Відповідай уголос. Вживай third conditional, should have і фрази порад.',
+      questions: [
+        'Do you have a favourite motto? What does it mean to you?',
+        'Which advice from the article do you like best? Why?',
+        'Last night / last week, what should you have done differently?',
+        'When you were younger, what shouldn\'t you have done?',
+        'If you had known then what you know now, what would you have done differently?',
+        'Describe a decision you regret. What advice would you give someone in that situation?',
+        'Do our views on the past change as we get older?'
+      ],
+      phrases: [
+        'If I\'d known …, I would have …',
+        'I should have … / I shouldn\'t have …',
+        'My advice would be to make the most of …',
+        'Don\'t be afraid to …',
+        'Stop worrying about …',
+        'Maybe. But if you\'d …, you wouldn\'t have …'
+      ]
+    }
+  },
+  {
+    level: 'B1+',
+    lesson: '8B',
+    title: "B1+ · 8B Life lessons",
+    rules: [
+      {
+        title: 'would — звичка в минулому',
+        text: '**would + інфінітив** — про те, що регулярно робили в минулому. **\'d** тут = would.',
+        examples: [
+          '*My father **would read** to me every night.*',
+          '*Pappa **would bring** these things home and tell me a story.*',
+          '*We**\'d play** for hours and hours.*'
+        ]
+      },
+      {
+        title: 'would ≠ стан',
+        text: 'Для **станів** (be, love, have, think, live …) would не вживаємо — тільки **used to** або past simple.',
+        examples: [
+          '✅ *As a child, I **used to love** reading.* / *I **loved** reading.*',
+          '❌ *As a child, I would be very curious.* → ✅ *I **was** very curious.*',
+          '❌ *I would live in New York.* → ✅ *I **used to live** in New York.*'
+        ]
+      },
+      {
+        title: 'Порядок слів з always, often',
+        text: '**would** стоїть **перед** прислівником, **used to** — **після**.',
+        examples: [
+          '*We **would always** see them in the afternoon.*',
+          '*We **always used to** see them in the afternoon.*'
+        ]
+      },
+      {
+        title: 'Слова-зв\'язки: причина і наслідок',
+        text: 'У біографії.',
+        examples: [
+          '**наслідок:** *so, consequently, as a result (of this), as a consequence*',
+          '**причина:** *because (of this), as, for this reason*',
+          '*They fell in love and, **as a result of this**, Olga moved to Canada.*'
+        ]
+      }
+    ],
+    sections: [
+      {
+        title: 'Лексика: навчання',
+        intro: 'Обери слово.',
+        items: [
+          { type:'choice', q:'Playing the piano has been my ___ passion.', options:['lifelong','longlife','whole'], answer:0, explain:'**lifelong passion**.' },
+          { type:'choice', q:'My grandmother always ___ me to study hard.', options:['encouraged','inspired to','motivated by'], answer:0, explain:'**encourage sb to do**.' },
+          { type:'choice', q:'I look at other people\'s work to ___ me.', options:['inspire','encourage to','master'], answer:0, explain:'**inspire** — надихати.' },
+          { type:'choice', q:'I\'m trying to ___ the art of baking perfect bread.', options:['master','deepen','achieve to'], answer:0, explain:'**master** — опанувати.' },
+          { type:'choice', q:'A holiday in Athens ___ his interest in archaeology.', options:['deepened','mastered','motivated'], answer:0, explain:'**deepen interest**.' },
+          { type:'choice', q:'In my work, I am ___ by wanting to help people.', options:['motivated','encouraged','fascinated to'], answer:0, explain:'**motivated by**.' },
+          { type:'choice', q:'At school I worked hard and ___ good grades.', options:['achieved','made','did'], answer:0, explain:'**achieve good grades**.' },
+          { type:'choice', q:'Priscilla made good ___ in school.', options:['progress','progresses','advance'], answer:0, explain:'**make good progress** (незлічуване).' }
+        ]
+      },
+      {
+        title: 'Фразові дієслова',
+        intro: 'Впиши частку: up або down.',
+        items: [
+          { type:'gap', q:'She hopes to inspire others to dream ___ ideas to solve the world\'s problems.', hint:'1 слово', answer:['up'], explain:'**dream up**.' },
+          { type:'gap', q:'She wanted to pass her knowledge ___ to the next generation.', hint:'1 слово', answer:['down'], explain:'**pass down**.' },
+          { type:'gap', q:'She grew ___ without free primary education.', hint:'1 слово', answer:['up'], explain:'**grow up**.' },
+          { type:'gap', q:'This coin turned ___ inside a sack from Santos.', hint:'1 слово', answer:['up'], explain:'**turn up** — знайтися.' },
+          { type:'gap', q:'I picked ___ some Spanish when I lived in Madrid.', hint:'1 слово', answer:['up'], explain:'**pick up** — навчитися.' }
+        ]
+      },
+      {
+        title: 'Граматика: would чи used to?',
+        intro: 'Обери варіант, який підходить. (Якщо можливі обидва — обирай would.)',
+        items: [
+          { type:'choice', q:'People ___ go to the bank in person and queue.', options:['would','used'], answer:0, explain:'Дія-звичка → **would**.' },
+          { type:'choice', q:'It ___ be really difficult to find someone at a concert.', options:['used to','would'], answer:0, explain:'Стан (be) → **used to**.' },
+          { type:'choice', q:'We ___ get really bored waiting for the doctor.', options:['would always','always would'], answer:0, explain:'**would always**.' },
+          { type:'choice', q:'As a child I ___ eating ice cream.', options:['used to love','would love'], answer:0, explain:'love — стан → **used to love**.' },
+          { type:'choice', q:'I ___ in New York.', options:['used to live','would live'], answer:0, explain:'Стан → **used to live**.' },
+          { type:'choice', q:'When I was six, I ___ the bus to school every day.', options:['would take','would took'], answer:0, explain:'**would take**.' },
+          { type:'choice', q:'When he was a teenager, Frank ___ he would become a lawyer.', options:['used to think','would think'], answer:0, explain:'think (думка) — стан → **used to think**.' },
+          { type:'choice', q:'We ___ visit our grandparents twice a month.', options:['would often','often would'], answer:0, explain:'**would often**.' }
+        ]
+      },
+      {
+        title: 'Історія Ганса Рослінга',
+        intro: 'Впиши would / \'d + дієслово.',
+        items: [
+          { type:'gap', q:'I ___ the same question every time: "Did you find anything today?"', hint:'ask', answer:['would ask','\'d ask'], explain:'**would ask**.' },
+          { type:'gap', q:'Pappa ___ these things home and tell me a story.', hint:'bring', answer:['would bring','\'d bring'], explain:'**would bring**.' },
+          { type:'gap', q:'He ___ me sit on his lap and open the world atlas.', hint:'let', answer:['would let','\'d let'], explain:'**would let**.' },
+          { type:'gap', q:'"This coin turned up inside a sack," he ___, pointing at the map.', hint:'say', answer:['would say','\'d say'], explain:'**would say**.' }
+        ]
+      }
+    ],
+    speaking: {
+      intro: 'Відповідай уголос. Вживай would для звичок у минулому і слова з уроку.',
+      questions: [
+        'Do you have an interest that you\'ve had since you were a child? How did it start?',
+        'Who encouraged or inspired you when you were young? What would they do?',
+        'Tell me three things you and your family would do when you were younger.',
+        'What qualities are important in a mentor?',
+        'Is it ever too late to learn something new? Give an example.',
+        'Tell me about your childhood hero.'
+      ],
+      phrases: [
+        'When I was younger, we would always …',
+        'My grandmother would …',
+        'I used to love …',
+        'She encouraged me to …',
+        'It\'s been my lifelong passion.',
+        'As a result of this, I decided to …'
+      ]
+    }
+  },
+  {
+    level: 'B1+',
+    lesson: '8C',
+    title: "B1+ · 8C One thing I know…",
+    rules: [
+      {
+        title: 'Початок презентації',
+        text: 'Привітай, назви тему, залучи аудиторію.',
+        examples: [
+          '***Thanks for coming / joining me.***',
+          '***Today I\'m going to / I plan to talk about** …*',
+          '***To begin with,** I\'ll describe …*',
+          '***Can I just get a show of hands** for all the people who …?*'
+        ]
+      },
+      {
+        title: 'Основні пункти',
+        text: 'Фрази-«дороговкази» допомагають слухачам.',
+        examples: [
+          '***This brings me to my first point.***',
+          '***Moving on to my next point,** …*',
+          '***Turning now to** …*',
+          '***As a final point,** …*'
+        ]
+      },
+      {
+        title: 'Кінець і складні питання',
+        text: 'Підсумуй і запроси питання.',
+        examples: [
+          '***I\'d like to end with** … / **To sum up,** … / **Just to recap,** …*',
+          '***Does anyone have any comments or questions?***',
+          '***That\'s a good / tricky question.** I\'m not sure I can answer that now.*',
+          '***Let me get back to you on that.***'
+        ]
+      },
+      {
+        title: 'Слова про презентації',
+        text: 'Що робить виступ хорошим.',
+        examples: [
+          '**outline** — план; **key points** — головні думки; **slides** — слайди',
+          '**subject matter** — тема; **field** — галузь; **facts and figures**',
+          '**delivery** — подача; **engage** the audience; **illustrate** your points; **call to action**'
+        ]
+      }
+    ],
+    sections: [
+      {
+        title: 'Лексика: презентації',
+        intro: 'Обери слово.',
+        items: [
+          { type:'choice', q:'A good ___ always has a clear message.', options:['talk','field','delivery'], answer:0, explain:'**talk** — виступ.' },
+          { type:'choice', q:'Present lots of facts and ___ to show you\'re an expert.', options:['figures','outlines','slides'], answer:0, explain:'**facts and figures**.' },
+          { type:'choice', q:'He was clearly an expert in his ___.', options:['field','point','outline'], answer:0, explain:'**field** — галузь.' },
+          { type:'choice', q:'If the ___ is bad — the speaker doesn\'t speak clearly — key points are lost.', options:['delivery','talk','subject matter'], answer:0, explain:'**delivery** — подача.' },
+          { type:'choice', q:'It\'s not essential to use ___, but images help some people.', options:['slides','subject matter','presenters'], answer:0, explain:'**slides**.' },
+          { type:'choice', q:'Write a good ___ so that you have a clear beginning, middle and end.', options:['outline','delivery','key point'], answer:0, explain:'**outline** — план.' },
+          { type:'choice', q:'Give examples to ___ your key points.', options:['illustrate','engage','argument'], answer:0, explain:'**illustrate**.' },
+          { type:'choice', q:'Jokes can help to ___ an audience.', options:['engage','illustrate','talk'], answer:0, explain:'**engage** — залучити.' }
+        ]
+      },
+      {
+        title: 'Фрази: доповни',
+        intro: 'Впиши одне слово.',
+        items: [
+          { type:'gap', q:'Hi, everyone! Thanks ___ coming.', hint:'1 слово', answer:['for'], explain:'**Thanks for coming.**' },
+          { type:'gap', q:'Today I intend to talk ___ my favourite story, Frankenstein.', hint:'1 слово', answer:['about'], explain:'**talk about**.' },
+          { type:'gap', q:'Can I just get a ___ of hands?', hint:'1 слово', answer:['show'], explain:'**a show of hands**.' },
+          { type:'gap', q:'I\'m going to begin ___ the story of how it was written.', hint:'1 слово', answer:['with'], explain:'**begin with**.' },
+          { type:'gap', q:'The next point I\'m ___ to talk about is a common misunderstanding.', hint:'1 слово', answer:['going'], explain:'**I\'m going to talk about**.' },
+          { type:'gap', q:'Moving ___ to my next point, the book was published in 1818.', hint:'1 слово', answer:['on'], explain:'**Moving on to**.' },
+          { type:'gap', q:'As ___ final point, I want to mention how popular the book is.', hint:'1 слово', answer:['a'], explain:'**As a final point**.' },
+          { type:'gap', q:'Does ___ have any comments or questions?', hint:'1 слово', answer:['anyone'], explain:'**Does anyone have …?**' },
+          { type:'gap', q:'That\'s a good question. Let me ___ back to you on that.', hint:'1 слово', answer:['get'], explain:'**Let me get back to you on that.**' }
+        ]
+      },
+      {
+        title: 'Виправ помилку',
+        intro: 'Обери правильний варіант.',
+        items: [
+          { type:'choice', q:'Which is correct?', options:['Thanks for joining me.','Thanks for join me.'], answer:0, explain:'**for + -ing**.' },
+          { type:'choice', q:'Which is correct?', options:['Moving on to the next point, …','Moving in to the next point, …'], answer:0, explain:'**Moving on to**.' },
+          { type:'choice', q:'Which is correct?', options:['Turning now to the main problems, …','Turning now on the main problems, …'], answer:0, explain:'**Turning now to**.' },
+          { type:'choice', q:'Which is correct?', options:['To sum up, …','To sum over, …'], answer:0, explain:'**To sum up**.' },
+          { type:'choice', q:'Which is correct?', options:['I\'d like to end with a summary.','I\'d like for to end with a summary.'], answer:0, explain:'**I\'d like to end with**.' },
+          { type:'choice', q:'Which is correct?', options:['That\'s a tricky question.','That\'s a question tricky.'], answer:0, explain:'Прикметник перед іменником.' }
+        ]
+      }
+    ],
+    speaking: {
+      intro: 'Підготуй і проговори уголос коротку (2–3 хв) презентацію на тему, яка тобі цікава. Вживай фрази з уроку.',
+      questions: [
+        'Do you have to give presentations for work or study? On what subjects?',
+        'Describe a time when you had to speak in public. How did it go?',
+        'What makes a good or bad presentation?',
+        'Give a short presentation about your hobby: start, three key points, finish.',
+        'How will you engage your audience at the beginning?',
+        'Give feedback on a presentation you saw: one thing you liked, one thing to improve.'
+      ],
+      phrases: [
+        'Thanks for coming.',
+        'Today I\'m going to talk about …',
+        'This brings me to my first point.',
+        'Moving on to …',
+        'As a final point, …',
+        'Just to recap, …',
+        'That\'s a good question. Let me get back to you on that.'
+      ]
+    }
+  },
+  {
+    level: 'B1+',
+    lesson: '8D',
+    title: "B1+ · 8D Dragons' Den",
+    rules: [
+      {
+        title: 'Як презентувати бізнес-ідею',
+        text: 'Key phrases для пітчу.',
+        examples: [
+          '***We run a business called** …*',
+          '***What\'s special about** our business **is that we** …*',
+          '***We offer** … / Our products **offer** … / **Examples include** …*',
+          '***The market for** coconut water **is worth** …*',
+          '***We\'d like to expand** our business **to cover** …*',
+          '***Our long-term plan is to** …*',
+          '***We\'re asking for** 50,000 euros **for a** 10 **per cent share** of the business.*'
+        ]
+      },
+      {
+        title: 'Робочий лист з новинами',
+        text: 'Чіткий заголовок, позитивний тон, що сталося, які подальші дії, можливість відповісти.',
+        examples: [
+          '***We are delighted to** provide an update on some exciting news.*',
+          '***I\'m pleased to announce that** …*',
+          '*We will organise a meeting next week to …*',
+          '***Please let me know if you have any questions or concerns.***'
+        ]
+      }
+    ],
+    sections: [
+      {
+        title: 'Лексика: Dragons\' Den',
+        intro: 'Обери слово.',
+        items: [
+          { type:'choice', q:'People who organise and run their own business are ___.', options:['entrepreneurs','investors','shares'], answer:0, explain:'**entrepreneurs**.' },
+          { type:'choice', q:'People who put money into a business and hope to get more back are ___.', options:['investors','entrepreneurs','customers'], answer:0, explain:'**investors**.' },
+          { type:'choice', q:'A description of a business idea to get people interested is a ___.', options:['pitch','share','turnover'], answer:0, explain:'**pitch**.' },
+          { type:'choice', q:'The equal parts a company\'s value is divided into are ___.', options:['shares','pitches','offers'], answer:0, explain:'**shares**.' },
+          { type:'choice', q:'If an investor likes the idea, they ___ an offer.', options:['make','do','give to'], answer:0, explain:'**make an offer**.' },
+          { type:'choice', q:'The business had a ___ of £1 million.', options:['turnover','share','pitch'], answer:0, explain:'**turnover** — обіг.' },
+          { type:'choice', q:'We\'d like to ___ our business to cover Europe.', options:['expand','invest','offer'], answer:0, explain:'**expand**.' }
+        ]
+      },
+      {
+        title: 'Key phrases: пітч',
+        intro: 'Впиши одне слово.',
+        items: [
+          { type:'gap', q:'We ___ a business called Happy Paws.', hint:'1 слово', answer:['run','have'], explain:'**We run a business called …**' },
+          { type:'gap', q:'What\'s special ___ our business is that we deliver in one hour.', hint:'1 слово', answer:['about'], explain:'**What\'s special about …**' },
+          { type:'gap', q:'The market for pet food is ___ millions.', hint:'1 слово', answer:['worth'], explain:'**is worth**.' },
+          { type:'gap', q:'Our long-___ plan is to open shops in every city.', hint:'1 слово', answer:['term'], explain:'**long-term plan**.' },
+          { type:'gap', q:'We\'re asking ___ 50,000 euros for a 10% share.', hint:'1 слово', answer:['for'], explain:'**asking for**.' },
+          { type:'gap', q:'… for a 10 per cent ___ of the business.', hint:'1 слово', answer:['share'], explain:'**share**.' }
+        ]
+      },
+      {
+        title: 'Лист з новинами',
+        intro: 'Обери правильне слово.',
+        items: [
+          { type:'choice', q:'We are ___ to provide an update on some exciting news.', options:['delighted','delightful','delight'], answer:0, explain:'**We are delighted to …**' },
+          { type:'choice', q:'I\'m pleased to ___ that we have accepted the offer.', options:['announce','advertise','tell'], answer:0, explain:'**announce** — повідомити.' },
+          { type:'choice', q:'This allows us to start ___ more staff.', options:['hiring','hire','to hiring'], answer:0, explain:'**start + -ing**.' },
+          { type:'choice', q:'Please let me know if you have any questions or ___.', options:['concerns','concerned','worrying'], answer:0, explain:'**concerns**.' },
+          { type:'choice', q:'Which advice is NOT good for a work email?', options:['use a negative tone','have a clear heading','describe follow-up actions'], answer:0, explain:'Тон має бути **позитивним**.' }
+        ]
+      }
+    ],
+    speaking: {
+      intro: 'Уяви, що ти на Dragons\' Den. Презентуй бізнес-ідею уголос (2 хвилини), вживаючи key phrases.',
+      questions: [
+        'What might be difficult about pitching an idea to wealthy investors?',
+        'Is there a programme like Dragons\' Den in your country?',
+        'Do you think Jacob made the right decision? Why?',
+        'Pitch your idea: a food product, an app, a delivery service or an educational tool.',
+        'What advice would you give someone before a business pitch?',
+        'Would you like to run your own business? What kind?'
+      ],
+      phrases: [
+        'We run a business called …',
+        'What\'s special about our business is that …',
+        'The market for … is worth …',
+        'Our long-term plan is to …',
+        'We\'re asking for … for a … per cent share.',
+        'I\'m pleased to announce that …'
+      ]
+    }
   }
 );
