@@ -727,5 +727,159 @@ WORD_SETS.push(
         ]
       }
     ]
+  },
+  {
+    level: 'B1+',
+    lesson: '7A',
+    title: "B1+ · 7A Mix-up",
+    parts: [
+      {
+        title: 'Дієслова для непрямої мови (reporting verbs)',
+        words: [
+          { en: 'add', ua: 'додати', example: 'And she added that she didn\'t want to see me again.' },
+          { en: 'argue', ua: 'стверджувати, доводити', example: 'I\'d argue that cars should not be banned.' },
+          { en: 'confirm', ua: 'підтвердити', example: 'I confirmed that I would be there.' },
+          { en: 'convince', ua: 'переконати', example: 'My mistake convinced me that I needed to study more.' },
+          { en: 'enquire', ua: 'поцікавитися, запитати', example: 'I should have enquired whether we had to pay.' },
+          { en: 'mention', ua: 'згадати', example: 'I mentioned that I\'d had problems with my computer.' },
+          { en: 'warn', ua: 'попередити', example: 'He warned me that I\'d be in trouble.' },
+          { en: 'wonder', ua: 'цікавитися, запитувати себе', example: 'She wondered if I was enjoying the work.' },
+          { en: 'complain', ua: 'скаржитися', example: 'Ali complained that his mother had thrown out his T-shirt.' },
+          { en: 'explain', ua: 'пояснити', example: 'Katy explained that she was pretending.' },
+          { en: 'promise', ua: 'пообіцяти', example: 'I promised that I\'d keep it a secret.' },
+          { en: 'reply', ua: 'відповісти', example: 'I didn\'t reply to his message.' },
+          { en: 'realise', ua: 'усвідомити', example: 'Then I realised what I had said.' },
+          { en: 'agree', ua: 'погодитися', example: 'We agreed that the dinner had been terrible.' }
+        ]
+      },
+      {
+        title: 'Непорозуміння (misunderstandings)',
+        words: [
+          { en: 'mix-up', ua: 'плутанина', example: 'It was just an ordinary mix-up.' },
+          { en: 'misunderstanding', ua: 'непорозуміння', example: 'What was the misunderstanding?' },
+          { en: 'miscommunication', ua: 'непорозуміння у спілкуванні', example: 'Miscommunication is a common cause of problems.' },
+          { en: 'embarrassing', ua: 'незручний, соромний', example: 'Which situation was the most embarrassing?' },
+          { en: 'get lost', ua: 'заблукати', example: 'Take a map so you don\'t get lost.' },
+          { en: 'it turned out that', ua: 'виявилося, що', example: 'It turned out that he wasn\'t a guest.' },
+          { en: 'bizarre', ua: 'дивний, химерний', example: 'Things got more bizarre when the police arrived.' },
+          { en: 'whisper', ua: 'шепотіти', example: 'She whispered something in my ear.' },
+          { en: 'shout', ua: 'кричати', example: 'There\'s no need to shout — I can hear you.' },
+          { en: 'mumble', ua: 'бурмотіти', example: 'Don\'t mumble — I can\'t understand you.' }
+        ]
+      }
+    ]
+  },
+  {
+    level: 'B1+',
+    lesson: '7B',
+    title: "B1+ · 7B Oversharing",
+    parts: [
+      {
+        title: 'Комп\'ютер та інтернет (computer use)',
+        words: [
+          { en: 'spam', ua: 'спам', example: 'I never check my spam folder.' },
+          { en: 'back up', ua: 'робити резервну копію', example: 'I back up my files to a hard drive.' },
+          { en: 'pop-up', ua: 'спливаюче вікно', example: 'I don\'t read a pop-up. I just close it.' },
+          { en: 'post', ua: 'публікувати', example: 'Is it fine to post a photo of someone without asking?' },
+          { en: 'forward', ua: 'переслати', example: 'She forwarded this email to me last night.' },
+          { en: 'username', ua: 'ім\'я користувача', example: 'I never use my real name as my username.' },
+          { en: 'tag', ua: 'відмітити (на фото)', example: 'It annoys me when someone tags me in a photo.' },
+          { en: 'profile', ua: 'профіль', example: 'His social media profile is being analysed by his employer.' },
+          { en: 'oversharing', ua: 'надмірне ділення особистим', example: 'Children learn about the dangers of oversharing.' },
+          { en: 'permission', ua: 'дозвіл', example: 'He didn\'t even ask my permission.' },
+          { en: 'consent', ua: 'згода', example: 'In many countries consent is required to share a photo.' },
+          { en: 'privacy', ua: 'приватність', example: 'Online privacy is a big issue.' }
+        ]
+      },
+      {
+        title: 'Наслідки (consequences)',
+        words: [
+          { en: 'get fired', ua: 'бути звільненим', example: 'He took two days off and ended up getting fired. You could get fired for that.' },
+          { en: 'take them to court', ua: 'подати на них до суду', example: 'If parents overshare, children in France can take them to court.' },
+          { en: 'job-seekers', ua: 'шукачі роботи', example: 'Many first-time job-seekers don\'t have a CV.' },
+          { en: 'on leave', ua: 'у відпустці (на лікарняному)', example: 'He was on leave because of a shoulder injury.' },
+          { en: 'blame', ua: 'звинувачувати', example: 'It\'s hard not to blame him.' },
+          { en: 'think twice', ua: 'добре подумати', example: 'Think twice before you post something.' },
+          { en: 'if in doubt', ua: 'якщо сумніваєшся', example: 'If in doubt, don\'t post it.' },
+          { en: 'has been downloaded', ua: 'було завантажено', example: 'The app has been downloaded over a million times.' },
+          { en: 'is being analysed', ua: 'аналізується (зараз)', example: 'His profile is being analysed in detail.' },
+          { en: 'That\'s a good point, but', ua: 'слушна думка, але', example: 'That\'s a good point, but what about children?' }
+        ]
+      }
+    ]
+  },
+  {
+    level: 'B1+',
+    lesson: '7C',
+    title: "B1+ · 7C Conversation savers",
+    parts: [
+      {
+        title: 'Прислівники (adverbs)',
+        words: [
+          { en: 'perfectly', ua: 'цілком', example: 'It\'s a perfectly normal experience.' },
+          { en: 'totally', ua: 'абсолютно', example: 'That\'s totally fine.' },
+          { en: 'extremely', ua: 'надзвичайно', example: 'These questions are extremely powerful.' },
+          { en: 'particularly', ua: 'особливо', example: 'Listen for a detail that\'s particularly interesting.' },
+          { en: 'fairly', ua: 'досить', example: 'Things are going fairly well.' },
+          { en: 'slightly', ua: 'трохи', example: 'Too much eye contact would be slightly strange.' }
+        ]
+      },
+      {
+        title: 'Як підтримати розмову',
+        words: [
+          { en: 'small talk', ua: 'світська розмова', example: 'Small talk isn\'t conversation.' },
+          { en: 'keep the conversation going', ua: 'підтримувати розмову', example: 'What do you do to keep the conversation going?' },
+          { en: 'make eye contact', ua: 'дивитися в очі', example: 'Make eye contact, but not too much.' },
+          { en: 'awkward', ua: 'ніяковий', example: 'It\'s normal to feel awkward sometimes.' },
+          { en: 'lose interest', ua: 'втратити інтерес', example: 'Don\'t look around the room, or they\'ll think you lose interest easily.' },
+          { en: 'move on', ua: 'піти далі', example: 'If the energy isn\'t there, move on.' },
+          { en: 'How do you know', ua: 'Звідки ти знаєш (когось)', example: 'How do you know Celia?' },
+          { en: 'How did you get into', ua: 'Як ти прийшов до (цієї справи)', example: 'How did you get into food technology?' },
+          { en: 'Such as', ua: 'Наприклад?', example: 'It covers all sorts of things. — Such as?' },
+          { en: 'How come', ua: 'Як так? Чому?', example: 'I left the job. — How come?' },
+          { en: 'Why\'s that', ua: 'Чому так?', example: 'I didn\'t like the customers. — Why\'s that?' },
+          { en: 'That sounds', ua: 'Звучить…', example: 'A banana-flavoured crisp? That sounds terrible!' },
+          { en: 'What do you mean by', ua: 'Що ти маєш на увазі під', example: 'What do you mean by "researching new flavours"?' },
+          { en: 'How did that make you feel', ua: 'Як ти себе почував через це', example: 'They were always complaining. — How did that make you feel?' }
+        ]
+      }
+    ]
+  },
+  {
+    level: 'B1+',
+    lesson: '7D',
+    title: "B1+ · 7D A good communicator",
+    parts: [
+      {
+        title: 'Спілкування (communication)',
+        words: [
+          { en: 'communicator', ua: 'комунікатор (хто вміє спілкуватися)', example: 'Are you a good communicator?' },
+          { en: 'face to face', ua: 'віч-на-віч', example: 'It\'s easier to work face to face with people.' },
+          { en: 'Practice makes perfect', ua: 'повторення — мати навчання', example: 'Practice makes perfect, so keep speaking!' },
+          { en: 'come across', ua: 'справляти враження', example: 'I\'m not thinking about how I come across.' },
+          { en: 'under pressure', ua: 'під тиском', example: 'When you\'re under pressure, it\'s hard to choose words.' },
+          { en: 'give a speech', ua: 'виголосити промову', example: 'He has to give a speech at his friend\'s wedding.' },
+          { en: 'public speaking', ua: 'публічні виступи', example: 'How did you become confident in public speaking?' },
+          { en: 'project my voice', ua: 'говорити гучно і чітко', example: 'Singing lessons helped me project my voice.' },
+          { en: 'calm me down', ua: 'заспокоїти мене', example: 'Slow breathing helps to calm me down.' },
+          { en: 'build your confidence', ua: 'зміцнити впевненість', example: 'Take a class to build your confidence.' }
+        ]
+      },
+      {
+        title: 'Короткі відповіді (avoiding repetition)',
+        words: [
+          { en: 'I think so', ua: 'думаю, так', example: 'Are you going to the party? — I think so.' },
+          { en: 'I don\'t think so', ua: 'не думаю', example: 'Did Elena finish the video? — I don\'t think so.' },
+          { en: 'I hope so', ua: 'сподіваюся, так', example: 'Is Elena going? — I hope so.' },
+          { en: 'I hope not', ua: 'сподіваюся, ні', example: 'Has Angus gone home? — I hope not.' },
+          { en: 'I suppose so', ua: 'мабуть, так (неохоче)', example: 'Can I borrow your phone? — I suppose so.' },
+          { en: 'I guess so', ua: 'гадаю, так', example: 'Do you want to come? — I guess so.' },
+          { en: 'I\'d love to', ua: 'залюбки', example: 'Would you like to go out tonight? — I\'d love to.' },
+          { en: 'I\'ll try not to', ua: 'постараюся, щоб ні', example: 'Don\'t work too hard. — I\'ll try not to.' },
+          { en: 'I\'d like to be', ua: 'хотів би бути', example: 'Do you want to be an actor? — I\'d like to be.' },
+          { en: 'I told her so', ua: 'я їй так і сказав', example: 'She needs to get out more. — Yes, I told her so.' }
+        ]
+      }
+    ]
   }
 );

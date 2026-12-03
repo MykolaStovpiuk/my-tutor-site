@@ -2146,5 +2146,458 @@ LESSON_REVIEWS.push(
         'For example, … / For instance, …'
       ]
     }
+  },
+  {
+    level: 'B1+',
+    lesson: '7A',
+    title: "B1+ · 7A Mix-up",
+    rules: [
+      {
+        title: 'Непряма мова: час «на крок назад»',
+        text: 'Після reporting verb у минулому дієслово зазвичай зсувається назад.',
+        examples: [
+          '*"I speak Spanish." → She told me that she **spoke** Spanish.*',
+          '*"I\'m working from home." → She explained that she **was working** from home.*',
+          '*"We went / have gone …" → He said they **had gone** …*',
+          '*"I\'ll call you." → You said you **would** call me.*',
+          '*"I can\'t help." → He replied that he **couldn\'t** help.*',
+          'Якщо це досі правда або сказано щойно — можна не змінювати: *Han **says** he\'s on his way.*'
+        ]
+      },
+      {
+        title: 'Займенники, час і місце',
+        text: 'Міняємо займенники й слова часу/місця.',
+        examples: [
+          '**now** → then; **yesterday** → the day before; **tomorrow** → the next day',
+          '**two months ago** → two months before; **this afternoon** → that afternoon; **here** → there',
+          '*"I\'m giving a party for **my** wife." → He said he was giving a party for **his** wife.*'
+        ]
+      },
+      {
+        title: 'Непрямі питання',
+        text: 'Так/ні → **if / whether**. Порядок слів — як у ствердженні, **без do/did** і без знака питання.',
+        examples: [
+          '*"Do you speak English?" → She asked me **if I spoke** English.* ❌ *did I speak*',
+          '*"Do you like the job?" → She wanted to know **whether I liked** the job.*',
+          '*"Are you doing anything next Saturday?" → He asked if I **was doing** anything **the following** Saturday.*'
+        ]
+      },
+      {
+        title: 'Reporting verbs',
+        text: 'Замість said вживай точніші дієслова. Наголос: **ANswer, ARgue, MENtion, PROmise, WONder** / **aGREE, comPLAIN, conFIRM, conVINCE, enQUIRE, exPLAIN, rePLY**.',
+        examples: [
+          '*She **wondered** if I was enjoying the work.*',
+          '*He **warned** me that I\'d be in trouble.*',
+          '*I **confirmed** that I\'d be there.*',
+          '*I **enquired** whether we had to pay.*'
+        ]
+      }
+    ],
+    sections: [
+      {
+        title: 'Граматика: перетвори в непряму мову',
+        intro: 'Впиши одне слово.',
+        items: [
+          { type:'gap', q:'"I\'ll be there!" → I replied that I ___ be there.', hint:'1 слово', answer:['would','\'d'], explain:'will → **would**.' },
+          { type:'gap', q:'"Do you like the job?" → She wanted to know ___ I liked the job.', hint:'1 слово', answer:['if','whether'], explain:'Так/ні → **if / whether**.' },
+          { type:'gap', q:'"Have you had any problems?" → She asked whether I ___ had any problems.', hint:'1 слово', answer:['had','\'d'], explain:'present perfect → **past perfect**.' },
+          { type:'gap', q:'"Are you doing anything next Saturday?" → He asked if I was doing anything the ___ Saturday.', hint:'1 слово', answer:['following','next'], explain:'**the following Saturday**.' },
+          { type:'gap', q:'"I\'m giving a party." → He said he ___ giving a party.', hint:'1 слово', answer:['was'], explain:'am → **was**.' },
+          { type:'gap', q:'"Can you come?" → He asked me if I ___ come.', hint:'1 слово', answer:['could'], explain:'can → **could**.' },
+          { type:'gap', q:'"I\'ll keep it a secret." → I promised that I\'d ___ it a secret.', hint:'1 слово', answer:['keep'], explain:'**I\'d keep it a secret**.' },
+          { type:'gap', q:'"My phone has just broken!" → Hakim complained that his phone ___ just broken.', hint:'1 слово', answer:['had'], explain:'**had just broken**.' }
+        ]
+      },
+      {
+        title: 'Граматика: обери правильно',
+        intro: 'Reported speech.',
+        items: [
+          { type:'choice', q:'She asked me ___ English.', options:['if I spoke','did I speak','do I speak'], answer:0, explain:'**if I spoke** — прямий порядок.' },
+          { type:'choice', q:'"We were planning to go to Japan." → They said they ___ planning to go.', options:['had been','have been','were be'], answer:0, explain:'past continuous → **past perfect continuous**.' },
+          { type:'choice', q:'"I\'ll call you later." → You said you ___ call me later.', options:['would','will','had'], answer:0, explain:'**would**.' },
+          { type:'choice', q:'"There are 7,000 languages." → Our lecturer tells us that there ___ 7,000 languages.', options:['are','were','had been'], answer:0, explain:'Досі правда + tells → **are**.' },
+          { type:'choice', q:'"I was here yesterday." → He said he had been there ___.', options:['the day before','yesterday','tomorrow'], answer:0, explain:'yesterday → **the day before**.' },
+          { type:'choice', q:'"Have we met before?" → She asked ___ met before.', options:['if we had','had we','if had we'], answer:0, explain:'**if we had met**.' }
+        ]
+      },
+      {
+        title: 'Reporting verbs',
+        intro: 'Обери дієслово.',
+        items: [
+          { type:'choice', q:'She wanted to know if I was enjoying the work. = She ___ if I was enjoying the work.', options:['wondered','warned','argued'], answer:0, explain:'**wonder**.' },
+          { type:'choice', q:'He told me that I\'d be in trouble. = He ___ me that I\'d be in trouble.', options:['warned','added','enquired'], answer:0, explain:'**warn**.' },
+          { type:'choice', q:'I replied that I was sure I\'d go. = I ___ that I\'d go.', options:['confirmed','wondered','mentioned'], answer:0, explain:'**confirm**.' },
+          { type:'choice', q:'And she said after that … = And she ___ that she didn\'t want to see me again.', options:['added','argued','enquired'], answer:0, explain:'**add**.' },
+          { type:'choice', q:'I should have asked for information about the bill. = I should have ___ whether we had to pay.', options:['enquired','convinced','added'], answer:0, explain:'**enquire**.' },
+          { type:'choice', q:'I said (without details) that I\'d had problems. = I ___ that I\'d had problems.', options:['mentioned','warned','argued'], answer:0, explain:'**mention**.' },
+          { type:'choice', q:'My mistake made me feel sure I needed to study. = My mistake ___ me that I needed to study.', options:['convinced','confirmed','wondered'], answer:0, explain:'**convince**.' },
+          { type:'choice', q:'I wanted to give reasons that it was a mix-up. = I wanted to ___ that it was a mix-up.', options:['argue','add','warn'], answer:0, explain:'**argue**.' }
+        ]
+      },
+      {
+        title: 'Лексика: способи говорити',
+        intro: 'Обери слово.',
+        items: [
+          { type:'choice', q:'She ___ something in my ear so nobody else could hear.', options:['whispered','shouted','argued'], answer:0, explain:'**whisper** — шепотіти.' },
+          { type:'choice', q:'Don\'t ___ — speak clearly!', options:['mumble','shout','warn'], answer:0, explain:'**mumble** — бурмотіти.' },
+          { type:'choice', q:'It was just an ordinary ___.', options:['mix-up','mix','mixing'], answer:0, explain:'**mix-up** — плутанина.' },
+          { type:'choice', q:'It ___ that he wasn\'t a guest at all.', options:['turned out','came out','found out'], answer:0, explain:'**It turned out that**.' },
+          { type:'choice', q:'He went for a walk and got ___.', options:['lost','missing','lose'], answer:0, explain:'**get lost**.' }
+        ]
+      }
+    ],
+    speaking: {
+      intro: 'Розкажи уголос про непорозуміння. Переказуй розмови непрямою мовою, вживай різні reporting verbs.',
+      questions: [
+        'Has a misunderstanding ever happened to you? What happened?',
+        'Which situation from the podcast was the most embarrassing?',
+        'Are there English words you often make mistakes with?',
+        'Tell me about a funny conversation you had recently. What did people say?',
+        'Retell a phone or text message conversation in reported speech.',
+        'Have you ever been to the wrong place or at the wrong time? What happened?'
+      ],
+      phrases: [
+        'Something funny happened a few days ago …',
+        'She asked me if …',
+        'He told me that …',
+        'I explained / replied / mentioned that …',
+        'It turned out that …',
+        'Funny thing is, …'
+      ]
+    }
+  },
+  {
+    level: 'B1+',
+    lesson: '7B',
+    title: "B1+ · 7B Oversharing",
+    rules: [
+      {
+        title: 'Пасив: be + 3-тя форма',
+        text: 'Фокус на тому, **з ким / чим** відбувається дія, а не хто робить.',
+        examples: [
+          'Present simple: *English **is spoken** in most cities.*',
+          'Present continuous: *His profile **is being analysed**.*',
+          'Past simple: *It **was made** a thousand years ago.*',
+          'Present perfect: *Her photo **has been posted** 5,000 times.*',
+          'Future: *The school **will be completed** next year. / We\'re **going to be met** at the station.*'
+        ]
+      },
+      {
+        title: 'Коли вживаємо пасив',
+        text: 'Коли виконавець **очевидний, невідомий або неважливий**. Якщо важливий — **by**.',
+        examples: [
+          '*Jude **was arrested** at the festival.* (очевидно — поліція)',
+          '*The museum **was built** in the 1980s.* (невідомо, хто)',
+          '*The play was written **by** Shakespeare.*'
+        ]
+      },
+      {
+        title: 'just, yet, still, already у пасиві',
+        text: 'Позиція прислівників.',
+        examples: [
+          '*My train **has just been** cancelled.*',
+          '*The report **has already been** signed, but it **hasn\'t been sent yet**.*',
+          '*I **still haven\'t been** paid.*'
+        ]
+      },
+      {
+        title: 'get + 3-тя форма',
+        text: 'Розмовно, коли щось **неочікуване або погане**.',
+        examples: [
+          '*He ended up **getting fired**.*',
+          '*I **got stopped** by the police last night!*'
+        ]
+      }
+    ],
+    sections: [
+      {
+        title: 'Лексика: комп\'ютер',
+        intro: 'Обери слово.',
+        items: [
+          { type:'choice', q:'Unwanted emails with advertisements are called ___.', options:['spam','pop-ups','tags'], answer:0, explain:'**spam**.' },
+          { type:'choice', q:'I ___ my files to a hard drive every week.', options:['back up','forward','tag'], answer:0, explain:'**back up** — резервна копія.' },
+          { type:'choice', q:'A small window with an advert that suddenly appears is a ___.', options:['pop-up','profile','username'], answer:0, explain:'**pop-up**.' },
+          { type:'choice', q:'When I see something funny online, I ___ it to all my friends.', options:['forward','back up','post up'], answer:0, explain:'**forward** — переслати.' },
+          { type:'choice', q:'I never use my real name as my ___.', options:['username','profile','spam'], answer:0, explain:'**username**.' },
+          { type:'choice', q:'It annoys me when someone ___ me in a photo without asking.', options:['tags','posts','forwards'], answer:0, explain:'**tag**.' },
+          { type:'choice', q:'Think twice before you ___ a photo online.', options:['post','back up','enquire'], answer:0, explain:'**post**.' },
+          { type:'choice', q:'Employers often look at your social media ___.', options:['profile','username','spam'], answer:0, explain:'**profile**.' }
+        ]
+      },
+      {
+        title: 'Граматика: active чи passive?',
+        intro: 'Обери правильну форму.',
+        items: [
+          { type:'choice', q:'By now her photo ___ 5,000 times online.', options:['has already been posted','has already posted'], answer:0, explain:'Фото публікують → **passive**.' },
+          { type:'choice', q:'At this very moment, his profile ___ by his future employer.', options:['is being analysed','is analysing'], answer:0, explain:'**is being analysed**.' },
+          { type:'choice', q:'These days children ___ plenty of information about oversharing.', options:['are given','give'], answer:0, explain:'**are given**.' },
+          { type:'choice', q:'No one in the UK ___ to court yet.', options:['has been taken','was taken'], answer:0, explain:'**yet** → present perfect: **has been taken**.' },
+          { type:'choice', q:'He took two days off and ended up ___.', options:['getting fired','get fired'], answer:0, explain:'**end up + -ing**: getting fired.' },
+          { type:'choice', q:'She ___ this email to me last night.', options:['forwarded','was forwarded','has been forwarded'], answer:0, explain:'Вона зробила → active, past simple.' },
+          { type:'choice', q:'Nadya\'s wedding ___ next June.', options:['will be held','will hold','is going to hold'], answer:0, explain:'**will be held**.' },
+          { type:'choice', q:'That desk ___ at the moment.', options:['is being used','is using','has used'], answer:0, explain:'**is being used**.' },
+          { type:'choice', q:'A lot of work ___ since 2010 to develop a cure.', options:['has been done','has done','was done'], answer:0, explain:'**since** → **has been done**.' }
+        ]
+      },
+      {
+        title: 'Граматика: впиши пасив',
+        intro: 'Поставь дієслово в пасив.',
+        items: [
+          { type:'gap', q:'The water ___ exactly before it is added to the mixture.', hint:'measure', answer:['is measured'], explain:'**is measured**.' },
+          { type:'gap', q:'A new formula has recently ___.', hint:'discover', answer:['been discovered'], explain:'**has recently been discovered**.' },
+          { type:'gap', q:'Tests ___ out at the moment.', hint:'carry', answer:['are being carried'], explain:'**are being carried out**.' },
+          { type:'gap', q:'The results ___ in a paper next year.', hint:'publish', answer:['will be published'], explain:'**will be published**.' },
+          { type:'gap', q:'I\'m in a bad mood. I\'ve just ___ a spam email.', hint:'send', answer:['been sent'], explain:'**I\'ve just been sent**.' },
+          { type:'gap', q:'All my work ___ in the cloud.', hint:'store', answer:['is stored'], explain:'**is stored**.' },
+          { type:'gap', q:'Last week a friend of mine ___ and lost a lot of money.', hint:'trick', answer:['was tricked','got tricked'], explain:'**was / got tricked**.' }
+        ]
+      },
+      {
+        title: 'Стаття: Share with care',
+        intro: 'Обери слово.',
+        items: [
+          { type:'choice', q:'Think ___ before you post something.', options:['twice','two','double'], answer:0, explain:'**think twice**.' },
+          { type:'choice', q:'If in ___, don\'t post it.', options:['doubt','danger','consent'], answer:0, explain:'**If in doubt**.' },
+          { type:'choice', q:'In France children can take their parents to ___ for oversharing.', options:['court','police','law'], answer:0, explain:'**take to court**.' },
+          { type:'choice', q:'He was on ___ because of a shoulder injury.', options:['leave','holiday off','break'], answer:0, explain:'**on leave**.' },
+          { type:'choice', q:'In many countries ___ is required to share a photo of someone.', options:['consent','privacy','permit'], answer:0, explain:'**consent** — згода.' }
+        ]
+      }
+    ],
+    speaking: {
+      intro: 'Обговори уголос, вживай пасив і фрази для дискусії (That\'s a good point, but … / Don\'t you think …?).',
+      questions: [
+        'What are the dangers of posting photos of yourself and others online?',
+        'Should parents ask their children before posting photos of them?',
+        'Is it OK for employers to look at job applicants\' social media?',
+        'Have you ever been tagged in a photo you didn\'t like?',
+        'Do you back up your files? How?',
+        'What laws should be made to protect people online?'
+      ],
+      phrases: [
+        'That\'s a good point, but …',
+        'Another thing is …',
+        'Actually, …',
+        'Don\'t you think that …?',
+        'And the key thing is …',
+        'Photos are often posted / shared without …'
+      ]
+    }
+  },
+  {
+    level: 'B1+',
+    lesson: '7C',
+    title: "B1+ · 7C Conversation savers",
+    rules: [
+      {
+        title: 'Почати розмову або нову тему',
+        text: 'Фрази для старту.',
+        examples: [
+          '***How do you know** Philomena?*',
+          '***Are you at all interested in** cooking?*',
+          '***Can you recommend / Do you know** any good cafés near here?*',
+          '***That\'s such a great** T-shirt! / **Nice** ring!*'
+        ]
+      },
+      {
+        title: 'Короткі уточнюючі питання',
+        text: 'Інтонація в коротких питаннях зазвичай **йде вниз**.',
+        examples: [
+          '**приклад:** *Such as? / For instance? / Like what?*',
+          '**причина:** *Why\'s that? / Why not? / How come? / Because?*',
+          '**що далі:** *And then? / And after that?*'
+        ]
+      },
+      {
+        title: 'Інші питання і реакції',
+        text: 'Показуй інтерес.',
+        examples: [
+          '***How did you get into** that?*',
+          '***What do you mean by** "researching new flavours"?*',
+          '***How did that make you feel?***',
+          '*Oh? / Really? / Did you? / **That sounds** amazing / terrible!*'
+        ]
+      },
+      {
+        title: 'Прислівники-підсилювачі',
+        text: '**perfectly / totally** = повністю (з normal, fine); **extremely** = дуже; **particularly** = особливо; **fairly** = досить; **slightly** = трохи (часто з негативним).',
+        examples: [
+          '*It\'s a **perfectly** normal experience.*',
+          '*That\'s **totally** fine.*',
+          '*That would be **slightly** strange.* ❌ *slightly good*'
+        ]
+      }
+    ],
+    sections: [
+      {
+        title: 'Лексика: прислівники',
+        intro: 'Обери прислівник, який підходить.',
+        items: [
+          { type:'choice', q:'I\'m ___ good at talking to strangers.', options:['extremely','slightly'], answer:0, explain:'**slightly** вживаємо з негативними ідеями.' },
+          { type:'choice', q:'It\'s ___ normal to feel awkward sometimes.', options:['perfectly','slightly'], answer:0, explain:'**perfectly normal**.' },
+          { type:'choice', q:'I think most people are ___ interesting.', options:['fairly','totally'], answer:0, explain:'**fairly interesting** (totally interesting — неприродно).' },
+          { type:'choice', q:'Good body language can be ___ powerful.', options:['extremely','slightly'], answer:0, explain:'**extremely powerful**.' },
+          { type:'choice', q:'I find it ___ strange when people don\'t ask me questions.', options:['slightly','perfectly'], answer:0, explain:'**slightly strange**.' },
+          { type:'choice', q:'If they ask me a personal question, that\'s ___ fine.', options:['totally','fairly'], answer:0, explain:'**totally / perfectly fine**.' },
+          { type:'choice', q:'Listen for a detail that\'s ___ interesting.', options:['particularly','perfectly'], answer:0, explain:'**particularly** — особливо.' }
+        ]
+      },
+      {
+        title: 'Фрази: доповни діалог',
+        intro: 'Впиши одне слово.',
+        items: [
+          { type:'gap', q:'Paul: And how do you ___ Celia?', hint:'1 слово', answer:['know'], explain:'**How do you know …?**' },
+          { type:'gap', q:'Paul: Oh. How did you ___ into that?', hint:'1 слово', answer:['get'], explain:'**How did you get into …?**' },
+          { type:'gap', q:'Denise: It covers all sorts of other things. Paul: ___ as?', hint:'1 слово', answer:['Such','such'], explain:'**Such as?**' },
+          { type:'gap', q:'Paul: What do you ___ by "researching new flavours"?', hint:'1 слово', answer:['mean'], explain:'**What do you mean by …?**' },
+          { type:'gap', q:'Denise: I once developed a banana-flavoured crisp. Paul: That ___ terrible!', hint:'1 слово', answer:['sounds'], explain:'**That sounds …**' },
+          { type:'gap', q:'Paul: I was a waiter there, but I left. Denise: Really? Why\'s ___?', hint:'1 слово', answer:['that'], explain:'**Why\'s that?**' },
+          { type:'gap', q:'Denise: How ___? Paul: They were always complaining.', hint:'1 слово', answer:['come'], explain:'**How come?**' },
+          { type:'gap', q:'Denise: How did that ___ you feel?', hint:'1 слово', answer:['make'], explain:'**How did that make you feel?**' }
+        ]
+      },
+      {
+        title: 'Виправ помилку',
+        intro: 'Обери правильний варіант.',
+        items: [
+          { type:'choice', q:'Which is correct?', options:['How do you know Philomena?','How you know Philomena?'], answer:0, explain:'Потрібне **do**.' },
+          { type:'choice', q:'Which is correct?', options:['Did you really?','You did really?'], answer:0, explain:'**Did you really?**' },
+          { type:'choice', q:'Which is correct?', options:['Sounds interesting.','Sounds are interesting.'], answer:0, explain:'**Sounds interesting.**' },
+          { type:'choice', q:'Which is correct?', options:['What exactly do you mean by that?','What exactly mean you by that?'], answer:0, explain:'**do you mean**.' },
+          { type:'choice', q:'Which is correct?', options:['Are you at all interested in design?','Are you all at interested in design?'], answer:0, explain:'**at all interested**.' },
+          { type:'choice', q:'Which is correct?', options:['How did that make you feel?','How did that made you felt?'], answer:0, explain:'Після did — інфінітив.' }
+        ]
+      },
+      {
+        title: 'Як вести розмову (стаття)',
+        intro: 'Обери слово.',
+        items: [
+          { type:'choice', q:'Don\'t stick with small ___.', options:['talk','chat','speech'], answer:0, explain:'**small talk**.' },
+          { type:'choice', q:'Avoid ___ questions.', options:['yes/no','power','open'], answer:0, explain:'Уникай **yes/no** питань.' },
+          { type:'choice', q:'Make eye ___, but not too much.', options:['contact','look','touch'], answer:0, explain:'**make eye contact**.' },
+          { type:'choice', q:'If the energy really isn\'t there, ___ on.', options:['move','go off','give'], answer:0, explain:'**move on**.' }
+        ]
+      }
+    ],
+    speaking: {
+      intro: 'Поговори 2 хвилини на кожну тему. Став уточнюючі питання (Such as? Why\'s that? How come?) і вживай прислівники.',
+      questions: [
+        'Do you enjoy parties where you don\'t know many people? Why?',
+        'What do you usually talk about with people you don\'t know?',
+        'What do you do to keep a conversation going?',
+        'Talk about your job or studies. How did you get into it?',
+        'Talk about a recent trip or holiday.',
+        'Talk about a book, film or series you\'re particularly interested in.'
+      ],
+      phrases: [
+        'How do you know …?',
+        'How did you get into that?',
+        'Such as? / How come? / Why\'s that?',
+        'What do you mean by …?',
+        'That sounds amazing / terrible!',
+        'I\'m particularly interested in …',
+        'I\'m slightly tired of …'
+      ]
+    }
+  },
+  {
+    level: 'B1+',
+    lesson: '7D',
+    title: "B1+ · 7D A good communicator",
+    rules: [
+      {
+        title: 'so і not замість цілого речення',
+        text: '**think so, hope so, suppose so, guess so** — «так». Заперечення: **hope not, suppose not, guess not**, але **I don\'t think so**.',
+        examples: [
+          '*Are you going to the party? — I **think so**.*',
+          '*Has Angus gone home? — I **hope not**.*',
+          '*Can I borrow your phone? — I **suppose so**.* (неохоче)',
+          '*Did Elena finish? — I **don\'t think so**.* (не *I think not*)',
+          '*It\'s important. — Yes, I **told her so**.*'
+        ]
+      },
+      {
+        title: 'to замість дієслова',
+        text: '**want to, would like to, love to, try to** — без повтору дієслова. Заперечення: **don\'t want to, try not to**.',
+        examples: [
+          '*Would you like to go out? — I**\'d love to**.*',
+          '*My parents expected me to go to college, but I **didn\'t want to**.*',
+          '*Don\'t work too hard. — I**\'ll try not to**.*',
+          'З be: *Do you want to be an actor? — I**\'d like to be**.*'
+        ]
+      },
+      {
+        title: 'Допоміжні дієслова',
+        text: '**do / does / did** замість дієслова.',
+        examples: [
+          '*I hardly ever go to the gym, but my wife **does**.*',
+          '*She promised she\'d send a video and she **did**.*',
+          '*I didn\'t see John, but Mary **did**.*'
+        ]
+      }
+    ],
+    sections: [
+      {
+        title: 'Граматика: короткі відповіді',
+        intro: 'Обери правильну відповідь.',
+        items: [
+          { type:'choice', q:'Are you a good communicator? — I hope ___.', options:['so','it','yes'], answer:0, explain:'**I hope so.**' },
+          { type:'choice', q:'Do you want to be a better communicator? — I\'d like ___.', options:['to','it','so'], answer:0, explain:'**I\'d like to (be).**' },
+          { type:'choice', q:'Do you think it\'s impossible to improve? — I hope ___.', options:['not','no','don\'t'], answer:0, explain:'**I hope not.**' },
+          { type:'choice', q:'Is it going to rain? — I ___.', options:['don\'t think so','think not so','not think so'], answer:0, explain:'**I don\'t think so.**' },
+          { type:'choice', q:'Don\'t be late tomorrow. — I\'ll try ___.', options:['not to','to not','don\'t'], answer:0, explain:'**try not to**.' },
+          { type:'choice', q:'Shall we invite Terry? — I don\'t really ___, but I suppose we must.', options:['want to','want','want it'], answer:0, explain:'**don\'t want to**.' },
+          { type:'choice', q:'Sometimes you\'re too strict. — OK, I\'ll try not ___.', options:['to be','to','be'], answer:0, explain:'З be: **try not to be**.' },
+          { type:'choice', q:'Can I borrow your car? — I ___, but bring it back by six.', options:['suppose so','suppose','suppose it'], answer:0, explain:'**I suppose so**.' }
+        ]
+      },
+      {
+        title: 'Граматика: впиши слово',
+        intro: 'Слова: does, did, so, to, be.',
+        items: [
+          { type:'gap', q:'I hardly ever go to the gym, but my wife ___. She goes every day.', hint:'1 слово', answer:['does'], explain:'**does**.' },
+          { type:'gap', q:'Megan promised she\'d send me a video of the wedding and she ___.', hint:'1 слово', answer:['did'], explain:'**did**.' },
+          { type:'gap', q:'Do you think it\'ll snow? — I really hope ___. I have to drive.', hint:'1 слово', answer:['not'], explain:'**hope not**.' },
+          { type:'gap', q:'I didn\'t take up running. I really wanted ___, but I didn\'t have time.', hint:'1 слово', answer:['to'], explain:'**wanted to**.' },
+          { type:'gap', q:'Are you buying that car? — I suppose ___, even though it\'s expensive.', hint:'1 слово', answer:['so'], explain:'**I suppose so**.' },
+          { type:'gap', q:'You seem calm in every situation. — Well, I\'d like to ___, but I\'m not.', hint:'1 слово', answer:['be'], explain:'**I\'d like to be**.' },
+          { type:'gap', q:'Did you back it up? — I don\'t think ___.', hint:'1 слово', answer:['so'], explain:'**I don\'t think so**.' },
+          { type:'gap', q:'Stay calm! — I\'m trying ___!', hint:'1 слово', answer:['to'], explain:'**I\'m trying to**.' }
+        ]
+      },
+      {
+        title: 'Лексика: спілкування',
+        intro: 'Обери слово.',
+        items: [
+          { type:'choice', q:'It\'s easier to work face to ___ with people.', options:['face','person','eye'], answer:0, explain:'**face to face**.' },
+          { type:'choice', q:'Practice makes ___.', options:['perfect','better','good'], answer:0, explain:'**Practice makes perfect.**' },
+          { type:'choice', q:'I\'m not thinking about how I\'m coming ___ to other people.', options:['across','over','out'], answer:0, explain:'**come across** — справляти враження.' },
+          { type:'choice', q:'When you\'re under ___, choosing the right words can be difficult.', options:['pressure','stress on','press'], answer:0, explain:'**under pressure**.' },
+          { type:'choice', q:'Singing lessons helped me ___ my voice.', options:['project','throw','put'], answer:0, explain:'**project my voice**.' },
+          { type:'choice', q:'Take a dancing class to build your ___.', options:['confidence','confident','communication'], answer:0, explain:'**build your confidence**.' }
+        ]
+      }
+    ],
+    speaking: {
+      intro: 'Відповідай уголос, починай з короткої відповіді (I think so / I hope so / I\'d like to / I try not to), а потім поясни.',
+      questions: [
+        'Are you a good communicator?',
+        'In what situations do you have difficulty communicating?',
+        'Do you think you\'re good at giving a speech?',
+        'Would you like to get better at talking on the phone in English?',
+        'Do you avoid talking to people sometimes?',
+        'Which is harder for you: face to face or video meetings? Why?',
+        'Give advice to a friend who is nervous about giving a speech.'
+      ],
+      phrases: [
+        'I (don\'t) think so.',
+        'I hope so. / I hope not.',
+        'I guess so. / I suppose so.',
+        'I\'d like to. / I want to.',
+        'I\'m going to try (to).',
+        'I try not to.',
+        'Practice makes perfect.'
+      ]
+    }
   }
 );
