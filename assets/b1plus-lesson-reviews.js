@@ -1261,5 +1261,890 @@ LESSON_REVIEWS.push(
         'We should catch up!'
       ]
     }
+  },
+  {
+    level: 'B1+',
+    lesson: '5A',
+    title: "B1+ · 5A The customer is always right?",
+    rules: [
+      {
+        title: 'Мета: to / in order to / so as to + інфінітив',
+        text: 'Кажемо, **навіщо** щось робимо. Підмет в обох частинах **той самий**. **so as to** — офіційніше.',
+        examples: [
+          '*I\'m here **to make** a complaint.*',
+          '*I often turn off my phone **in order to avoid** distractions.*',
+          '*We will need the receipt **so as to check** the date.*'
+        ]
+      },
+      {
+        title: 'Мета: so that / in order that + речення',
+        text: 'Коли підмети **різні** (або однакові) — **so that + підмет + дієслово** (часто з can / could / would).',
+        examples: [
+          '*I\'ll take the flight number **so that I can** check what happened.*',
+          '*I\'ll send you the information **so that you can** decide.* ❌ *in order to you make*',
+          '*The school is changing the date **in order that students** have more time.*'
+        ]
+      },
+      {
+        title: 'Заперечення',
+        text: '**not стоїть перед to**: *in order not to, so as not to*. Після so that — звичайне заперечення.',
+        examples: [
+          '*He set his alarm **in order not to** oversleep.*',
+          '*I can hold on **so as not to** waste time.*',
+          '*Let\'s check carefully **so that we don\'t** make a mistake.*',
+          'Просто **not to** — лише для контрасту: *I eat vegetables, **not to** lose weight **but to** stay healthy.*'
+        ]
+      },
+      {
+        title: 'Як скаржитися ефективно',
+        text: 'Будь **firm, but polite**: спокійний, ввічливий, знай, чого хочеш.',
+        examples: [
+          '*I\'m phoning **to make a complaint about** …*',
+          '*Look, I know it\'s not your fault, but this really **isn\'t good enough**.*',
+          '*I\'m really **not happy with** the situation.*',
+          '*Do you have any thoughts on **what we should do next**?*',
+          'Лист: *I am writing **to complain about** … / I am confident that we can reach a sensible **resolution**.*'
+        ]
+      }
+    ],
+    sections: [
+      {
+        title: 'Лексика: характер',
+        intro: 'Обери прикметник.',
+        items: [
+          { type:'choice', q:'I get nervous speaking to strangers. I\'m rather ___.', options:['shy','direct','aggressive'], answer:0, explain:'**shy**.' },
+          { type:'choice', q:'I tend to lose my temper and argue. I\'m quite ___.', options:['aggressive','calm','patient'], answer:0, explain:'**aggressive**.' },
+          { type:'choice', q:'I don\'t mind waiting a long time. I\'m ___.', options:['patient','direct','shy'], answer:0, explain:'**patient**.' },
+          { type:'choice', q:'I never lose my temper. I always stay ___.', options:['calm','aggressive','direct'], answer:0, explain:'**calm**.' },
+          { type:'choice', q:'I always speak my mind. I\'m very ___.', options:['direct','shy','pleasant'], answer:0, explain:'**direct**.' },
+          { type:'choice', q:'I\'m always polite and smile a lot. I try to be ___.', options:['pleasant','aggressive','confident'], answer:0, explain:'**pleasant**.' },
+          { type:'choice', q:'I don\'t think I can do it well. I\'m not very ___.', options:['confident','calm','sensible'], answer:0, explain:'**confident**.' },
+          { type:'choice', q:'I\'d never complain about something that can\'t be changed. I\'m ___.', options:['sensible','sensitive','shy'], answer:0, explain:'**sensible** — розсудливий (sensitive — чутливий).' }
+        ]
+      },
+      {
+        title: 'Граматика: обери правильний варіант',
+        intro: 'Clauses of purpose.',
+        items: [
+          { type:'choice', q:'Valeria had to stand on a chair ___ reach the shelf.', options:['to','so that'], answer:0, explain:'Той самий підмет + дієслово → **to**.' },
+          { type:'choice', q:'___ save money, we\'re giving up buying coffee in cafés.', options:['In order to','In order that'], answer:0, explain:'**In order to + інфінітив**.' },
+          { type:'choice', q:'I put the cake in on a low heat ___ it wouldn\'t burn.', options:['so that','in order not to'], answer:0, explain:'Є підмет it → **so that**.' },
+          { type:'choice', q:'Haruto will do almost anything ___ an argument.', options:['to avoid','avoiding'], answer:0, explain:'**to avoid**.' },
+          { type:'choice', q:'Dilara moved to Istanbul ___ Emre could see her more often.', options:['so that','in order'], answer:0, explain:'Різні підмети → **so that**.' },
+          { type:'choice', q:'Repeat the words in order ___ forget them.', options:['not to','to not'], answer:0, explain:'**in order not to**.' },
+          { type:'choice', q:'It\'s essential to practise regularly ___ fall behind.', options:['so as not to','not so as to'], answer:0, explain:'**so as not to**.' },
+          { type:'choice', q:'I\'ll send you the details ___ you can make a decision.', options:['so that','in order to'], answer:0, explain:'Новий підмет you → **so that**.' }
+        ]
+      },
+      {
+        title: 'Граматика: впиши слово',
+        intro: 'Одне слово в кожен пропуск.',
+        items: [
+          { type:'gap', q:'We bought our tickets six months early in ___ to get the lowest price.', hint:'1 слово', answer:['order'], explain:'**in order to**.' },
+          { type:'gap', q:'We took the night train in order ___ Krystina could pick us up early.', hint:'1 слово', answer:['that'], explain:'**in order that** + речення.' },
+          { type:'gap', q:'We wanted a day in the city ___ that Milan could visit a friend.', hint:'1 слово', answer:['so'], explain:'**so that**.' },
+          { type:'gap', q:'I bought a doll, not to give as a present ___ to keep for myself.', hint:'1 слово', answer:['but'], explain:'**not to … but to …**' },
+          { type:'gap', q:'So as ___ to be late for the wedding, we had an early night.', hint:'1 слово', answer:['not'], explain:'**so as not to**.' },
+          { type:'gap', q:'We had breakfast at eight so that there wasn\'t ___ chance of missing our taxi.', hint:'1 слово', answer:['any'], explain:'**wasn\'t any chance**.' }
+        ]
+      },
+      {
+        title: 'Скарга: фрази',
+        intro: 'Обери слово.',
+        items: [
+          { type:'choice', q:'I never get angry and I always keep my ___.', options:['cool','calm','temper'], answer:0, explain:'**keep my cool**.' },
+          { type:'choice', q:'I tend to lose my ___ and argue.', options:['temper','cool','mind'], answer:0, explain:'**lose my temper**.' },
+          { type:'choice', q:'I don\'t waste time and always speak my ___.', options:['mind','head','opinion'], answer:0, explain:'**speak my mind**.' },
+          { type:'choice', q:'I treat them with ___. The problem may not be their fault.', options:['respect','respectful','polite'], answer:0, explain:'**treat with respect**.' },
+          { type:'choice', q:'I am writing to ___ about my recent stay in your hotel.', options:['complain','complaint','make complain'], answer:0, explain:'**to complain about**.' },
+          { type:'choice', q:'A ___ of one night would be fair compensation.', options:['refund','receipt','fee'], answer:0, explain:'**refund** — повернення грошей.' },
+          { type:'choice', q:'My experience was completely ___.', options:['unacceptable','unpleasant to','unacceptably'], answer:0, explain:'**unacceptable**.' }
+        ]
+      }
+    ],
+    speaking: {
+      intro: 'Відповідай уголос. Вживай прикметники характеру і to / so that / in order (not) to.',
+      questions: [
+        'Do you ever complain about products or services? Are you successful?',
+        'What kind of complainer are you: aggressive, shy or effective?',
+        'Is it useful to show anger when complaining? Why / why not?',
+        'Tell me about a time you complained. What happened?',
+        'What do you do in order not to lose your temper?',
+        'What would you do if a hotel room wasn\'t clean?',
+        'What can go wrong in a restaurant? What do you do about it?'
+      ],
+      phrases: [
+        'I\'m phoning to make a complaint about …',
+        'I know it\'s not your fault, but this isn\'t good enough.',
+        'I\'m really not happy with the situation.',
+        'What should we do next?',
+        'I try to stay calm so as not to …',
+        'I keep receipts so that …'
+      ]
+    }
+  },
+  {
+    level: 'B1+',
+    lesson: '5B',
+    title: "B1+ · 5B Too good to be true",
+    rules: [
+      {
+        title: 'Порівняння: наскільки більше?',
+        text: 'Перед comparative: **a bit, a little, slightly** (трохи) / **much, a lot, far** (набагато). **(not) as … as**.',
+        examples: [
+          '*The large is only **slightly more expensive than** the medium.*',
+          '*This desk is **much better**.*',
+          '*My chair isn\'t **as comfortable as** yours.*'
+        ]
+      },
+      {
+        title: 'Наголос: more and more, than ever',
+        text: 'Повтор — зміна, що наростає. **than ever** — більше, ніж будь-коли.',
+        examples: [
+          '*TV ads are becoming **more and more** like films.*',
+          '*Phones are getting **cheaper and cheaper**.*',
+          '*Consumers are **more aware than ever**.*',
+          '*This is **the tallest ever**.* (з найвищим ступенем — ever, не before)'
+        ]
+      },
+      {
+        title: 'the …er, the …er',
+        text: 'Чим …, тим … Кожна частина починається з **the + comparative**.',
+        examples: [
+          '***The more** time you spend, **the less** likely you are to stop.*',
+          '***The more** you practise, **the better** you\'ll become.* ❌ *you practise the more*',
+          '***The healthier, the happier.***'
+        ]
+      },
+      {
+        title: 'Найвищий ступінь: by far, one of, among',
+        text: '**by far / much** — значно; **one of the / among the** — один з.',
+        examples: [
+          '*He\'s **by far the most** talented actor I\'ve seen.*',
+          '***Among the most annoying** techniques is the hidden fee.*',
+          '*Natalie is **one of the most** intelligent people here.*'
+        ]
+      }
+    ],
+    sections: [
+      {
+        title: 'Лексика: реклама і покупки',
+        intro: 'Обери правильне слово.',
+        items: [
+          { type:'choice', q:'I\'m a bargain ___. I\'m always looking for a good deal.', options:['hunter','buyer','consumer'], answer:0, explain:'**bargain hunter**.' },
+          { type:'choice', q:'TV advertisements don\'t ___ me.', options:['influence','convince to','value'], answer:0, explain:'**influence** — впливати.' },
+          { type:'choice', q:'I buy the same brands — for me brand ___ is stronger than marketing.', options:['loyalty','quality','value'], answer:0, explain:'**brand loyalty**.' },
+          { type:'choice', q:'It\'s not ___ buying cheap products — they don\'t last.', options:['worth','value','quality'], answer:0, explain:'**it\'s (not) worth + -ing**.' },
+          { type:'choice', q:'Buy it now! It says "limited ___".', options:['availability','quality','offer'], answer:0, explain:'**limited availability**.' },
+          { type:'choice', q:'A smart ___ finds out about a product before buying.', options:['consumer','customer service','seller'], answer:0, explain:'**consumer** — споживач.' },
+          { type:'choice', q:'Find out about it before you make a ___.', options:['purchase','buy','shopping'], answer:0, explain:'**make a purchase**.' },
+          { type:'choice', q:'I love it when something is ___ offer and the price is low.', options:['on','in','at'], answer:0, explain:'**on offer**.' }
+        ]
+      },
+      {
+        title: 'Маркетингові трюки',
+        intro: 'Впиши слово зі статті.',
+        items: [
+          { type:'gap', q:'The medium coffee is the ___ — it makes the large look like a good deal.', hint:'1 слово', answer:['decoy'], explain:'**the decoy effect**.' },
+          { type:'gap', q:'A service fee of €4? That\'s a ___ fee!', hint:'прихований', answer:['hidden'], explain:'**hidden fee**.' },
+          { type:'gap', q:'OK, they have to make a ___.', hint:'прибуток', answer:['profit'], explain:'**make a profit**.' },
+          { type:'gap', q:'"Only two rooms left!" — that\'s ___ marketing.', hint:'дефіцит', answer:['scarcity'], explain:'**scarcity marketing**.' },
+          { type:'gap', q:'You need to book now or you\'ll miss your ___!', hint:'1 слово', answer:['chance'], explain:'**miss your chance**.' },
+          { type:'gap', q:'Everybody loves a ___!', hint:'вигідна покупка', answer:['bargain'], explain:'**bargain**.' }
+        ]
+      },
+      {
+        title: 'Граматика: обери форму',
+        intro: 'Comparative and superlative structures.',
+        items: [
+          { type:'choice', q:'Self-driven cars are becoming more ___ reliable.', options:['and more','more'], answer:0, explain:'**more and more**.' },
+          { type:'choice', q:'Natalie is one ___ intelligent people in the company.', options:['of the most','most'], answer:0, explain:'**one of the most**.' },
+          { type:'choice', q:'The service wasn\'t ___ helpful as I expected.', options:['as','so as','than'], answer:0, explain:'**as … as**.' },
+          { type:'choice', q:'The calmer you are, ___ your complaint will be.', options:['the more effective','the effective','more effective'], answer:0, explain:'**the …er, the …er**.' },
+          { type:'choice', q:'My new computer is ___ the most powerful I\'ve ever had.', options:['by far','far','much more'], answer:0, explain:'**by far the most**.' },
+          { type:'choice', q:'The new Bond film is ___ than ever.', options:['more exciting','the exciting','most exciting'], answer:0, explain:'**more exciting than ever**.' },
+          { type:'choice', q:'We\'re going to be late. Can you drive ___?', options:['faster','more fast','fastly'], answer:0, explain:'**faster**.' },
+          { type:'choice', q:'Petrol is ___ cheaper than last week — only 2 cents.', options:['slightly','by far','much the'], answer:0, explain:'Невелика різниця → **slightly**.' }
+        ]
+      },
+      {
+        title: 'Граматика: впиши форму',
+        intro: 'Comparative або superlative.',
+        items: [
+          { type:'gap', q:'Rihanna is much ___ than her sister.', hint:'shy', answer:['shyer'], explain:'**shyer**.' },
+          { type:'gap', q:'I\'ve been to the gym every day and I feel a lot ___ than before.', hint:'fit', answer:['fitter'], explain:'**fitter** — подвоєння t.' },
+          { type:'gap', q:'Samuel is always losing his temper. He needs to become ___.', hint:'patient', answer:['more patient'], explain:'**more patient**.' },
+          { type:'gap', q:'He\'s the ___ student I\'ve ever taught.', hint:'enthusiastic', answer:['most enthusiastic'], explain:'**the most enthusiastic**.' },
+          { type:'gap', q:'The government will need to take the problem ___.', hint:'serious', answer:['more seriously'], explain:'Прислівник → **more seriously**.' },
+          { type:'gap', q:'The ___ you practise, the better you\'ll become.', hint:'1 слово', answer:['more'], explain:'**The more …, the better …**' }
+        ]
+      }
+    ],
+    speaking: {
+      intro: 'Відповідай уголос. Вживай слова про покупки і порівняльні конструкції.',
+      questions: [
+        'How would you describe yourself as a consumer?',
+        'Are you a bargain hunter? What was your best ever bargain?',
+        'Which brands are you loyal to? Why?',
+        'Which marketing trick do you think is the most unfair: the decoy effect, hidden fees or scarcity marketing?',
+        'Have you ever paid more than you intended because of a trick?',
+        'What\'s the best advert you\'ve ever seen?',
+        'Invent a tag line for a gym or a phone package.'
+      ],
+      phrases: [
+        'I\'m (not) a bargain hunter.',
+        'It\'s (not) worth buying …',
+        'The more …, the more …',
+        '… is getting more and more …',
+        '… is by far the best …',
+        'It\'s one of the most … I\'ve ever seen.',
+        'You get what you pay for.'
+      ]
+    }
+  },
+  {
+    level: 'B1+',
+    lesson: '5C',
+    title: "B1+ · 5C Which should I buy?",
+    rules: [
+      {
+        title: 'Звідки інформація',
+        text: 'Після цих фраз — **кома**.',
+        examples: [
+          '***From what** everyone says, it\'s a very reliable company.*',
+          '***According to** the reviews, the film is the best in the series.*'
+        ]
+      },
+      {
+        title: 'Підсумувати',
+        text: 'Інтонація в кінці фрази **йде вниз**, потім кома.',
+        examples: [
+          '***Long story short,** no-one agrees which is better.*',
+          '***All in all,** there seem to be a lot of problems with that model.*',
+          '***Taking everything into account,** I\'ll stick with my current supplier.*',
+          '***In the end,** I decided not to buy a new phone.*',
+          '*It\'s **a matter / question of** whether I want to wait.*'
+        ]
+      },
+      {
+        title: 'Зосередитися на головному',
+        text: 'Після питального слова — **прямий порядок**.',
+        examples: [
+          '***Just because** something\'s expensive, **it doesn\'t mean** it\'s better.*',
+          '***It all comes down to** the price.*',
+          '*It all comes down to **when it would arrive**.* ❌ *when would it arrive*',
+          '***The (only) thing is (that)** the watch isn\'t waterproof.*'
+        ]
+      },
+      {
+        title: 'Опис товару',
+        text: 'Від найкращого до найгіршого.',
+        examples: [
+          '**an excellent choice** > **a pleasant surprise** > **not a bad buy** > **nothing special**',
+          '**decent / good enough** — достатньо хороший; **superb / excellent** — чудовий',
+          '**suitable** — підходить; **reasonable** (price) — помірна',
+          '**solid** — міцний; **stable** — стійкий'
+        ]
+      }
+    ],
+    sections: [
+      {
+        title: 'Лексика: опис товарів',
+        intro: 'Обери слово.',
+        items: [
+          { type:'choice', q:'It\'s a ___ bike for commuting — good enough for the purpose.', options:['decent','superb','stable'], answer:0, explain:'**decent**.' },
+          { type:'choice', q:'For £1,899 it\'s ___ value — very good.', options:['superb','reasonable','decent'], answer:0, explain:'**superb**.' },
+          { type:'choice', q:'It is especially ___ for getting around the city.', options:['suitable','solid','reasonable'], answer:0, explain:'**suitable for**.' },
+          { type:'choice', q:'For the ___ price of £1,400, it\'s a good buy.', options:['reasonable','stable','solid'], answer:0, explain:'**reasonable price**.' },
+          { type:'choice', q:'The bike is ___ — strong and not likely to break.', options:['solid','suitable','decent'], answer:0, explain:'**solid**.' },
+          { type:'choice', q:'It feels very ___ — it doesn\'t fall over easily.', options:['stable','reasonable','superb'], answer:0, explain:'**stable**.' },
+          { type:'choice', q:'The ride was nothing ___.', options:['special','good','surprise'], answer:0, explain:'**nothing special**.' },
+          { type:'choice', q:'I\'ve been off-road with it and it was a pleasant ___.', options:['surprise','choice','buy'], answer:0, explain:'**a pleasant surprise**.' }
+        ]
+      },
+      {
+        title: 'Фрази для підсумку',
+        intro: 'Впиши одне слово.',
+        items: [
+          { type:'gap', q:'From ___ he says, it depends on what you want it for.', hint:'1 слово', answer:['what'], explain:'**From what he says**.' },
+          { type:'gap', q:'According ___ Sam, it\'s quite heavy.', hint:'1 слово', answer:['to'], explain:'**According to**.' },
+          { type:'gap', q:'Long story ___, it\'s a better bike.', hint:'1 слово', answer:['short'], explain:'**Long story short**.' },
+          { type:'gap', q:'So it\'s a question ___ whether you want more range.', hint:'1 слово', answer:['of'], explain:'**a question of**.' },
+          { type:'gap', q:'All in ___, reviewers were happy with both bikes.', hint:'1 слово', answer:['all'], explain:'**All in all**.' },
+          { type:'gap', q:'It all comes ___ to the price.', hint:'1 слово', answer:['down'], explain:'**It all comes down to**.' },
+          { type:'gap', q:'Just ___ something\'s less expensive, it doesn\'t mean it\'s not good.', hint:'1 слово', answer:['because'], explain:'**Just because …**' },
+          { type:'gap', q:'Taking everything into ___, the Wells Rider is good enough for me.', hint:'1 слово', answer:['account'], explain:'**taking everything into account**.' },
+          { type:'gap', q:'The only ___ is that a mountain bike is no good for shopping.', hint:'1 слово', answer:['thing'], explain:'**The only thing is …**' }
+        ]
+      },
+      {
+        title: 'Обери правильний варіант',
+        intro: 'Summarising phrases.',
+        items: [
+          { type:'choice', q:'Well, taking ___ into account, I think the Sunshine is better.', options:['everything','all'], answer:0, explain:'**taking everything into account**.' },
+          { type:'choice', q:'From ___ say, it\'s quiet and the food is great.', options:['what the reviews','what do reviews'], answer:0, explain:'**From what the reviews say**.' },
+          { type:'choice', q:'___ because something\'s cheaper, it doesn\'t mean it\'s worse.', options:['Just','Simple'], answer:0, explain:'**Just because**.' },
+          { type:'choice', q:'Well, ___, it was fine.', options:['all in all','long short story'], answer:0, explain:'**all in all**.' },
+          { type:'choice', q:'___ that there wasn\'t a sauna.', options:['The only thing is','Only a thing is'], answer:0, explain:'**The only thing is**.' },
+          { type:'choice', q:'It\'s a question of how much ___.', options:['it costs','does it cost'], answer:0, explain:'Прямий порядок: **how much it costs**.' }
+        ]
+      }
+    ],
+    speaking: {
+      intro: 'Розкажи про річ, яку ти нещодавно купив або хочеш купити. Підсумуй відгуки й поради. Відповідай уголос.',
+      questions: [
+        'Where do you get information before you buy something?',
+        'Tell me about something you bought recently. Was it a good buy?',
+        'Do you trust online reviews? Why / why not?',
+        'Which features of a good backpack (or phone) are most important for you?',
+        'What\'s more important for you: price or quality?',
+        'Summarise what people say about a product you know.'
+      ],
+      phrases: [
+        'According to the reviews, …',
+        'From what my friend says, …',
+        'Long story short, …',
+        'It all comes down to …',
+        'Just because it\'s cheap, it doesn\'t mean …',
+        'The only thing is that …',
+        'Taking everything into account, …'
+      ]
+    }
+  },
+  {
+    level: 'B1+',
+    lesson: '5D',
+    title: "B1+ · 5D I do it myself",
+    rules: [
+      {
+        title: 'Каузатив: have / get + об\'єкт + 3-тя форма',
+        text: 'Хтось інший робить це **для тебе** (зазвичай за гроші). **get** — розмовніше.',
+        examples: [
+          '*I **have my hair cut** every month.* (мене стрижуть)',
+          '*We**\'re having our apartment painted** at the moment.*',
+          '*When did you **have your bike repaired**?*',
+          '*You need to **get your eyesight checked**.*'
+        ]
+      },
+      {
+        title: 'Обережно з порядком слів',
+        text: 'Каузатив ≠ present / past perfect.',
+        examples: [
+          '*I **have cut my hair**.* — я сам підстригся.',
+          '*I **have my hair cut**.* — мене стриже перукар.',
+          '*He **had repaired** his bike.* — сам відремонтував.',
+          '*He **had his bike repaired**.* — йому відремонтували.'
+        ]
+      },
+      {
+        title: 'get + людина + to + інфінітив',
+        text: 'Попросити когось щось зробити (платно чи ні).',
+        examples: [
+          '*I **got a friend to take** me to the airport.*',
+          '*We need to **get someone to fix** this gate.*',
+          '❌ *I\'ll get Mike make copies* → ✅ *get Mike **to make** copies*'
+        ]
+      },
+      {
+        title: 'Зворотні займенники',
+        text: 'Наголошують, що зробили **самі**, без допомоги.',
+        examples: [
+          '*myself, yourself, himself, herself, itself, ourselves, yourselves, themselves*',
+          '*Do you like this necklace? I made it **myself**.*',
+          '*Did you organise the wedding **yourselves**?*'
+        ]
+      }
+    ],
+    sections: [
+      {
+        title: 'Граматика: хто це робить?',
+        intro: 'Обери правильний варіант.',
+        items: [
+          { type:'choice', q:'Who painted their house? — They painted it ___.', options:['themselves','theirselves','them'], answer:0, explain:'**themselves**.' },
+          { type:'choice', q:'They didn\'t do it themselves. They got it ___ by a local firm.', options:['painted','paint','painting'], answer:0, explain:'**get + it + painted**.' },
+          { type:'choice', q:'Your window needs to be fixed. — I\'m having it ___ next Tuesday.', options:['fixed','fix','to fix'], answer:0, explain:'**having it fixed**.' },
+          { type:'choice', q:'Your apartment looks clean! — We\'ve just cleaned it ___.', options:['ourselves','ourself','us'], answer:0, explain:'**ourselves**.' },
+          { type:'choice', q:'I always get my hair ___ professionally.', options:['cut','to cut','cutting'], answer:0, explain:'**get my hair cut**.' },
+          { type:'choice', q:'I get a mechanic ___ my car.', options:['to check','check','checked'], answer:0, explain:'**get someone to do**.' },
+          { type:'choice', q:'Sharon got ___ to clean her car.', options:['me','myself'], answer:0, explain:'**got me to clean** (не myself).' },
+          { type:'choice', q:'I can never get Patrizia ___ her room.', options:['to tidy','tidy','tidied'], answer:0, explain:'**get sb to do**.' },
+          { type:'choice', q:'"I have cut my hair." Which is correct?', options:['I did it myself.','A hairdresser did it.'], answer:0, explain:'Present perfect → **сам**.' }
+        ]
+      },
+      {
+        title: 'Граматика: впиши слово',
+        intro: 'Одне слово: 3-тя форма дієслова або займенник.',
+        items: [
+          { type:'gap', q:'Where do you have your car ___?', hint:'repair', answer:['repaired'], explain:'**have your car repaired**.' },
+          { type:'gap', q:'We need to get the heating ___ before winter.', hint:'fix', answer:['fixed'], explain:'**get the heating fixed**.' },
+          { type:'gap', q:'Zara hates having her photo ___.', hint:'take', answer:['taken'], explain:'**having her photo taken**.' },
+          { type:'gap', q:'Have you ever had your ears ___?', hint:'test', answer:['tested'], explain:'**had your ears tested**.' },
+          { type:'gap', q:'Where did you get your nails done? — I did them ___.', hint:'сама', answer:['myself'], explain:'**myself**.' },
+          { type:'gap', q:'Who\'s making Anya\'s dress? — She\'s making it ___.', hint:'сама', answer:['herself'], explain:'**herself**.' },
+          { type:'gap', q:'You need to get one of your parents ___ sign this.', hint:'1 слово', answer:['to'], explain:'**get sb to do**.' },
+          { type:'gap', q:'We get our windows ___ every month.', hint:'clean', answer:['cleaned'], explain:'**get our windows cleaned**.' }
+        ]
+      },
+      {
+        title: 'Лексика: справи і зустріч',
+        intro: 'Обери слово.',
+        items: [
+          { type:'choice', q:'He does the best job, so it\'s ___ the money.', options:['worth','value','cost'], answer:0, explain:'**worth the money**.' },
+          { type:'choice', q:'I do it myself because I can ___ money.', options:['save','keep','spare'], answer:0, explain:'**save money**.' },
+          { type:'choice', q:'Who\'s going to ___ the grass this weekend?', options:['cut','do','make'], answer:0, explain:'**cut the grass**.' },
+          { type:'choice', q:'Let\'s ___ the cleaning together.', options:['do','make','have'], answer:0, explain:'**do the cleaning**.' },
+          { type:'choice', q:'Does anyone want to ___ anything?', options:['suggest','say us','propose to'], answer:0, explain:'**suggest**.' },
+          { type:'choice', q:'I\'m good at baking, so I\'d be ___ to do it.', options:['happy','glad of','pleased for'], answer:0, explain:'**I\'d be happy to …**' },
+          { type:'choice', q:'At the end of a meeting, write the ___ points: who does what.', options:['action','acting','active'], answer:0, explain:'**action points**.' }
+        ]
+      }
+    ],
+    speaking: {
+      intro: 'Відповідай уголос. Вживай have / get something done, get someone to do і зворотні займенники.',
+      questions: [
+        'What kind of things do you always do yourself?',
+        'What do you pay someone to do for you?',
+        'How often do you get your hair cut? Where?',
+        'Have you ever had something repaired? What happened?',
+        'Would you rather decorate a room yourself or get someone to do it? Why?',
+        'Plan a surprise party: what will you do yourselves and what will you get done?'
+      ],
+      phrases: [
+        'I always … myself because …',
+        'I get my … done / cut / cleaned …',
+        'I get someone to …',
+        'We should do it ourselves.',
+        'It\'s better if we get someone to do it.',
+        'It\'s more professional / personal if …',
+        'Does anyone have any other ideas?'
+      ]
+    }
+  },
+  {
+    level: 'B1+',
+    lesson: '6A',
+    title: "B1+ · 6A In the city",
+    rules: [
+      {
+        title: 'so + прикметник / прислівник',
+        text: '**so** — перед прикметником (без іменника), а також **so much / so many**.',
+        examples: [
+          '*That part of the city is **so beautiful**!*',
+          '*She played the guitar **so brilliantly**!*',
+          '*There\'s **so much** to do. There are **so many** neighbourhoods.*'
+        ]
+      },
+      {
+        title: 'such + (a/an) + прикметник + іменник',
+        text: '**such a/an** — з одниною; без a — з незлічуваними і множиною.',
+        examples: [
+          '*We had **such a nice day**.*',
+          '*It\'s **such bad weather**.* (незлічуване)',
+          '*They\'re **such friendly people**.* (множина)',
+          '❌ *so a friendly atmosphere* → ✅ ***such a** friendly atmosphere*'
+        ]
+      },
+      {
+        title: 'so / such … that — результат',
+        text: 'Показуємо наслідок. **that** у розмові можна пропустити.',
+        examples: [
+          '*It was **so cold that** we needed coats.*',
+          '*They had **such a good time that** they went back the next day.*',
+          '*I was so tired (that) I fell asleep.*',
+          'Інтонація: наголос на **so / such** і прикметнику.'
+        ]
+      },
+      {
+        title: 'Як пояснити дорогу',
+        text: 'Маршрут → деталі → точне місце.',
+        examples: [
+          '***The easiest / fastest way to get** to X from Y **is to** take the train.*',
+          '*It\'s about **a 10-minute walk / drive**.*',
+          '***Get on / Get off** at … **Walk down** … **Turn right** at …*',
+          '*X is **just opposite** Y. / It\'s **on the corner of** X and Y. / X is **500 m down the road from** Y.*'
+        ]
+      }
+    ],
+    sections: [
+      {
+        title: 'Лексика: райони міста',
+        intro: 'Обери фразу.',
+        items: [
+          { type:'choice', q:'Wide streets with trees along the sides are ___.', options:['tree-lined avenues','high-rise buildings','street markets'], answer:0, explain:'**tree-lined avenues**.' },
+          { type:'choice', q:'Very tall buildings are ___.', options:['high-rise buildings','historic buildings','murals'], answer:0, explain:'**high-rise buildings**.' },
+          { type:'choice', q:'Large bright paintings on a wall are ___.', options:['colourful murals','street art lanes','architecture'], answer:0, explain:'**colourful murals**.' },
+          { type:'choice', q:'An area which is not in good condition is ___.', options:['run-down','wealthy','lively'], answer:0, explain:'**run-down**.' },
+          { type:'choice', q:'Places where a lot of rich people live are ___ areas.', options:['wealthy','run-down','relaxed'], answer:0, explain:'**wealthy areas**.' },
+          { type:'choice', q:'A feeling that you belong with these people is a sense of ___.', options:['community','atmosphere','spot'], answer:0, explain:'**sense of community**.' },
+          { type:'choice', q:'A place that many visitors like is a popular tourist ___.', options:['spot','area','market'], answer:0, explain:'**tourist spot**.' },
+          { type:'choice', q:'When lots of people go out at night, there\'s lively ___.', options:['nightlife','atmosphere','community'], answer:0, explain:'**lively nightlife**.' }
+        ]
+      },
+      {
+        title: 'Граматика: so чи such?',
+        intro: 'Обери правильне слово.',
+        items: [
+          { type:'choice', q:'It\'s ___ peaceful that you hardly realise you\'re in the city.', options:['so','such'], answer:0, explain:'Прикметник без іменника → **so**.' },
+          { type:'choice', q:'It has ___ a friendly, welcoming atmosphere.', options:['such','so'], answer:0, explain:'a + іменник → **such**.' },
+          { type:'choice', q:'There\'s ___ much to do in Yarraville.', options:['so','such'], answer:0, explain:'**so much**.' },
+          { type:'choice', q:'It has ___ lively nightlife.', options:['such','so'], answer:0, explain:'Незлічуване з прикметником → **such**.' },
+          { type:'choice', q:'They\'re ___ friendly people.', options:['such','so'], answer:0, explain:'Множина → **such**.' },
+          { type:'choice', q:'We waited ___ a long time for our meal.', options:['such','so'], answer:0, explain:'**such a long time**.' },
+          { type:'choice', q:'They were ___ surprised to see us.', options:['so','such'], answer:0, explain:'Прикметник → **so**.' },
+          { type:'choice', q:'It was ___ good idea to visit the museum early.', options:['such a','so a','such'], answer:0, explain:'**such a good idea**.' },
+          { type:'choice', q:'It was ___ lively area that we didn\'t sleep much.', options:['such a','so','such'], answer:0, explain:'**such a lively area**.' }
+        ]
+      },
+      {
+        title: 'Граматика: перефразуй',
+        intro: 'Впиши so / such / such a.',
+        items: [
+          { type:'gap', q:'The music was too loud for us to chat. → The music was ___ loud that we couldn\'t chat.', hint:'1 слово', answer:['so'], explain:'**so loud that**.' },
+          { type:'gap', q:'The book was brilliant. I read it twice. → It was ___ brilliant book that I read it twice.', hint:'2 слова', answer:['such a'], explain:'**such a brilliant book**.' },
+          { type:'gap', q:'The murals are ___ colourful that I couldn\'t stop taking photos.', hint:'1 слово', answer:['so'], explain:'**so colourful**.' },
+          { type:'gap', q:'I took ___ many photos that I\'ll have to delete some.', hint:'1 слово', answer:['so'], explain:'**so many**.' },
+          { type:'gap', q:'The market had ___ different food that I couldn\'t decide.', hint:'1 слово', answer:['such'], explain:'Незлічуване → **such**.' },
+          { type:'gap', q:'He was ___ angry that he couldn\'t think properly. (без so that)', hint:'1 слово', answer:['so'], explain:'**so angry that**.' }
+        ]
+      },
+      {
+        title: 'Як дістатися',
+        intro: 'Слова: best way, 20-minute, get off, walk down, on the corner, opposite.',
+        items: [
+          { type:'gap', q:'The ___ to get to the city centre is to take the bus.', hint:'2 слова', answer:['best way','easiest way','fastest way'], explain:'**The best way to get to …**' },
+          { type:'gap', q:'It\'s a ___ journey and it costs €12.', hint:'число-слово', answer:['20-minute'], explain:'**a 20-minute journey** (без s).' },
+          { type:'gap', q:'___ at Plaça de Catalunya.', hint:'2 слова', answer:['Get off','get off'], explain:'**Get off** — вийти.' },
+          { type:'gap', q:'___ Passeig de Gràcia and take the first right.', hint:'2 слова', answer:['Walk down','walk down'], explain:'**Walk down**.' },
+          { type:'gap', q:'The café is ___ of Carrer de Casp and Carrer de Bruc.', hint:'3 слова', answer:['on the corner'], explain:'**on the corner of**.' },
+          { type:'gap', q:'It\'s just ___ the taxi rank.', hint:'навпроти', answer:['opposite'], explain:'**opposite**.' }
+        ]
+      }
+    ],
+    speaking: {
+      intro: 'Розкажи уголос про свій улюблений район. Вживай so / such і слова з уроку.',
+      questions: [
+        'What is your favourite part of your city? Why do you like it?',
+        'Where would you recommend a tourist to go first? Why?',
+        'Which area is best for going out with friends?',
+        'Is there a run-down area in your city? What is it like?',
+        'Describe a neighbourhood you visited in another city.',
+        'Explain how to get from the station to your favourite café.'
+      ],
+      phrases: [
+        'It\'s such a … place.',
+        'It\'s so … that …',
+        'It\'s famous for its …',
+        'It has a great sense of community.',
+        'The easiest way to get there is to …',
+        'It\'s on the corner of … / just opposite …'
+      ]
+    }
+  },
+  {
+    level: 'B1+',
+    lesson: '6B',
+    title: "B1+ · 6B Great journeys",
+    rules: [
+      {
+        title: 'be used to — вже звик (стан)',
+        text: '**be used to + іменник / -ing**: це для тебе звичне.',
+        examples: [
+          '*I\'m a pilot, so I**\'m used to flying**.*',
+          '*We live in Spain, so we**\'re used to** the heat.*',
+          '*I**\'m not used to working** at weekends.*'
+        ]
+      },
+      {
+        title: 'get used to — звикати (процес)',
+        text: '**get used to + іменник / -ing**: поступово стає звичним.',
+        examples: [
+          '*At first I didn\'t like the food, but I soon **got used to it**.*',
+          '*He **got used to walking** 40 km a day.*',
+          '*I don\'t think I\'ll ever **get used to** their accent.*'
+        ]
+      },
+      {
+        title: 'Не плутай з used to + інфінітив',
+        text: '**used to do** — колишня звичка (зараз уже ні). Після be/get used to — **ніколи не інфінітив**.',
+        examples: [
+          '*We **used to live** on a boat. Now we live in a house.*',
+          '❌ *I\'m used to fly.* → ✅ *I\'m used to fly**ing**.*',
+          'Вимова: **used to** — /juːstə/ (s, не z).'
+        ]
+      },
+      {
+        title: 'Ідіоми',
+        text: 'Зі статей про подорожі.',
+        examples: [
+          '**set your mind on (doing) sth** — твердо вирішити: *He had set his mind on making the trip.*',
+          '**out of your comfort zone** — поза зоною комфорту: *Sailors need to operate out of their comfort zone.*'
+        ]
+      }
+    ],
+    sections: [
+      {
+        title: 'Лексика: труднощі',
+        intro: 'Обери слово.',
+        items: [
+          { type:'choice', q:'These journeys are ___ — full of sleepless nights and poor food.', options:['tough','rewarding','familiar'], answer:0, explain:'**tough** — важкі.' },
+          { type:'choice', q:'Why do people ___ injury or worse?', options:['risk','face to','escape'], answer:0, explain:'**risk injury**.' },
+          { type:'choice', q:'Long journeys are ___: you don\'t know what will happen next.', options:['unpredictable','unfamiliar','challenging'], answer:0, explain:'**unpredictable**.' },
+          { type:'choice', q:'When we face ___ things — new languages, people, customs — we learn about ourselves.', options:['unfamiliar','unpredictable','safe'], answer:0, explain:'**unfamiliar** — незнайомі.' },
+          { type:'choice', q:'Is this why people travel: to ___ the boredom of life at home?', options:['escape','risk','face'], answer:0, explain:'**escape** — втекти.' },
+          { type:'choice', q:'The journey is more important than the ___.', options:['destination','discomfort','safety'], answer:0, explain:'**destination**.' },
+          { type:'choice', q:'Travelling isn\'t always easy, but it\'s so ___.', options:['rewarding','tough','unfamiliar'], answer:0, explain:'**rewarding** — вартий того.' },
+          { type:'choice', q:'The opposite of "danger" is ___.', options:['safety','discomfort','injury'], answer:0, explain:'**safety**.' }
+        ]
+      },
+      {
+        title: 'Граматика: be чи get used to?',
+        intro: 'Обери правильний варіант.',
+        items: [
+          { type:'choice', q:'I lived on a boat for years. It was hard to ___ used to staying in a house.', options:['get','be'], answer:0, explain:'Процес → **get used to**.' },
+          { type:'choice', q:'The climbers aren\'t ready. They\'re still ___ to the altitude.', options:['getting used','used'], answer:0, explain:'Ще звикають → **getting used to**.' },
+          { type:'choice', q:'After so much time in the desert, I ___ used to silence.', options:['\'m','get'], answer:0, explain:'Вже звик → **I\'m used to**.' },
+          { type:'choice', q:'It was tough. We ___ used to living in such a cold climate.', options:['weren\'t','don\'t get'], answer:0, explain:'**weren\'t used to**.' },
+          { type:'choice', q:'The food is very different, but the children will ___ used to it.', options:['get','be'], answer:0, explain:'Майбутній процес → **get used to**.' },
+          { type:'choice', q:'I\'m not worried about being alone. I ___ to being alone.', options:['\'m used','used'], answer:0, explain:'**I\'m used to being**.' },
+          { type:'choice', q:'She had to ___ used to driving on the left.', options:['get','be'], answer:0, explain:'**get used to**.' },
+          { type:'choice', q:'When I was younger, I ___ hike every day.', options:['used to','was used to'], answer:0, explain:'Колишня звичка + інфінітив → **used to hike**.' },
+          { type:'choice', q:'Living in a village was hard, but eventually he ___ used to it.', options:['got','wasn\'t'], answer:0, explain:'**got used to it**.' }
+        ]
+      },
+      {
+        title: 'Граматика: впиши слово',
+        intro: 'Одне слово в кожен пропуск.',
+        items: [
+          { type:'gap', q:'When I was a child, my parents used ___ take me on long car rides.', hint:'1 слово', answer:['to'], explain:'**used to take**.' },
+          { type:'gap', q:'I got used to ___ in small spaces for hours.', hint:'sit', answer:['sitting'], explain:'**get used to + -ing**.' },
+          { type:'gap', q:'Travelling alone was hard at first, but I soon ___ used to it.', hint:'1 слово', answer:['got'], explain:'**got used to it**.' },
+          { type:'gap', q:'Another thing I had to get ___ to was not speaking the language.', hint:'1 слово', answer:['used'], explain:'**get used to**.' },
+          { type:'gap', q:'I ___ used to having difficulties communicating, and it felt strange.', hint:'wasn\'t', answer:['wasn\'t'], explain:'**wasn\'t used to**.' },
+          { type:'gap', q:'You\'ll be OK! You\'ll get used ___ it!', hint:'1 слово', answer:['to'], explain:'**get used to it**.' }
+        ]
+      },
+      {
+        title: 'Подорожі: тексти й ідіоми',
+        intro: 'Обери правильний варіант.',
+        items: [
+          { type:'choice', q:'Local people warned him, but he had set his ___ on making the trip.', options:['mind','heart','head'], answer:0, explain:'**set his mind on**.' },
+          { type:'choice', q:'He always tried to find experiences that were out of his comfort ___.', options:['zone','area','place'], answer:0, explain:'**out of his comfort zone**.' },
+          { type:'choice', q:'After sixteen months, he was used to ___ on strangers.', options:['relying','rely','relied'], answer:0, explain:'**be used to + -ing**.' },
+          { type:'choice', q:'Her ocean ___ with her husband lasted six years.', options:['voyage','destination','trip to'], answer:0, explain:'**voyage** — морська подорож.' },
+          { type:'choice', q:'Her message was clear: nature is in ___.', options:['charge','control of','power'], answer:0, explain:'**be in charge**.' }
+        ]
+      }
+    ],
+    speaking: {
+      intro: 'Розкажи уголос про складний досвід. Вживай be/get used to і слова з уроку.',
+      questions: [
+        'Have you ever made a long or difficult journey? What was challenging?',
+        'What is the best thing about travelling? What is the worst?',
+        'Which journey sounds more challenging: walking across Asia or sailing across an ocean?',
+        'When you started school or a new job, what did you have to get used to?',
+        'What are you completely used to now that was difficult at first?',
+        'Do you like going out of your comfort zone? Give an example.',
+        'Is there a special journey you have set your mind on?'
+      ],
+      phrases: [
+        'When I …, I had to get used to …',
+        'After a while, I got used to …',
+        'I\'m now completely used to …',
+        'I\'m still not used to …',
+        'It was tough, but really rewarding.',
+        'It took me out of my comfort zone.'
+      ]
+    }
+  },
+  {
+    level: 'B1+',
+    lesson: '6C',
+    title: "B1+ · 6C City transport",
+    rules: [
+      {
+        title: 'Попросити повторити',
+        text: '**just** робить прохання ввічливішим (у швидкому мовленні звучить /dʒəs/).',
+        examples: [
+          '*Can you **just say that last bit again**, please?*',
+          '*Could you **just go through those options** again, please?*',
+          '*I **didn\'t catch** what you said about the price.*',
+          '*Can you **just repeat the bit about** the tickets?*'
+        ]
+      },
+      {
+        title: 'Перевірити, чи правильно зрозумів',
+        text: 'Після цих фраз — твій переказ.',
+        examples: [
+          '*So **you\'re saying** … / So **what you mean is** …*',
+          '***In other words**, we have to bring our own food.*',
+          '***If I\'ve got this right**, … / So **have I got this right**?*',
+          '*So **let me just check** … / **If I\'ve understood correctly**, …*',
+          '*I **don\'t get** what you\'re saying.*'
+        ]
+      },
+      {
+        title: 'Міський транспорт',
+        text: 'Корисні словосполучення.',
+        examples: [
+          '**rush hour, traffic jam, cycle lanes, speed limit**',
+          '**book in advance, a small fee, unlimited travel, an additional charge**',
+          '**public transport, car-sharing, bike-hire scheme**'
+        ]
+      }
+    ],
+    sections: [
+      {
+        title: 'Лексика: транспорт',
+        intro: 'Впиши слово. Слова: rush hour, cycle lanes, fee, speed limit, unlimited, advance.',
+        items: [
+          { type:'gap', q:'I try to avoid travelling during ___ when there is so much traffic.', hint:'2 слова', answer:['rush hour'], explain:'**rush hour**.' },
+          { type:'gap', q:'I only cycle in the city if there are plenty of ___.', hint:'2 слова', answer:['cycle lanes'], explain:'**cycle lanes**.' },
+          { type:'gap', q:'For a small ___, the ticket can be sent to your home.', hint:'1 слово', answer:['fee'], explain:'**a small fee**.' },
+          { type:'gap', q:'It\'s important to keep the ___ low in the city to avoid accidents.', hint:'2 слова', answer:['speed limit'], explain:'**speed limit**.' },
+          { type:'gap', q:'My travel pass gives me ___ travel around the city.', hint:'1 слово', answer:['unlimited'], explain:'**unlimited travel**.' },
+          { type:'gap', q:'Taxis are expensive, so I always book in ___.', hint:'1 слово', answer:['advance'], explain:'**book in advance**.' }
+        ]
+      },
+      {
+        title: 'Лексика: обери слово',
+        intro: 'City transport.',
+        items: [
+          { type:'choice', q:'Bike-sharing helps cities ___ the amount of traffic.', options:['reduce','abandon','respect'], answer:0, explain:'**reduce**.' },
+          { type:'choice', q:'If you return the bike late, you pay an ___ charge.', options:['additional','unlimited','small'], answer:0, explain:'**additional charge**.' },
+          { type:'choice', q:'You might find yourself sitting in a traffic ___.', options:['jam','queue','hour'], answer:0, explain:'**traffic jam**.' },
+          { type:'choice', q:'E-scooters are more ___ than buses.', options:['convenient','comfortable to','abandoned'], answer:0, explain:'**convenient**.' },
+          { type:'choice', q:'Lisbon\'s tuk-tuks are electric and pollution-___.', options:['free','less','zero'], answer:0, explain:'**pollution-free**.' }
+        ]
+      },
+      {
+        title: 'Фрази: обери правильну форму',
+        intro: 'Asking for and confirming information.',
+        items: [
+          { type:'choice', q:'Could you just ___ that last bit again, please?', options:['say','to say','saying'], answer:0, explain:'**Could you just say …**' },
+          { type:'choice', q:'So, have I ___ this right?', options:['got','get','getting'], answer:0, explain:'**Have I got this right?**' },
+          { type:'choice', q:'Could you just ___ through those options again?', options:['go','get','going'], answer:0, explain:'**go through**.' },
+          { type:'choice', q:'Can you just ___ the bit about the prices?', options:['repeat','to repeat','repeating'], answer:0, explain:'**repeat**.' },
+          { type:'choice', q:'If I\'ve understood ___, we\'re too late.', options:['correctly','correct','correcting'], answer:0, explain:'**correctly**.' },
+          { type:'choice', q:'So what you ___ is we have to buy tickets over there.', options:['mean','meaning','to mean'], answer:0, explain:'**what you mean is**.' },
+          { type:'choice', q:'So let me just ___ that I\'ve understood.', options:['check','checking','to check'], answer:0, explain:'**let me just check**.' },
+          { type:'choice', q:'So you\'re ___ that the tour is fully booked.', options:['saying','say','telling'], answer:0, explain:'**you\'re saying**.' }
+        ]
+      },
+      {
+        title: 'Виправ помилку',
+        intro: 'Впиши правильне слово.',
+        items: [
+          { type:'gap', q:'Sorry, could you just ___ through those options again? (не to go)', hint:'1 слово', answer:['go'], explain:'Після could — без to.' },
+          { type:'gap', q:'So let me just ___. We need to leave by 9.30. (не checking)', hint:'1 слово', answer:['check'], explain:'**let me check**.' },
+          { type:'gap', q:'Can you just ___ that last bit again? (не Can just you say)', hint:'1 слово', answer:['say'], explain:'**Can you just say …**' },
+          { type:'gap', q:'I don\'t ___ what you\'re saying about the speed. (не got)', hint:'1 слово', answer:['get'], explain:'**I don\'t get …**' },
+          { type:'gap', q:'I didn\'t ___ what you said about the payment. (не to catch)', hint:'1 слово', answer:['catch'], explain:'**I didn\'t catch …**' },
+          { type:'gap', q:'So, in other ___, we need to return the car with a full tank. (не word)', hint:'1 слово', answer:['words'], explain:'**In other words**.' }
+        ]
+      }
+    ],
+    speaking: {
+      intro: 'Уяви, що ти турист і питаєш про екскурсію або транспорт. Перепитуй і уточнюй. Відповідай уголос.',
+      questions: [
+        'What is the best way to travel around your city? Why?',
+        'Have you ever used an e-scooter, a bike-share or a tuk-tuk?',
+        'What problems are there with transport in your city?',
+        'Do you avoid rush hour? How?',
+        'Recommend a tour or a trip in a city you know.',
+        'Should cities have more cycle lanes? Why?'
+      ],
+      phrases: [
+        'Could you just go through those options again?',
+        'Sorry, can you say that last bit again?',
+        'I didn\'t catch what you said about …',
+        'So let me just check …',
+        'Have I got this right?',
+        'In other words, …'
+      ]
+    }
+  },
+  {
+    level: 'B1+',
+    lesson: '6D',
+    title: "B1+ · 6D A city of tomorrow",
+    rules: [
+      {
+        title: 'Чим відоме місце',
+        text: 'Key phrases з уроку.',
+        examples: [
+          '*Oviedo **is famous for its** architecture.*',
+          '*It\'s **well-known for its** cider.*',
+          '*The cathedral **is world-famous**.*',
+          '***One of the best-known** dishes **is** fabada.*',
+          '***Another speciality of the region is** …*',
+          '***When it comes to** language, the region even has its own.*',
+          '***So, for example, let\'s take** …*',
+          '***These traditions have stayed the same** for centuries.*'
+        ]
+      },
+      {
+        title: 'Головна думка + приклад',
+        text: 'У тексті спочатку **головна думка**, потім **приклад**: *For example, … / For instance, … / One example is … / Another is …*',
+        examples: [
+          '*The innovators include a lot of expats. **For example**, there are people from Denmark and Ghana.*',
+          '*The city focuses on technology. **For instance**, India\'s two biggest IT companies are based there.*'
+        ]
+      }
+    ],
+    sections: [
+      {
+        title: 'Лексика з відео',
+        intro: 'Слова: metropolis, expats, addictive, innovators, pace.',
+        items: [
+          { type:'gap', q:'It\'s become a teeming ___ of over 12 million.', hint:'1 слово', answer:['metropolis'], explain:'**metropolis** — мегаполіс.' },
+          { type:'gap', q:'Among Shenzhen\'s population are a growing number of ___.', hint:'іноземці', answer:['expats'], explain:'**expats**.' },
+          { type:'gap', q:'It\'s just the speed of change here. It\'s actually ___.', hint:'затягує', answer:['addictive'], explain:'**addictive**.' },
+          { type:'gap', q:'___ from all over come here with their ideas.', hint:'1 слово', answer:['Innovators','innovators'], explain:'**innovators**.' },
+          { type:'gap', q:'The ___ of change here is undeniable.', hint:'темп', answer:['pace'], explain:'**pace**.' }
+        ]
+      },
+      {
+        title: 'Лексика: обери слово',
+        intro: 'A city of tomorrow.',
+        items: [
+          { type:'choice', q:'Until the 1970s, Shenzhen had just 30,000 ___.', options:['inhabitants','expats','innovators'], answer:0, explain:'**inhabitants** — мешканці.' },
+          { type:'choice', q:'China is ___ both itself and the world.', options:['transforming','transporting','translating'], answer:0, explain:'**transform**.' },
+          { type:'choice', q:'The company is ___ in Bengaluru.', options:['based','placed','founded on'], answer:0, explain:'**based in**.' },
+          { type:'choice', q:'It invites ___ businesses to develop new technology.', options:['start-up','start-off','starting'], answer:0, explain:'**start-up**.' },
+          { type:'choice', q:'The company has a ___: "Build today to create tomorrow."', options:['motto','title','slogan to'], answer:0, explain:'**motto** — девіз.' }
+        ]
+      },
+      {
+        title: 'Key phrases',
+        intro: 'Впиши пропущене слово.',
+        items: [
+          { type:'gap', q:'Oviedo is famous ___ its architecture.', hint:'1 слово', answer:['for'], explain:'**famous for**.' },
+          { type:'gap', q:'It\'s well-___ for its cider.', hint:'1 слово', answer:['known'], explain:'**well-known for**.' },
+          { type:'gap', q:'One of the best-known dishes ___ fabada.', hint:'1 слово', answer:['is'], explain:'**One of … is …**' },
+          { type:'gap', q:'Another ___ of the region is cheese.', hint:'фірмова страва', answer:['speciality'], explain:'**speciality**.' },
+          { type:'gap', q:'When it ___ to language, the region even has its own.', hint:'1 слово', answer:['comes'], explain:'**When it comes to …**' },
+          { type:'gap', q:'For ___, India\'s two biggest IT companies are based there.', hint:'наприклад', answer:['instance','example'], explain:'**For instance / For example**.' }
+        ]
+      }
+    ],
+    speaking: {
+      intro: 'Розкажи уголос про місто, яке чимось відоме. Потім придумай бізнес-ідею для цього міста.',
+      questions: [
+        'What might be interesting about living in Shenzhen? What might you dislike?',
+        'How has the place where you grew up changed in your lifetime?',
+        'What is your city or region famous for (food, architecture, traditions)?',
+        'Which city in your country is a "city of tomorrow"? Why?',
+        'Think of a business idea for your city. What would the company do and why there?',
+        'What would your company motto be?'
+      ],
+      phrases: [
+        '… is famous for its …',
+        'It\'s well-known for its …',
+        'One of the best-known … is …',
+        'Another speciality of the region is …',
+        'When it comes to …',
+        'For example, … / For instance, …'
+      ]
+    }
   }
 );

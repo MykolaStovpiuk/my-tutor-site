@@ -415,5 +415,317 @@ WORD_SETS.push(
         ]
       }
     ]
+  },
+  {
+    level: 'B1+',
+    lesson: '5A',
+    title: "B1+ · 5A The customer is always right?",
+    parts: [
+      {
+        title: 'Риси характеру (personality adjectives 2)',
+        words: [
+          { en: 'aggressive', ua: 'агресивний', example: 'I tend to lose my temper and argue. I\'m quite aggressive.' },
+          { en: 'calm', ua: 'спокійний', example: 'I never get angry. I always stay calm.' },
+          { en: 'confident', ua: 'впевнений у собі', example: 'I don\'t think I can do it well. I\'m not very confident.' },
+          { en: 'direct', ua: 'прямий, відвертий', example: 'I always speak my mind. I\'m very direct.' },
+          { en: 'patient', ua: 'терплячий', example: 'I don\'t mind waiting. I think I\'m patient.' },
+          { en: 'pleasant', ua: 'приємний, привітний', example: 'I\'m always polite and smile a lot. I try to be pleasant.' },
+          { en: 'sensible', ua: 'розсудливий', example: 'I never complain about things that can\'t be changed. I\'m sensible.' },
+          { en: 'shy', ua: 'сором\'язливий', example: 'I get nervous speaking to strangers. I\'m rather shy.' },
+          { en: 'firm', ua: 'твердий, рішучий', example: 'It\'s good to be firm, but polite.' },
+          { en: 'reasonable', ua: 'розважливий, адекватний', example: 'I was reasonable and patient with your staff.' }
+        ]
+      },
+      {
+        title: 'Скарги (complaining)',
+        words: [
+          { en: 'complain', ua: 'скаржитися', example: 'Do you ever complain about products or services?' },
+          { en: 'make a complaint', ua: 'подати скаргу', example: 'I\'m phoning to make a complaint about my order.' },
+          { en: 'lose my temper', ua: 'втратити самовладання', example: 'I try not to lose my temper.' },
+          { en: 'keep my cool', ua: 'зберігати спокій', example: 'I never get angry and I always keep my cool.' },
+          { en: 'speak my mind', ua: 'говорити, що думаю', example: 'I don\'t waste time and I always speak my mind.' },
+          { en: 'treat them with respect', ua: 'ставитися з повагою', example: 'I treat them with respect. It may not be their fault.' },
+          { en: 'receipt', ua: 'чек', example: 'We will need the receipt to check the date.' },
+          { en: 'refund', ua: 'повернення грошей', example: 'A refund for one night would be fair.' },
+          { en: 'compensation', ua: 'компенсація', example: 'I would like some compensation for my unpleasant experience.' },
+          { en: 'unacceptable', ua: 'неприйнятний', example: 'My experience was completely unacceptable.' },
+          { en: 'It\'s not good enough', ua: 'так не годиться', example: 'Look, I know it\'s not your fault, but it\'s not good enough.' },
+          { en: 'in order to', ua: 'для того, щоб', example: 'What do I have to do in order to get some help?' },
+          { en: 'so as not to', ua: 'щоб не', example: 'I can hold on so as not to waste time.' },
+          { en: 'so that', ua: 'щоб (з підметом)', example: 'I\'ll take the flight number so that I can check what happened.' }
+        ]
+      }
+    ]
+  },
+  {
+    level: 'B1+',
+    lesson: '5B',
+    title: "B1+ · 5B Too good to be true",
+    parts: [
+      {
+        title: 'Реклама і покупки (advertising)',
+        words: [
+          { en: 'bargain hunter', ua: 'мисливець за знижками', example: 'I\'m a bargain hunter — I always look for low prices.' },
+          { en: 'a good deal', ua: 'вигідна покупка, угода', example: 'It still feels like a good deal.' },
+          { en: 'influence', ua: 'впливати', example: 'TV advertisements don\'t influence me.' },
+          { en: 'brand loyalty', ua: 'відданість бренду', example: 'For you brand loyalty is stronger than marketing.' },
+          { en: 'worth', ua: 'вартий', example: 'It\'s not worth buying cheap products.' },
+          { en: 'limited availability', ua: 'обмежена кількість', example: 'Look, it says "limited availability"!' },
+          { en: 'consumer', ua: 'споживач', example: 'A smart consumer finds out about a product first.' },
+          { en: 'make a purchase', ua: 'здійснити покупку', example: 'Find out about a product before you make a purchase.' },
+          { en: 'quality', ua: 'якість', example: 'Good quality usually costs more.' },
+          { en: 'on offer', ua: 'за акцією, зі знижкою', example: 'I love it when something is on offer.' },
+          { en: 'bargain', ua: 'вигідна покупка', example: 'Everybody loves a bargain!' },
+          { en: 'You get what you pay for', ua: 'яка ціна — така якість', example: 'Cheap shoes break quickly. You get what you pay for.' }
+        ]
+      },
+      {
+        title: 'Гроші та маркетинг (money)',
+        words: [
+          { en: 'hidden fee', ua: 'прихований платіж', example: 'The hidden fee is one of the most annoying tricks.' },
+          { en: 'extra charges', ua: 'додаткові платежі', example: 'There are more and more extra charges.' },
+          { en: 'make a profit', ua: 'отримувати прибуток', example: 'They have to make a profit, of course.' },
+          { en: 'discount', ua: 'знижка', example: 'There\'s a 50% discount for the second person.' },
+          { en: 'value', ua: 'цінувати', example: 'People value things more when they are rare.' },
+          { en: 'convince', ua: 'переконувати', example: 'Someone is always trying to convince you to buy something.' },
+          { en: 'miss your chance', ua: 'втратити шанс', example: 'Book now or you\'ll miss your chance!' },
+          { en: 'more and more', ua: 'все більше й більше', example: 'TV ads are becoming more and more like mini films.' },
+          { en: 'than ever', ua: 'ніж будь-коли', example: 'Consumers are more aware than ever of these tricks.' },
+          { en: 'by far', ua: 'набагато, значно', example: 'This is by far the best offer.' },
+          { en: 'slightly', ua: 'трохи', example: 'The large is only slightly more expensive than the medium.' },
+          { en: 'tag line', ua: 'рекламний слоган', example: 'Which tag line do you like best?' }
+        ]
+      }
+    ]
+  },
+  {
+    level: 'B1+',
+    lesson: '5C',
+    title: "B1+ · 5C Which should I buy?",
+    parts: [
+      {
+        title: 'Опис товарів (describing products)',
+        words: [
+          { en: 'decent', ua: 'пристойний, достатньо хороший', example: 'It\'s a decent electric bike for commuting.' },
+          { en: 'good enough', ua: 'достатньо хороший', example: 'Excellent value, good enough for me!' },
+          { en: 'superb', ua: 'чудовий', example: 'For £1,899 it\'s superb value.' },
+          { en: 'excellent', ua: 'відмінний', example: 'The Dorith is a really excellent choice.' },
+          { en: 'suitable', ua: 'придатний, відповідний', example: 'It is especially suitable for getting around the city.' },
+          { en: 'reasonable', ua: 'помірний (про ціну)', example: 'For the reasonable price of £1,400, it\'s not bad.' },
+          { en: 'solid', ua: 'міцний', example: 'The bike is solid and won\'t break easily.' },
+          { en: 'stable', ua: 'стійкий', example: 'The bike feels very stable.' },
+          { en: 'nothing special', ua: 'нічого особливого', example: 'The ride was nothing special.' },
+          { en: 'not a bad buy', ua: 'непогана покупка', example: 'I think it\'s not a bad buy at all!' },
+          { en: 'a pleasant surprise', ua: 'приємний сюрприз', example: 'Going off-road with it was a pleasant surprise.' },
+          { en: 'all-rounder', ua: 'універсальна річ', example: 'It\'s a good all-rounder, very practical.' },
+          { en: 'impressive', ua: 'вражаючий', example: 'The battery range of 80 km is impressive.' }
+        ]
+      },
+      {
+        title: 'Як підсумувати інформацію',
+        words: [
+          { en: 'From what', ua: 'з того, що (хтось каже)', example: 'From what he says, it depends on what you want.' },
+          { en: 'According to', ua: 'згідно з, за словами', example: 'According to Sam, it\'s quite heavy.' },
+          { en: 'Long story short', ua: 'коротше кажучи', example: 'Long story short, it\'s a better bike.' },
+          { en: 'It\'s a question of', ua: 'питання в тому', example: 'So it\'s a question of how much I want to pay.' },
+          { en: 'All in all', ua: 'загалом', example: 'All in all, reviewers were happy with their bikes.' },
+          { en: 'It all comes down to', ua: 'усе зводиться до', example: 'It all comes down to the price.' },
+          { en: 'Just because', ua: 'лише тому, що', example: 'Just because something\'s cheaper, it doesn\'t mean it\'s worse.' },
+          { en: 'taking everything into account', ua: 'з урахуванням усього', example: 'Yes, taking everything into account, I think the Wells Rider is good enough.' },
+          { en: 'The only thing is', ua: 'єдине, що', example: 'The only thing is that it isn\'t waterproof.' },
+          { en: 'In the end', ua: 'зрештою', example: 'In the end, I decided not to buy a new phone.' }
+        ]
+      }
+    ]
+  },
+  {
+    level: 'B1+',
+    lesson: '5D',
+    title: "B1+ · 5D I do it myself",
+    parts: [
+      {
+        title: 'Домашні справи і послуги',
+        words: [
+          { en: 'cut the grass', ua: 'косити траву', example: 'My dad always cuts the grass himself. I need to cut the grass.' },
+          { en: 'do the cleaning', ua: 'прибирати', example: 'I do the cleaning on Saturdays.' },
+          { en: 'fix things', ua: 'ремонтувати речі', example: 'I like to fix things myself.' },
+          { en: 'walk the dog', ua: 'вигулювати собаку', example: 'I walk the dog every morning.' },
+          { en: 'mechanic', ua: 'механік', example: 'I get a mechanic to check my car every year.' },
+          { en: 'renovate', ua: 'ремонтувати (будинок)', example: 'We want to renovate and decorate the house.' },
+          { en: 'decorate', ua: 'прикрашати, оздоблювати', example: 'Let\'s decorate the room ourselves.' },
+          { en: 'it\'s worth the money', ua: 'воно варте грошей', example: 'He does the best job, so it\'s worth the money.' },
+          { en: 'save money', ua: 'заощаджувати', example: 'I do it myself because I can save money.' },
+          { en: 'professionally', ua: 'професійно', example: 'I always get my hair cut professionally.' }
+        ]
+      },
+      {
+        title: 'Каузатив і зворотні займенники',
+        words: [
+          { en: 'have my car cleaned', ua: 'віддати машину на мийку', example: 'I always have my car cleaned.' },
+          { en: 'get my hair cut', ua: 'підстригтися (у перукаря)', example: 'I get my hair cut every six weeks.' },
+          { en: 'get my nails done', ua: 'зробити манікюр', example: 'I get my nails done once a month.' },
+          { en: 'get my food delivered', ua: 'замовляти доставку їжі', example: 'I\'m busy, so I get my food delivered.' },
+          { en: 'get someone to', ua: 'попросити когось (зробити)', example: 'I\'d get someone to cut my hair rather than do it myself.' },
+          { en: 'myself', ua: 'сам (я)', example: 'I actually always cut my hair myself.' },
+          { en: 'ourselves', ua: 'самі (ми)', example: 'We should do it ourselves.' },
+          { en: 'themselves', ua: 'самі (вони)', example: 'They painted the house themselves.' },
+          { en: 'Does anyone have any other ideas', ua: 'Чи є в когось інші ідеї', example: 'OK. Does anyone have any other ideas?' },
+          { en: 'action points', ua: 'план дій (хто що робить)', example: 'Write the action points after the meeting.' }
+        ]
+      }
+    ]
+  },
+  {
+    level: 'B1+',
+    lesson: '6A',
+    title: "B1+ · 6A In the city",
+    parts: [
+      {
+        title: 'Райони міста (areas of a city)',
+        words: [
+          { en: 'historic buildings', ua: 'історичні будівлі', example: 'The old town is full of historic buildings.' },
+          { en: 'impressive architecture', ua: 'вражаюча архітектура', example: 'People come here for the impressive architecture.' },
+          { en: 'wealthy areas', ua: 'заможні райони', example: 'Away from the wealthy areas, you can find street art.' },
+          { en: 'colourful murals', ua: 'яскраві настінні розписи', example: 'The walls are covered in colourful murals.' },
+          { en: 'high-rise buildings', ua: 'висотки', example: 'I want to get away from the high-rise buildings.' },
+          { en: 'tree-lined avenues', ua: 'алеї, обсаджені деревами', example: 'We walked through tree-lined avenues.' },
+          { en: 'relaxed atmosphere', ua: 'невимушена атмосфера', example: 'The old square has a relaxed atmosphere.' },
+          { en: 'run-down', ua: 'занедбаний', example: 'Have a coffee in a more run-down part of the city.' },
+          { en: 'street market', ua: 'вуличний ринок', example: 'A great neighbourhood might have a busy street market.' },
+          { en: 'ideal spot', ua: 'ідеальне місце', example: 'It\'s an ideal spot for some shopping.' },
+          { en: 'sense of community', ua: 'відчуття спільноти', example: 'It has such a great sense of community.' },
+          { en: 'lively nightlife', ua: 'жваве нічне життя', example: 'Barranco has lively nightlife, too.' },
+          { en: 'tourist spot', ua: 'туристичне місце', example: 'The area has become a popular tourist spot.' },
+          { en: 'neighbourhood', ua: 'район, околиця', example: 'What makes a neighbourhood great?' }
+        ]
+      },
+      {
+        title: 'so / such і як пояснити дорогу',
+        words: [
+          { en: 'so', ua: 'такий, так (+ прикметник)', example: 'It\'s so peaceful that you forget you\'re in the city.' },
+          { en: 'such a', ua: 'такий (+ іменник)', example: 'It has such a friendly, welcoming atmosphere.' },
+          { en: 'so much', ua: 'так багато (незлічуване)', example: 'There\'s so much to do in Yarraville.' },
+          { en: 'so many', ua: 'так багато (злічуване)', example: 'There are so many diverse neighbourhoods in Toronto.' },
+          { en: 'get off', ua: 'вийти (з транспорту)', example: 'Get off at Passeig de Gràcia.' },
+          { en: 'platform', ua: 'платформа', example: 'Take a train from the same platform.' },
+          { en: 'on the corner of', ua: 'на розі', example: 'The café is on the corner of Carrer de Casp and Carrer de Bruc.' },
+          { en: 'opposite', ua: 'навпроти', example: 'It\'s just opposite the taxi rank.' },
+          { en: 'walk down', ua: 'пройти вздовж (вулиці)', example: 'Walk down Passeig de Gràcia and take the first right.' },
+          { en: 'the easiest way to get', ua: 'найпростіший спосіб дістатися', example: 'The easiest way to get there is to take the train.' }
+        ]
+      }
+    ]
+  },
+  {
+    level: 'B1+',
+    lesson: '6B',
+    title: "B1+ · 6B Great journeys",
+    parts: [
+      {
+        title: 'Труднощі (challenges)',
+        words: [
+          { en: 'tough', ua: 'важкий, суворий', example: 'These journeys are tough.' },
+          { en: 'challenging', ua: 'складний, що кидає виклик', example: 'Sailing across an ocean is extremely challenging.' },
+          { en: 'face', ua: 'стикатися з', example: 'Why do people face the difficulties?' },
+          { en: 'discomfort', ua: 'незручність, дискомфорт', example: 'Why do people accept the discomfort?' },
+          { en: 'risk', ua: 'ризикувати', example: 'Why risk injury or worse?' },
+          { en: 'injury', ua: 'травма', example: 'He had a bad knee injury after the climb.' },
+          { en: 'unpredictable', ua: 'непередбачуваний', example: 'Long journeys are unpredictable.' },
+          { en: 'unfamiliar', ua: 'незнайомий', example: 'We learn about ourselves when we face unfamiliar things.' },
+          { en: 'escape', ua: 'втекти від', example: 'Some people travel to escape the boredom of life at home.' },
+          { en: 'safety', ua: 'безпека', example: 'Is it easier to stay in the safety of home?' },
+          { en: 'destination', ua: 'місце призначення', example: 'The journey is more important than the destination.' },
+          { en: 'rewarding', ua: 'що приносить задоволення, вартий того', example: 'Travelling isn\'t easy, but it\'s always rewarding.' },
+          { en: 'hardships', ua: 'труднощі, поневіряння', example: 'He was prepared for the hardships of the journey.' }
+        ]
+      },
+      {
+        title: 'Ідіоми і be/get used to',
+        words: [
+          { en: 'set his mind on', ua: 'твердо вирішити (зробити)', example: 'He had set his mind on making his trip.' },
+          { en: 'out of my comfort zone', ua: 'поза зоною комфорту', example: 'I like experiences that take me out of my comfort zone.' },
+          { en: 'be used to', ua: 'звикти (стан)', example: 'I\'m a pilot, so I\'m used to flying. It\'s good to be used to hard work.' },
+          { en: 'get used to', ua: 'звикати (процес)', example: 'He got used to walking 40 km a day. You\'ll get used to it.' },
+          { en: 'rely on', ua: 'покладатися на', example: 'He was used to relying on strangers. You can rely on me.' },
+          { en: 'voyage', ua: 'морська подорож', example: 'Her ocean voyage lasted six years.' },
+          { en: 'break down', ua: 'зламатися (про двигун)', example: 'The engines often break down at sea.' },
+          { en: 'in charge', ua: '(be in charge) бути головним', example: 'Nature is in charge; she was just passing through.' }
+        ]
+      }
+    ]
+  },
+  {
+    level: 'B1+',
+    lesson: '6C',
+    title: "B1+ · 6C City transport",
+    parts: [
+      {
+        title: 'Міський транспорт (city transport)',
+        words: [
+          { en: 'public transport', ua: 'громадський транспорт', example: 'The best tourist cities have excellent public transport.' },
+          { en: 'car-sharing', ua: 'каршеринг', example: 'Car-sharing schemes are becoming popular.' },
+          { en: 'bike-hire scheme', ua: 'прокат велосипедів', example: 'The city has a bike-hire scheme.' },
+          { en: 'cycle lanes', ua: 'велодоріжки', example: 'I only cycle where there are plenty of cycle lanes.' },
+          { en: 'speed limit', ua: 'обмеження швидкості', example: 'Riders must respect the speed limit.' },
+          { en: 'book in advance', ua: 'бронювати заздалегідь', example: 'You don\'t need to book in advance.' },
+          { en: 'small fee', ua: 'невелика плата', example: 'For a small fee, the ticket can be sent to your home.' },
+          { en: 'unlimited travel', ua: 'необмежені поїздки', example: 'My travel pass gives me unlimited travel around the city.' },
+          { en: 'additional charge', ua: 'додаткова плата', example: 'If you\'re late, you pay an additional charge.' },
+          { en: 'rush hour', ua: 'година пік', example: 'Try to avoid rush hour.' },
+          { en: 'traffic jam', ua: 'затор', example: 'We sat in a traffic jam for an hour.' },
+          { en: 'fumes', ua: 'вихлопні гази', example: 'I hate breathing car fumes.' },
+          { en: 'reduce', ua: 'зменшувати', example: 'Bike-sharing helps reduce traffic.' },
+          { en: 'convenient', ua: 'зручний', example: 'E-scooters are more convenient than buses.' }
+        ]
+      },
+      {
+        title: 'Перепитати і уточнити',
+        words: [
+          { en: 'say that last bit again', ua: 'повторити останнє', example: 'Sorry, can you just say that last bit again?' },
+          { en: 'go through those options', ua: 'ще раз пройтися по варіантах', example: 'Could you just go through those options again, please?' },
+          { en: 'I didn\'t catch', ua: 'я не розчув', example: 'I didn\'t catch what you said about the price.' },
+          { en: 'let me just check', ua: 'дозвольте уточнити', example: 'So let me just check I\'ve got this right.' },
+          { en: 'In other words', ua: 'іншими словами', example: 'In other words, we see nearly everything.' },
+          { en: 'Have I got this right', ua: 'Я правильно зрозумів', example: 'Have I got this right? There isn\'t a guided tour.' },
+          { en: 'If I\'ve understood correctly', ua: 'якщо я правильно зрозумів', example: 'If I\'ve understood correctly, we\'re too late.' },
+          { en: 'So you\'re saying', ua: 'тобто ви кажете', example: 'So you\'re saying the tour is fully booked.' }
+        ]
+      }
+    ]
+  },
+  {
+    level: 'B1+',
+    lesson: '6D',
+    title: "B1+ · 6D A city of tomorrow",
+    parts: [
+      {
+        title: 'Місто майбутнього',
+        words: [
+          { en: 'metropolis', ua: 'мегаполіс', example: 'It\'s become a teeming metropolis of over 12 million.' },
+          { en: 'expats', ua: 'експати (іноземці, що живуть там)', example: 'There are a growing number of expats in Shenzhen.' },
+          { en: 'innovators', ua: 'інноватори', example: 'Innovators from all over come here with their ideas.' },
+          { en: 'pace', ua: 'темп', example: 'The pace of change here is undeniable.' },
+          { en: 'addictive', ua: 'що затягує', example: 'The speed of change here is actually addictive.' },
+          { en: 'inhabitants', ua: 'мешканці', example: 'Shenzhen once had just 30,000 inhabitants.' },
+          { en: 'transform', ua: 'перетворювати', example: 'China is transforming itself and the world.' },
+          { en: 'start-up', ua: 'стартап', example: 'It invites start-up businesses to its office.' },
+          { en: 'motto', ua: 'девіз', example: 'The company has a motto: Build today to create tomorrow.' },
+          { en: 'based in', ua: 'розташований у (про компанію)', example: 'The company is based in Bengaluru.' }
+        ]
+      },
+      {
+        title: 'Чим відоме місце',
+        words: [
+          { en: 'famous for', ua: 'відомий чим', example: 'Oviedo is famous for its architecture.' },
+          { en: 'well-known for', ua: 'відомий чим', example: 'The region is well-known for its cheese.' },
+          { en: 'world-famous', ua: 'всесвітньо відомий', example: 'The local cider is world-famous.' },
+          { en: 'One of the best-known', ua: 'один з найвідоміших', example: 'One of the best-known dishes is fabada.' },
+          { en: 'speciality', ua: 'фірмова страва, особливість', example: 'Another speciality of the region is cheese.' },
+          { en: 'When it comes to', ua: 'коли йдеться про', example: 'When it comes to language, the region even has its own.' },
+          { en: 'For instance', ua: 'наприклад', example: 'For instance, India\'s two biggest IT companies are based there.' },
+          { en: 'tradition', ua: 'традиція', example: 'These traditions have stayed the same for centuries.' }
+        ]
+      }
+    ]
   }
 );
