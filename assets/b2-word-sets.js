@@ -1,5 +1,5 @@
 /* ==================================================================
-   НАБОРИ СЛІВ — SPEAKOUT B2 (3rd edition), уроки 1A–4D
+   НАБОРИ СЛІВ — SPEAKOUT B2 (3rd edition), уроки 1A–6D
    Додаються до загального списку WORD_SETS (assets/word-sets.js).
    Уроки B2 1B і 3D лежать у assets/word-sets.js.
    Назва уроку в кабінеті: «B2 Lesson 2A» → знайдеться B2 2A.
@@ -463,6 +463,261 @@ WORD_SETS.push(
         { en: "resulting in", ua: "що призводить до", example: "More people study, resulting in higher ambitions." },
         { en: "As a result", ua: "в результаті", example: "As a result, many people rely on fast food." },
         { en: "Because of this", ua: "через це", example: "Because of this, health problems have increased." }
+      ]}
+    ]
+  },
+  {
+    level: "B2", lesson: "5A", title: "B2 · 5A First day!",
+    parts: [
+      { title: "Вирази часу (time expressions)", words: [
+        { en: "Up to that point", ua: "до того моменту", example: "Up to that point, everything had gone perfectly." },
+        { en: "for ages", ua: "дуже довго, цілу вічність", example: "I'd been trying to get a job there for ages." },
+        { en: "By the time", ua: "на той час, як", example: "By the time I arrived, the meeting had started." },
+        { en: "in no time", ua: "дуже швидко, вмить", example: "She learnt the system in no time." },
+        { en: "for a while", ua: "якийсь час", example: "I'd been working there for a while before I met the boss." },
+        { en: "just hours earlier", ua: "лише кількома годинами раніше", example: "Just hours earlier, I'd been so excited." }
+      ]},
+      { title: "Вирази з історій (first day at work)", words: [
+        { en: "wanted the earth to swallow me up", ua: "хотів(-ла) провалитися крізь землю", example: "I was so embarrassed — I wanted the earth to swallow me up." },
+        { en: "time to kill", ua: "вільний час (треба чимось зайняти)", example: "I had some time to kill before the meeting." },
+        { en: "curiosity get the better of me", ua: "цікавість узяла гору", example: "I let curiosity get the better of me and opened the door." },
+        { en: "take a peek", ua: "зазирнути, глянути одним оком", example: "I decided to take a peek inside the room." },
+        { en: "work the room", ua: "спілкуватися з усіма в залі, справляти враження", example: "At networking events you have to work the room." },
+        { en: "small talk", ua: "світська бесіда, балачки", example: "I'd been making small talk for hours." },
+        { en: "laughed it off", ua: "посміявся й не зважав (laugh off)", example: "My boss just laughed it off." },
+        { en: "colleague", ua: "колега", example: "My new colleague showed me around." },
+        { en: "embarrassed", ua: "збентежений, присоромлений", example: "I was really embarrassed when I didn't recognise her." },
+        { en: "get locked out", ua: "опинитися зачиненим зовні", example: "Be careful not to get locked out of the building." }
+      ]},
+      { title: "Past perfect", words: [
+        { en: "had already", ua: "вже (до того моменту)", example: "I had already met thirty people by then." },
+        { en: "had been waiting", ua: "чекав(-ла) (до того моменту)", example: "We had been waiting for an hour when the boss arrived." },
+        { en: "had never", ua: "ніколи (до того)", example: "I had never driven a company car before." }
+      ]}
+    ]
+  },
+  {
+    level: "B2", lesson: "5B", title: "B2 · 5B Change of plan",
+    parts: [
+      { title: "Робота й кар'єра (work and careers)", words: [
+        { en: "part-time", ua: "неповний робочий день", example: "She has three part-time jobs." },
+        { en: "entrepreneur", ua: "підприємець", example: "He's a young entrepreneur with his own app." },
+        { en: "reinvent", ua: "переосмислити, змінити себе", example: "At forty, she decided to reinvent herself." },
+        { en: "start out", ua: "починати (кар'єру)", example: "Many chefs start out as waiters." },
+        { en: "retrain", ua: "перекваліфікуватися", example: "He decided to retrain as a nurse." },
+        { en: "set up", ua: "заснувати", example: "She set up her own business last year." },
+        { en: "switch", ua: "змінити, перейти (в іншу сферу)", example: "It's never too late to switch careers." },
+        { en: "advance", ua: "просуватися (по службі)", example: "Learning new skills helps you advance your career." },
+        { en: "portfolio career", ua: "кар'єра з кількома видами роботи", example: "A portfolio career gives you more freedom." }
+      ]},
+      { title: "Сфери роботи (areas of work)", words: [
+        { en: "agriculture", ua: "сільське господарство", example: "My uncle works in agriculture." },
+        { en: "construction", ua: "будівництво", example: "Jobs in construction are often well paid." },
+        { en: "social work", ua: "соціальна робота", example: "She went into social work to help families." },
+        { en: "banking", ua: "банківська справа", example: "He has a career in banking." },
+        { en: "accountancy", ua: "бухгалтерія", example: "Accountancy is a stable profession." },
+        { en: "journalism", ua: "журналістика", example: "I studied journalism at university." },
+        { en: "publishing", ua: "видавнича справа", example: "She works in publishing, editing children's books." },
+        { en: "consultancy", ua: "консалтинг", example: "He left banking for consultancy." }
+      ]},
+      { title: "Минулі плани (past plans and intentions)", words: [
+        { en: "was going to", ua: "збирався", example: "I was going to study law, but I changed my mind." },
+        { en: "was meant to", ua: "мав (за планом)", example: "I was meant to meet her at six." },
+        { en: "was supposed to", ua: "мав (але не зробив)", example: "I was supposed to finish it yesterday." },
+        { en: "was thinking of", ua: "думав про те, щоб", example: "I was thinking of joining a gym." },
+        { en: "was planning on", ua: "планував", example: "I was planning on staying in, but my friends called." },
+        { en: "was hoping to", ua: "сподівався", example: "I was hoping to see him at the party." },
+        { en: "was considering", ua: "розглядав можливість", example: "She was considering moving to Canada." }
+      ]}
+    ]
+  },
+  {
+    level: "B2", lesson: "5C", title: "B2 · 5C You're on mute!",
+    parts: [
+      { title: "Відеодзвінки (video conference calls)", words: [
+        { en: "on mute", ua: "з вимкненим мікрофоном", example: "Sorry, you're on mute!" },
+        { en: "unmute", ua: "увімкнути мікрофон", example: "Can you unmute yourself, please?" },
+        { en: "echo", ua: "відлуння", example: "There's an echo — I can hear myself twice." },
+        { en: "delay", ua: "затримка", example: "There's a delay on the line." },
+        { en: "internet connection", ua: "інтернет-з'єднання", example: "My internet connection keeps dropping." },
+        { en: "chat box", ua: "чат (у відеодзвінку)", example: "I'll put the link in the chat box." },
+        { en: "frozen", ua: "завис (зображення)", example: "Your screen is frozen." },
+        { en: "link", ua: "посилання", example: "Did you get the link for the meeting?" },
+        { en: "host", ua: "організатор (зустрічі)", example: "The host can let you in." },
+        { en: "volume", ua: "гучність", example: "Can you turn up the volume?" },
+        { en: "share my screen", ua: "показати свій екран", example: "Let me share my screen." },
+        { en: "get in", ua: "увійти (в зустріч)", example: "I can't get in — it says waiting for the host." }
+      ]},
+      { title: "Проблеми й рішення", words: [
+        { en: "I can't get", ua: "у мене не виходить (змусити працювати)", example: "I can't get the camera to work." },
+        { en: "There's something wrong with", ua: "щось не так з", example: "There's something wrong with my microphone." },
+        { en: "It keeps", ua: "воно постійно (It keeps + -ing)", example: "It keeps freezing every few minutes." },
+        { en: "Every time I", ua: "щоразу, коли я", example: "Every time I try to join, it crashes." },
+        { en: "isn't working", ua: "не працює", example: "My headset isn't working." },
+        { en: "There seems to be", ua: "здається, є", example: "There seems to be a problem with the sound." },
+        { en: "Have you tried", ua: "ти пробував(-ла) (+ -ing)", example: "Have you tried turning it off and on again?" },
+        { en: "It might be worth", ua: "можливо, варто (+ -ing)", example: "It might be worth restarting your laptop." },
+        { en: "It sometimes helps if you", ua: "іноді допомагає, якщо ти", example: "It sometimes helps if you move closer to the router." },
+        { en: "Maybe you could", ua: "можливо, ти міг би", example: "Maybe you could use your phone instead." },
+        { en: "worth a try", ua: "варто спробувати", example: "It's worth a try." }
+      ]}
+    ]
+  },
+  {
+    level: "B2", lesson: "5D", title: "B2 · 5D Are you a team player?",
+    parts: [
+      { title: "Команда (teamwork)", words: [
+        { en: "team player", ua: "командний гравець", example: "I'm definitely a team player." },
+        { en: "share accomplishments", ua: "розділяти досягнення", example: "In a team, you can share accomplishments." },
+        { en: "support each other", ua: "підтримувати одне одного", example: "Good teams support each other." },
+        { en: "suits me", ua: "мені підходить", example: "I'm self-employed, so working alone suits me." },
+        { en: "a bit of a perfectionist", ua: "трохи перфекціоніст", example: "I'm a bit of a perfectionist." },
+        { en: "bounce ideas off", ua: "обговорювати ідеї з кимось", example: "I like to bounce ideas off other people." },
+        { en: "leave things until the last minute", ua: "відкладати все на останню хвилину", example: "My old team would leave things until the last minute." },
+        { en: "get straight down to work", ua: "одразу братися до роботи", example: "In my new team we get straight down to work." },
+        { en: "self-employed", ua: "самозайнятий, працює на себе", example: "My dad is self-employed." }
+      ]},
+      { title: "Коментар у кінці речення (, which …)", words: [
+        { en: "which was incredibly frustrating", ua: "що дуже дратувало", example: "They never did any work, which was incredibly frustrating." },
+        { en: "which was really fun", ua: "що було дуже весело", example: "We had a group lunch, which was really fun." },
+        { en: "which drives me crazy", ua: "що мене дуже дратує", example: "He's always late, which drives me crazy." },
+        { en: "which is quite a relief", ua: "що є неабияким полегшенням", example: "The project is finished, which is quite a relief." }
+      ]},
+      { title: "Лист-подяка (thank-you message)", words: [
+        { en: "I'd like to thank you all for", ua: "хочу подякувати вам усім за", example: "I'd like to thank you all for your hard work." },
+        { en: "I really appreciate", ua: "я дуже ціную", example: "I really appreciate your help." },
+        { en: "couldn't have done it without", ua: "не впорався(-лася) б без", example: "We couldn't have done it without you." },
+        { en: "Well done", ua: "молодці", example: "Well done, everyone!" }
+      ]}
+    ]
+  },
+  {
+    level: "B2", lesson: "6A", title: "B2 · 6A Pay attention!",
+    parts: [
+      { title: "Префікси (prefixes)", words: [
+        { en: "rewrite", ua: "переписати", example: "I had to rewrite the whole essay." },
+        { en: "retrain", ua: "перенавчитися", example: "Many workers will need to retrain." },
+        { en: "subheading", ua: "підзаголовок", example: "Add a subheading to each section." },
+        { en: "sub-zero", ua: "мінусова (температура)", example: "It was sub-zero all week." },
+        { en: "substandard", ua: "неякісний, нижчий за стандарт", example: "The work was substandard." },
+        { en: "misunderstood", ua: "неправильно зрозумів", example: "Sorry, I misunderstood the question." },
+        { en: "misread", ua: "неправильно прочитати", example: "I misread the time and missed the train." },
+        { en: "misheard", ua: "недочув, неправильно почув", example: "I misheard her name." },
+        { en: "unrealistic", ua: "нереалістичний", example: "That deadline is unrealistic." },
+        { en: "unhelpful", ua: "некорисний, неввічливий", example: "The staff were rude and unhelpful." },
+        { en: "impatient", ua: "нетерплячий", example: "Don't be so impatient!" },
+        { en: "impractical", ua: "непрактичний", example: "White sofas are impractical with kids." },
+        { en: "dishonest", ua: "нечесний", example: "It's dishonest to copy someone's work." },
+        { en: "disappear", ua: "зникати", example: "Hours disappear when I'm on my phone." }
+      ]},
+      { title: "Увага й відволікання (distraction)", words: [
+        { en: "distraction", ua: "відволікання", example: "My phone is my biggest distraction." },
+        { en: "procrastination", ua: "відкладання справ на потім", example: "Procrastination is a problem for many students." },
+        { en: "notifications", ua: "сповіщення", example: "Turn off your notifications while you work." },
+        { en: "trigger", ua: "тригер, поштовх", example: "Boredom is a common trigger for checking your phone." },
+        { en: "multitask", ua: "робити кілька справ одночасно", example: "It's hard to multitask and stay focused." },
+        { en: "focus on", ua: "зосередитися на", example: "I need to focus on one task at a time." },
+        { en: "in control", ua: "під контролем", example: "Plan your day so you feel in control." }
+      ]},
+      { title: "Обов'язок, заборона, дозвіл", words: [
+        { en: "be allowed to", ua: "мати дозвіл", example: "Students won't be allowed to use phones in class." },
+        { en: "permitted", ua: "дозволено", example: "Phones are not permitted in the exam." },
+        { en: "forbidden", ua: "заборонено", example: "Smoking is forbidden in the building." },
+        { en: "need doing", ua: "потрібно зробити (пасивне значення)", example: "The windows need doing." },
+        { en: "let", ua: "дозволяти", example: "My parents let me stay up late." }
+      ]}
+    ]
+  },
+  {
+    level: "B2", lesson: "6B", title: "B2 · 6B Quiet",
+    parts: [
+      { title: "Інтроверти й екстраверти", words: [
+        { en: "introvert", ua: "інтроверт", example: "As an introvert, I need time alone to recharge." },
+        { en: "extrovert", ua: "екстраверт", example: "An extrovert gets energy from other people." },
+        { en: "introverted", ua: "інтровертний, замкнутий", example: "I think I'm quite introverted." },
+        { en: "shy", ua: "сором'язливий", example: "Being quiet doesn't mean you're shy." },
+        { en: "open-plan office", ua: "відкритий офіс (без перегородок)", example: "I hate working in an open-plan office." },
+        { en: "team-building", ua: "тімбілдинг", example: "I never look forward to team-building exercises." },
+        { en: "public speaking", ua: "публічні виступи", example: "Many introverts are great at public speaking." },
+        { en: "recharge", ua: "відновити сили", example: "I go for a walk alone to recharge." }
+      ]},
+      { title: "Дієслова для непрямої мови (reporting verbs)", words: [
+        { en: "deny", ua: "заперечувати (deny + -ing)", example: "Did he deny breaking the window?" },
+        { en: "regret", ua: "шкодувати (regret + -ing)", example: "I regret wasting so much time." },
+        { en: "apologise for", ua: "вибачатися за", example: "I want to apologise for waking you up." },
+        { en: "insist", ua: "наполягати", example: "I insist on paying for dinner." },
+        { en: "remind", ua: "нагадувати (remind sb to)", example: "Remind me to call my mum." },
+        { en: "accuse", ua: "звинувачувати (accuse sb of)", example: "Don't accuse me of lying!" },
+        { en: "threaten", ua: "погрожувати (threaten to)", example: "Did her manager threaten to sack her?" },
+        { en: "admit", ua: "визнавати", example: "He had to admit that he was wrong." },
+        { en: "suggest", ua: "пропонувати", example: "I suggest working from home." },
+        { en: "claim", ua: "стверджувати", example: "They claim to be experts." },
+        { en: "emphasise", ua: "наголошувати", example: "I want to emphasise the importance of practice." },
+        { en: "doubt", ua: "сумніватися", example: "I doubt that he'll come." },
+        { en: "refuse", ua: "відмовлятися (refuse to)", example: "Why did she refuse to let me work from home?" }
+      ]},
+      { title: "Накази, прохання, поради", words: [
+        { en: "told me to", ua: "сказав мені (зробити)", example: "She told me to get back to my desk." },
+        { en: "asked me to", ua: "попросив мене", example: "He asked me to open the window." },
+        { en: "advised me not to", ua: "порадив мені не", example: "The doctor advised me not to work at the weekend." },
+        { en: "ordered", ua: "наказав", example: "The officer ordered him to wait." }
+      ]}
+    ]
+  },
+  {
+    level: "B2", lesson: "6C", title: "B2 · 6C Here's my advice",
+    parts: [
+      { title: "Сполучення з get і take", words: [
+        { en: "get involved", ua: "долучитися, взяти участь", example: "I'd love to get involved in the project." },
+        { en: "get through to", ua: "достукатися до", example: "I just can't get through to my teenage son." },
+        { en: "get something off your chest", ua: "виговоритися, зняти тягар з душі", example: "Tell me — it's good to get something off your chest." },
+        { en: "get it wrong", ua: "помилитися, неправильно зрозуміти", example: "Don't worry if you get it wrong the first time." },
+        { en: "get the message", ua: "зрозуміти натяк", example: "I didn't reply, but he didn't get the message." },
+        { en: "take it personally", ua: "сприймати на свій рахунок", example: "It's not about you — don't take it personally." },
+        { en: "take advice", ua: "прислухатися до поради", example: "You should take advice from people with experience." },
+        { en: "take your mind off", ua: "відволіктися від", example: "Go for a walk to take your mind off the exam." },
+        { en: "take your time", ua: "не поспішати", example: "Take your time — there's no rush." }
+      ]},
+      { title: "Як попросити поради", words: [
+        { en: "What would you advise", ua: "що б ти порадив(-ла)", example: "What would you advise me to do?" },
+        { en: "Can I ask your advice", ua: "можна попросити твоєї поради", example: "Can I ask your advice about something?" },
+        { en: "What would you recommend", ua: "що б ти порекомендував(-ла)", example: "What would you recommend in my situation?" },
+        { en: "If you were me", ua: "якби ти був(-ла) на моєму місці", example: "If you were me, what would you do?" }
+      ]},
+      { title: "Як порадити тактовно", words: [
+        { en: "Have you considered", ua: "ти не думав(-ла) про (+ -ing)", example: "Have you considered writing to him?" },
+        { en: "You ought to", ua: "тобі варто", example: "You ought to listen to your parents." },
+        { en: "Don't take this the wrong way", ua: "не зрозумій неправильно", example: "Don't take this the wrong way, but you spend a lot on clothes." },
+        { en: "Don't get the wrong idea", ua: "не подумай поганого", example: "Don't get the wrong idea, but I think you should practise more." },
+        { en: "It might be a good idea to", ua: "можливо, було б добре", example: "It might be a good idea to save some money." },
+        { en: "To be honest", ua: "чесно кажучи", example: "To be honest, I don't think it's a good plan." },
+        { en: "If I were you", ua: "на твоєму місці", example: "If I were you, I'd stay at university." },
+        { en: "I might be wrong", ua: "можливо, я помиляюся", example: "I might be wrong, but I think you need lessons." }
+      ]}
+    ]
+  },
+  {
+    level: "B2", lesson: "6D", title: "B2 · 6D Would I lie to you?",
+    parts: [
+      { title: "Як виграти час (fillers)", words: [
+        { en: "Let me think", ua: "дай подумати", example: "Hmm, let me think." },
+        { en: "That's a good point", ua: "слушна думка", example: "That's a good point. I hadn't thought of that." },
+        { en: "That's a good question", ua: "гарне запитання", example: "That's a good question — I'm not sure." },
+        { en: "That's a difficult question for me to answer", ua: "мені важко відповісти на це", example: "That's a difficult question for me to answer." },
+        { en: "I'll have to think about this", ua: "мені треба над цим подумати", example: "I'll have to think about this for a moment." },
+        { en: "That's an interesting question", ua: "цікаве запитання", example: "That's an interesting question!" },
+        { en: "I'm just trying to remember", ua: "я якраз намагаюся згадати", example: "I'm just trying to remember the exact date." },
+        { en: "Well", ua: "ну", example: "Well, it was a long time ago." }
+      ]},
+      { title: "Правда чи брехня", words: [
+        { en: "lie", ua: "брехати; брехня", example: "Would I lie to you?" },
+        { en: "tell the truth", ua: "казати правду", example: "Always tell the truth." },
+        { en: "convincing", ua: "переконливий", example: "Her story was very convincing." },
+        { en: "make up", ua: "вигадувати", example: "Did you make up that story?" },
+        { en: "panellist", ua: "учасник (телешоу, дискусії)", example: "One panellist told a story about Pelé." },
+        { en: "give away", ua: "видати себе", example: "Don't let your face give away your secret." },
+        { en: "suspicious", ua: "підозрілий", example: "It all sounds a bit suspicious." },
+        { en: "true or false", ua: "правда чи ні", example: "Guess: true or false?" }
       ]}
     ]
   }

@@ -1,5 +1,5 @@
 /* ==================================================================
-   ПОВТОРЕННЯ УРОКІВ — SPEAKOUT B2 (3rd edition), уроки 1A–4D
+   ПОВТОРЕННЯ УРОКІВ — SPEAKOUT B2 (3rd edition), уроки 1A–6D
    Додаються до загального списку LESSON_REVIEWS (assets/lesson-reviews.js).
    Уроки B2 1B і 3D лежать у assets/lesson-reviews.js.
    Назва уроку в кабінеті: «B2 Lesson 2A» → знайдеться B2 2A.
@@ -811,6 +811,424 @@ LESSON_REVIEWS.push(
         "Is there a tradition you would like to bring back?"
       ],
       phrases: ["I would say that my lifestyle is different from …", "Nowadays …, whereas in the past …", "Traditionally / In the old days, …", "They used to / would …", "We still have …, but it's …", "These days, it seems like …", "Our modern-day lifestyle is much more … than …", "Due to …, … / As a result, …"]
+    }
+  },
+  {
+    level: "B2", lesson: "5A", title: "B2 · 5A First day!",
+    rules: [
+      { title: "Past simple — головні події історії", text: "Послідовні події в минулому.", examples: [ "*I arrived, parked the car and went inside.*" ] },
+      { title: "Past perfect simple — що сталося ДО", text: "**had + V3** — дія завершилася **раніше** за іншу минулу подію.", examples: [
+        "*By the time I noticed him, I'd already met thirty people.*", "*I'd only passed my test the year before.*" ] },
+      { title: "Past perfect continuous — що тривало ДО", text: "**had been + V-ing** — дія **тривала** якийсь час до моменту в минулому (часто з for/since).", examples: [
+        "*I'd been trying to get a place for ages, so I was excited.*", "*I'd been making small talk for hours and was exhausted.*" ] },
+      { title: "Порівняй", text: "Кількість/результат → simple; тривалість/процес → continuous. Дієслова стану — лише simple.", examples: [
+        "*She'd written three emails.* — *She'd been writing emails all morning.*", "❌ *I'd been knowing him* → ✅ *I'd known him*" ] }
+    ],
+    sections: [
+      { title: "Граматика: обери форму", intro: "Past simple, past perfect simple чи continuous?", items: [
+        { type:"choice", q:"When I got to the office, the meeting ___.", options:["had already started","already started","had been starting"], answer:0, explain:"Сталося до мого приходу → **had already started**." },
+        { type:"choice", q:"She was tired because she ___ all night.", options:["had been working","has worked","worked"], answer:0, explain:"Тривала дія до моменту → **had been working**." },
+        { type:"choice", q:"I ___ the boss before, so I didn't recognise him.", options:["had never met","had never been meeting","never meet"], answer:0, explain:"Досвід до моменту → **had never met**." },
+        { type:"choice", q:"We ___ for an hour when the manager finally arrived.", options:["had been waiting","waited","have waited"], answer:0, explain:"Тривалість до події → **had been waiting**." },
+        { type:"choice", q:"By the time I noticed the mistake, I ___ the email to everyone.", options:["had sent","had been sending","have sent"], answer:0, explain:"Завершена дія → **had sent**." },
+        { type:"choice", q:"Her eyes were red — she ___.", options:["had been crying","had cried","cried"], answer:0, explain:"Видимий результат тривалої дії → **had been crying**." },
+        { type:"choice", q:"I ___ him for years before we worked together.", options:["had known","had been knowing","knew"], answer:0, explain:"**know** — дієслово стану." },
+        { type:"choice", q:"I opened the door and ___ a strange room.", options:["saw","had seen","had been seeing"], answer:0, explain:"Послідовні події → **past simple**." }
+      ]},
+      { title: "Граматика: впиши дієслово", intro: "Past perfect simple або continuous. Скорочення ('d) можна.", items: [
+        { type:"gap", q:"I ___ (never / visit) London before my interview.", hint:"never visit", answer:["had never visited","'d never visited","d never visited"], explain:"**had never visited**." },
+        { type:"gap", q:"It ___ (snow) all night, so the roads were dangerous.", hint:"snow", answer:["had been snowing","'d been snowing","d been snowing"], explain:"**had been snowing**." },
+        { type:"gap", q:"I recognised the film because I ___ (already / see) it.", hint:"already see", answer:["had already seen","'d already seen","d already seen"], explain:"**had already seen**." },
+        { type:"gap", q:"He was out of breath because he ___ (run).", hint:"run", answer:["had been running","'d been running","d been running"], explain:"**had been running**." },
+        { type:"gap", q:"I felt nervous because I ___ (not / drive) a company car before.", hint:"not drive", answer:["hadn't driven","had not driven"], explain:"**hadn't driven**." }
+      ]},
+      { title: "Лексика: вирази часу", intro: "Обери вираз.", items: [
+        { type:"choice", q:"I'd been looking for a job for ___ — almost a year!", options:["ages","no time","a point"], answer:0, explain:"**for ages**." },
+        { type:"choice", q:"She learnt the new software in ___ time.", options:["no","a","some"], answer:0, explain:"**in no time** — дуже швидко." },
+        { type:"choice", q:"___ the time I got there, everyone had left.", options:["By","Up","In"], answer:0, explain:"**By the time**." },
+        { type:"choice", q:"Up to that ___, everything had gone well.", options:["point","moment of","time of"], answer:0, explain:"**Up to that point**." },
+        { type:"choice", q:"I'd been working there for a ___ before I met the CEO.", options:["while","time","ages"], answer:0, explain:"**for a while**." }
+      ]},
+      { title: "Лексика: вирази з історій", intro: "Обери вираз.", items: [
+        { type:"choice", q:"I didn't recognise my famous boss! I wanted the earth to ___ me up.", options:["swallow","eat","take"], answer:0, explain:"**wanted the earth to swallow me up**." },
+        { type:"choice", q:"I had some time to ___ before the meeting, so I explored.", options:["kill","spend on","lose"], answer:0, explain:"**time to kill**." },
+        { type:"choice", q:"I let curiosity get the ___ of me and opened the door.", options:["better","best","most"], answer:0, explain:"**curiosity got the better of me**." },
+        { type:"choice", q:"I decided to take a ___ inside the room.", options:["peek","look at","see"], answer:0, explain:"**take a peek**." },
+        { type:"choice", q:"I'd been making small ___ for hours and was exhausted.", options:["talk","chat","conversation"], answer:0, explain:"**small talk**." },
+        { type:"choice", q:"I apologised, but he just laughed it ___.", options:["off","out","up"], answer:0, explain:"**laugh it off**." }
+      ]}
+    ],
+    speaking: {
+      intro: "Розкажи історію про свій перший день на роботі, в школі чи університеті. Використовуй past perfect.",
+      questions: [
+        "Tell me about your first day at a new job or school. How did you feel?",
+        "Had you prepared for it? What had you been worried about?",
+        "Have you ever had an embarrassing moment with someone important?",
+        "What's the best way to make a good first impression?",
+        "Do you find small talk easy or difficult?",
+        "What had you expected before you started your current job or course? Was it true?",
+        "Tell a story about a time when everything went wrong.",
+        "What advice would you give someone on their first day at work?"
+      ],
+      phrases: ["I'd been looking forward to it for ages.", "By the time I arrived, …", "I'd never … before.", "Up to that point, …", "I was so embarrassed I wanted the earth to swallow me up.", "I had some time to kill, so …", "In the end, …", "Luckily, he just laughed it off."]
+    }
+  },
+  {
+    level: "B2", lesson: "5B", title: "B2 · 5B Change of plan",
+    rules: [
+      { title: "Плани, які не здійснилися", text: "**was/were going to + V** · **was meant to / was supposed to + V** · **was hoping to / was planning to + V** · **was thinking of / was planning on / was considering + V-ing**", examples: [
+        "*I was going to study law, but I chose art.*", "*We were supposed to meet at six, but she forgot.*", "*I was thinking of retraining as a nurse.*" ] },
+      { title: "Увага на форму після дієслова", text: "**supposed / meant / hoping / going + to do**, але **thinking of / planning on / considering + -ing**. **was planning to do** = **was planning on doing**.", examples: [
+        "❌ *I was considering to resign.* → ✅ *I was considering resigning.*", "❌ *We were supposed to meeting.* → ✅ *supposed to meet*" ] }
+    ],
+    sections: [
+      { title: "Граматика: обери форму", intro: "Інфінітив чи -ing?", items: [
+        { type:"choice", q:"I was thinking of ___ a gym, but it's too expensive.", options:["joining","to join","join"], answer:0, explain:"**thinking of + -ing**." },
+        { type:"choice", q:"We were supposed ___ at six, but she was late.", options:["to meet","meeting","meet"], answer:0, explain:"**supposed to + V**." },
+        { type:"choice", q:"She was considering ___ her job.", options:["leaving","to leave","leave"], answer:0, explain:"**considering + -ing**." },
+        { type:"choice", q:"I was planning ___ in, but my friends called.", options:["on staying","on stay","staying"], answer:0, explain:"**planning on + -ing** (або planning to stay)." },
+        { type:"choice", q:"I was meant ___ my email this morning, but I forgot.", options:["to check","checking","check"], answer:0, explain:"**meant to + V**." },
+        { type:"choice", q:"We were hoping ___ him at the party.", options:["to see","seeing","see"], answer:0, explain:"**hoping to + V**." },
+        { type:"choice", q:"I ___ study medicine, but I changed my mind.", options:["was going to","was thinking of","was considering"], answer:0, explain:"**was going to + V**." }
+      ]},
+      { title: "Граматика: впиши слово", intro: "Одне слово.", items: [
+        { type:"gap", q:"I was ___ to call you yesterday, but I didn't have time.", hint:"мав (за планом)", answer:["meant","supposed","going"], explain:"**meant / supposed / going to**." },
+        { type:"gap", q:"She was thinking ___ retraining as a teacher.", hint:"1 слово", answer:["of","about"], explain:"**thinking of / about + -ing**." },
+        { type:"gap", q:"They were planning ___ moving abroad.", hint:"1 слово", answer:["on"], explain:"**planning on + -ing**." },
+        { type:"gap", q:"I wasn't ___ to enjoy the course, but I loved it!", hint:"очікував", answer:["expecting"], explain:"**wasn't expecting to …**" }
+      ]},
+      { title: "Лексика: робота й кар'єра", intro: "Обери слово.", items: [
+        { type:"choice", q:"I ___ out as a waiter and now I own the restaurant.", options:["started","set","switched"], answer:0, explain:"**start out**." },
+        { type:"choice", q:"She ___ up her own business at 25.", options:["set","started","took"], answer:0, explain:"**set up**." },
+        { type:"choice", q:"He decided to ___ as a nurse after ten years in banking.", options:["retrain","reinvent","advance"], answer:0, explain:"**retrain as**." },
+        { type:"choice", q:"Someone who starts their own company is an ___.", options:["entrepreneur","accountant","employee"], answer:0, explain:"**entrepreneur**." },
+        { type:"choice", q:"I work ___ — just three days a week.", options:["part-time","full-time","overtime"], answer:0, explain:"**part-time**." },
+        { type:"choice", q:"It's never too late to ___ careers.", options:["switch","set","start out"], answer:0, explain:"**switch careers**." },
+        { type:"choice", q:"New skills will help you ___ your career.", options:["advance","retrain","reinvent"], answer:0, explain:"**advance your career**." }
+      ]},
+      { title: "Лексика: сфери роботи", intro: "Впиши сферу.", items: [
+        { type:"gap", q:"Farmers work in ___.", hint:"сільське господарство", answer:["agriculture"], explain:"**agriculture**." },
+        { type:"gap", q:"Builders work in ___.", hint:"будівництво", answer:["construction"], explain:"**construction**." },
+        { type:"gap", q:"She writes for a newspaper — she works in ___.", hint:"журналістика", answer:["journalism"], explain:"**journalism**." },
+        { type:"gap", q:"He helps companies solve problems — he works in ___.", hint:"консалтинг", answer:["consultancy","consulting"], explain:"**consultancy**." },
+        { type:"gap", q:"She edits books — she works in ___.", hint:"видавництво", answer:["publishing"], explain:"**publishing**." }
+      ]}
+    ],
+    speaking: {
+      intro: "Поговори про кар'єрні плани — ті, що змінилися, і ті, що попереду.",
+      questions: [
+        "What did you want to be when you were a child? What happened to that plan?",
+        "Have you ever changed your plans at the last minute? Why?",
+        "Would you like a portfolio career with several part-time jobs?",
+        "Would you ever retrain for a completely different job?",
+        "What are the pros and cons of being an entrepreneur?",
+        "Which area of work would you never choose? Why?",
+        "Tell me about something you were going to do last year but didn't.",
+        "Is it better to stay in one job or to switch often?"
+      ],
+      phrases: ["I was going to …, but …", "I was supposed to …", "I was thinking of …-ing", "I was planning on …-ing", "I was hoping to …", "In the end, I decided to …", "I started out as …", "I'd love to retrain as …"]
+    }
+  },
+  {
+    level: "B2", lesson: "5C", title: "B2 · 5C You're on mute!",
+    rules: [
+      { title: "Як описати проблему", text: "**I can't get the … to work / working.** · **There's something wrong with …** · **It keeps + -ing.** · **Every time I …, it …** · **The … isn't working.** · **There seems to be a problem with …**", examples: [
+        "*I can't get the camera to work.*", "*It keeps freezing.*", "*Every time I share my screen, it crashes.*" ] },
+      { title: "Як запропонувати рішення", text: "**Have you tried + -ing?** · **It might be worth + -ing.** · **It sometimes helps if you + V.** · **Maybe you could + V.** · **Why don't you try + -ing?** · **It's worth a try.**", examples: [
+        "*Have you tried restarting it?*", "*It might be worth checking your connection.*", "*It sometimes helps if you close other apps.*" ] }
+    ],
+    sections: [
+      { title: "Проблеми й рішення", intro: "Обери слово.", items: [
+        { type:"choice", q:"I can't get the microphone ___.", options:["to work","work","worked"], answer:0, explain:"**can't get … to work / working**." },
+        { type:"choice", q:"My screen keeps ___.", options:["freezing","to freeze","freeze"], answer:0, explain:"**keep + -ing**." },
+        { type:"choice", q:"Have you tried ___ it off and on again?", options:["turning","to turn","turn"], answer:0, explain:"**Have you tried + -ing?**" },
+        { type:"choice", q:"It might be ___ checking your Wi-Fi.", options:["worth","good","helpful"], answer:0, explain:"**It might be worth + -ing**." },
+        { type:"choice", q:"It sometimes helps if you ___ closer to the router.", options:["move","moving","to move"], answer:0, explain:"**helps if you + V**." },
+        { type:"choice", q:"There ___ to be a problem with the sound.", options:["seems","looks","is"], answer:0, explain:"**There seems to be …**" },
+        { type:"choice", q:"___ time I try to join, it crashes.", options:["Every","All","Each of"], answer:0, explain:"**Every time I …**" },
+        { type:"choice", q:"Why don't you try ___ your phone instead?", options:["using","to use","use"], answer:0, explain:"**try + -ing** — спробувати як варіант." }
+      ]},
+      { title: "Лексика: відеодзвінки", intro: "Обери слово.", items: [
+        { type:"choice", q:"We can't hear you — you're on ___!", options:["mute","echo","delay"], answer:0, explain:"**on mute**." },
+        { type:"choice", q:"Your picture isn't moving — it's ___.", options:["frozen","muted","delayed"], answer:0, explain:"**frozen**." },
+        { type:"choice", q:"I can hear myself twice — there's an ___.", options:["echo","delay","volume"], answer:0, explain:"**echo**." },
+        { type:"choice", q:"Your voice arrives a second late — there's a ___.", options:["delay","echo","link"], answer:0, explain:"**delay**." },
+        { type:"choice", q:"I'll put the document in the chat ___.", options:["box","room","window"], answer:0, explain:"**chat box**." },
+        { type:"choice", q:"I can't ___ — it says I'm waiting for the host.", options:["get in","get on","get up"], answer:0, explain:"**get in**." },
+        { type:"choice", q:"Please ___ yourself so we can hear you.", options:["unmute","mute","freeze"], answer:0, explain:"**unmute**." },
+        { type:"choice", q:"Could you turn up the ___? It's very quiet.", options:["volume","echo","host"], answer:0, explain:"**volume**." }
+      ]},
+      { title: "Впиши слово", intro: "Одне слово.", items: [
+        { type:"gap", q:"There's something ___ with my camera.", hint:"1 слово", answer:["wrong"], explain:"**There's something wrong with …**" },
+        { type:"gap", q:"Let me ___ my screen so you can see the slides.", hint:"1 слово", answer:["share"], explain:"**share my screen**." },
+        { type:"gap", q:"Did you get the ___ for the meeting?", hint:"посилання", answer:["link"], explain:"**link**." },
+        { type:"gap", q:"It's worth a ___.", hint:"1 слово", answer:["try"], explain:"**worth a try**." }
+      ]}
+    ],
+    speaking: {
+      intro: "Розіграй діалог: у тебе проблема з відеодзвінком або гаджетом, а співрозмовник пропонує рішення.",
+      questions: [
+        "What problems do you often have with video calls?",
+        "Describe a time when technology went wrong at an important moment.",
+        "What do you do when your internet connection keeps dropping?",
+        "Do you prefer online meetings or face-to-face ones? Why?",
+        "What are the rules of good video call behaviour?",
+        "Your friend's laptop keeps crashing. Give them advice.",
+        "Your microphone isn't working in an online lesson. Explain the problem.",
+        "Have you ever said something embarrassing when you thought you were on mute?"
+      ],
+      phrases: ["I can't get … to work.", "There's something wrong with …", "It keeps …-ing.", "Every time I …, it …", "Have you tried …-ing?", "It might be worth …-ing.", "It sometimes helps if you …", "Maybe you could … / It's worth a try."]
+    }
+  },
+  {
+    level: "B2", lesson: "5D", title: "B2 · 5D Are you a team player?",
+    rules: [
+      { title: ", which … — коментар до всього речення", text: "Невизначальне відносне речення з **which** може оцінювати **всю попередню ситуацію**. Завжди з комою. Часто: **, which was …/, which is …/, which drives me crazy / , which I found …**", examples: [
+        "*My old team never did the work until the last minute, which was incredibly frustrating.*", "*We had a group lunch, which was really fun.*", "*He offered everyone a promotion except Dennis, which seemed unfair.*" ] },
+      { title: "Не плутай з what і that", text: "Для коментаря до всього речення — тільки **, which**. ❌ *, what was fun* ❌ *, that was fun*", examples: [ "✅ *It rained all day, which was annoying.*" ] }
+    ],
+    sections: [
+      { title: "Граматика: коментар з which", intro: "Обери правильний варіант.", items: [
+        { type:"choice", q:"We finished the project early, ___ was a nice surprise.", options:["which","what","that"], answer:0, explain:"Коментар → **, which**." },
+        { type:"choice", q:"He's always late, which ___ me crazy.", options:["drives","drive","is driving it"], answer:0, explain:"**which drives me crazy**." },
+        { type:"choice", q:"My boss understood, which I didn't ___.", options:["expect","expected it","expecting"], answer:0, explain:"**which I didn't expect**." },
+        { type:"choice", q:"We worked online, ___ really difficult because of the time differences.", options:["which was","what was","that was"], answer:0, explain:"**, which was …**" },
+        { type:"choice", q:"Which sentence is correct?", options:["I passed the exam, which is a relief.","I passed the exam which, is a relief.","I passed the exam, what is a relief."], answer:0, explain:"Кома перед **which**." }
+      ]},
+      { title: "Граматика: допиши коментар", intro: "Напиши 2 слова: which + дієслово.", items: [
+        { type:"gap", q:"We had pizza together on Fridays, ___ really fun.", hint:"2 слова", answer:["which was"], explain:"**which was**." },
+        { type:"gap", q:"My colleague takes my food from the fridge, ___ me crazy.", hint:"2 слова", answer:["which drives"], explain:"**which drives me crazy**." },
+        { type:"gap", q:"The worst part of the job is over, ___ quite a relief.", hint:"2 слова", answer:["which is"], explain:"**which is quite a relief**." }
+      ]},
+      { title: "Лексика: робота в команді", intro: "Обери слово.", items: [
+        { type:"choice", q:"I like to ___ ideas off other people.", options:["bounce","throw","share"], answer:0, explain:"**bounce ideas off**." },
+        { type:"choice", q:"I'm self-employed, so working alone ___ me.", options:["suits","fits","matches"], answer:0, explain:"**suits me**." },
+        { type:"choice", q:"I'm a bit of a ___ — everything has to be just right.", options:["perfectionist","team player","entrepreneur"], answer:0, explain:"**perfectionist**." },
+        { type:"choice", q:"In a good team, people support ___ other.", options:["each","one","every"], answer:0, explain:"**support each other**." },
+        { type:"choice", q:"My new team gets straight ___ to work.", options:["down","up","on"], answer:0, explain:"**get straight down to work**." },
+        { type:"choice", q:"My old team would leave everything until the last ___.", options:["minute","moment","second time"], answer:0, explain:"**until the last minute**." }
+      ]}
+    ],
+    speaking: {
+      intro: "Обговори: краще працювати самому чи в команді? Наводь приклади з власного досвіду й коментуй їх з which.",
+      questions: [
+        "Do you prefer working alone or in a team? Why?",
+        "Are you a team player? Give an example.",
+        "Describe a good experience of working in a team.",
+        "Describe a bad experience of working in a group.",
+        "What makes a good team leader?",
+        "Are you a bit of a perfectionist? Is that good or bad in a team?",
+        "What kind of people do you find hard to work with?",
+        "Should schools give more group projects? Why/Why not?"
+      ],
+      phrases: ["I'm definitely a team player.", "Working alone suits me because …", "I like to bounce ideas off …", "We supported each other, which …", "…, which was incredibly frustrating.", "…, which was really fun.", "I'm a bit of a perfectionist.", "On the plus side, … On the downside, …"]
+    }
+  },
+  {
+    level: "B2", lesson: "6A", title: "B2 · 6A Pay attention!",
+    rules: [
+      { title: "Обов'язок і необхідність", text: "**need to + V** (активно), **need to be + V3** або **need + -ing** (пасивне значення: щось треба зробити).", examples: [
+        "*I need to focus.*", "*This essay needs to be rewritten.* = *This essay needs rewriting.*" ] },
+      { title: "Дозвіл", text: "**be allowed to + V** · **be permitted to + V** (формально) · **let + sb + V** (без to) · **allow / permit + sb + to + V**", examples: [
+        "*We weren't allowed to use phones.*", "*My boss let me leave early.*", "*The school allows students to bring laptops.*" ] },
+      { title: "Заборона", text: "**not be allowed to / not be permitted to / be forbidden (to + V / from -ing) / forbid sb to + V / mustn't**", examples: [
+        "*Phones are forbidden in the exam room.*", "*Visitors are not permitted to take photos.*" ] },
+      { title: "Префікси", text: "**re-** — знову (rewrite); **sub-** — під/нижче (subheading); **mis-** — неправильно (misread); **un- / im-** — не (unrealistic, impatient); **dis-** — протилежна дія (disappear).", examples: [ "*misunderstand, retrain, sub-zero, dishonest, impractical*" ] }
+    ],
+    sections: [
+      { title: "Граматика: обери форму", intro: "Необхідність, заборона чи дозвіл?", items: [
+        { type:"choice", q:"My parents ___ me stay up late at weekends.", options:["let","allowed","permitted"], answer:0, explain:"**let + sb + V** без to." },
+        { type:"choice", q:"Students ___ to use calculators in the exam.", options:["aren't allowed","don't let","aren't let"], answer:0, explain:"**aren't allowed to**." },
+        { type:"choice", q:"This report needs ___ before Friday.", options:["to be checked","to check","be checked"], answer:0, explain:"Пасив → **needs to be checked**." },
+        { type:"choice", q:"The car needs ___.", options:["washing","to wash","washed"], answer:0, explain:"**need + -ing** = треба помити." },
+        { type:"choice", q:"Smoking is ___ in all public buildings.", options:["forbidden","not let","not allowing"], answer:0, explain:"**is forbidden**." },
+        { type:"choice", q:"The company ___ employees to work from home on Fridays.", options:["allows","lets","is allowed"], answer:0, explain:"**allow + sb + to**." },
+        { type:"choice", q:"When I was a child, I ___ go out after dark.", options:["wasn't allowed to","didn't let","wasn't let to"], answer:0, explain:"**wasn't allowed to**." },
+        { type:"choice", q:"Visitors are not ___ to take photos inside.", options:["permitted","let","forbid"], answer:0, explain:"**not permitted to**." }
+      ]},
+      { title: "Граматика: впиши слово", intro: "Одне слово.", items: [
+        { type:"gap", q:"Our teacher didn't ___ us leave until we finished.", hint:"дозволити", answer:["let"], explain:"**let**." },
+        { type:"gap", q:"This text needs to be ___ — it's full of mistakes.", hint:"rewrite (V3)", answer:["rewritten"], explain:"**needs to be rewritten**." },
+        { type:"gap", q:"Children are ___ to play football in the courtyard.", hint:"заборонено", answer:["forbidden"], explain:"**forbidden to**." },
+        { type:"gap", q:"Are we ___ to bring food into the library?", hint:"мати дозвіл", answer:["allowed","permitted"], explain:"**allowed / permitted to**." }
+      ]},
+      { title: "Лексика: префікси", intro: "Утвори слово з префіксом.", items: [
+        { type:"gap", q:"Sorry, I ___ the question. Can you repeat it?", hint:"misunderstand (минулий)", answer:["misunderstood"], explain:"**misunderstood**." },
+        { type:"gap", q:"That plan is completely ___ — we only have a week.", hint:"realistic", answer:["unrealistic"], explain:"**un-** → **unrealistic**." },
+        { type:"gap", q:"Don't be so ___ — the bus will come soon.", hint:"patient", answer:["impatient"], explain:"**im-** → **impatient**." },
+        { type:"gap", q:"It's ___ to copy someone else's work.", hint:"honest", answer:["dishonest"], explain:"**dis-** → **dishonest**." },
+        { type:"gap", q:"I had to ___ my CV three times.", hint:"write again", answer:["rewrite"], explain:"**re-** → **rewrite**." },
+        { type:"gap", q:"Temperatures were ___ all week — minus ten!", hint:"below zero", answer:["sub-zero","subzero"], explain:"**sub-zero**." },
+        { type:"gap", q:"I ___ the time and missed the train.", hint:"read wrongly (минулий)", answer:["misread"], explain:"**misread**." },
+        { type:"gap", q:"White carpets are ___ in a house with dogs.", hint:"practical", answer:["impractical"], explain:"**impractical**." }
+      ]},
+      { title: "Лексика: увага", intro: "Обери слово.", items: [
+        { type:"choice", q:"Turn off your ___ so your phone doesn't keep beeping.", options:["notifications","triggers","distractions"], answer:0, explain:"**notifications**." },
+        { type:"choice", q:"I always do the easy jobs first — it's a kind of ___.", options:["procrastination","concentration","motivation"], answer:0, explain:"**procrastination**." },
+        { type:"choice", q:"It's hard to ___ and do everything well.", options:["multitask","focus","trigger"], answer:0, explain:"**multitask**." },
+        { type:"choice", q:"Boredom is a common ___ for checking social media.", options:["trigger","notification","control"], answer:0, explain:"**trigger**." }
+      ]}
+    ],
+    speaking: {
+      intro: "Обговори, як уникати відволікань і бути продуктивним.",
+      questions: [
+        "What distracts you most when you study or work?",
+        "How often do you check your phone? What triggers it?",
+        "What rules did you have to follow at school? What weren't you allowed to do?",
+        "Should phones be forbidden in classrooms?",
+        "What jobs at home need doing at the moment?",
+        "Are you good at multitasking?",
+        "What do you do when you procrastinate?",
+        "What tips would you give someone who can't concentrate?"
+      ],
+      phrases: ["My biggest distraction is …", "We weren't allowed to …", "Our teachers let us …", "… needs doing / needs to be done.", "I think phones should be …", "One thing that helps me focus is …", "I tend to put off …", "It's impossible to …"]
+    }
+  },
+  {
+    level: "B2", lesson: "6B", title: "B2 · 6B Quiet",
+    rules: [
+      { title: "Непрямі накази, прохання, поради", text: "**tell / ask / order / advise / remind / warn + sb + (not) to + V**", examples: [
+        "*'Get back to your desk!'* → *She told me to get back to my desk.*", "*'Could you open the door?'* → *She asked me to open the door.*", "*'Don't work at the weekend.'* → *She advised me not to work at the weekend.*" ] },
+      { title: "Інші дієслова непрямої мови", text: "**+ -ing**: deny, regret, admit, suggest · **+ prep + -ing**: apologise for, accuse sb of, insist on · **+ to + V**: refuse, threaten, offer, agree, promise · **+ that**: claim, admit, emphasise, doubt, insist", examples: [
+        "*He denied breaking the vase.*", "*She apologised for waking me.*", "*They accused him of lying.*", "*Her manager threatened to sack her.*" ] }
+    ],
+    sections: [
+      { title: "Граматика: перетвори в непряму мову", intro: "Обери правильний варіант.", items: [
+        { type:"choice", q:"'Please stop talking.' → She asked me ___ talking.", options:["to stop","stop","stopping"], answer:0, explain:"**asked sb to + V**." },
+        { type:"choice", q:"'Don't call him.' → She advised me ___ him.", options:["not to call","to not calling","don't call"], answer:0, explain:"**advised sb not to + V**." },
+        { type:"choice", q:"'Wait here!' → The officer ___ me to wait.", options:["ordered","said","suggested"], answer:0, explain:"**ordered sb to**." },
+        { type:"choice", q:"'I didn't break it!' → He denied ___ it.", options:["breaking","to break","that break"], answer:0, explain:"**deny + -ing**." },
+        { type:"choice", q:"'Sorry I woke you.' → She apologised ___ me.", options:["for waking","to wake","waking"], answer:0, explain:"**apologise for + -ing**." },
+        { type:"choice", q:"'You lied!' → They accused him ___.", options:["of lying","to lie","for lying"], answer:0, explain:"**accuse sb of + -ing**." },
+        { type:"choice", q:"'I'll sack you!' → Her manager threatened ___ her.", options:["to sack","sacking","of sacking"], answer:0, explain:"**threaten to + V**." },
+        { type:"choice", q:"'Don't forget to bring your passport.' → He reminded me ___ my passport.", options:["to bring","bringing","of bringing"], answer:0, explain:"**remind sb to + V**." }
+      ]},
+      { title: "Граматика: впиши", intro: "Напиши 2–3 слова.", items: [
+        { type:"gap", q:"'Go home early.' → The doctor told him ___ early.", hint:"2 слова", answer:["to go home"], explain:"**told him to go home**." },
+        { type:"gap", q:"'Arrive by nine.' → She advised her ___ by nine.", hint:"2 слова", answer:["to arrive"], explain:"**advised her to arrive**." },
+        { type:"gap", q:"'I wasted so much time.' → I regret ___ so much time.", hint:"1 слово", answer:["wasting"], explain:"**regret + -ing**." },
+        { type:"gap", q:"'You can't work from home.' → She refused ___ me work from home.", hint:"2 слова", answer:["to let"], explain:"**refused to let**." }
+      ]},
+      { title: "Лексика: дієслова непрямої мови", intro: "Обери дієслово.", items: [
+        { type:"choice", q:"'Yes, OK, it was me who ate the cake.' → He ___ eating the cake.", options:["admitted","denied","threatened"], answer:0, explain:"**admit**." },
+        { type:"choice", q:"'Why don't we work in the café?' → She ___ working in the café.", options:["suggested","insisted","claimed"], answer:0, explain:"**suggest + -ing**." },
+        { type:"choice", q:"'I'm the best player in the team.' → He ___ to be the best player.", options:["claimed","apologised","reminded"], answer:0, explain:"**claim**." },
+        { type:"choice", q:"'Practice is REALLY important.' → She ___ the importance of practice.", options:["emphasised","denied","doubted"], answer:0, explain:"**emphasise**." },
+        { type:"choice", q:"'I'm not sure he'll come.' → She ___ that he would come.", options:["doubted","insisted","admitted"], answer:0, explain:"**doubt**." },
+        { type:"choice", q:"'I'll pay — no, really, I'll pay!' → He ___ on paying.", options:["insisted","suggested","refused"], answer:0, explain:"**insist on + -ing**." }
+      ]},
+      { title: "Лексика: інтроверти", intro: "Обери слово.", items: [
+        { type:"choice", q:"Introverts often need time alone to ___.", options:["recharge","remind","refuse"], answer:0, explain:"**recharge**." },
+        { type:"choice", q:"There are no walls in our office — it's ___.", options:["open-plan","team-building","public"], answer:0, explain:"**open-plan office**." },
+        { type:"choice", q:"Being quiet doesn't always mean being ___.", options:["shy","loud","outgoing"], answer:0, explain:"**shy**." },
+        { type:"choice", q:"Someone who loves parties and talking is an ___.", options:["extrovert","introvert","insomniac"], answer:0, explain:"**extrovert**." }
+      ]}
+    ],
+    speaking: {
+      intro: "Поговори про інтровертів і екстравертів. Перекажи, що тобі колись казали або радили, — в непрямій мові.",
+      questions: [
+        "Are you more of an introvert or an extrovert?",
+        "Do you prefer working in an open-plan office or a quiet room?",
+        "What do you think of team-building activities?",
+        "What's the best advice anyone has ever given you? Report it.",
+        "Has a teacher or boss ever told you to do something you didn't want to do?",
+        "Have you ever apologised for something you didn't do?",
+        "Do schools and workplaces favour extroverts? Why?",
+        "How do you recharge after a busy day?"
+      ],
+      phrases: ["I'd say I'm quite introverted / extroverted.", "My teacher once told me to …", "My parents always advised me not to …", "She asked me to …", "He insisted on …-ing.", "I regret …-ing.", "I need time alone to recharge.", "It depends on the situation."]
+    }
+  },
+  {
+    level: "B2", lesson: "6C", title: "B2 · 6C Here's my advice",
+    rules: [
+      { title: "Як попросити поради", text: "**Can I ask your advice about …? · What would you advise me to do? · What would you recommend? · If you were me, what would you do? · Do you think I should …?**", examples: [ "*What would you advise me to do?*" ] },
+      { title: "Як порадити тактовно", text: "Пом'якшуємо: **Have you considered + -ing? · It might be a good idea to … · You ought to … · If I were you, I'd … · I might be wrong, but … · Don't take this the wrong way, but … · Don't get me wrong, but … · To be honest, …**", examples: [
+        "*Don't take this the wrong way, but you spend a lot on clothes.*", "*Have you considered getting some guitar lessons?*", "*If I were you, I'd stay at university.*" ] }
+    ],
+    sections: [
+      { title: "Порада: обери слово", intro: "Обери правильний варіант.", items: [
+        { type:"choice", q:"Have you considered ___ to him?", options:["writing","to write","write"], answer:0, explain:"**considered + -ing**." },
+        { type:"choice", q:"If I ___ you, I'd talk to your manager.", options:["were","am","would be"], answer:0, explain:"**If I were you**." },
+        { type:"choice", q:"Don't take this the wrong ___, but you're always late.", options:["way","idea","side"], answer:0, explain:"**Don't take this the wrong way, but …**" },
+        { type:"choice", q:"You ___ to listen to your parents.", options:["ought","should","might"], answer:0, explain:"**ought to**." },
+        { type:"choice", q:"It might be a good ___ to save some money.", options:["idea","advice","point"], answer:0, explain:"**a good idea to**." },
+        { type:"choice", q:"What would you ___ me to do?", options:["advise","advice","recommend me"], answer:0, explain:"Дієслово → **advise**." },
+        { type:"choice", q:"To be ___, I don't think it's a good plan.", options:["honest","true","sincere of"], answer:0, explain:"**To be honest**." },
+        { type:"choice", q:"Can I ask your ___ about something?", options:["advice","advise","advices"], answer:0, explain:"Іменник → **advice** (незлічуване)." }
+      ]},
+      { title: "Лексика: get і take", intro: "Обери дієслово.", items: [
+        { type:"choice", q:"Don't ___ it personally — he's rude to everyone.", options:["take","get","make"], answer:0, explain:"**take it personally**." },
+        { type:"choice", q:"I'd love to ___ involved in the charity project.", options:["get","take","make"], answer:0, explain:"**get involved**." },
+        { type:"choice", q:"Go to the cinema — it'll ___ your mind off the exam.", options:["take","get","put"], answer:0, explain:"**take your mind off**." },
+        { type:"choice", q:"I can't ___ through to my son — he never listens.", options:["get","take","go"], answer:0, explain:"**get through to**." },
+        { type:"choice", q:"Talk to me. It's good to ___ things off your chest.", options:["get","take","put"], answer:0, explain:"**get something off your chest**." },
+        { type:"choice", q:"I didn't reply, but he still didn't ___ the message.", options:["get","take","have"], answer:0, explain:"**get the message**." },
+        { type:"choice", q:"He never ___ advice from anyone.", options:["takes","gets","makes"], answer:0, explain:"**take advice**." }
+      ]},
+      { title: "Впиши слово", intro: "Одне слово.", items: [
+        { type:"gap", q:"Don't get me ___, but I think you need more practice.", hint:"1 слово", answer:["wrong"], explain:"**Don't get me wrong, but …**" },
+        { type:"gap", q:"I ___ be wrong, but I think it's too expensive.", hint:"можливо", answer:["might","may","could"], explain:"**I might be wrong, but …**" },
+        { type:"gap", q:"What would you ___ in my situation?", hint:"рекомендувати", answer:["recommend","do"], explain:"**recommend**." },
+        { type:"gap", q:"Take your ___ — there's no rush.", hint:"1 слово", answer:["time"], explain:"**take your time**." }
+      ]}
+    ],
+    speaking: {
+      intro: "Розіграй ситуацію: друг просить поради. Порадь тактовно, не ображаючи.",
+      questions: [
+        "Your friend wants to quit university to play in a band, but isn't very good. What do you say?",
+        "Your friend needs a new car but spends all their money on clothes. Advise them.",
+        "A colleague is always late for meetings. How would you tell them?",
+        "Who do you usually ask for advice? Why?",
+        "What's the worst advice you've ever been given?",
+        "Do you find it easy to take advice?",
+        "Is it better to be honest or kind when giving advice?",
+        "What helps you take your mind off stress?"
+      ],
+      phrases: ["Can I ask your advice about …?", "What would you advise me to do?", "Have you considered …-ing?", "It might be a good idea to …", "If I were you, I'd …", "Don't take this the wrong way, but …", "I might be wrong, but …", "To be honest, …"]
+    }
+  },
+  {
+    level: "B2", lesson: "6D", title: "B2 · 6D Would I lie to you?",
+    rules: [
+      { title: "Фрази, щоб виграти час", text: "Коли треба подумати або не хочеш відповідати одразу: **Let me think. · That's a good / interesting question. · That's a good point. · I'll have to think about this. · I'm just trying to remember. · That's a difficult question for me to answer.**", examples: [
+        "*A: When did it happen? B: Let me think … I'm just trying to remember. It was 2011.*" ] }
+    ],
+    sections: [
+      { title: "Фрази-заповнювачі", intro: "Обери фразу.", items: [
+        { type:"choice", q:"A: What year was it? B: Hmm, I'm just trying to ___.", options:["remember","think","answer"], answer:0, explain:"**I'm just trying to remember.**" },
+        { type:"choice", q:"That's a ___ question for me to answer.", options:["difficult","hard to","difficulty"], answer:0, explain:"**That's a difficult question for me to answer.**" },
+        { type:"choice", q:"Let me ___.", options:["think","thinking","to think"], answer:0, explain:"**Let me think.**" },
+        { type:"choice", q:"I'll have to ___ about this.", options:["think","thinking","thought"], answer:0, explain:"**I'll have to think about this.**" },
+        { type:"choice", q:"A: Why didn't you tell anyone? B: That's an ___ question!", options:["interesting","interested","interest"], answer:0, explain:"**That's an interesting question.**" },
+        { type:"choice", q:"Why do people use these phrases?", options:["to gain time while thinking","to end the conversation","to show they're angry"], answer:0, explain:"Щоб **виграти час**, поки думаєш." }
+      ]},
+      { title: "Лексика: правда чи брехня", intro: "Обери слово.", items: [
+        { type:"choice", q:"Her story was so ___ that everybody believed it.", options:["convincing","suspicious","true"], answer:0, explain:"**convincing**." },
+        { type:"choice", q:"Did that really happen, or did you ___ it up?", options:["make","do","take"], answer:0, explain:"**make up**." },
+        { type:"choice", q:"He was smiling too much — his face gave him ___.", options:["away","up","off"], answer:0, explain:"**give someone away**." },
+        { type:"choice", q:"I think she's telling the ___.", options:["truth","true","lie"], answer:0, explain:"**tell the truth**." },
+        { type:"choice", q:"Something about his answer sounds ___.", options:["suspicious","convinced","honest"], answer:0, explain:"**suspicious**." }
+      ]},
+      { title: "Впиши слово", intro: "Одне слово.", items: [
+        { type:"gap", q:"Would I ___ to you?", hint:"брехати", answer:["lie"], explain:"**lie to someone**." },
+        { type:"gap", q:"That's a good ___. I hadn't thought of that.", hint:"1 слово", answer:["point"], explain:"**That's a good point.**" },
+        { type:"gap", q:"One ___ on the show told a story about Pelé.", hint:"учасник шоу", answer:["panellist","panelist"], explain:"**panellist**." }
+      ]}
+    ],
+    speaking: {
+      intro: "Зіграй у «Would I lie to you?»: розкажи історію (правдиву чи вигадану). Співрозмовник ставить питання й вгадує. Коли треба подумати — використовуй фрази-заповнювачі.",
+      questions: [
+        "Tell a story about meeting someone famous — true or false?",
+        "Tell a story about the strangest thing you have ever eaten.",
+        "Tell a story about a time you got lost.",
+        "Tell a story about an unusual talent or hobby you have.",
+        "Tell a story about the most embarrassing moment of your life.",
+        "Are you good at telling when someone is lying? How?",
+        "Is it ever OK to lie? When?",
+        "What gives people away when they're lying?"
+      ],
+      phrases: ["Let me think.", "That's a good question.", "That's an interesting question.", "I'll have to think about this.", "I'm just trying to remember.", "That's a difficult question for me to answer.", "That sounds a bit suspicious …", "I think you're telling the truth / making it up."]
     }
   }
 );
