@@ -156,6 +156,25 @@ table.halves{width:100%;border-collapse:collapse;font-size:14px}
 .form-msg{min-height:1.2em;font-size:.88rem;margin-top:8px;color:var(--bad)}
 .small{font-size:.85rem}.muted{color:var(--muted)}
 
+/* загальний розклад тижня */
+.tplhead{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline;justify-content:space-between}
+.tplhead .wkstat b{color:var(--ink)}
+.tplwrap{overflow-x:auto;background:var(--surface);border:1px solid var(--line);border-radius:12px}
+.tpl{display:grid;grid-template-columns:48px repeat(7,minmax(92px,1fr));min-width:720px}
+.tpl .th{position:sticky;top:0;background:var(--surface);border-bottom:1px solid var(--line);padding:8px 6px;font-size:13px;font-weight:700;text-align:center;z-index:2}
+.tpl .th small{display:block;font-weight:500;color:var(--muted);font-size:11px}
+.tpl .th.today{color:var(--coral)}
+.tpl .times{position:sticky;left:0;background:var(--surface);z-index:1;border-right:1px solid var(--line)}
+.tpl .times span{position:absolute;right:6px;transform:translateY(-50%);font-size:11px;color:var(--muted);font-variant-numeric:tabular-nums}
+.tpl .col{position:relative;border-left:1px solid var(--line);background-image:repeating-linear-gradient(to bottom,var(--line) 0 1px,transparent 1px var(--hpx));background-position:0 10px}
+.tb .ns{display:none}
+@media (max-width:760px){.tb .nf{display:none}.tb .ns{display:inline}}
+.tpl .col.today{background-color:color-mix(in srgb,var(--coral) 6%,transparent)}
+.tb{appearance:none;position:absolute;border:1px solid var(--line);border-left:4px solid var(--c);background:var(--surface-2);border-radius:7px;padding:3px 5px;text-align:left;font-size:12px;line-height:1.2;overflow:hidden;display:flex;flex-direction:column;gap:1px}
+.tb:hover{background:var(--accent-soft);z-index:3}
+.tb b{font-variant-numeric:tabular-nums;font-size:11px;color:var(--muted);font-weight:600}
+.tb span{font-weight:600;overflow-wrap:anywhere}
+.tb.pair{background:var(--paid-bg)}
 /* тиждень */
 .wknav{display:flex;align-items:center;justify-content:space-between;gap:8px;flex-wrap:wrap}
 .wknav .grp{display:flex;align-items:center;gap:6px;background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:4px}
@@ -381,8 +400,8 @@ function render(){
     ${c.cancelled_paid?`<span class="chip c-cancelled_paid">Скасовано з оплатою ${c.cancelled_paid}</span>`:''}
     ${c.overdue?`<span class="chip c-overdue">Не відмічено ${c.overdue}</span>`:''}</div>
   <nav class="tabs" role="tablist">
-    ${[['week','Тиждень'],['lessons','Усі уроки'],['summary','Зведення'],['pay','Оплата'],['students','Студенти']].map(([k,t])=>`<button role="tab" data-act="tab" data-id="${k}" aria-selected="${ui.tab===k}">${t}</button>`).join('')}</nav>`;
-  h+=ui.tab==='week'?renderWeek(wl,today):ui.tab==='lessons'?renderLessons(list,today):ui.tab==='summary'?renderSummary(list):ui.tab==='pay'?renderPay(list):renderStudents();
+    ${[['week','Тиждень'],['tpl','Розклад'],['lessons','Усі уроки'],['summary','Зведення'],['pay','Оплата'],['students','Студенти']].map(([k,t])=>`<button role="tab" data-act="tab" data-id="${k}" aria-selected="${ui.tab===k}">${t}</button>`).join('')}</nav>`;
+  h+=ui.tab==='week'?renderWeek(wl,today):ui.tab==='tpl'?renderTemplate(today):ui.tab==='lessons'?renderLessons(list,today):ui.tab==='summary'?renderSummary(list):ui.tab==='pay'?renderPay(list):renderStudents();
   app.innerHTML=h;
   if(ui.tab==='lessons'&&!ui.scrolled){const t=document.getElementById('today-anchor');if(t){ui.scrolled=true;const y=t.getBoundingClientRect().top+scrollY-70;scrollTo(0,y)}}
 }
@@ -415,6 +434,50 @@ function renderLessons(list,today){
   return h;
 }
 
+/* ---------- загальний розклад тижня ---------- */
+function renderTemplate(today){
+  const act=Object.entries(state.students).filter(([,s])=>!s.end||s.end>=today);
+  if(!act.length)return emptyStudents();
+  const toMin=t=>{const [h,m]=String(t).split(':').map(Number);return h*60+(m||0)},LEN=60,HPX=54;
+  const days=[[],[],[],[],[],[],[]];
+  for(const [sid,s] of act){
+    const ref=s.start&&s.start>today?s.start:today;
+    for(const sl of slotsOn(s,ref)){if(!sl.time||!sl.wd)continue;days[sl.wd-1].push({sid,s,t:sl.time,m:toMin(sl.time)})}
+  }
+  let lo=24*60,hi=0;
+  for(const d of days)for(const x of d){lo=Math.min(lo,x.m);hi=Math.max(hi,x.m+LEN)}
+  lo=Math.floor(lo/60)*60;hi=Math.ceil(hi/60)*60;
+  const OFF=10,H=(hi-lo)/60*HPX+2*OFF,px=m=>OFF+(m-lo)/60*HPX;
+  let blocks=0,mins=0,wsum={};
+  const cols=days.map(d=>{
+    const g={};for(const x of d)(g[x.t]=g[x.t]||[]).push(x);
+    const items=Object.values(g).map(arr=>({m:arr[0].m,t:arr[0].t,arr})).sort((a,b)=>a.m-b.m);
+    // доріжки для уроків, що перетинаються в часі
+    const lanesEnd=[];for(const it of items){let k=lanesEnd.findIndex(e=>e<=it.m);if(k<0){k=lanesEnd.length;lanesEnd.push(0)}lanesEnd[k]=it.m+LEN;it.lane=k}
+    for(const it of items){it.n=Math.max(...items.filter(o=>o.m<it.m+LEN&&it.m<o.m+LEN).map(o=>o.lane))+1}
+    blocks+=items.length;mins+=items.length*LEN;
+    for(const x of d)addSum(wsum,x.s.currency,rateOn(x.s,today));
+    return items;
+  });
+  const todayWd=isoWd(today);
+  let h=`<div class="tplhead"><div class="wkstat num"><b>${blocks}</b> ${lessonsWord(blocks)} на тиждень · <b>${Math.round(mins/60)}</b> год · <b>${act.length}</b> студ. · за тиждень ≈ <b>${fmtSums(wsum)}</b></div>
+    <span class="wkstat">Натисни на урок, щоб змінити розклад студента</span></div>
+  <div class="tplwrap"><div class="tpl" style="--hpx:${HPX}px"><div class="th"></div>`;
+  for(let i=0;i<7;i++)h+=`<div class="th${i+1===todayWd?' today':''}">${WD[i]}<small>${cols[i].length?cols[i].length+' '+lessonsWord(cols[i].length):'вільно'}</small></div>`;
+  h+=`<div class="times" style="height:${H}px;position:sticky">`;
+  for(let m=lo;m<=hi;m+=60)h+=`<span style="top:${px(m)}px">${pad(m/60)}:00</span>`;
+  h+=`</div>`;
+  cols.forEach((items,i)=>{
+    h+=`<div class="col${i+1===todayWd?' today':''}" style="height:${H}px">`;
+    for(const it of items){
+      const first=n=>String(n).trim().split(/\s+/)[0],w=100/it.n,full=it.arr.length>1?it.arr.map(x=>esc(first(x.s.name))).join(' + '):esc(it.arr[0].s.name),short=it.arr.map(x=>esc(first(x.s.name))).join(' + '),c=hue(it.arr[0].sid),pr=it.arr.length>1;
+      const tip=it.arr.map(x=>`${x.s.name} — ${money(rateOn(x.s,today),x.s.currency)}`).join('\n');
+      h+=`<button class="tb${pr?' pair':''}" data-act="goto-student" data-id="${esc(it.arr[0].sid)}" title="${esc(it.t)}\n${esc(tip)}" style="--c:${c};top:${px(it.m)+1}px;height:${LEN/60*HPX-2}px;left:calc(${it.lane*w}% + 2px);width:calc(${w}% - 4px)"><b>${esc(it.t)}</b><span class="nf">${full}</span><span class="ns">${short}</span></button>`;
+    }
+    h+=`</div>`;
+  });
+  return h+`</div></div>`;
+}
 /* ---------- тиждень ---------- */
 function weekLessons(wk){
   const end=addDays(wk,6),seen=new Set(),out=[];
@@ -654,6 +717,7 @@ document.addEventListener('click',async e=>{
     case 'prev':ui.m--;if(ui.m<0){ui.m=11;ui.y--}ui.open=null;ui.sel=null;syncWeek();render();break;
     case 'next':ui.m++;if(ui.m>11){ui.m=0;ui.y++}ui.open=null;ui.sel=null;syncWeek();render();break;
     case 'wk-prev':case 'wk-next':case 'wk-today':{ui.wk=act==='wk-today'?mondayOf(todayISO()):addDays(ui.wk,act==='wk-prev'?-7:7);ui.sel=null;ui.open=null;const [y,m]=addDays(ui.wk,3).split('-').map(Number);ui.y=y;ui.m=m-1;render();break}
+    case 'goto-student':{const st=state.students[id];if(!st)break;ui.tab='students';ui.confirm=null;ui.open='student:'+id;ui.draft={name:st.name,price:String(st.price),currency:st.currency||'UAH',slots:((latestSched(st)||st).slots||[]).map(x=>({...x})),prices:(st.prices||[]).map(x=>({from:x.from,price:String(x.price)})),start:st.start||'',end:st.end||'',note:st.note||'',profileId:st.profileId||''};render();const f=document.querySelector('.card .form');if(f)f.scrollIntoView({block:'center'});break}
     case 'wsel':ui.sel=ui.sel===id?null:id;ui.open=null;render();break;
     case 'tab':ui.tab=id;ui.open=null;render();break;
     case 'close':ui.open=null;ui.confirm=null;render();break;
