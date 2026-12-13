@@ -7,7 +7,7 @@
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Karla:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/cabinet.css">
+<link rel="stylesheet" href="assets/cabinet.css?v=20261213b">
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <style>
   .t-head{display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; margin-bottom:16px;}
@@ -51,6 +51,7 @@
 <script src="assets/b2-lesson-reviews.js?v=20261206c"></script>
 <script src="assets/a2-unit-reviews.js?v=20261213a"></script>
 <script src="assets/review-player.js?v=20261213a"></script>
+<script src="assets/progress.js?v=20261213a"></script>
 <script>
 const app = document.getElementById('app');
 const navActions = document.getElementById('navActions');
@@ -308,6 +309,8 @@ function renderStudent(){
         <div class="stat"><div class="num">${openTasks}</div><div class="lbl">завдань не виконано</div></div>
         <div class="stat"><div class="num">${T.words.length}</div><div class="lbl">слів у словнику</div></div>
       </div>
+      ${progressLevels(T.lessons, s.level).map(p => progressHtml(p, { clickable: true })).join('')}
+      ${progressLevels(T.lessons, s.level).length ? '<div class="small muted" style="margin-top:6px;">Натисни на непройдений урок у сітці, щоб відмітити його.</div>' : ''}
     </section>
     <div class="tabs">
       ${[['lessons','Уроки'],['tasks','Завдання'],['words','Слова'],['settings','Налаштування']].map(([k,t]) =>
@@ -320,6 +323,16 @@ function renderStudent(){
     await loadStudents(); renderList();
   };
   app.querySelectorAll('.tab-btn').forEach(b => b.onclick = () => { T.tab = b.dataset.tab; T.editLesson = null; renderStudent(); });
+  app.querySelectorAll('[data-cp-mark]').forEach(b => b.onclick = () => {
+    T.tab = 'lessons'; T.editLesson = null; renderStudent();
+    const f = document.getElementById('lessonForm');
+    if(!f) return;
+    const inp = f.querySelector('[name=title]');
+    inp.value = b.dataset.cpMark;
+    inp.dispatchEvent(new Event('input', { bubbles: true }));
+    f.scrollIntoView({ behavior: 'smooth', block: 'start' });
+    inp.focus();
+  });
   const c = document.getElementById('tabContent');
   if(T.tab === 'lessons') tabLessons(c);
   else if(T.tab === 'tasks') tabTasks(c);

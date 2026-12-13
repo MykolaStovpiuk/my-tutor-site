@@ -8,7 +8,7 @@
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Karla:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/cabinet.css">
+<link rel="stylesheet" href="assets/cabinet.css?v=20261213b">
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 </head>
 <body>
@@ -29,6 +29,7 @@
 <script src="assets/b2-lesson-reviews.js?v=20261206c"></script>
 <script src="assets/a2-unit-reviews.js?v=20261213a"></script>
 <script src="assets/review-player.js?v=20261213a"></script>
+<script src="assets/progress.js?v=20261213a"></script>
 <script>
 const app = document.getElementById('app');
 const navActions = document.getElementById('navActions');
@@ -85,6 +86,7 @@ function render(){
   const due = S.words.filter(w => w.due <= today).length;
   const mastered = S.words.filter(w => w.box >= MAX_BOX).length;
   const firstName = (S.me.full_name || '').trim().split(/\s+/)[0];
+  const courses = progressLevels(S.lessons, S.me.level);
 
   app.innerHTML = `
     <section class="card">
@@ -92,7 +94,7 @@ function render(){
         <h1 style="font-size:1.6rem;">Привіт${firstName ? ', ' + esc(firstName) : ''}!</h1>
         ${S.me.level ? `<span class="badge planned">Рівень ${esc(S.me.level)}</span>` : ''}
       </div>
-      ${total ? `
+      ${courses.length ? courses.map(p => progressHtml(p)).join('') : total ? `
         <div style="margin-top:12px;font-size:0.92rem;">Пройдено уроків: <b>${done}</b> з ${total}</div>
         <div class="progress"><div style="width:${Math.round(done/total*100)}%"></div></div>` :
         `<p class="muted small" style="margin:8px 0 0;">Тут з'являтимуться твої уроки, завдання та нові слова.</p>`}

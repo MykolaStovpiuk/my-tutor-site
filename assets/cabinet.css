@@ -269,3 +269,22 @@ table.data tr:last-child td{border-bottom:none;}
 }
 .btn-review{background:var(--marigold); color:#fff;}
 .btn-review:hover{background:#d08d2a;}
+
+/* Шкала прогресу по підручнику (assets/progress.js) */
+.cp{margin-top:16px; padding-top:14px; border-top:1px dashed var(--line);}
+.cp + .cp{margin-top:18px;}
+.cp-head{display:flex; justify-content:space-between; align-items:baseline; gap:10px; flex-wrap:wrap;}
+.cp-title{font-family:'Fraunces', serif; font-weight:600; font-size:1.05rem;}
+.cp-count{font-size:0.9rem; color:var(--muted);}
+.cp-count b{color:var(--ink);}
+.cp-grid{display:grid; grid-template-columns:repeat(auto-fill, minmax(210px, 1fr)); gap:8px 18px; margin-top:12px;}
+.cp-row{display:flex; align-items:center; gap:5px;}
+.cp-unit{font-family:'Space Mono', monospace; font-size:0.72rem; color:var(--muted); width:66px; flex:none; white-space:nowrap;}
+.cp-row.complete .cp-unit{color:var(--good); font-weight:700;}
+.cp-cell{width:30px; height:30px; flex:none; display:inline-flex; align-items:center; justify-content:center; border-radius:8px; font-family:'Space Mono', monospace; font-size:0.68rem; background:var(--paper-soft); color:var(--muted); border:1px solid transparent; padding:0;}
+.cp-cell.done{background:var(--teal); color:#fff;}
+.cp-row.complete .cp-cell.done{background:var(--good);}
+.cp-cell.next{border:2px solid var(--marigold); color:var(--ink); font-weight:700;}
+button.cp-cell{cursor:pointer;}
+button.cp-cell:hover{background:var(--teal-soft); color:var(--teal-deep);}
+.cp-next{margin-top:12px; font-size:0.9rem;}
