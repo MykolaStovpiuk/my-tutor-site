@@ -19933,10 +19933,25 @@ const LESSON_REVIEWS = [
 /* Знайти повторення за назвою уроку: «B2 Lesson 1B», «B2 1B», «1B». */
 function findLessonReview(lessonTitle, studentLevel){
   const t = String(lessonTitle || '').toUpperCase();
-  const m = t.match(/(?:^|[^A-Z0-9])(\d{1,2}[A-E])(?![A-Z0-9])/);
+  // «A2 Review 1», «A2 Unit 1 Review», «A2 Revision 3» → повторення юніту (lesson 'R1')
+  const u = t.match(/(?:REVIEW|REVISION|ПОВТОРЕННЯ)\s*(?:UNIT\s*|ЮНІТ\s*)?(\d{1,2})(?![0-9A-Z])/) || t.match(/(?:UNIT|ЮНІТ)\s*(\d{1,2})\s*(?:REVIEW|REVISION|ПОВТОРЕННЯ)/);
+  const m = u ? [null, 'R' + (+u[1])] : t.match(/(?:^|[^A-Z0-9])(\d{1,2}[A-E])(?![A-Z0-9])/);
   if(!m) return null;
   const same = LESSON_REVIEWS.filter(r => r.lesson.toUpperCase() === m[1]);
   const lv = (t.match(/(?:^|[^A-Z0-9])([ABC][12]\+?)(?![0-9])/) || String(studentLevel || '').toUpperCase().match(/([ABC][12]\+?)/) || [])[1];
   if(lv) return same.find(r => r.level.toUpperCase() === lv) || null;
   return same.length === 1 ? same[0] : null;
+}
+
+/* Повторення юніту, якщо пройдено останній урок юніту (nD) */
+function findUnitReviewsForDone(lessonTitles, studentLevel){
+  const res = [];
+  lessonTitles.forEach(t => {
+    const r = findLessonReview(t, studentLevel);
+    const m = r && r.lesson.match(/^(\d{1,2})D$/i);
+    if(!m) return;
+    const ur = LESSON_REVIEWS.find(x => x.level === r.level && x.lesson === 'R' + (+m[1]));
+    if(ur && !res.includes(ur)) res.push(ur);
+  });
+  return res.sort((a, b) => (+a.lesson.slice(1)) - (+b.lesson.slice(1)));
 }

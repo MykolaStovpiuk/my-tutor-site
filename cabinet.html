@@ -23,11 +23,12 @@
 <main class="wrap" id="app"><div class="loading">Завантаження…</div></main>
 
 <script src="assets/cabinet-common.js"></script>
-<script src="assets/lesson-reviews.js?v=20261202a"></script>
+<script src="assets/lesson-reviews.js?v=20261213a"></script>
 <script src="assets/a1-lesson-reviews.js?v=20261202a"></script>
 <script src="assets/b1plus-lesson-reviews.js?v=20261203e"></script>
 <script src="assets/b2-lesson-reviews.js?v=20261206c"></script>
-<script src="assets/review-player.js"></script>
+<script src="assets/a2-unit-reviews.js?v=20261213a"></script>
+<script src="assets/review-player.js?v=20261213a"></script>
 <script>
 const app = document.getElementById('app');
 const navActions = document.getElementById('navActions');
@@ -184,7 +185,18 @@ function renderLessons(c){
         </div>` : ''}
       </article>`;
   };
+  const unitReviews = findUnitReviewsForDone(done.map(l => l.title), S.me.level);
+  const unitKey = r => S.me.id + ':unit:' + r.level + r.lesson;
   c.innerHTML = `
+    ${unitReviews.length ? `<article class="lesson done">
+      <div class="lesson-head"><div>
+        <div class="lesson-title">📗 Повторення юнітів</div>
+        <div class="lesson-meta">Лексика й граматика всього юніту — пройди після останнього уроку юніту</div>
+      </div></div>
+      <div class="lesson-extra"><div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;">
+        ${unitReviews.map(r => { const b = rvBestGet(unitKey(r)); return `<button class="btn small btn-review" data-unit-review="${r.level}:${r.lesson}">Unit ${r.lesson.slice(1)}${b != null ? ` · ${b}/${rvTotal(r)}` : ''}</button>`; }).join('')}
+      </div></div>
+    </article>` : ''}
     ${done.length ? `<div class="lesson-list">${done.map(lessonCard).join('')}</div>` : ''}
     ${planned.length ? `<h3 class="section-title">Попереду</h3><div class="lesson-list">${planned.map(lessonCard).join('')}</div>` : ''}`;
   bindTaskChecks(c);
@@ -192,6 +204,11 @@ function renderLessons(c){
     const l = S.lessons.find(x => x.id == b.dataset.review);
     const review = findLessonReview(l.title, S.me.level);
     if(review) openLessonReview(review, { storeKey: S.me.id + ':' + l.id, onClose: render });
+  });
+  c.querySelectorAll('[data-unit-review]').forEach(b => b.onclick = () => {
+    const [lv, ls] = b.dataset.unitReview.split(':');
+    const r = LESSON_REVIEWS.find(x => x.level === lv && x.lesson === ls);
+    if(r) openLessonReview(r, { storeKey: unitKey(r), onClose: render });
   });
   c.querySelectorAll('[data-practice]').forEach(b => b.onclick = () => {
     const l = S.lessons.find(x => x.id == b.dataset.practice);

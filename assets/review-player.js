@@ -79,14 +79,14 @@ function openLessonReview(review, opts = {}){
       <div class="rv-sheet">
         <div class="rv-top">
           <div>
-            <div class="rv-kicker">Повторення уроку</div>
+            <div class="rv-kicker">${esc(review.kicker || 'Повторення уроку')}</div>
             <h2 class="rv-title">${esc(review.title)}</h2>
           </div>
           <button class="pill-btn" data-close>✕ Закрити</button>
         </div>
         <div class="rv-score" id="rvScore"></div>
 
-        <h3 class="rv-h">Коротко про урок</h3>
+        <h3 class="rv-h">${review.kicker ? 'Коротко про граматику' : 'Коротко про урок'}</h3>
         <div class="rv-rules">
           ${review.rules.map(r => `
             <details class="rv-rule">

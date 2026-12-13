@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Повторення юнітів — Микола Стовп'юк</title>
+<meta name="description" content="Повторення лексики й граматики по юнітах Speakout.">
+<meta name="robots" content="noindex">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Karla:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/cabinet.css">
+</head>
+<body>
+
+<nav class="top">
+  <div class="wrap">
+    <a class="brand" href="ua.html">Mykola Stovpiuk<span>.</span></a>
+    <div class="nav-actions"><a class="pill-btn" href="cabinet.html">Кабінет учня</a></div>
+  </div>
+</nav>
+
+<main class="wrap" id="app"><div class="loading">Завантаження…</div></main>
+
+<script>
+function esc(s){
+  return String(s == null ? '' : s).replace(/[&<>"']/g, c => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+}
+const LESSON_REVIEWS = [];
+</script>
+<script src="assets/a2-unit-reviews.js?v=20261213a"></script>
+<script src="assets/review-player.js?v=20261213a"></script>
+<script>
+const app = document.getElementById('app');
+const params = new URLSearchParams(location.search);
+const level = (params.get('level') || 'A2').toUpperCase();
+const unit = params.get('unit');
+
+function units(){
+  return LESSON_REVIEWS.filter(r => r.level === level && /^R\d+$/.test(r.lesson))
+    .sort((a, b) => (+a.lesson.slice(1)) - (+b.lesson.slice(1)));
+}
+const key = r => 'public:' + r.level + r.lesson;
+function open(r){
+  openLessonReview(r, { storeKey: key(r), onClose: render });
+}
+function render(){
+  const list = units();
+  if(!list.length){
+    app.innerHTML = `<div class="empty"><div class="big">Повторень для рівня ${esc(level)} поки немає</div></div>`;
+    return;
+  }
+  app.innerHTML = `
+    <h1 class="section-title" style="margin-top:24px;">Повторення юнітів · ${esc(level)}</h1>
+    <p class="muted">Лексика й граматика всього юніту. Пройди повторення після останнього уроку юніту.</p>
+    <div class="lesson-list">
+      ${list.map(r => { const b = rvBestGet(key(r)); return `
+        <article class="lesson done">
+          <div class="lesson-head">
+            <div>
+              <div class="lesson-title">${esc(r.title)}</div>
+              <div class="lesson-meta">${rvTotal(r)} завдань${b != null ? ` · твій найкращий результат: ${b}/${rvTotal(r)}` : ''}</div>
+            </div>
+            <button class="btn small btn-review" data-open="${r.lesson}">Почати</button>
+          </div>
+        </article>`; }).join('')}
+    </div>`;
+  app.querySelectorAll('[data-open]').forEach(b => b.onclick = () => open(list.find(r => r.lesson === b.dataset.open)));
+}
+render();
+if(unit){
+  const r = units().find(x => x.lesson === 'R' + (+unit));
+  if(r) open(r);
+}
+</script>
+</body>
+</html>
