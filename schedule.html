@@ -156,6 +156,8 @@ table.halves{width:100%;border-collapse:collapse;font-size:14px}
 .form-msg{min-height:1.2em;font-size:.88rem;margin-top:8px;color:var(--bad)}
 .small{font-size:.85rem}.muted{color:var(--muted)}
 
+.c-pause{background:var(--surface-2);color:var(--muted);border:1px solid var(--line);margin-left:4px}
+.card.paused{opacity:.72;background:var(--surface-2)}
 /* загальний розклад тижня */
 .tplhead{display:flex;flex-wrap:wrap;gap:6px 14px;align-items:baseline;justify-content:space-between}
 .tplhead .wkstat b{color:var(--ink)}
@@ -305,6 +307,9 @@ document.addEventListener('visibilitychange',()=>{if(document.visibilityState===
 /* розклад може змінюватися з дати: s.schedule=[{from:'YYYY-MM-DD',slots:[...]}], до першої дати діє s.slots */
 function slotsOn(s,d){let sl=s.slots||[],best='';for(const c of (s.schedule||[]))if(c.from&&c.from<=d&&c.from>=best){best=c.from;sl=c.slots||[]}return sl}
 function latestSched(s){return (s.schedule||[]).slice().sort((a,b)=>a.from.localeCompare(b.from)).pop()}
+/* пауза: s.pauses=[{from,to}], to порожнє — пауза триває */
+function pausedOn(s,d){return (s.pauses||[]).some(p=>p.from&&p.from<=d&&(!p.to||d<=p.to))}
+function openPause(s){return (s.pauses||[]).find(p=>!p.to)}
 function lessonsForMonth(y,m){
   const map=new Map(),n=new Date(y,m+1,0).getDate(),from=iso(y,m,1),to=iso(y,m,n);
   for(const [sid,s] of Object.entries(state.students)){
@@ -312,6 +317,7 @@ function lessonsForMonth(y,m){
       const ds=iso(y,m,d);
       if(s.start&&ds<s.start)continue;
       if(s.end&&ds>s.end)continue;
+      if(pausedOn(s,ds))continue;
       for(const sl of slotsOn(s,ds)){
         if(!sl.time||isoWd(ds)!==Number(sl.wd))continue;
         const id=regId(sid,ds,sl.time);
@@ -408,7 +414,7 @@ function render(){
 
 function studentOptions(sel,withAll){
   const ss=Object.entries(state.students).sort((a,b)=>a[1].name.localeCompare(b[1].name,'uk'));
-  return (withAll?`<option value="">Усі студенти</option>`:'')+ss.map(([id,s])=>`<option value="${esc(id)}" ${sel===id?'selected':''}>${esc(s.name)}</option>`).join('');
+  return (withAll?`<option value="">Усі студенти</option>`:'')+ss.map(([id,s])=>`<option value="${esc(id)}" ${sel===id?'selected':''}>${esc(s.name)}${openPause(s)?' (пауза)':''}</option>`).join('');
 }
 
 function renderLessons(list,today){
@@ -436,7 +442,7 @@ function renderLessons(list,today){
 
 /* ---------- загальний розклад тижня ---------- */
 function renderTemplate(today){
-  const act=Object.entries(state.students).filter(([,s])=>!s.end||s.end>=today);
+  const act=Object.entries(state.students).filter(([,s])=>(!s.end||s.end>=today)&&!pausedOn(s,today));
   if(!act.length)return emptyStudents();
   const toMin=t=>{const [h,m]=String(t).split(':').map(Number);return h*60+(m||0)},LEN=60,HPX=54;
   const days=[[],[],[],[],[],[],[]];
@@ -655,17 +661,24 @@ function fmtSlots(a){return (a||[]).slice().sort((a,b)=>a.wd-b.wd||a.time.locale
 function slotText(s){const t=todayISO(),next=(s.schedule||[]).filter(c=>c.from>t).sort((a,b)=>a.from.localeCompare(b.from))[0];return fmtSlots(slotsOn(s,t))+(next?` → з ${fmtD(next.from)}: ${fmtSlots(next.slots)}`:'')}
 
 function renderStudents(){
-  let h=`<div class="toolbar"><span class="note">${Object.keys(state.students).length} студ.</span><button class="btn primary" data-act="new-student">+ Додати студента</button></div>`;
+  const _t=todayISO(),_p=Object.values(state.students).filter(s=>{const o=openPause(s);return o&&o.from<=_t}).length;
+  let h=`<div class="toolbar"><span class="note">${Object.keys(state.students).length-_p} активних${_p?` · ${_p} на паузі`:''}</span><button class="btn primary" data-act="new-student">+ Додати студента</button></div>`;
   if(ui.open==='student:new')h+=studentForm('new');
   const ss=Object.keys(state.students).sort((a,b)=>state.students[a].name.localeCompare(state.students[b].name,'uk'));
   if(!ss.length&&ui.open!=='student:new')return h+emptyStudents();
+  const today=todayISO(),isP=sid=>{const o=openPause(state.students[sid]);return !!o&&o.from<=today};
+  const act=ss.filter(x=>!isP(x)),pau=ss.filter(isP);
   h+='<div class="list">';
-  for(const sid of ss){
-    const s=state.students[sid];
+  for(const sid of [...act,...pau]){
+    const s=state.students[sid],op=openPause(s);
+    if(sid===pau[0])h+=`<h3 class="sec">На паузі · ${pau.length}</h3><p class="note">Уроків у розкладі немає, в оплаті не враховуються, доки не повернеш студента.</p>`;
     if(ui.open==='student:'+sid){h+=studentForm(sid);continue}
     const p=s.profileId&&profiles.find(x=>x.id===s.profileId);
-    h+=`<div class="card"><div class="cardhead"><h3><span class="dot" style="background:${hue(sid)}"></span>${esc(s.name)} ${cabinetLink(s)}</h3>
-      <button class="btn sm" data-act="edit-student" data-id="${esc(sid)}">Редагувати</button></div>
+    const pf=ui.open==='pause:'+sid||ui.open==='resume:'+sid;
+    h+=`<div class="card${op&&op.from<=today?' paused':''}"><div class="cardhead"><h3><span class="dot" style="background:${hue(sid)}"></span>${esc(s.name)} ${cabinetLink(s)}${op?`<span class="chip c-pause">${op.from<=today?'На паузі':'Пауза'} з ${fmtD(op.from)}</span>`:''}</h3>
+      <div class="l-actions" style="grid-column:auto;margin:0">${op?`<button class="btn sm ok" data-act="open-resume" data-id="${esc(sid)}">${op.from<=today?'Повернути':'Скасувати паузу'}</button>`:`<button class="btn sm" data-act="open-pause" data-id="${esc(sid)}">На паузу</button>`}<button class="btn sm" data-act="edit-student" data-id="${esc(sid)}">Редагувати</button></div></div>
+      ${ui.open==='pause:'+sid?`<div class="inline-form"><label>Пауза з дати<input class="inp" type="date" data-bind="date" value="${esc(ui.draft.date)}"></label><button class="btn primary" data-act="save-pause" data-id="${esc(sid)}">Поставити на паузу</button><button class="btn ghost" data-act="close">Скасувати</button><span class="note">Уроки з цієї дати зникнуть з розкладу. Проведені й оплачені залишаться.</span></div>`:''}
+      ${ui.open==='resume:'+sid?`<div class="inline-form"><label>Перший урок після паузи<input class="inp" type="date" data-bind="date" value="${esc(ui.draft.date)}"></label><button class="btn primary" data-act="save-resume" data-id="${esc(sid)}">Повернути</button><button class="btn ghost" data-act="close">Скасувати</button><span class="note">З цієї дати уроки знову зʼявляться за звичайним розкладом.</span></div>`:''}
       <div class="kv num"><div><span>Розклад</span><b>${slotText(s)}</b></div><div><span>Ціна уроку</span><b>${priceLine(s)}</b></div>
       <div><span>Початок</span><b>${s.start?fmtD(s.start)+' '+s.start.slice(0,4):'—'}</b></div><div><span>Завершення</span><b>${s.end?fmtD(s.end)+' '+s.end.slice(0,4):'триває'}</b></div></div>
       ${p?'':`<span class="note">Кабінет на сайті не привʼязано — можна обрати в «Редагувати».</span>`}
@@ -749,7 +762,15 @@ document.addEventListener('click',async e=>{
       const rec={name:d.name.trim(),price:p,currency:d.currency,slots:d.slots.filter(x=>x.time).map(x=>({wd:Number(x.wd),time:x.time})),prices:(d.prices||[]).filter(x=>x.from&&x.price!==''&&Number(x.price)>=0).map(x=>({from:x.from,price:Number(x.price)})).sort((a,b)=>a.from.localeCompare(b.from)),start:d.start||'',end:d.end||'',note:d.note||''};
       {const old=state.students[id],ls=old&&latestSched(old);if(ls){rec.schedule=old.schedule.map(c=>c===ls?{...c,slots:rec.slots}:c);rec.slots=old.slots||[]}}
       if(d.profileId)rec.profileId=d.profileId;
+      {const old=state.students[id];if(old&&old.pauses)rec.pauses=old.pauses}
       const sid=id==='new'?'s'+rid():id;ui.open=null;await put('students',sid,rec);toast('Збережено');break}
+    case 'open-pause':ui.open='pause:'+id;ui.draft={date:todayISO()};render();break;
+    case 'open-resume':ui.open='resume:'+id;ui.draft={date:todayISO()};render();break;
+    case 'save-pause':{const st=state.students[id],d=ui.draft.date;if(!st||!d){toast('Вкажи дату');break}
+      ui.open=null;await put('students',id,{...st,pauses:[...(st.pauses||[]).filter(p=>p.to),{from:d,to:''}]});toast(`${st.name}: пауза з ${fmtD(d)}`);break}
+    case 'save-resume':{const st=state.students[id],d=ui.draft.date,op=st&&openPause(st);if(!op||!d){toast('Вкажи дату');break}
+      const rest=(st.pauses||[]).filter(p=>p!==op),to=addDays(d,-1);
+      ui.open=null;await put('students',id,{...st,pauses:to>=op.from?[...rest,{from:op.from,to}]:rest});toast(`${st.name}: уроки знову з ${fmtD(d)}`);break}
     case 'ask-del':ui.confirm=id;render();break;
     case 'no-del':ui.confirm=null;render();break;
     case 'del-student':ui.open=null;ui.confirm=null;await deleteStudent(id);toast('Студента видалено');break;
