@@ -7,12 +7,13 @@
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Karla:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/cabinet.css?v=20261213b">
+<link rel="stylesheet" href="assets/cabinet.css?v=20261214a">
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <style>
   .t-head{display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; margin-bottom:16px;}
   .t-head h1{font-size:1.6rem;}
   .toolbar{display:flex; gap:10px; flex-wrap:wrap; align-items:center; margin-bottom:16px;}
+  .toolbar select{border:1.5px solid var(--line); border-radius:100px; padding:8px 14px; background:#fff;}
   .toolbar input[type=search]{flex:1 1 200px; border:1.5px solid var(--line); border-radius:100px; padding:9px 16px; background:#fff;}
   .s-grid{display:grid; grid-template-columns:repeat(auto-fill, minmax(240px, 1fr)); gap:12px;}
   .s-card{background:#fff; border:1px solid var(--line); border-radius:16px; padding:16px; cursor:pointer; text-align:left; width:100%; transition:border-color .15s, transform .15s;}
@@ -50,8 +51,9 @@
 <script src="assets/b1plus-lesson-reviews.js?v=20261203e"></script>
 <script src="assets/b2-lesson-reviews.js?v=20261206c"></script>
 <script src="assets/a2-unit-reviews.js?v=20261213a"></script>
-<script src="assets/review-player.js?v=20261213a"></script>
+<script src="assets/review-player.js?v=20261214a"></script>
 <script src="assets/progress.js?v=20261213a"></script>
+<script src="assets/task-results.js?v=20261214a"></script>
 <script>
 const app = document.getElementById('app');
 const navActions = document.getElementById('navActions');
@@ -59,7 +61,8 @@ const CABINET_URL = new URL('cabinet.html', location.href).href;
 
 const T = {
   me: null, students: [], overview: {}, search: '', showArchived: false, showNewForm: false, lastCreated: null,
-  current: null, tab: 'lessons', lessons: [], tasks: [], words: [], wordFilter: 'all', editLesson: null, setPick: null
+  current: null, tab: 'lessons', lessons: [], tasks: [], words: [], wordFilter: 'all', editLesson: null, setPick: null,
+  attempts: [], attemptsReady: true, unseen: {}, resultsFilter: 'all', openAttempt: null
 };
 
 /* ================= СТАРТ ================= */
@@ -104,6 +107,10 @@ async function loadStudents(){
   T.students = profilesRes.data || [];
   T.overview = {};
   (ovRes.data || []).forEach(o => T.overview[o.student_id] = o);
+  // нові (ще не переглянуті) результати завдань
+  T.unseen = {};
+  const { data: un, error: unErr } = await sb.from('cabinet_attempts').select('student_id').eq('seen_by_teacher', false).limit(1000);
+  if(!unErr) (un || []).forEach(r => T.unseen[r.student_id] = (T.unseen[r.student_id] || 0) + 1);
 }
 
 /* ================= СПИСОК УЧНІВ ================= */
@@ -147,7 +154,7 @@ function studentCard(s){
   return `
     <button class="s-card ${s.active ? '' : 'inactive'}" data-id="${s.id}">
       <div style="display:flex;justify-content:space-between;gap:8px;align-items:baseline;">
-        <span class="s-name">${esc(s.full_name || s.email)}</span>
+        <span class="s-name">${esc(s.full_name || s.email)}${T.unseen[s.id] ? `<span class="new-dot" title="Нові результати завдань">${T.unseen[s.id]} нов.</span>` : ''}</span>
         ${s.level ? `<span class="badge planned">${esc(s.level)}</span>` : ''}
       </div>
       <div class="s-line">Уроків: ${done}${total > done ? ` / ${total}` : ''}${o.last_lesson ? ` · останній ${esc(o.last_lesson.split('-').reverse().slice(0,2).join('.'))}` : ''}</div>
@@ -266,7 +273,7 @@ function fallbackCopy(text){
 async function openStudent(id, push){
   if(push) history.pushState(null, '', '#' + id);
   T.current = T.students.find(s => s.id === id);
-  T.wordFilter = 'all'; T.editLesson = null;
+  T.wordFilter = 'all'; T.editLesson = null; T.resultsFilter = 'all'; T.openAttempt = null;
   app.innerHTML = `<div class="loading">Завантаження…</div>`;
   await loadStudentData();
   renderStudent();
@@ -280,6 +287,13 @@ async function loadStudentData(){
     fetchAll(() => sb.from('cabinet_words').select('*').eq('student_id', id).order('created_at', { ascending: false }))
   ]);
   T.lessons = lessons; T.tasks = tasks; T.words = words;
+  try{
+    T.attempts = await fetchAll(() => sb.from('cabinet_attempts').select('*').eq('student_id', id).order('created_at', { ascending: false }));
+    T.attemptsReady = true;
+  }catch(e){
+    console.warn('cabinet_attempts:', e);
+    T.attempts = []; T.attemptsReady = false;
+  }
 }
 function lessonOptions(selectedId, includeNone = true){
   const done = T.lessons.filter(l => l.status === 'done').slice().reverse();
@@ -313,8 +327,10 @@ function renderStudent(){
       ${progressLevels(T.lessons, s.level).length ? '<div class="small muted" style="margin-top:6px;">Натисни на непройдений урок у сітці, щоб відмітити його.</div>' : ''}
     </section>
     <div class="tabs">
-      ${[['lessons','Уроки'],['tasks','Завдання'],['words','Слова'],['settings','Налаштування']].map(([k,t]) =>
-        `<button class="tab-btn ${T.tab===k?'active':''}" data-tab="${k}">${t}</button>`).join('')}
+      ${[['lessons','Уроки'],['tasks','Завдання'],['results','Результати'],['words','Слова'],['settings','Налаштування']].map(([k,t]) => {
+        const n = k === 'results' ? T.attempts.filter(a => !a.seen_by_teacher).length : 0;
+        return `<button class="tab-btn ${T.tab===k?'active':''}" data-tab="${k}">${t}${n ? `<span class="count">${n}</span>` : ''}</button>`;
+      }).join('')}
     </div>
     <div id="tabContent"></div>`;
   document.getElementById('backBtn').onclick = async () => {
@@ -336,6 +352,7 @@ function renderStudent(){
   const c = document.getElementById('tabContent');
   if(T.tab === 'lessons') tabLessons(c);
   else if(T.tab === 'tasks') tabTasks(c);
+  else if(T.tab === 'results') tabResults(c);
   else if(T.tab === 'words') tabWords(c);
   else tabSettings(c);
 }
@@ -539,10 +556,19 @@ function tabTasks(c){
         <div class="field"><label for="tLesson">До уроку</label><select id="tLesson">${lessonOptions(defLesson)}</select></div>
         <div class="field"><label for="tTitle">Назва</label><input id="tTitle" required></div>
       </div>
-      <div class="field"><label for="tUrl">Посилання на матеріал</label><input id="tUrl" type="url" placeholder="https://claude.ai/…">
-        <div class="hint">Посилання на артефакт із вправами, Google Doc, відео тощо.</div></div>
       <div class="field"><label for="tDesc">Опис (необов'язково)</label><textarea id="tDesc" rows="2" placeholder="Зроби вправи 1–4 до наступного уроку"></textarea></div>
-      <button class="btn" type="submit">Додати завдання</button>
+      <div class="field"><label for="tContent">Вправи на сайті — відповіді учня збережуться і ви їх побачите</label>
+        <textarea id="tContent" rows="8" spellcheck="false" style="font-family:'Space Mono',monospace;font-size:0.85rem;" placeholder="# Choose the correct option\nI ___ coffee every morning. {drink* | drinks | drinking}"></textarea>
+        <details style="margin-top:6px;"><summary class="small" style="cursor:pointer;">Як записувати вправи</summary>
+          <div class="hint">Один рядок — одне питання. <b>#</b> — назва вправи, <b>&gt;</b> — підказка до вправи, <b>= відповідь</b> (кілька правильних через <b>|</b>), <b>{варіант* | варіант}</b> — вибір, * позначає правильний, <b>?</b> на початку — відкрите питання (перевіряєте ви), <b>//</b> — пояснення після відповіді. Приклад:</div>
+          <div class="fmt-help">${esc(TASK_FORMAT_HELP)}</div>
+          <button class="link-btn small" type="button" id="tExample">Вставити приклад</button>
+        </details>
+      </div>
+      <div class="field"><label for="tUrl">Або / також посилання на матеріал (необов'язково)</label><input id="tUrl" type="url" placeholder="https://claude.ai/…">
+        <div class="hint">Артефакт, Google Doc, відео тощо. Відповіді в зовнішніх матеріалах не зберігаються.</div></div>
+      <div class="row"><button class="btn" type="submit">Додати завдання</button>
+        <button class="btn secondary" type="button" id="tPreview">Переглянути як учень</button></div>
       <div class="form-msg" id="tMsg"></div>
     </form>
     <div class="task-list">
@@ -563,6 +589,14 @@ function tabTasks(c){
     const msg = document.getElementById('tMsg');
     const urlRaw = document.getElementById('tUrl').value.trim();
     if(urlRaw && !safeUrl(urlRaw)){ msg.className = 'form-msg err'; msg.textContent = 'Посилання має починатися з https://'; return; }
+    const contentText = document.getElementById('tContent').value.trim();
+    let content = null;
+    if(contentText){
+      const parsed = parseTaskText(contentText);
+      if(parsed.error){ msg.className = 'form-msg err'; msg.style.whiteSpace = 'pre-wrap'; msg.textContent = parsed.error; return; }
+      content = { sections: parsed.sections, source: contentText };
+    }
+    if(!content && !urlRaw){ msg.className = 'form-msg err'; msg.textContent = 'Додайте вправи або посилання.'; return; }
     const row = {
       student_id: T.current.id,
       lesson_id: sel.value ? +sel.value : null,
@@ -570,18 +604,44 @@ function tabTasks(c){
       url: urlRaw,
       description: document.getElementById('tDesc').value.trim()
     };
+    if(content) row.content = content;
     if(!row.title) return;
     const { data, error } = await sb.from('cabinet_tasks').insert(row).select().single();
-    if(error){ console.error(error); msg.className = 'form-msg err'; msg.textContent = 'Не вдалося зберегти.'; return; }
+    if(error){
+      console.error(error);
+      msg.className = 'form-msg err';
+      msg.textContent = /content/.test(error.message || '') ? 'Спершу запустіть у Supabase скрипт supabase/task-results.sql (SQL Editor → Run).' : 'Не вдалося зберегти.';
+      return;
+    }
     T.tasks.unshift(data);
     toast('Завдання додано');
     renderStudent();
   };
+  document.getElementById('tExample').onclick = () => {
+    const ta = document.getElementById('tContent');
+    ta.value = TASK_FORMAT_HELP; ta.focus();
+  };
+  document.getElementById('tPreview').onclick = () => {
+    const msg = document.getElementById('tMsg');
+    const parsed = parseTaskText(document.getElementById('tContent').value);
+    if(parsed.error){ msg.className = 'form-msg err'; msg.style.whiteSpace = 'pre-wrap'; msg.textContent = parsed.error; return; }
+    msg.textContent = '';
+    openLessonReview(taskToReview({ title: title.value.trim() || 'Завдання', description: document.getElementById('tDesc').value.trim(), content: parsed }));
+  };
+  c.querySelectorAll('[data-preview-task]').forEach(b => b.onclick = () => {
+    const t = T.tasks.find(x => x.id == b.dataset.previewTask);
+    if(t && t.content) openLessonReview(taskToReview(t));
+  });
+  c.querySelectorAll('[data-task-results]').forEach(b => b.onclick = () => {
+    T.tab = 'results'; T.resultsFilter = 'task:' + b.dataset.taskResults; T.openAttempt = null;
+    renderStudent();
+  });
   c.querySelectorAll('[data-del-task]').forEach(b => b.onclick = async () => {
-    if(!confirm('Видалити це завдання?')) return;
+    if(!confirm('Видалити це завдання? Результати учня з нього теж зникнуть.')) return;
     const { error } = await sb.from('cabinet_tasks').delete().eq('id', b.dataset.delTask);
     if(error){ toast('Не вдалося видалити'); return; }
     T.tasks = T.tasks.filter(t => t.id != b.dataset.delTask);
+    T.attempts = T.attempts.filter(a => a.task_id != b.dataset.delTask);
     renderStudent();
   });
   c.querySelectorAll('[data-toggle-task]').forEach(b => b.onclick = async () => {
@@ -608,9 +668,145 @@ function taskRow(t){
           <button class="btn danger small" data-del-task="${t.id}">✕</button>
         </div>
         ${t.description ? `<div class="task-desc">${esc(t.description)}</div>` : ''}
-        ${url ? `<div class="task-actions"><a class="open-link" href="${esc(url)}" target="_blank" rel="noopener">Відкрити ↗</a></div>` : ''}
+        ${(() => {
+          const at = T.attempts.filter(a => a.task_id === t.id);
+          const best = at.filter(a => a.total).sort((x, y) => (y.score / y.total) - (x.score / x.total))[0];
+          const unseen = at.filter(a => !a.seen_by_teacher).length;
+          return t.content ? `<div class="task-result">
+            ${at.length ? `<span>Спроб: ${at.length}</span>${best ? ` · найкраще ${scoreBadge(best)}` : ''}${unseen ? `<span class="new-dot">${unseen} нов.</span>` : ''}` : '<span class="muted">учень ще не виконував</span>'}
+          </div>` : '';
+        })()}
+        <div class="task-actions">
+          ${t.content ? `<button class="btn small" data-task-results="${t.id}">Відповіді учня</button><button class="btn secondary small" data-preview-task="${t.id}">Переглянути вправи</button>` : ''}
+          ${url ? `<a class="open-link" href="${esc(url)}" target="_blank" rel="noopener">Відкрити ↗</a>` : ''}
+        </div>
       </div>
     </div>`;
+}
+
+/* ---------- РЕЗУЛЬТАТИ ---------- */
+function attemptKind(a){
+  if(a.task_id) return 'Завдання';
+  if(a.review_key && a.review_key.startsWith('unit:')) return 'Повторення юніту';
+  return 'Повторення уроку';
+}
+function tabResults(c){
+  if(!T.attemptsReady){
+    c.innerHTML = `<div class="error-box">Щоб бачити відповіді учнів, один раз запустіть у Supabase файл <b>supabase/task-results.sql</b> (SQL Editor → New query → вставити → Run), а потім оновіть сторінку.</div>`;
+    return;
+  }
+  const taskIds = [...new Set(T.attempts.filter(a => a.task_id).map(a => a.task_id))];
+  let list = T.attempts;
+  if(T.resultsFilter === 'tasks') list = list.filter(a => a.task_id);
+  else if(T.resultsFilter === 'reviews') list = list.filter(a => !a.task_id);
+  else if(T.resultsFilter === 'new') list = list.filter(a => !a.seen_by_teacher);
+  else if(T.resultsFilter.startsWith('task:')) list = list.filter(a => a.task_id == T.resultsFilter.slice(5));
+  const unseen = T.attempts.filter(a => !a.seen_by_teacher).length;
+  c.innerHTML = `
+    ${progressSummaryHtml(T.attempts)}
+    ${commonMistakesHtml(T.attempts)}
+    <div class="toolbar">
+      <select id="rFilter" style="max-width:100%;">
+        <option value="all">Усі результати (${T.attempts.length})</option>
+        <option value="new" ${T.resultsFilter==='new'?'selected':''}>Нові, ще не переглянуті (${unseen})</option>
+        <option value="tasks" ${T.resultsFilter==='tasks'?'selected':''}>Лише завдання</option>
+        <option value="reviews" ${T.resultsFilter==='reviews'?'selected':''}>Лише повторення уроків</option>
+        ${taskIds.map(id => { const t = T.tasks.find(x => x.id === id); return t ? `<option value="task:${id}" ${T.resultsFilter==='task:'+id?'selected':''}>${esc(t.title)}</option>` : ''; }).join('')}
+      </select>
+      ${unseen ? `<button class="btn secondary small" id="markAllSeen">Позначити все переглянутим</button>` : ''}
+    </div>
+    <div class="attempt-list">
+      ${list.length ? list.map(attemptCard).join('') : `<div class="empty"><div class="big">Результатів поки немає</div><p>Коли учень виконає завдання з вправами на сайті або повторення уроку, тут з'являться всі його відповіді.</p></div>`}
+    </div>`;
+  document.getElementById('rFilter').onchange = (e) => { T.resultsFilter = e.target.value; T.openAttempt = null; renderStudent(); };
+  const mas = document.getElementById('markAllSeen');
+  if(mas) mas.onclick = async () => {
+    mas.disabled = true;
+    const { error } = await sb.from('cabinet_attempts').update({ seen_by_teacher: true }).eq('student_id', T.current.id).eq('seen_by_teacher', false);
+    if(error){ toast('Не вдалося зберегти'); mas.disabled = false; return; }
+    T.attempts.forEach(a => a.seen_by_teacher = true);
+    renderStudent();
+  };
+  bindAttempts(c);
+}
+function attemptCard(a){
+  const open = T.openAttempt === a.id;
+  const wrong = (a.answers || []).filter(r => r.ok === false).length;
+  return `
+    <div class="attempt ${a.seen_by_teacher ? '' : 'unseen'}" id="att-${a.id}">
+      <div class="attempt-head">
+        <div>
+          <div class="attempt-title">${esc(a.title || 'Без назви')}${a.seen_by_teacher ? '' : '<span class="new-dot">нове</span>'}</div>
+          <div class="small muted">${attemptKind(a)} · ${esc(fmtDateTime(a.created_at))}${wrong ? ` · помилок: ${wrong}` : ''}${a.teacher_comment ? ' · 💬 є коментар' : ''}</div>
+        </div>
+        <div style="display:flex;gap:6px;align-items:center;flex-wrap:wrap;">
+          ${scoreBadge(a)}
+          <button class="btn ${open ? 'secondary' : ''} small" data-open-att="${a.id}">${open ? 'Згорнути' : 'Відповіді'}</button>
+        </div>
+      </div>
+      ${open ? `
+        ${attemptDetailHtml(a, { editable: true })}
+        <div class="small muted" style="margin-top:6px;">✓ / ✗ біля відповіді — зарахувати чи не зарахувати її (бал перерахується).</div>
+        <form class="att-comment" data-att-comment="${a.id}" style="margin-top:12px;">
+          <div class="field" style="margin-bottom:8px;"><label>Коментар для учня</label>
+            <textarea name="c" rows="3" placeholder="Молодець! Зверни увагу на…">${esc(a.teacher_comment || '')}</textarea></div>
+          <div class="row" style="align-items:center;">
+            <button class="btn small" type="submit">Зберегти коментар</button>
+            ${a.comment_at ? `<span class="small muted">збережено ${esc(fmtDateTime(a.comment_at))}</span>` : ''}
+            <button class="btn danger small" type="button" data-del-att="${a.id}" style="margin-left:auto;">Видалити спробу</button>
+          </div>
+        </form>` : (a.teacher_comment ? `<div class="tcomment"><b>Ваш коментар</b>${esc(a.teacher_comment)}</div>` : '')}
+    </div>`;
+}
+function bindAttempts(c){
+  c.querySelectorAll('[data-open-att]').forEach(b => b.onclick = async () => {
+    const a = T.attempts.find(x => x.id == b.dataset.openAtt);
+    T.openAttempt = T.openAttempt === a.id ? null : a.id;
+    if(!a.seen_by_teacher){
+      a.seen_by_teacher = true;
+      sb.from('cabinet_attempts').update({ seen_by_teacher: true }).eq('id', a.id).then(({ error }) => { if(error) console.error(error); });
+    }
+    renderStudent();
+    const el = document.getElementById('att-' + a.id);
+    if(el) el.scrollIntoView({ block: 'start', behavior: 'smooth' });
+  });
+  c.querySelectorAll('[data-mark]').forEach(b => b.onclick = async () => {
+    const a = T.attempts.find(x => x.id === T.openAttempt);
+    if(!a) return;
+    const [i, v] = b.dataset.mark.split(':').map(Number);
+    const prev = { answers: JSON.parse(JSON.stringify(a.answers)), score: a.score, total: a.total, open_count: a.open_count };
+    a.answers[i].ok = v === 1;
+    recountAttempt(a);
+    b.disabled = true;
+    const { error } = await sb.from('cabinet_attempts').update({ answers: a.answers, score: a.score, total: a.total, open_count: a.open_count }).eq('id', a.id);
+    if(error){ console.error(error); Object.assign(a, prev); toast('Не вдалося зберегти'); }
+    const y = window.scrollY;
+    renderStudent();
+    window.scrollTo(0, y);
+  });
+  c.querySelectorAll('[data-att-comment]').forEach(f => f.onsubmit = async (e) => {
+    e.preventDefault();
+    const a = T.attempts.find(x => x.id == f.dataset.attComment);
+    const text = f.querySelector('textarea').value.trim();
+    const patch = { teacher_comment: text, comment_at: text ? new Date().toISOString() : null, seen_by_teacher: true };
+    const btn = f.querySelector('button[type=submit]'); btn.disabled = true;
+    const { error } = await sb.from('cabinet_attempts').update(patch).eq('id', a.id);
+    btn.disabled = false;
+    if(error){ console.error(error); toast('Не вдалося зберегти коментар'); return; }
+    Object.assign(a, patch);
+    toast(text ? 'Коментар збережено — учень побачить його в кабінеті' : 'Коментар видалено');
+    const y = window.scrollY;
+    renderStudent();
+    window.scrollTo(0, y);
+  });
+  c.querySelectorAll('[data-del-att]').forEach(b => b.onclick = async () => {
+    if(!confirm('Видалити цю спробу учня?')) return;
+    const { error } = await sb.from('cabinet_attempts').delete().eq('id', b.dataset.delAtt);
+    if(error){ toast('Не вдалося видалити'); return; }
+    T.attempts = T.attempts.filter(a => a.id != b.dataset.delAtt);
+    T.openAttempt = null;
+    renderStudent();
+  });
 }
 
 /* ---------- СЛОВА ---------- */

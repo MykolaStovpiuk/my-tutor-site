@@ -8,7 +8,7 @@
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Karla:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/cabinet.css?v=20261213b">
+<link rel="stylesheet" href="assets/cabinet.css?v=20261214a">
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 </head>
 <body>
@@ -28,14 +28,15 @@
 <script src="assets/b1plus-lesson-reviews.js?v=20261203e"></script>
 <script src="assets/b2-lesson-reviews.js?v=20261206c"></script>
 <script src="assets/a2-unit-reviews.js?v=20261213a"></script>
-<script src="assets/review-player.js?v=20261213a"></script>
+<script src="assets/review-player.js?v=20261214a"></script>
 <script src="assets/progress.js?v=20261213a"></script>
+<script src="assets/task-results.js?v=20261214a"></script>
 <script>
 const app = document.getElementById('app');
 const navActions = document.getElementById('navActions');
 
 const S = {
-  me: null, lessons: [], tasks: [], words: [],
+  me: null, lessons: [], tasks: [], words: [], attempts: [], openAnswers: null,
   tab: 'lessons', wordsSub: 'review', reviewMode: 'cards',
   practice: null,          // { lessonId, title } — практика слів конкретного уроку
   listFilter: 'all'
@@ -75,6 +76,30 @@ async function loadData(){
     fetchAll(() => sb.from('cabinet_words').select('*').eq('student_id', id).order('due'))
   ]);
   S.lessons = lessons; S.tasks = tasks; S.words = words;
+  try{
+    S.attempts = await fetchAll(() => sb.from('cabinet_attempts').select('*').eq('student_id', id).order('created_at', { ascending: false }));
+  }catch(e){ console.warn('cabinet_attempts:', e); S.attempts = []; }
+}
+
+/* Зберегти результат і оновити кабінет */
+function onSaveFor(meta){
+  return async (result) => {
+    const row = await saveAttempt(S.me.id, meta, result);
+    if(!row) return;
+    S.attempts.unshift(row);
+    if(meta.task_id && result.completed){
+      const t = S.tasks.find(x => x.id === meta.task_id);
+      if(t && !t.done){
+        const { error } = await sb.rpc('set_task_done', { task_id: t.id, is_done: true });
+        if(!error){ t.done = true; t.done_at = new Date().toISOString(); }
+      }
+    }
+    render();
+  };
+}
+function startTask(t){
+  if(!t || !t.content) return;
+  openLessonReview(taskToReview(t), { onSave: onSaveFor({ task_id: t.id, title: t.title }), onClose: render });
 }
 
 /* ================= РЕНДЕР ================= */
@@ -135,11 +160,37 @@ function taskHtml(t, showLesson){
         <div class="task-title">${esc(t.title)}</div>
         ${lesson ? `<div class="small muted">Урок: ${esc(lesson.title)}</div>` : ''}
         ${t.description ? `<div class="task-desc">${esc(t.description)}</div>` : ''}
-        ${url ? `<div class="task-actions"><a class="open-link" href="${esc(url)}" target="_blank" rel="noopener">Відкрити завдання ↗</a></div>` : ''}
+        ${t.content ? taskResultHtml(t) : ''}
+        ${(t.content || url) ? `<div class="task-actions">
+          ${t.content ? `<button class="btn small btn-review" data-start-task="${t.id}">${S.attempts.some(a => a.task_id === t.id) ? 'Пройти ще раз' : 'Виконати завдання'}</button>` : ''}
+          ${url ? `<a class="open-link" href="${esc(url)}" target="_blank" rel="noopener">Відкрити ${t.content ? 'матеріал' : 'завдання'} ↗</a>` : ''}
+        </div>` : ''}
       </div>
     </div>`;
 }
+function taskResultHtml(t){
+  const at = S.attempts.filter(a => a.task_id === t.id);
+  if(!at.length) return '';
+  const last = at[0];
+  const comments = at.filter(a => a.teacher_comment);
+  const open = S.openAnswers === last.id;
+  return `
+    <div class="task-result">Останній результат: ${scoreBadge(last)}
+      ${at.length > 1 ? `<span class="muted">· спроб: ${at.length}</span>` : ''}
+      <button class="link-btn small" data-my-answers="${last.id}">${open ? 'Сховати відповіді' : 'Мої відповіді'}</button></div>
+    ${comments.map(a => `<div class="tcomment"><b>💬 Коментар викладача · ${esc(fmtDateTime(a.comment_at || a.created_at))}</b>${esc(a.teacher_comment)}</div>`).join('')}
+    ${open ? attemptDetailHtml(last) : ''}`;
+}
+function bindTaskButtons(container){
+  container.querySelectorAll('[data-start-task]').forEach(b => b.onclick = () => startTask(S.tasks.find(x => x.id == b.dataset.startTask)));
+  container.querySelectorAll('[data-my-answers]').forEach(b => b.onclick = () => {
+    const id = +b.dataset.myAnswers;
+    S.openAnswers = S.openAnswers === id ? null : id;
+    const y = window.scrollY; render(); window.scrollTo(0, y);
+  });
+}
 function bindTaskChecks(container){
+  bindTaskButtons(container);
   container.querySelectorAll('.task-check').forEach(btn => {
     btn.onclick = async () => {
       const t = S.tasks.find(x => x.id == btn.dataset.task);
@@ -205,12 +256,12 @@ function renderLessons(c){
   c.querySelectorAll('[data-review]').forEach(b => b.onclick = () => {
     const l = S.lessons.find(x => x.id == b.dataset.review);
     const review = findLessonReview(l.title, S.me.level);
-    if(review) openLessonReview(review, { storeKey: S.me.id + ':' + l.id, onClose: render });
+    if(review) openLessonReview(review, { storeKey: S.me.id + ':' + l.id, onClose: render, onSave: onSaveFor({ review_key: 'lesson:' + l.id, title: 'Повторення · ' + l.title }) });
   });
   c.querySelectorAll('[data-unit-review]').forEach(b => b.onclick = () => {
     const [lv, ls] = b.dataset.unitReview.split(':');
     const r = LESSON_REVIEWS.find(x => x.level === lv && x.lesson === ls);
-    if(r) openLessonReview(r, { storeKey: unitKey(r), onClose: render });
+    if(r) openLessonReview(r, { storeKey: unitKey(r), onClose: render, onSave: onSaveFor({ review_key: 'unit:' + r.level + r.lesson, title: r.title }) });
   });
   c.querySelectorAll('[data-practice]').forEach(b => b.onclick = () => {
     const l = S.lessons.find(x => x.id == b.dataset.practice);
@@ -223,13 +274,17 @@ function renderLessons(c){
 
 /* ---------- ЗАВДАННЯ ---------- */
 function renderTasks(c){
-  if(!S.tasks.length){
+  if(!S.tasks.length && !S.attempts.length){
     c.innerHTML = `<div class="empty"><div class="big">Завдань поки немає</div><p>Після уроку тут з'являться додаткові вправи.</p></div>`;
     return;
   }
   const open = S.tasks.filter(t => !t.done);
   const done = S.tasks.filter(t => t.done);
+  const reviewComments = S.attempts.filter(a => !a.task_id && a.teacher_comment);
   c.innerHTML = `
+    ${progressSummaryHtml(S.attempts, { student: true })}
+    ${reviewComments.length ? `<div class="card" style="margin-bottom:14px;"><h3 style="font-size:1.05rem;">Коментарі до повторень</h3>
+      ${reviewComments.map(a => `<div class="tcomment"><b>${esc(a.title)} · ${scoreBadge(a)}</b>${esc(a.teacher_comment)}</div>`).join('')}</div>` : ''}
     ${open.length ? `<div class="task-list">${open.map(t => taskHtml(t, true)).join('')}</div>`
                   : `<div class="info-box">Усі завдання виконано — так тримати! 💪</div>`}
     ${done.length ? `<h3 class="section-title">Виконані (${done.length})</h3><div class="task-list">${done.map(t => taskHtml(t, true)).join('')}</div>` : ''}`;

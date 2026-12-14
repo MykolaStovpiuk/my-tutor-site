@@ -1,8 +1,12 @@
 /* ==================================================================
    ВІКНО «ПОВТОРЕННЯ УРОКУ» (дані — assets/lesson-reviews.js)
-   openLessonReview(review, { storeKey }) — відкриває повторення
+   openLessonReview(review, { storeKey, onSave }) — відкриває повторення
    поверх сторінки. storeKey — щоб запам'ятати найкращий результат
-   у цьому браузері (необов'язково).
+   у цьому браузері (необов'язково). onSave(result) — викликається
+   один раз за спробу: коли все виконано або коли учень закрив вікно,
+   відповівши хоча б на одне питання. result = { answers, score,
+   total, open_count, completed }.
+   Типи питань: 'choice', 'gap' і 'open' (відкрите — перевіряє викладач).
 ================================================================== */
 function rvMark(s){
   return esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\*(.+?)\*/g, '<i>$1</i>');
@@ -11,6 +15,9 @@ function rvNorm(s){
   return String(s).toLowerCase().replace(/[’‘`]/g, "'").replace(/[.,!?;:]/g, '').trim().replace(/\s+/g, ' ');
 }
 function rvTotal(review){
+  return review.sections.reduce((a, s) => a + s.items.filter(it => it.type !== 'open').length, 0);
+}
+function rvCount(review){
   return review.sections.reduce((a, s) => a + s.items.length, 0);
 }
 function rvBestGet(key){
@@ -26,7 +33,24 @@ function rvBestSet(key, val){
 function openLessonReview(review, opts = {}){
   const storeKey = opts.storeKey || null;
   const total = rvTotal(review);
-  let answered = {}, correct = 0;
+  const count = rvCount(review);
+  const openCount = count - total;
+  let answered = {}, correct = 0, record = {}, saved = false;
+
+  function save(completed){
+    if(saved || !opts.onSave) return;
+    const ids = Object.keys(record);
+    if(!ids.length) return;
+    saved = true;
+    const answers = [];
+    review.sections.forEach((s, si) => s.items.forEach((it, ii) => {
+      const r = record[si + '-' + ii];
+      if(r) answers.push(r);
+    }));
+    try{
+      opts.onSave({ answers, score: correct, total, open_count: openCount, completed });
+    }catch(e){ console.error(e); }
+  }
 
   const ov = document.createElement('div');
   ov.className = 'rv-overlay';
@@ -37,6 +61,7 @@ function openLessonReview(review, opts = {}){
   document.body.style.overflow = 'hidden';
 
   function close(){
+    save(false);
     ov.remove();
     document.body.style.overflow = prevOverflow;
     document.removeEventListener('keydown', onKey);
@@ -60,6 +85,17 @@ function openLessonReview(review, opts = {}){
           <div class="rv-explain" hidden></div>
         </div>`;
     }
+    if(it.type === 'open'){
+      return `
+        <div class="rv-item" data-item="${id}">
+          <div class="rv-q"><span class="rv-n">${n}</span><span>${rvMark(it.q)}</span></div>
+          <form class="rv-open">
+            <textarea rows="3" aria-label="Відповідь" placeholder="Напиши відповідь англійською…"></textarea>
+            <button class="btn small" type="submit">Надіслати</button>
+          </form>
+          <div class="rv-explain" hidden></div>
+        </div>`;
+    }
     return `
       <div class="rv-item" data-item="${id}">
         <div class="rv-q"><span class="rv-n">${n}</span><span>${qHtml(it.q, id)}${it.hint ? ` <span class="muted">(${esc(it.hint)})</span>` : ''}</span></div>
@@ -72,7 +108,7 @@ function openLessonReview(review, opts = {}){
   }
 
   function render(){
-    answered = {}; correct = 0;
+    answered = {}; correct = 0; record = {}; saved = false;
     const best = storeKey ? rvBestGet(storeKey) : null;
     let n = 0;
     ov.innerHTML = `
@@ -86,6 +122,7 @@ function openLessonReview(review, opts = {}){
         </div>
         <div class="rv-score" id="rvScore"></div>
 
+        ${review.rules && review.rules.length ? `
         <h3 class="rv-h">${review.kicker ? 'Коротко про граматику' : 'Коротко про урок'}</h3>
         <div class="rv-rules">
           ${review.rules.map(r => `
@@ -94,7 +131,8 @@ function openLessonReview(review, opts = {}){
               ${r.text ? `<p>${rvMark(r.text)}</p>` : ''}
               ${r.examples && r.examples.length ? `<ul>${r.examples.map(e => `<li>${rvMark(e)}</li>`).join('')}</ul>` : ''}
             </details>`).join('')}
-        </div>
+        </div>` : ''}
+        ${review.intro ? `<p class="rv-intro" style="margin-top:14px;">${rvMark(review.intro)}</p>` : ''}
 
         ${review.sections.map((s, si) => `
           <h3 class="rv-h">${esc(s.title)}</h3>
@@ -119,7 +157,7 @@ function openLessonReview(review, opts = {}){
       </div>`;
 
     ov.querySelectorAll('[data-close]').forEach(b => b.onclick = close);
-    ov.querySelector('[data-restart]').onclick = () => { render(); ov.scrollTop = 0; };
+    ov.querySelector('[data-restart]').onclick = () => { save(false); render(); ov.scrollTop = 0; };
     ov.querySelectorAll('.rv-item').forEach(bindItem);
     updateScore();
     ov.scrollTop = 0;
@@ -130,10 +168,17 @@ function openLessonReview(review, opts = {}){
     return review.sections[si].items[ii];
   }
 
-  function finish(el, it, ok, shown){
+  function finish(el, it, ok, shown, given){
     const id = el.dataset.item;
     answered[id] = true;
     if(ok) correct++;
+    const [si] = id.split('-').map(Number);
+    record[id] = {
+      n: +el.querySelector('.rv-n').textContent,
+      section: review.sections[si].title || '',
+      type: it.type, q: it.q, given: given,
+      expected: shown, ok: ok
+    };
     el.classList.add(ok ? 'ok' : 'bad');
     const blank = el.querySelector('[data-blank]');
     if(blank){ blank.textContent = shown; blank.classList.add(ok ? 'ok' : 'bad'); }
@@ -145,6 +190,7 @@ function openLessonReview(review, opts = {}){
 
   function bindItem(el){
     const it = itemById(el.dataset.item);
+    if(it.type === 'open'){ bindOpen(el, it); return; }
     if(it.type === 'choice'){
       el.querySelectorAll('.rv-opt').forEach(b => b.onclick = () => {
         if(answered[el.dataset.item]) return;
@@ -153,7 +199,7 @@ function openLessonReview(review, opts = {}){
         el.querySelectorAll('.rv-opt').forEach(x => x.disabled = true);
         b.classList.add(ok ? 'correct' : 'wrong');
         if(!ok) el.querySelector(`.rv-opt[data-i="${it.answer}"]`).classList.add('correct');
-        finish(el, it, ok, it.options[it.answer]);
+        finish(el, it, ok, it.options[it.answer], it.options[i]);
       });
     } else {
       const form = el.querySelector('form');
@@ -166,20 +212,49 @@ function openLessonReview(review, opts = {}){
         const ok = it.answer.map(rvNorm).includes(val);
         input.disabled = true; form.querySelector('button').disabled = true;
         input.classList.add(ok ? 'correct' : 'wrong');
-        finish(el, it, ok, it.answer[0]);
+        finish(el, it, ok, it.answer[0], input.value.trim());
       };
     }
+  }
+  function bindOpen(el, it){
+    const form = el.querySelector('form');
+    const ta = form.querySelector('textarea');
+    form.onsubmit = (e) => {
+      e.preventDefault();
+      if(answered[el.dataset.item]) return;
+      const val = ta.value.trim();
+      if(!val){ ta.focus(); return; }
+      ta.disabled = true; form.querySelector('button').disabled = true;
+      const id = el.dataset.item;
+      const [si] = id.split('-').map(Number);
+      answered[id] = true;
+      record[id] = {
+        n: +el.querySelector('.rv-n').textContent,
+        section: review.sections[si].title || '',
+        type: 'open', q: it.q, given: val, expected: it.sample || '', ok: null
+      };
+      el.classList.add('sent');
+      const ex = el.querySelector('.rv-explain');
+      ex.innerHTML = '<b class="rv-good">Надіслано ✓</b> Цю відповідь перевірить викладач.' + (it.sample ? ` Приклад: ${rvMark(it.sample)}` : '');
+      ex.hidden = false;
+      updateScore();
+    };
   }
 
   function updateScore(){
     const done = Object.keys(answered).length;
     const box = ov.querySelector('#rvScore');
-    const pct = Math.round(done / total * 100);
-    let msg = `Виконано ${done} з ${total} · правильно: <b>${correct}</b>`;
-    if(done === total){
-      const r = correct / total;
-      msg = `Готово! Правильно <b>${correct} з ${total}</b> — ${r >= 0.9 ? 'чудово! 🎉' : r >= 0.7 ? 'добре, ще трохи практики 💪' : 'переглянь правила вгорі й спробуй ще раз 🙂'}`;
+    const pct = Math.round(done / count * 100);
+    let msg = `Виконано ${done} з ${count}${total ? ` · правильно: <b>${correct}</b>` : ''}`;
+    if(done === count){
+      const r = total ? correct / total : 1;
+      msg = total
+        ? `Готово! Правильно <b>${correct} з ${total}</b> — ${r >= 0.9 ? 'чудово! 🎉' : r >= 0.7 ? 'добре, ще трохи практики 💪' : (review.rules && review.rules.length ? 'переглянь правила вгорі й спробуй ще раз 🙂' : 'спробуй ще раз 🙂')}`
+        : 'Готово! Відповіді надіслано викладачу ✓';
+      if(total && openCount) msg += `<div class="small muted">Відкриті відповіді (${openCount}) перевірить викладач.</div>`;
+      if(opts.onSave) msg += `<div class="small muted">Результат збережено — викладач його побачить.</div>`;
       if(storeKey) rvBestSet(storeKey, correct);
+      save(true);
     }
     box.innerHTML = `<div>${msg}</div><div class="progress"><div style="width:${pct}%"></div></div>`;
   }

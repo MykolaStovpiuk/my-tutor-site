@@ -1,0 +1,239 @@
+/* ==================================================================
+   ІНТЕРАКТИВНІ ЗАВДАННЯ І РЕЗУЛЬТАТИ
+   Спільне для cabinet.html (учень) і teacher.html (викладач).
+   Потрібні: cabinet-common.js (esc, sb), review-player.js (rvMark).
+
+   Формат тексту вправ (викладач вписує в завдання):
+     # Назва вправи                      — новий розділ
+     > Підказка до вправи                 — пояснення під назвою
+     She ___ (go) to school. = goes       — вписати відповідь
+     They ___ TV. = are watching | 're watching   — кілька правильних
+     I ___ tea. {drink* | drinks | drinking}       — вибір, * = правильна
+     tomorrow / call / I / will / you = I will call you tomorrow
+     ? Write 3 sentences about your weekend.       — відкрите питання
+     … // пояснення                       — показується після відповіді
+================================================================== */
+
+const TASK_FORMAT_HELP = `# Put the verbs in the correct form
+She ___ (go) to school every day. = goes
+They ___ TV right now. = are watching | 're watching
+
+# Choose the correct option
+I ___ coffee every morning. {drink* | drinks | drinking} // I → drink без -s
+
+# Put the words in the correct order
+tomorrow / call / I / you / will = I will call you tomorrow
+
+# Writing
+? Write 3 sentences about your last weekend.`;
+
+/* Текст → { sections:[...] } або { error } */
+function parseTaskText(text){
+  const sections = [];
+  const errors = [];
+  let cur = null;
+  const ensure = () => { if(!cur){ cur = { title: 'Exercise', intro: '', items: [] }; sections.push(cur); } return cur; };
+  String(text || '').split('\n').forEach((raw, idx) => {
+    const line = raw.trim();
+    if(!line) return;
+    const ln = idx + 1;
+    if(line.startsWith('#')){
+      cur = { title: line.replace(/^#+\s*/, '').trim() || 'Exercise', intro: '', items: [] };
+      sections.push(cur);
+      return;
+    }
+    if(line.startsWith('>')){
+      const s = ensure();
+      s.intro = (s.intro ? s.intro + ' ' : '') + line.replace(/^>\s*/, '');
+      return;
+    }
+    // пояснення після //
+    let body = line, explain = '';
+    const ei = line.indexOf(' //');
+    if(ei >= 0){ body = line.slice(0, ei).trim(); explain = line.slice(ei + 3).trim(); }
+
+    if(body.startsWith('?')){
+      const q = body.replace(/^\?\s*/, '');
+      const si = q.indexOf(' = ');
+      ensure().items.push({ type: 'open', q: si >= 0 ? q.slice(0, si).trim() : q, sample: si >= 0 ? q.slice(si + 3).trim() : '' });
+      return;
+    }
+    const ch = body.match(/^(.*?)\{([^{}]+)\}\s*$/);
+    if(ch){
+      const opts = ch[2].split('|').map(o => o.trim()).filter(Boolean);
+      const answer = opts.findIndex(o => /\*$/.test(o));
+      if(opts.length < 2 || answer < 0){
+        errors.push(`Рядок ${ln}: у фігурних дужках потрібні щонайменше 2 варіанти, правильний позначте * (напр. {drink* | drinks})`);
+        return;
+      }
+      ensure().items.push({
+        type: 'choice', q: ch[1].trim() || 'Choose the correct option.',
+        options: opts.map(o => o.replace(/\*$/, '').trim()), answer,
+        explain: explain || ''
+      });
+      return;
+    }
+    const eq = body.lastIndexOf(' = ');
+    if(eq < 0){
+      errors.push(`Рядок ${ln}: не знайдено відповіді. Додайте « = відповідь», варіанти у {…} або почніть рядок з «?» для відкритого питання.`);
+      return;
+    }
+    const q = body.slice(0, eq).trim();
+    const answers = body.slice(eq + 3).split('|').map(a => a.trim()).filter(Boolean);
+    if(!q || !answers.length){ errors.push(`Рядок ${ln}: порожнє питання або відповідь.`); return; }
+    ensure().items.push({ type: 'gap', q, answer: answers, explain: explain || ('Правильно: **' + answers[0] + '**') });
+  });
+  const items = sections.reduce((a, s) => a + s.items.length, 0);
+  if(!errors.length && !items) errors.push('Немає жодного питання.');
+  return errors.length ? { error: errors.join('\n') } : { sections: sections.filter(s => s.items.length) };
+}
+
+/* Завдання → об'єкт для openLessonReview */
+function taskToReview(task){
+  const c = task.content || {};
+  return { kicker: 'Завдання', title: task.title, intro: task.description || '', rules: [], sections: c.sections || [] };
+}
+
+function attemptPct(a){
+  return a.total ? Math.round(a.score / a.total * 100) : null;
+}
+function pctClass(p){
+  return p == null ? '' : p >= 85 ? 'good' : p >= 60 ? 'mid' : 'low';
+}
+function fmtDateTime(iso){
+  if(!iso) return '';
+  const d = new Date(iso);
+  return d.toLocaleDateString('uk-UA', { day: 'numeric', month: 'short' }) + ', ' +
+         d.toLocaleTimeString('uk-UA', { hour: '2-digit', minute: '2-digit' });
+}
+function scoreBadge(a){
+  const p = attemptPct(a);
+  const parts = [];
+  if(a.total) parts.push(`${a.score}/${a.total} · ${p}%`);
+  if(a.open_count) parts.push(`${a.open_count} відкр.`);
+  if(!a.completed) parts.push('не завершено');
+  return `<span class="score-badge ${pctClass(p)}">${esc(parts.join(' · ') || '—')}</span>`;
+}
+
+/* Питання з підставленою відповіддю учня замість ___ */
+function answerLineHtml(r){
+  const given = r.given ? esc(r.given) : '<i class="muted">без відповіді</i>';
+  const cls = r.ok === true ? 'ok' : r.ok === false ? 'bad' : 'open';
+  if(r.type === 'open'){
+    return `<div class="ans-q">${rvMark(r.q)}</div><div class="ans-open">${given}</div>`;
+  }
+  const parts = rvMark(r.q).split('___');
+  const q = parts.length > 1
+    ? parts[0] + `<span class="ans-fill ${cls}">${given}</span>` + parts.slice(1).join('___')
+    : rvMark(r.q) + ` → <span class="ans-fill ${cls}">${given}</span>`;
+  return `<div class="ans-q">${q}</div>`;
+}
+
+/* Детальний список відповідей однієї спроби.
+   editable = викладач (кнопки «зарахувати» / «не зарахувати») */
+function attemptDetailHtml(a, opts = {}){
+  const editable = !!opts.editable;
+  let lastSection = null;
+  const rows = (a.answers || []).map((r, i) => {
+    const head = r.section && r.section !== lastSection ? `<div class="ans-section">${esc(r.section)}</div>` : '';
+    lastSection = r.section;
+    const mark = r.ok === true ? '✓' : r.ok === false ? '✗' : '?';
+    const cls = r.ok === true ? 'ok' : r.ok === false ? 'bad' : 'open';
+    const expected = r.ok !== true && r.expected
+      ? `<div class="ans-exp">${r.type === 'open' ? 'Приклад' : 'Правильно'}: <b>${esc(r.expected)}</b></div>` : '';
+    const btns = editable ? `
+      <div class="ans-btns">
+        ${r.ok !== true ? `<button class="mini-btn ok" data-mark="${i}:1" title="Зарахувати">✓</button>` : ''}
+        ${r.ok !== false ? `<button class="mini-btn bad" data-mark="${i}:0" title="Не зарахувати">✗</button>` : ''}
+      </div>` : '';
+    return `${head}
+      <div class="ans-row ${cls}">
+        <span class="ans-mark">${mark}</span>
+        <div class="ans-body"><span class="rv-n">${r.n || i + 1}</span>${answerLineHtml(r)}${expected}</div>
+        ${btns}
+      </div>`;
+  }).join('');
+  return `<div class="ans-list">${rows || '<div class="muted small">Відповідей немає.</div>'}</div>`;
+}
+
+/* Перерахунок балів після того, як викладач зарахував/не зарахував відповідь */
+function recountAttempt(a){
+  const auto = a.answers.filter(r => r.ok !== null && r.ok !== undefined);
+  a.score = auto.filter(r => r.ok).length;
+  a.total = auto.length;
+  a.open_count = a.answers.filter(r => r.ok === null || r.ok === undefined).length;
+}
+
+/* Прогрес: зведення + стовпчики останніх спроб */
+function progressSummaryHtml(attempts, opts = {}){
+  const done = attempts.filter(a => a.completed && a.total);
+  if(!attempts.length) return '';
+  const avg = done.length ? Math.round(done.reduce((s, a) => s + a.score / a.total, 0) / done.length * 100) : null;
+  const week = Date.now() - 7 * 864e5;
+  const recent = attempts.filter(a => new Date(a.created_at).getTime() >= week).length;
+  // перша половина vs друга половина — тенденція
+  let trend = '';
+  if(done.length >= 4){
+    const chron = done.slice().sort((x, y) => x.created_at.localeCompare(y.created_at));
+    const h = Math.floor(chron.length / 2);
+    const avgOf = arr => arr.reduce((s, a) => s + a.score / a.total, 0) / arr.length * 100;
+    const diff = Math.round(avgOf(chron.slice(h)) - avgOf(chron.slice(0, h)));
+    trend = diff > 2 ? `<span class="trend up">↑ +${diff}%</span>` : diff < -2 ? `<span class="trend down">↓ ${diff}%</span>` : `<span class="trend">≈ стабільно</span>`;
+  }
+  const bars = done.slice().sort((x, y) => x.created_at.localeCompare(y.created_at)).slice(-14);
+  return `
+    <div class="card prog-card">
+      <div class="stats" style="margin-top:0;">
+        <div class="stat"><div class="num">${done.length}</div><div class="lbl">${opts.student ? 'виконано' : 'виконаних спроб'}</div></div>
+        <div class="stat"><div class="num">${avg == null ? '—' : avg + '%'}</div><div class="lbl">середній результат ${trend}</div></div>
+        <div class="stat"><div class="num">${recent}</div><div class="lbl">за останні 7 днів</div></div>
+      </div>
+      ${bars.length >= 2 ? `
+        <div class="bars" aria-label="Результати останніх спроб">
+          ${bars.map(a => { const p = attemptPct(a); return `
+            <div class="bar-col" title="${esc(a.title)} — ${p}% (${esc(fmtDateTime(a.created_at))})">
+              <div class="bar-val">${p}</div>
+              <div class="bar ${pctClass(p)}" style="height:${Math.max(4, p)}%"></div>
+            </div>`; }).join('')}
+        </div>
+        <div class="small muted" style="text-align:center;margin-top:4px;">останні ${bars.length} результатів, % правильних</div>` : ''}
+    </div>`;
+}
+
+/* Найчастіші помилки (для викладача) */
+function commonMistakesHtml(attempts){
+  const bad = [];
+  attempts.forEach(a => (a.answers || []).forEach(r => { if(r.ok === false) bad.push({ r, a }); }));
+  if(!bad.length) return '';
+  const last = bad.slice(0, 8);
+  return `
+    <details class="card" style="margin-bottom:14px;">
+      <summary>Останні помилки (${bad.length})</summary>
+      <div class="ans-list">
+        ${last.map(({ r, a }) => `
+          <div class="ans-row bad">
+            <span class="ans-mark">✗</span>
+            <div class="ans-body">${answerLineHtml(r)}
+              <div class="ans-exp">Правильно: <b>${esc(r.expected || '')}</b> · <span class="muted">${esc(a.title)}</span></div></div>
+          </div>`).join('')}
+      </div>
+    </details>`;
+}
+
+/* Зберегти спробу учня (викликається з onSave плеєра) */
+async function saveAttempt(studentId, meta, result){
+  const row = {
+    student_id: studentId,
+    task_id: meta.task_id || null,
+    review_key: meta.review_key || null,
+    title: meta.title || '',
+    answers: result.answers,
+    score: result.score,
+    total: result.total,
+    open_count: result.open_count,
+    completed: result.completed
+  };
+  const { data, error } = await sb.from('cabinet_attempts').insert(row).select().single();
+  if(error){ console.error(error); if(meta.task_id) toast('Не вдалося зберегти результат'); return null; }
+  return data;
+}
