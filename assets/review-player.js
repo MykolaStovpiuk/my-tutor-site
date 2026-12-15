@@ -123,16 +123,17 @@ function openLessonReview(review, opts = {}){
         <div class="rv-score" id="rvScore"></div>
 
         ${review.rules && review.rules.length ? `
-        <h3 class="rv-h">${review.kicker ? 'Коротко про граматику' : 'Коротко про урок'}</h3>
+        <h3 class="rv-h">${review.rulesTitle ? esc(review.rulesTitle) : review.kicker ? 'Коротко про граматику' : 'Коротко про урок'}</h3>
         <div class="rv-rules">
           ${review.rules.map(r => `
-            <details class="rv-rule">
+            <details class="rv-rule" ${review.rulesOpen ? 'open' : ''}>
               <summary>${rvMark(r.title)}</summary>
               ${r.text ? `<p>${rvMark(r.text)}</p>` : ''}
               ${r.examples && r.examples.length ? `<ul>${r.examples.map(e => `<li>${rvMark(e)}</li>`).join('')}</ul>` : ''}
             </details>`).join('')}
         </div>` : ''}
         ${review.intro ? `<p class="rv-intro" style="margin-top:14px;">${rvMark(review.intro)}</p>` : ''}
+        ${review.rulesOpen && review.rules && review.rules.length ? '<h3 class="rv-h" style="margin-top:28px;">Тепер вправи ✏️</h3>' : ''}
 
         ${review.sections.map((s, si) => `
           <h3 class="rv-h">${esc(s.title)}</h3>

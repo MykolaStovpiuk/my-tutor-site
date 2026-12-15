@@ -12,7 +12,16 @@
      tomorrow / call / I / will / you = I will call you tomorrow
      ? Write 3 sentences about your weekend.       — відкрите питання
      … // пояснення                       — показується після відповіді
+   Пояснення перед вправами (необов'язково):
+     !! Заголовок правила                 — новий блок пояснення
+     ! Текст пояснення                    — **жирний**, *курсив*
+     !- This is my phone.                 — приклад
 ================================================================== */
+
+const TASK_RULES_HELP = `!! this / these — те, що близько
+! **this** — одна річ, **these** — кілька речей.
+!- *This* is my phone.
+!- *These* are my keys.`;
 
 const TASK_FORMAT_HELP = `# Put the verbs in the correct form
 She ___ (go) to school every day. = goes
@@ -30,13 +39,29 @@ tomorrow / call / I / you / will = I will call you tomorrow
 /* Текст → { sections:[...] } або { error } */
 function parseTaskText(text){
   const sections = [];
+  const rules = [];
   const errors = [];
-  let cur = null;
+  let cur = null, rule = null;
   const ensure = () => { if(!cur){ cur = { title: 'Exercise', intro: '', items: [] }; sections.push(cur); } return cur; };
   String(text || '').split('\n').forEach((raw, idx) => {
     const line = raw.trim();
     if(!line) return;
     const ln = idx + 1;
+    if(line.startsWith('!!')){
+      rule = { title: line.replace(/^!!\s*/, '').trim() || 'Правило', text: '', examples: [] };
+      rules.push(rule);
+      return;
+    }
+    if(line.startsWith('!-')){
+      if(!rule){ rule = { title: 'Правило', text: '', examples: [] }; rules.push(rule); }
+      rule.examples.push(line.replace(/^!-\s*/, ''));
+      return;
+    }
+    if(line.startsWith('!')){
+      if(!rule){ rule = { title: 'Правило', text: '', examples: [] }; rules.push(rule); }
+      rule.text = (rule.text ? rule.text + ' ' : '') + line.replace(/^!\s*/, '');
+      return;
+    }
     if(line.startsWith('#')){
       cur = { title: line.replace(/^#+\s*/, '').trim() || 'Exercise', intro: '', items: [] };
       sections.push(cur);
@@ -85,13 +110,14 @@ function parseTaskText(text){
   });
   const items = sections.reduce((a, s) => a + s.items.length, 0);
   if(!errors.length && !items) errors.push('Немає жодного питання.');
-  return errors.length ? { error: errors.join('\n') } : { sections: sections.filter(s => s.items.length) };
+  return errors.length ? { error: errors.join('\n') } : { rules, sections: sections.filter(s => s.items.length) };
 }
 
 /* Завдання → об'єкт для openLessonReview */
 function taskToReview(task){
   const c = task.content || {};
-  return { kicker: 'Завдання', title: task.title, intro: task.description || '', rules: [], sections: c.sections || [] };
+  return { kicker: 'Завдання', title: task.title, intro: task.description || '', rules: c.rules || [],
+           rulesTitle: 'Спочатку пояснення 📖', rulesOpen: true, sections: c.sections || [] };
 }
 
 function attemptPct(a){

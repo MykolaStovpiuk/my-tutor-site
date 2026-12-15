@@ -51,9 +51,9 @@
 <script src="assets/b1plus-lesson-reviews.js?v=20261203e"></script>
 <script src="assets/b2-lesson-reviews.js?v=20261206c"></script>
 <script src="assets/a2-unit-reviews.js?v=20261213a"></script>
-<script src="assets/review-player.js?v=20261214a"></script>
+<script src="assets/review-player.js?v=20261215a"></script>
 <script src="assets/progress.js?v=20261213a"></script>
-<script src="assets/task-results.js?v=20261214a"></script>
+<script src="assets/task-results.js?v=20261215a"></script>
 <script>
 const app = document.getElementById('app');
 const navActions = document.getElementById('navActions');
@@ -562,6 +562,8 @@ function tabTasks(c){
         <details style="margin-top:6px;"><summary class="small" style="cursor:pointer;">Як записувати вправи</summary>
           <div class="hint">Один рядок — одне питання. <b>#</b> — назва вправи, <b>&gt;</b> — підказка до вправи, <b>= відповідь</b> (кілька правильних через <b>|</b>), <b>{варіант* | варіант}</b> — вибір, * позначає правильний, <b>?</b> на початку — відкрите питання (перевіряєте ви), <b>//</b> — пояснення після відповіді. Приклад:</div>
           <div class="fmt-help">${esc(TASK_FORMAT_HELP)}</div>
+          <div class="hint" style="margin-top:8px;"><b>Пояснення перед вправами</b> (необов'язково, пишіть на початку): <b>!!</b> — заголовок правила, <b>!</b> — текст пояснення (<b>**жирний**</b>, <i>*курсив*</i>), <b>!-</b> — приклад. Учень спершу бачить пояснення, потім вправи. Приклад:</div>
+          <div class="fmt-help">${esc(TASK_RULES_HELP)}</div>
           <button class="link-btn small" type="button" id="tExample">Вставити приклад</button>
         </details>
       </div>
@@ -619,7 +621,7 @@ function tabTasks(c){
   };
   document.getElementById('tExample').onclick = () => {
     const ta = document.getElementById('tContent');
-    ta.value = TASK_FORMAT_HELP; ta.focus();
+    ta.value = TASK_RULES_HELP + '\n\n' + TASK_FORMAT_HELP; ta.focus();
   };
   document.getElementById('tPreview').onclick = () => {
     const msg = document.getElementById('tMsg');
