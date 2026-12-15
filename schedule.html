@@ -306,6 +306,8 @@ document.addEventListener('visibilitychange',()=>{if(document.visibilityState===
 /* ---------- модель ---------- */
 /* розклад може змінюватися з дати: s.schedule=[{from:'YYYY-MM-DD',slots:[...]}], до першої дати діє s.slots */
 function slotsOn(s,d){let sl=s.slots||[],best='';for(const c of (s.schedule||[]))if(c.from&&c.from<=d&&c.from>=best){best=c.from;sl=c.slots||[]}return sl}
+function defaultSchedFrom(s){const t=addDays(todayISO(),1),ls=latestSched(s);return ls&&ls.from>t?ls.from:t}
+const slotKey=a=>JSON.stringify((a||[]).filter(x=>x.time).map(x=>[Number(x.wd),x.time]).sort())
 function latestSched(s){return (s.schedule||[]).slice().sort((a,b)=>a.from.localeCompare(b.from)).pop()}
 /* пауза: s.pauses=[{from,to}], to порожнє — пауза триває */
 function pausedOn(s,d){return (s.pauses||[]).some(p=>p.from&&p.from<=d&&(!p.to||d<=p.to))}
@@ -700,7 +702,8 @@ function studentForm(sid){
       ${d.slots.map((x,i)=>`<div class="slot"><select class="inp" data-bind="slots.${i}.wd" aria-label="День тижня">${WD_FULL.map((w,k)=>`<option value="${k+1}" ${Number(x.wd)===k+1?'selected':''}>${w}</option>`).join('')}</select>
         <input class="inp" type="time" data-bind="slots.${i}.time" value="${esc(x.time)}" aria-label="Час">
         <button class="btn sm ghost" data-act="rm-slot" data-id="${i}" aria-label="Прибрати заняття">✕</button></div>`).join('')}
-      <div><button class="btn sm" data-act="add-slot">+ День заняття</button></div></div></div>
+      <div><button class="btn sm" data-act="add-slot">+ День заняття</button></div></div>
+      ${sid!=='new'?`<div class="slot" style="margin-top:6px"><label style="display:flex;flex-direction:column;gap:3px">Зміни в розкладі діють з<input class="inp" type="date" data-bind="schedFrom" value="${esc(d.schedFrom||'')}"></label><span class="note">Уроки до цієї дати залишаться за старим розкладом.</span></div>`:''}</div>
     <div class="full"><label style="margin-bottom:4px">Зміни ціни</label><div class="slots">
       ${(d.prices||[]).map((x,i)=>`<div class="slot"><span class="note">з</span><input class="inp" type="date" data-bind="prices.${i}.from" value="${esc(x.from)}" aria-label="Дата зміни"><input class="inp" type="number" min="0" step="any" data-bind="prices.${i}.price" value="${esc(x.price)}" aria-label="Нова ціна" style="width:110px"><button class="btn sm ghost" data-act="rm-price" data-id="${i}" aria-label="Прибрати зміну ціни">✕</button></div>`).join('')}
       <div><button class="btn sm" data-act="add-price">+ Нова ціна з дати</button></div></div><span class="note">Уроки до дати зміни рахуються за попередньою ціною.</span></div>
@@ -730,7 +733,7 @@ document.addEventListener('click',async e=>{
     case 'prev':ui.m--;if(ui.m<0){ui.m=11;ui.y--}ui.open=null;ui.sel=null;syncWeek();render();break;
     case 'next':ui.m++;if(ui.m>11){ui.m=0;ui.y++}ui.open=null;ui.sel=null;syncWeek();render();break;
     case 'wk-prev':case 'wk-next':case 'wk-today':{ui.wk=act==='wk-today'?mondayOf(todayISO()):addDays(ui.wk,act==='wk-prev'?-7:7);ui.sel=null;ui.open=null;const [y,m]=addDays(ui.wk,3).split('-').map(Number);ui.y=y;ui.m=m-1;render();break}
-    case 'goto-student':{const st=state.students[id];if(!st)break;ui.tab='students';ui.confirm=null;ui.open='student:'+id;ui.draft={name:st.name,price:String(st.price),currency:st.currency||'UAH',slots:((latestSched(st)||st).slots||[]).map(x=>({...x})),prices:(st.prices||[]).map(x=>({from:x.from,price:String(x.price)})),start:st.start||'',end:st.end||'',note:st.note||'',profileId:st.profileId||''};render();const f=document.querySelector('.card .form');if(f)f.scrollIntoView({block:'center'});break}
+    case 'goto-student':{const st=state.students[id];if(!st)break;ui.tab='students';ui.confirm=null;ui.open='student:'+id;ui.draft={name:st.name,price:String(st.price),currency:st.currency||'UAH',slots:((latestSched(st)||st).slots||[]).map(x=>({...x})),prices:(st.prices||[]).map(x=>({from:x.from,price:String(x.price)})),start:st.start||'',end:st.end||'',note:st.note||'',profileId:st.profileId||'',schedFrom:defaultSchedFrom(st)};render();const f=document.querySelector('.card .form');if(f)f.scrollIntoView({block:'center'});break}
     case 'wsel':ui.sel=ui.sel===id?null:id;ui.open=null;render();break;
     case 'tab':ui.tab=id;ui.open=null;render();break;
     case 'close':ui.open=null;ui.confirm=null;render();break;
@@ -752,7 +755,7 @@ document.addEventListener('click',async e=>{
     case 'save-pay':{const d=ui.draft,a=Number(d.amount);if(!(a>0)||!d.date){toast('Вкажи суму й дату');break}ui.open=null;await put('payments','p_'+rid(),{studentId:id,amount:a,date:d.date,period:d.period,note:d.note||''});toast('Оплату записано');break}
     case 'del-pay':if(!confirm('Видалити цю оплату?'))break;await del('payments',id);break;
     case 'new-student':ui.tab='students';ui.open='student:new';ui.confirm=null;ui.draft={name:'',price:'',currency:mainCur(),slots:[{wd:1,time:'18:00'}],prices:[],start:todayISO(),end:'',note:'',profileId:''};render();break;
-    case 'edit-student':{const s=state.students[id];ui.open='student:'+id;ui.confirm=null;ui.draft={name:s.name,price:String(s.price),currency:s.currency||'UAH',slots:((latestSched(s)||s).slots||[]).map(x=>({...x})),prices:(s.prices||[]).map(x=>({from:x.from,price:String(x.price)})),start:s.start||'',end:s.end||'',note:s.note||'',profileId:s.profileId||''};render();break}
+    case 'edit-student':{const s=state.students[id];ui.open='student:'+id;ui.confirm=null;ui.draft={name:s.name,price:String(s.price),currency:s.currency||'UAH',slots:((latestSched(s)||s).slots||[]).map(x=>({...x})),prices:(s.prices||[]).map(x=>({from:x.from,price:String(x.price)})),start:s.start||'',end:s.end||'',note:s.note||'',profileId:s.profileId||'',schedFrom:defaultSchedFrom(s)};render();break}
     case 'add-slot':ui.draft.slots.push({wd:1,time:'18:00'});render();break;
     case 'add-price':ui.draft.prices.push({from:'',price:''});render();break;
     case 'rm-price':ui.draft.prices.splice(Number(id),1);render();break;
@@ -760,7 +763,12 @@ document.addEventListener('click',async e=>{
     case 'save-student':{const d=ui.draft,p=Number(d.price);
       if(!d.name.trim()){toast('Вкажи імʼя');break}if(!(p>=0)||d.price===''){toast('Вкажи ціну уроку');break}
       const rec={name:d.name.trim(),price:p,currency:d.currency,slots:d.slots.filter(x=>x.time).map(x=>({wd:Number(x.wd),time:x.time})),prices:(d.prices||[]).filter(x=>x.from&&x.price!==''&&Number(x.price)>=0).map(x=>({from:x.from,price:Number(x.price)})).sort((a,b)=>a.from.localeCompare(b.from)),start:d.start||'',end:d.end||'',note:d.note||''};
-      {const old=state.students[id],ls=old&&latestSched(old);if(ls){rec.schedule=old.schedule.map(c=>c===ls?{...c,slots:rec.slots}:c);rec.slots=old.slots||[]}}
+      {const old=state.students[id];
+        if(old){const ls=latestSched(old),cur=(ls||old).slots||[];
+          if(slotKey(rec.slots)===slotKey(cur)){rec.slots=old.slots||[];if(old.schedule)rec.schedule=old.schedule}
+          else{const from=d.schedFrom||addDays(todayISO(),1);
+            if(!old.start||from>old.start){rec.schedule=[...(old.schedule||[]).filter(c=>c.from<from),{from,slots:rec.slots}];rec.slots=old.slots||[]}
+          }}}
       if(d.profileId)rec.profileId=d.profileId;
       {const old=state.students[id];if(old&&old.pauses)rec.pauses=old.pauses}
       const sid=id==='new'?'s'+rid():id;ui.open=null;await put('students',sid,rec);toast('Збережено');break}
