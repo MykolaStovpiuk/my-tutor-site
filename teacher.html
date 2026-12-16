@@ -7,7 +7,7 @@
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Karla:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/cabinet.css?v=20261216b">
+<link rel="stylesheet" href="assets/cabinet.css?v=20261216c">
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <style>
   .t-head{display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; margin-bottom:16px;}
@@ -54,6 +54,7 @@
 <script src="assets/review-player.js?v=20261216b"></script>
 <script src="assets/progress.js?v=20261213a"></script>
 <script src="assets/task-results.js?v=20261216b"></script>
+<script src="assets/topic-library.js?v=20261216a"></script>
 <script>
 const app = document.getElementById('app');
 const navActions = document.getElementById('navActions');
@@ -62,7 +63,7 @@ const CABINET_URL = new URL('cabinet.html', location.href).href;
 const T = {
   me: null, students: [], overview: {}, search: '', showArchived: false, showNewForm: false, lastCreated: null,
   current: null, tab: 'lessons', lessons: [], tasks: [], words: [], wordFilter: 'all', editLesson: null, setPick: null,
-  attempts: [], attemptsReady: true, unseen: {}, resultsFilter: 'all', openAttempt: null, editTask: null
+  attempts: [], attemptsReady: true, unseen: {}, resultsFilter: 'all', openAttempt: null, editTask: null, topicPick: null
 };
 
 /* ================= СТАРТ ================= */
@@ -942,6 +943,18 @@ function tabWords(c){
       <button class="btn" type="submit" style="margin-top:10px;">Додати набір</button>
       <div class="hint">Слова, які вже є в словнику учня, пропускаються.</div>
     </form>` : ''}
+    <form class="card" id="topicForm" style="margin-bottom:12px;">
+      <h3 style="margin-bottom:12px;">Бібліотека тем 📚</h3>
+      <div class="field"><label for="topicPick">Тема</label><select id="topicPick">
+        ${TOPIC_LEVELS.map(L => `<optgroup label="${L}">${TOPIC_LIBRARY.filter(t => t.level === L).map(t => {
+          const n = topicOwned(t, T.words);
+          return `<option value="${t.id}" ${(T.topicPick || '') === t.id ? 'selected' : ''}>${t.emoji} ${esc(t.title)} — ${esc(t.titleUa)} (${n ? `є ${n}/` : ''}${t.words.length})</option>`;
+        }).join('')}</optgroup>`).join('')}
+      </select></div>
+      <div id="topicPreview" class="small muted" style="margin-bottom:10px;"></div>
+      <button class="btn" type="submit">Додати тему учневі</button>
+      <div class="hint">Учень також може сам додавати теми в кабінеті: Слова → 📚 Теми. Слова, які вже є в словнику, пропускаються.</div>
+    </form>
     <form class="card" id="wordsForm" style="margin-bottom:20px;">
       <h3 style="margin-bottom:12px;">Додати слова</h3>
       <div class="field" style="max-width:340px;"><label for="wLesson">До уроку</label><select id="wLesson">${lessonOptions(latestDoneLessonId())}</select></div>
@@ -990,6 +1003,28 @@ function tabWords(c){
       toast(n ? `Додано ${n} ${plural(n,'слово','слова','слів')}` : 'Усі ці слова вже є в словнику учня');
     };
   }
+  const topicSel = document.getElementById('topicPick');
+  if(!T.topicPick){
+    const lv = topicLevelFor(T.current.level);
+    const first = TOPIC_LIBRARY.find(t => t.level === lv && topicOwned(t, T.words) < t.words.length) || TOPIC_LIBRARY.find(t => t.level === lv);
+    if(first) topicSel.value = first.id;
+  }
+  const showTopic = () => {
+    const t = TOPIC_LIBRARY.find(x => x.id === topicSel.value);
+    document.getElementById('topicPreview').textContent = t ? t.words.map(w => w.en).join(', ') : '';
+  };
+  topicSel.onchange = () => { T.topicPick = topicSel.value; showTopic(); };
+  showTopic();
+  document.getElementById('topicForm').onsubmit = async (e) => {
+    e.preventDefault();
+    const t = TOPIC_LIBRARY.find(x => x.id === topicSel.value);
+    if(!t) return;
+    T.topicPick = t.id;
+    const n = await addSetWords({ parts: [{ words: t.words }] }, [0], null);
+    if(n < 0) return;
+    toast(n ? `Тема «${t.title}»: додано ${n} ${plural(n,'слово','слова','слів')}` : 'Усі слова цієї теми вже є в словнику учня');
+    renderStudent();
+  };
   document.getElementById('wordsForm').onsubmit = async (e) => {
     e.preventDefault();
     const msg = document.getElementById('wMsg');

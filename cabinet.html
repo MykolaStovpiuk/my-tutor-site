@@ -31,12 +31,14 @@
 <script src="assets/review-player.js?v=20261216b"></script>
 <script src="assets/progress.js?v=20261213a"></script>
 <script src="assets/task-results.js?v=20261216b"></script>
+<script src="assets/topic-library.js?v=20261216a"></script>
 <script>
 const app = document.getElementById('app');
 const navActions = document.getElementById('navActions');
 
 const S = {
   me: null, lessons: [], tasks: [], words: [], attempts: [], openAnswers: null,
+  topicLevel: null, topicOpen: null,
   tab: 'lessons', wordsSub: 'review', reviewMode: 'cards',
   practice: null,          // { lessonId, title } — практика слів конкретного уроку
   listFilter: 'all'
@@ -299,6 +301,7 @@ function renderWords(c){
     <div class="subtabs">
       <button class="subtab ${S.wordsSub==='review'?'active':''}" data-sub="review">Повторити${dueCount ? ` (${dueCount})` : ''}</button>
       <button class="subtab ${S.wordsSub==='list'?'active':''}" data-sub="list">Мій словник (${S.words.length})</button>
+      <button class="subtab ${S.wordsSub==='topics'?'active':''}" data-sub="topics">📚 Теми</button>
       <button class="subtab ${S.wordsSub==='add'?'active':''}" data-sub="add">+ Додати слово</button>
     </div>
     <div id="wordsArea"></div>`;
@@ -306,6 +309,7 @@ function renderWords(c){
   const area = document.getElementById('wordsArea');
   if(S.wordsSub === 'review') renderReview(area);
   else if(S.wordsSub === 'list') renderWordList(area);
+  else if(S.wordsSub === 'topics') renderTopics(area);
   else renderAddWord(area);
 }
 
@@ -313,9 +317,11 @@ function renderReview(area){
   const today = todayStr();
   let queue, label;
   if(S.practice){
-    queue = shuffled(S.words.filter(w => w.lesson_id === S.practice.lessonId));
+    const tp = S.practice.topic ? TOPIC_LIBRARY.find(t => t.id === S.practice.topic) : null;
+    const tset = tp ? new Set(tp.words.map(w => w.en.toLowerCase())) : null;
+    queue = shuffled(S.words.filter(w => tset ? tset.has(w.en.toLowerCase()) : w.lesson_id === S.practice.lessonId));
     label = `<div class="info-box" style="margin-bottom:14px;display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap;">
-      <span>Практика слів уроку <b>${esc(S.practice.title)}</b></span>
+      <span>Практика слів ${tp ? 'теми' : 'уроку'} <b>${esc(S.practice.title)}</b></span>
       <button class="link-btn" id="exitPractice">Повернутись до щоденного повторення</button></div>`;
   } else {
     queue = shuffled(S.words.filter(w => w.due <= today));
@@ -389,6 +395,76 @@ function renderWordList(area){
     S.words = S.words.filter(w => w.id != b.dataset.del);
     render();
   });
+}
+
+/* ---------- БІБЛІОТЕКА ТЕМ ---------- */
+function renderTopics(area){
+  if(!S.topicLevel) S.topicLevel = topicLevelFor(S.me.level);
+  const open = S.topicOpen ? TOPIC_LIBRARY.find(t => t.id === S.topicOpen) : null;
+  if(open){
+    const have = new Set(S.words.map(w => w.en.toLowerCase()));
+    const fresh = open.words.filter(w => !have.has(w.en.toLowerCase()));
+    const owned = open.words.length - fresh.length;
+    area.innerHTML = `
+      <button class="link-btn" id="topicBack" style="margin-bottom:10px;">← Усі теми</button>
+      <div class="card">
+        <div style="display:flex;justify-content:space-between;gap:10px;align-items:flex-start;flex-wrap:wrap;">
+          <div>
+            <div class="topic-emoji">${open.emoji}</div>
+            <h3 style="font-size:1.35rem;">${esc(open.title)}</h3>
+            <div class="small muted">${esc(open.titleUa)} · ${esc(open.level)} · ${open.words.length} слів</div>
+          </div>
+          <div style="display:flex;gap:8px;flex-wrap:wrap;">
+            ${fresh.length ? `<button class="btn" id="topicAdd">Додати в мій словник (${fresh.length})</button>` : '<span class="badge done">✓ Уся тема у словнику</span>'}
+            ${owned ? `<button class="btn btn-review" id="topicPractice">Практикувати (${owned})</button>` : ''}
+          </div>
+        </div>
+        <div class="topic-words">
+          ${open.words.map(w => `
+            <div class="topic-word ${have.has(w.en.toLowerCase()) ? 'have' : ''}">
+              <div><b>${esc(w.en)}</b> — ${esc(w.ua)}${have.has(w.en.toLowerCase()) ? ' <span class="small" style="color:var(--good)">✓</span>' : ''}</div>
+              ${w.example ? `<div class="small muted"><i>${esc(w.example)}</i></div>` : ''}
+            </div>`).join('')}
+        </div>
+        ${fresh.length ? '<p class="small muted" style="margin:12px 0 0;">Слова з\'являться в щоденному повторенні — картки, тест, вписування.</p>' : ''}
+      </div>`;
+    document.getElementById('topicBack').onclick = () => { S.topicOpen = null; render(); };
+    const add = document.getElementById('topicAdd');
+    if(add) add.onclick = async () => {
+      add.disabled = true;
+      const rows = fresh.map(w => ({ student_id: S.me.id, en: w.en, ua: w.ua, example: w.example, added_by: 'student', due: todayStr(), added: todayStr() }));
+      const { data, error } = await sb.from('cabinet_words').insert(rows).select();
+      if(error){ console.error(error); toast('Не вдалося додати слова'); add.disabled = false; return; }
+      S.words.push(...data);
+      toast(`Додано ${data.length} ${plural(data.length,'слово','слова','слів')} ✓`);
+      render();
+    };
+    const pr = document.getElementById('topicPractice');
+    if(pr) pr.onclick = () => {
+      S.practice = { topic: open.id, title: open.title };
+      S.wordsSub = 'review'; S.topicOpen = null;
+      render(); window.scrollTo({ top: 0, behavior: 'smooth' });
+    };
+    return;
+  }
+  const list = TOPIC_LIBRARY.filter(t => t.level === S.topicLevel);
+  area.innerHTML = `
+    <p class="muted small" style="margin:0 0 10px;">Додаткові слова за темами. Обери тему й додай її у свій словник.</p>
+    <div class="review-modes">
+      ${TOPIC_LEVELS.map(L => `<button class="rmode-btn ${S.topicLevel===L?'active':''}" data-tlevel="${L}">${L}</button>`).join('')}
+    </div>
+    <div class="topic-grid">
+      ${list.map(t => { const n = topicOwned(t, S.words); return `
+        <button class="topic-card ${n === t.words.length ? 'complete' : ''}" data-topic="${t.id}">
+          <span class="topic-emoji">${t.emoji}</span>
+          <span class="topic-title">${esc(t.title)}</span>
+          <span class="small muted">${esc(t.titleUa)}</span>
+          <span class="topic-meta">${n ? `у словнику ${n}/${t.words.length}` : `${t.words.length} слів`}</span>
+          ${n ? `<span class="progress" style="height:5px;margin-top:6px;"><span style="display:block;height:100%;width:${Math.round(n/t.words.length*100)}%"></span></span>` : ''}
+        </button>`; }).join('')}
+    </div>`;
+  area.querySelectorAll('[data-tlevel]').forEach(b => b.onclick = () => { S.topicLevel = b.dataset.tlevel; render(); });
+  area.querySelectorAll('[data-topic]').forEach(b => b.onclick = () => { S.topicOpen = b.dataset.topic; render(); window.scrollTo({ top: 0, behavior: 'smooth' }); });
 }
 
 function renderAddWord(area){
