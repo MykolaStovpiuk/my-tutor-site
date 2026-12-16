@@ -16,12 +16,24 @@
      !! Заголовок правила                 — новий блок пояснення
      ! Текст пояснення                    — **жирний**, *курсив*
      !- This is my phone.                 — приклад
+     !? This is my phone. = Це мій телефон — картка «натисни й дізнайся»
+     !| | одне | багато                   — схема-таблиця: перший рядок — заголовки,
+     !| поруч | this = This is my pen. | these = These are my keys.
+        (клітинка «слово = приклад»: учень натискає й бачить приклад)
+   Кожен блок !! — окремий слайд.
 ================================================================== */
 
-const TASK_RULES_HELP = `!! this / these — те, що близько
+const TASK_RULES_HELP = `!! this / these — те, що поруч
 ! **this** — одна річ, **these** — кілька речей.
 !- *This* is my phone.
-!- *These* are my keys.`;
+!- *These* are my keys.
+!! Схема
+!| | одне | багато
+!| поруч 👇 | this = This is my phone. | these = These are my keys.
+!| далеко 👉 | that = That is our school. | those = Those birds are beautiful.
+!! Перевір себе
+!? This / These ___ books are mine. = These — books, багато → these
+!? Look at that / those car! = that — одна машина, далеко`;
 
 const TASK_FORMAT_HELP = `# Put the verbs in the correct form
 She ___ (go) to school every day. = goes
@@ -50,6 +62,26 @@ function parseTaskText(text){
     if(line.startsWith('!!')){
       rule = { title: line.replace(/^!!\s*/, '').trim() || 'Правило', text: '', examples: [] };
       rules.push(rule);
+      return;
+    }
+    const newRule = () => { if(!rule){ rule = { title: 'Правило', text: '', examples: [] }; rules.push(rule); } return rule; };
+    if(line.startsWith('!?')){
+      const t = line.replace(/^!\?\s*/, '');
+      const i = t.indexOf(' = ');
+      if(i < 0){ errors.push(`Рядок ${ln}: у картці потрібно « = » між лицевою і зворотною стороною (напр. !? This is my pen. = Це моя ручка)`); return; }
+      const r = newRule();
+      (r.cards = r.cards || []).push({ front: t.slice(0, i).trim(), back: t.slice(i + 3).trim() });
+      return;
+    }
+    if(line.startsWith('!|')){
+      const cells = line.replace(/^!\|/, '').split('|').map(c => c.trim());
+      const r = newRule();
+      r.grid = r.grid || { head: null, rows: [] };
+      if(!r.grid.head){ r.grid.head = cells; return; }
+      r.grid.rows.push(cells.map(c => {
+        const i = c.indexOf(' = ');
+        return i < 0 ? { word: c, example: '' } : { word: c.slice(0, i).trim(), example: c.slice(i + 3).trim() };
+      }));
       return;
     }
     if(line.startsWith('!-')){

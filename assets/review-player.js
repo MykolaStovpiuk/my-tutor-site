@@ -107,6 +107,91 @@ function openLessonReview(review, opts = {}){
       </div>`;
   }
 
+  /* ---------- Інтерактивне пояснення: слайди, схема, картки ---------- */
+  const slidesMode = !!(review.rulesOpen && review.rules && review.rules.length);
+  let slide = 0, slidesDone = false;
+
+  function gridHtml(g){
+    if(!g || !g.rows || !g.rows.length) return '';
+    return `
+      <div class="sl-grid-wrap">
+        <table class="sl-grid">
+          ${g.head && g.head.length ? `<tr>${g.head.map((h, i) => `<th ${i === 0 ? 'class="corner"' : ''}>${rvMark(h)}</th>`).join('')}</tr>` : ''}
+          ${g.rows.map((row, ri) => `<tr>${row.map((cell, ci) => ci === 0
+            ? `<th class="rowh">${rvMark(cell.word)}</th>`
+            : `<td><button type="button" class="sl-cell" data-cell="${ri}-${ci}">${rvMark(cell.word)}</button></td>`).join('')}</tr>`).join('')}
+        </table>
+        <div class="sl-grid-ex" aria-live="polite">👆 Натисни на слово в таблиці</div>
+      </div>`;
+  }
+  function cardsHtml(cards){
+    if(!cards || !cards.length) return '';
+    return `
+      <div class="sl-cards-title">Натисни на картку 👇</div>
+      <div class="sl-cards">
+        ${cards.map((c, i) => `
+          <button type="button" class="sl-flash" data-flash="${i}" aria-expanded="false">
+            <span class="sl-front">${rvMark(c.front)}</span>
+            <span class="sl-back">${rvMark(c.back)}</span>
+          </button>`).join('')}
+      </div>`;
+  }
+  function slideHtml(){
+    const r = review.rules[slide];
+    const last = slide === review.rules.length - 1;
+    return `
+      <div class="sl-dots">${review.rules.map((_, i) => `<button type="button" class="sl-dot ${i === slide ? 'on' : i < slide ? 'seen' : ''}" data-goto="${i}" aria-label="Слайд ${i + 1}"></button>`).join('')}</div>
+      <div class="sl-card">
+        <div class="sl-num">${slide + 1} / ${review.rules.length}</div>
+        <h3 class="sl-title">${rvMark(r.title)}</h3>
+        ${r.text ? `<p class="sl-text">${rvMark(r.text)}</p>` : ''}
+        ${gridHtml(r.grid)}
+        ${r.examples && r.examples.length ? `<ul class="sl-ex">${r.examples.map(e => `<li>${rvMark(e)}</li>`).join('')}</ul>` : ''}
+        ${cardsHtml(r.cards)}
+      </div>
+      <div class="sl-nav">
+        <button type="button" class="btn secondary small" data-prev ${slide === 0 ? 'disabled' : ''}>← Назад</button>
+        <button type="button" class="btn ${last ? 'btn-review' : ''}" data-next>${last ? (slidesDone ? 'До вправ ↓' : 'Зрозуміло, до вправ ✏️') : 'Далі →'}</button>
+      </div>
+      ${!slidesDone && !last ? '<div style="text-align:center;margin-top:8px;"><button type="button" class="link-btn small" data-skip>Пропустити пояснення</button></div>' : ''}`;
+  }
+  function renderSlide(){
+    const box = ov.querySelector('#slBox');
+    if(!box) return;
+    box.innerHTML = slideHtml();
+    const r = review.rules[slide];
+    box.querySelectorAll('[data-goto]').forEach(b => b.onclick = () => { slide = +b.dataset.goto; renderSlide(); });
+    const prev = box.querySelector('[data-prev]');
+    if(prev) prev.onclick = () => { if(slide > 0){ slide--; renderSlide(); } };
+    box.querySelector('[data-next]').onclick = () => {
+      if(slide < review.rules.length - 1){ slide++; renderSlide(); box.scrollIntoView({ block: 'start', behavior: 'smooth' }); }
+      else showExercises();
+    };
+    const skip = box.querySelector('[data-skip]');
+    if(skip) skip.onclick = showExercises;
+    box.querySelectorAll('[data-cell]').forEach(b => b.onclick = () => {
+      const [ri, ci] = b.dataset.cell.split('-').map(Number);
+      const cell = r.grid.rows[ri][ci];
+      box.querySelectorAll('.sl-cell').forEach(x => x.classList.remove('on'));
+      b.classList.add('on');
+      const ex = box.querySelector('.sl-grid-ex');
+      const rowH = r.grid.rows[ri][0].word, colH = r.grid.head && r.grid.head[ci] ? r.grid.head[ci] : '';
+      ex.innerHTML = `<b>${rvMark(cell.word)}</b>${rowH || colH ? ` <span class="muted">(${[rowH, colH].filter(Boolean).map(rvMark).join(' + ')})</span>` : ''}${cell.example ? `<div class="sl-grid-sent">${rvMark(cell.example)}</div>` : ''}`;
+    });
+    box.querySelectorAll('[data-flash]').forEach(b => b.onclick = () => {
+      const on = b.classList.toggle('flipped');
+      b.setAttribute('aria-expanded', on ? 'true' : 'false');
+    });
+  }
+  function showExercises(){
+    slidesDone = true;
+    const ex = ov.querySelector('#rvEx');
+    ex.hidden = false;
+    ov.querySelector('#rvScore').hidden = false;
+    renderSlide();
+    ex.scrollIntoView({ block: 'start', behavior: 'smooth' });
+  }
+
   function render(){
     answered = {}; correct = 0; record = {}; saved = false;
     const best = storeKey ? rvBestGet(storeKey) : null;
@@ -120,9 +205,14 @@ function openLessonReview(review, opts = {}){
           </div>
           <button class="pill-btn" data-close>✕ Закрити</button>
         </div>
-        <div class="rv-score" id="rvScore"></div>
+        <div class="rv-score" id="rvScore" ${slidesMode && !slidesDone ? 'hidden' : ''}></div>
 
-        ${review.rules && review.rules.length ? `
+        ${slidesMode ? `
+        <h3 class="rv-h">${esc(review.rulesTitle || 'Пояснення')}</h3>
+        ${review.intro ? `<p class="rv-intro">${rvMark(review.intro)}</p>` : ''}
+        <div class="sl" id="slBox"></div>
+        <div id="rvEx" ${slidesDone ? '' : 'hidden'}>
+        <h3 class="rv-h" style="margin-top:28px;">Тепер вправи ✏️</h3>` : review.rules && review.rules.length ? `
         <h3 class="rv-h">${review.rulesTitle ? esc(review.rulesTitle) : review.kicker ? 'Коротко про граматику' : 'Коротко про урок'}</h3>
         <div class="rv-rules">
           ${review.rules.map(r => `
@@ -132,8 +222,7 @@ function openLessonReview(review, opts = {}){
               ${r.examples && r.examples.length ? `<ul>${r.examples.map(e => `<li>${rvMark(e)}</li>`).join('')}</ul>` : ''}
             </details>`).join('')}
         </div>` : ''}
-        ${review.intro ? `<p class="rv-intro" style="margin-top:14px;">${rvMark(review.intro)}</p>` : ''}
-        ${review.rulesOpen && review.rules && review.rules.length ? '<h3 class="rv-h" style="margin-top:28px;">Тепер вправи ✏️</h3>' : ''}
+        ${!slidesMode && review.intro ? `<p class="rv-intro" style="margin-top:14px;">${rvMark(review.intro)}</p>` : ''}
 
         ${review.sections.map((s, si) => `
           <h3 class="rv-h">${esc(s.title)}</h3>
@@ -155,13 +244,19 @@ function openLessonReview(review, opts = {}){
           <button class="btn" data-close>Готово</button>
         </div>
         ${best != null ? `<p class="small muted" style="text-align:center;margin:10px 0 0;">Твій найкращий результат: ${best} з ${total}</p>` : ''}
+        ${slidesMode ? '</div>' : ''}
       </div>`;
 
     ov.querySelectorAll('[data-close]').forEach(b => b.onclick = close);
     ov.querySelector('[data-restart]').onclick = () => { save(false); render(); ov.scrollTop = 0; };
     ov.querySelectorAll('.rv-item').forEach(bindItem);
     updateScore();
+    if(slidesMode) renderSlide();
     ov.scrollTop = 0;
+    if(slidesMode && slidesDone){
+      const ex = ov.querySelector('#rvEx');
+      if(ex) ov.scrollTop = ex.offsetTop - 60;
+    }
   }
 
   function itemById(id){

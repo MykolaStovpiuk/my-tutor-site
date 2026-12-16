@@ -7,7 +7,7 @@
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Karla:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/cabinet.css?v=20261214a">
+<link rel="stylesheet" href="assets/cabinet.css?v=20261216b">
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <style>
   .t-head{display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; margin-bottom:16px;}
@@ -51,9 +51,9 @@
 <script src="assets/b1plus-lesson-reviews.js?v=20261203e"></script>
 <script src="assets/b2-lesson-reviews.js?v=20261206c"></script>
 <script src="assets/a2-unit-reviews.js?v=20261213a"></script>
-<script src="assets/review-player.js?v=20261216a"></script>
+<script src="assets/review-player.js?v=20261216b"></script>
 <script src="assets/progress.js?v=20261213a"></script>
-<script src="assets/task-results.js?v=20261216a"></script>
+<script src="assets/task-results.js?v=20261216b"></script>
 <script>
 const app = document.getElementById('app');
 const navActions = document.getElementById('navActions');
@@ -562,7 +562,7 @@ function tabTasks(c){
         <details style="margin-top:6px;"><summary class="small" style="cursor:pointer;">Як записувати вправи</summary>
           <div class="hint">Один рядок — одне питання. <b>#</b> — назва вправи, <b>&gt;</b> — підказка до вправи, <b>= відповідь</b> (кілька правильних через <b>|</b>), <b>{варіант* | варіант}</b> — вибір, * позначає правильний, <b>?</b> на початку — відкрите питання (перевіряєте ви), <b>//</b> — пояснення після відповіді. Приклад:</div>
           <div class="fmt-help">${esc(TASK_FORMAT_HELP)}</div>
-          <div class="hint" style="margin-top:8px;"><b>Пояснення перед вправами</b> (необов'язково, пишіть на початку): <b>!!</b> — заголовок правила, <b>!</b> — текст пояснення (<b>**жирний**</b>, <i>*курсив*</i>), <b>!-</b> — приклад. Учень спершу бачить пояснення, потім вправи. Приклад:</div>
+          <div class="hint" style="margin-top:8px;"><b>Пояснення перед вправами</b> (необов'язково, пишіть на початку): <b>!!</b> — заголовок правила, <b>!</b> — текст пояснення (<b>**жирний**</b>, <i>*курсив*</i>), <b>!-</b> — приклад, <b>!?</b> лицева = зворотна — картка «натисни й дізнайся», <b>!|</b> — рядок схеми-таблиці (перший — заголовки; клітинка «слово = приклад»). Кожен <b>!!</b> — окремий слайд: учень гортає пояснення, потім переходить до вправ. Приклад:</div>
           <div class="fmt-help">${esc(TASK_RULES_HELP)}</div>
           <button class="link-btn small" type="button" id="tExample">Вставити приклад</button>
         </details>
