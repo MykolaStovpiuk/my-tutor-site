@@ -115,7 +115,12 @@ function parseTaskText(text){
 
 /* Завдання → об'єкт для openLessonReview */
 function taskToReview(task){
-  const c = task.content || {};
+  let c = task.content || {};
+  // завдання, збережені без пояснень: відновлюємо їх із вихідного тексту
+  if(!c.rules && c.source){
+    const p = parseTaskText(c.source);
+    if(!p.error) c = { ...c, rules: p.rules };
+  }
   return { kicker: 'Завдання', title: task.title, intro: task.description || '', rules: c.rules || [],
            rulesTitle: 'Спочатку пояснення 📖', rulesOpen: true, sections: c.sections || [] };
 }

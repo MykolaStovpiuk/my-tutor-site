@@ -51,9 +51,9 @@
 <script src="assets/b1plus-lesson-reviews.js?v=20261203e"></script>
 <script src="assets/b2-lesson-reviews.js?v=20261206c"></script>
 <script src="assets/a2-unit-reviews.js?v=20261213a"></script>
-<script src="assets/review-player.js?v=20261215a"></script>
+<script src="assets/review-player.js?v=20261216a"></script>
 <script src="assets/progress.js?v=20261213a"></script>
-<script src="assets/task-results.js?v=20261215a"></script>
+<script src="assets/task-results.js?v=20261216a"></script>
 <script>
 const app = document.getElementById('app');
 const navActions = document.getElementById('navActions');
@@ -62,7 +62,7 @@ const CABINET_URL = new URL('cabinet.html', location.href).href;
 const T = {
   me: null, students: [], overview: {}, search: '', showArchived: false, showNewForm: false, lastCreated: null,
   current: null, tab: 'lessons', lessons: [], tasks: [], words: [], wordFilter: 'all', editLesson: null, setPick: null,
-  attempts: [], attemptsReady: true, unseen: {}, resultsFilter: 'all', openAttempt: null
+  attempts: [], attemptsReady: true, unseen: {}, resultsFilter: 'all', openAttempt: null, editTask: null
 };
 
 /* ================= СТАРТ ================= */
@@ -596,7 +596,7 @@ function tabTasks(c){
     if(contentText){
       const parsed = parseTaskText(contentText);
       if(parsed.error){ msg.className = 'form-msg err'; msg.style.whiteSpace = 'pre-wrap'; msg.textContent = parsed.error; return; }
-      content = { sections: parsed.sections, source: contentText };
+      content = { rules: parsed.rules, sections: parsed.sections, source: contentText };
     }
     if(!content && !urlRaw){ msg.className = 'form-msg err'; msg.textContent = 'Додайте вправи або посилання.'; return; }
     const row = {
@@ -616,7 +616,7 @@ function tabTasks(c){
       return;
     }
     T.tasks.unshift(data);
-    toast('Завдання додано');
+    toast(content && content.rules.length ? `Завдання додано ✓ Пояснень: ${content.rules.length}` : 'Завдання додано');
     renderStudent();
   };
   document.getElementById('tExample').onclick = () => {
@@ -633,6 +633,41 @@ function tabTasks(c){
   c.querySelectorAll('[data-preview-task]').forEach(b => b.onclick = () => {
     const t = T.tasks.find(x => x.id == b.dataset.previewTask);
     if(t && t.content) openLessonReview(taskToReview(t));
+  });
+  c.querySelectorAll('[data-edit-task]').forEach(b => b.onclick = () => {
+    T.editTask = +b.dataset.editTask; renderStudent();
+    const f = document.querySelector(`[data-task-edit="${T.editTask}"]`);
+    if(f) f.scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+  c.querySelectorAll('[data-task-edit]').forEach(f => {
+    const t = T.tasks.find(x => x.id == f.dataset.taskEdit);
+    const msg = f.querySelector('.form-msg');
+    const parse = () => {
+      const parsed = parseTaskText(f.content.value);
+      if(parsed.error){ msg.className = 'form-msg err'; msg.textContent = parsed.error; return null; }
+      msg.textContent = '';
+      return parsed;
+    };
+    f.querySelector('[data-task-edit-cancel]').onclick = () => { T.editTask = null; renderStudent(); };
+    f.querySelector('[data-task-edit-preview]').onclick = () => {
+      const p = parse();
+      if(p) openLessonReview(taskToReview({ title: f.title.value.trim(), description: f.desc.value.trim(), content: p }));
+    };
+    f.onsubmit = async (e) => {
+      e.preventDefault();
+      const p = parse();
+      if(!p) return;
+      const patch = { title: f.title.value.trim(), description: f.desc.value.trim(),
+                      content: { rules: p.rules, sections: p.sections, source: f.content.value.trim() } };
+      const btn = f.querySelector('button[type=submit]'); btn.disabled = true;
+      const { error } = await sb.from('cabinet_tasks').update(patch).eq('id', t.id);
+      btn.disabled = false;
+      if(error){ console.error(error); msg.className = 'form-msg err'; msg.textContent = 'Не вдалося зберегти.'; return; }
+      Object.assign(t, patch);
+      T.editTask = null;
+      toast(p.rules.length ? `Збережено ✓ Пояснень: ${p.rules.length}` : 'Збережено ✓ (без пояснення — немає рядків з !!)');
+      renderStudent();
+    };
   });
   c.querySelectorAll('[data-task-results]').forEach(b => b.onclick = () => {
     T.tab = 'results'; T.resultsFilter = 'task:' + b.dataset.taskResults; T.openAttempt = null;
@@ -654,7 +689,26 @@ function tabTasks(c){
     renderStudent();
   });
 }
+function taskEditHtml(t){
+  const src = t.content ? (t.content.source || '') : '';
+  return `
+    <form class="card" data-task-edit="${t.id}">
+      <h3 style="margin-bottom:12px;">Змінити завдання</h3>
+      <div class="field"><label>Назва</label><input name="title" required value="${esc(t.title)}"></div>
+      <div class="field"><label>Опис (необов'язково)</label><textarea name="desc" rows="2">${esc(t.description || '')}</textarea></div>
+      <div class="field"><label>Пояснення і вправи</label>
+        <textarea name="content" rows="14" spellcheck="false" style="font-family:'Space Mono',monospace;font-size:0.85rem;">${esc(src)}</textarea>
+        <div class="hint">Пояснення пишіть на початку: <b>!!</b> заголовок, <b>!</b> текст, <b>!-</b> приклад. Результати учня, які вже є, збережуться.</div></div>
+      <div class="row">
+        <button class="btn" type="submit">Зберегти</button>
+        <button class="btn secondary" type="button" data-task-edit-preview>Переглянути як учень</button>
+        <button class="btn secondary" type="button" data-task-edit-cancel>Скасувати</button>
+      </div>
+      <div class="form-msg" style="white-space:pre-wrap;"></div>
+    </form>`;
+}
 function taskRow(t){
+  if(T.editTask === t.id) return taskEditHtml(t);
   const url = safeUrl(t.url);
   const l = T.lessons.find(x => x.id === t.lesson_id);
   return `
@@ -679,7 +733,7 @@ function taskRow(t){
           </div>` : '';
         })()}
         <div class="task-actions">
-          ${t.content ? `<button class="btn small" data-task-results="${t.id}">Відповіді учня</button><button class="btn secondary small" data-preview-task="${t.id}">Переглянути вправи</button>` : ''}
+          ${t.content ? `<button class="btn small" data-task-results="${t.id}">Відповіді учня</button><button class="btn secondary small" data-preview-task="${t.id}">Переглянути вправи</button><button class="btn secondary small" data-edit-task="${t.id}">Змінити</button>` : ''}
           ${url ? `<a class="open-link" href="${esc(url)}" target="_blank" rel="noopener">Відкрити ↗</a>` : ''}
         </div>
       </div>
