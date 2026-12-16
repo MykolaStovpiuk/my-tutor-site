@@ -30,7 +30,21 @@ function rvBestSet(key, val){
   }catch(e){}
 }
 
+/* Стабільно перемішати варіанти відповідей (порядок однаковий при кожному відкритті) */
+function rvShuffleOptions(review){
+  const hash = str => { let h = 2166136261; for(const ch of String(str)){ h ^= ch.charCodeAt(0); h = Math.imul(h, 16777619); } return h >>> 0; };
+  return { ...review, sections: (review.sections || []).map(sec => ({ ...sec, items: sec.items.map(it => {
+    if(it.type !== 'choice' || !Array.isArray(it.options) || it.options.length < 2) return it;
+    let h = hash(it.q + '|' + it.options.join('|'));
+    const rnd = () => { h = (Math.imul(h, 1103515245) + 12345) >>> 0; return h / 4294967296; };
+    const idx = it.options.map((_, i) => i);
+    for(let i = idx.length - 1; i > 0; i--){ const j = Math.floor(rnd() * (i + 1)); [idx[i], idx[j]] = [idx[j], idx[i]]; }
+    return { ...it, options: idx.map(i => it.options[i]), answer: idx.indexOf(it.answer) };
+  }) })) };
+}
+
 function openLessonReview(review, opts = {}){
+  review = rvShuffleOptions(review);
   const storeKey = opts.storeKey || null;
   const total = rvTotal(review);
   const count = rvCount(review);
