@@ -265,19 +265,19 @@ function progressSummaryHtml(attempts, opts = {}){
 
 /* Найчастіші помилки (для викладача) */
 function commonMistakesHtml(attempts){
-  const bad = [];
-  attempts.forEach(a => (a.answers || []).forEach(r => { if(r.ok === false) bad.push({ r, a }); }));
+  const bad = openMistakes(attempts);
   if(!bad.length) return '';
-  const last = bad.slice(0, 8);
+  const last = bad.slice(0, 12);
   return `
     <details class="card" style="margin-bottom:14px;">
-      <summary>Останні помилки (${bad.length})</summary>
+      <summary>Невиправлені помилки учня (${bad.length})</summary>
+      <div class="small muted" style="margin-top:6px;">Помилка зникає, коли учень відповість правильно — у «Моїх помилках» або повторно в завданні.${bad.length > last.length ? ` Показано ${last.length} найновіших.` : ''}</div>
       <div class="ans-list">
-        ${last.map(({ r, a }) => `
+        ${last.map(({ r, a, times }) => `
           <div class="ans-row bad">
             <span class="ans-mark">✗</span>
             <div class="ans-body">${answerLineHtml(r)}
-              <div class="ans-exp">Правильно: <b>${esc(r.expected || '')}</b> · <span class="muted">${esc(a.title)}</span></div></div>
+              <div class="ans-exp">Правильно: <b>${esc(r.expected || '')}</b> · <span class="muted">${esc(a.title)}${times > 1 ? ` · помилявся ${times} р.` : ''}</span></div></div>
           </div>`).join('')}
       </div>
     </details>`;
@@ -299,4 +299,57 @@ async function saveAttempt(studentId, meta, result){
   const { data, error } = await sb.from('cabinet_attempts').insert(row).select().single();
   if(error){ console.error(error); if(meta.task_id) toast('Не вдалося зберегти результат'); return null; }
   return data;
+}
+
+/* ==================================================================
+   МОЇ ПОМИЛКИ
+   Збираємо відповіді з усіх спроб. Питання вважається помилкою,
+   якщо ОСТАННЯ відповідь на нього була неправильна. Коли учень
+   відповідає правильно (у «Роботі над помилками» або повторно
+   в завданні) — помилка зникає зі списку.
+================================================================== */
+const MISTAKES_KEY = 'mistakes';
+const MISTAKES_PER_SESSION = 15;
+
+function mistakeKey(r){ return (r.q || '').trim() + '|' + (r.expected || '').trim().toLowerCase(); }
+
+/* attempts — у будь-якому порядку. Повертає [{ r, a, times }] — від найновіших */
+function openMistakes(attempts){
+  const chron = attempts.slice().sort((x, y) => String(x.created_at).localeCompare(String(y.created_at)));
+  const latest = new Map();
+  chron.forEach(a => (a.answers || []).forEach(r => {
+    if(r.ok !== true && r.ok !== false) return;          // відкриті питання не рахуємо
+    if(!r.q || !r.expected) return;
+    const k = mistakeKey(r);
+    const prev = latest.get(k);
+    const rich = (r.options || r.accept) ? r : (prev && prev.rich) || r;  // запис з варіантами відповіді
+    latest.set(k, { r, a, rich, times: (prev ? prev.times : 0) + (r.ok ? 0 : 1) });
+  }));
+  return [...latest.values()].filter(x => x.r.ok === false).reverse();
+}
+
+/* Помилки → об'єкт для openLessonReview */
+function mistakesToReview(list){
+  const pick = list.slice(0, MISTAKES_PER_SESSION);
+  const bySource = new Map();
+  pick.forEach(({ rich, a }) => {
+    const src = a.review_key === MISTAKES_KEY ? (rich.section || 'Помилки') : (a.title || 'Завдання');
+    if(!bySource.has(src)) bySource.set(src, []);
+    let item;
+    const idx = rich.options ? rich.options.findIndex(o => o.trim().toLowerCase() === rich.expected.trim().toLowerCase()) : -1;
+    if(rich.type === 'choice' && idx >= 0){
+      item = { type: 'choice', q: rich.q, options: rich.options.slice(), answer: idx, explain: rich.explain || '' };
+    } else {
+      item = { type: 'gap', q: rich.q, answer: (rich.accept && rich.accept.length ? rich.accept : [rich.expected]),
+               explain: rich.explain || ('Правильно: **' + rich.expected + '**') };
+    }
+    bySource.get(src).push(item);
+  });
+  return {
+    kicker: 'Робота над помилками',
+    title: 'Мої помилки 🔁',
+    intro: 'Тут питання, на які ти раніше відповів неправильно. Відповіси правильно — і помилка зникне зі списку.',
+    rules: [],
+    sections: [...bySource.entries()].map(([title, items]) => ({ title, items }))
+  };
 }

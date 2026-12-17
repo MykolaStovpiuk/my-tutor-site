@@ -287,8 +287,11 @@ function openLessonReview(review, opts = {}){
       n: +el.querySelector('.rv-n').textContent,
       section: review.sections[si].title || '',
       type: it.type, q: it.q, given: given,
-      expected: shown, ok: ok
+      expected: shown, ok: ok,
+      explain: it.explain || ''
     };
+    if(it.type === 'choice') record[id].options = it.options.slice();
+    if(it.type === 'gap') record[id].accept = it.answer.slice();
     el.classList.add(ok ? 'ok' : 'bad');
     const blank = el.querySelector('[data-blank]');
     if(blank){ blank.textContent = shown; blank.classList.add(ok ? 'ok' : 'bad'); }

@@ -7,7 +7,7 @@
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Karla:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/cabinet.css?v=20261216c">
+<link rel="stylesheet" href="assets/cabinet.css?v=20261217a">
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 <style>
   .t-head{display:flex; justify-content:space-between; align-items:center; gap:12px; flex-wrap:wrap; margin-bottom:16px;}
@@ -52,11 +52,11 @@
 <script src="assets/b2-lesson-reviews.js?v=20261206c"></script>
 <script src="assets/a2-unit-reviews.js?v=20261213a"></script>
 <script src="assets/b1-unit-reviews.js?v=20261216c"></script>
-<script src="assets/review-player.js?v=20261216c"></script>
+<script src="assets/review-player.js?v=20261217a"></script>
 <script src="assets/progress.js?v=20261213a"></script>
-<script src="assets/task-results.js?v=20261216b"></script>
+<script src="assets/task-results.js?v=20261217a"></script>
 <script src="assets/topic-library.js?v=20261216a"></script>
-<script src="assets/grammar-tasks.js?v=20261217a"></script>
+<script src="assets/grammar-tasks.js?v=20261217b"></script>
 <script>
 const app = document.getElementById('app');
 const navActions = document.getElementById('navActions');
@@ -65,7 +65,8 @@ const CABINET_URL = new URL('cabinet.html', location.href).href;
 const T = {
   me: null, students: [], overview: {}, search: '', showArchived: false, showNewForm: false, lastCreated: null,
   current: null, tab: 'lessons', lessons: [], tasks: [], words: [], wordFilter: 'all', editLesson: null, setPick: null,
-  attempts: [], attemptsReady: true, unseen: {}, resultsFilter: 'all', openAttempt: null, editTask: null, topicPick: null
+  attempts: [], attemptsReady: true, unseen: {}, resultsFilter: 'all', openAttempt: null, editTask: null, topicPick: null,
+  templates: [], templatesReady: true, libLevel: 'all', libAssign: null, libEdit: null, libHas: null
 };
 
 /* ================= СТАРТ ================= */
@@ -89,14 +90,16 @@ async function start(){
   T.me = me;
   const hash = location.hash.slice(1);
   await loadStudents();
-  if(hash && T.students.some(s => s.id === hash)) await openStudent(hash, false);
+  if(hash === 'library') renderLibrary();
+  else if(hash && T.students.some(s => s.id === hash)) await openStudent(hash, false);
   else renderList();
 }
 
 window.addEventListener('popstate', () => {
   const id = location.hash.slice(1);
   if(!T.me) return;
-  if(id && T.students.some(s => s.id === id)) openStudent(id, false);
+  if(id === 'library'){ T.current = null; renderLibrary(); }
+  else if(id && T.students.some(s => s.id === id)) openStudent(id, false);
   else { T.current = null; renderList(); }
 });
 
@@ -114,6 +117,12 @@ async function loadStudents(){
   T.unseen = {};
   const { data: un, error: unErr } = await sb.from('cabinet_attempts').select('student_id').eq('seen_by_teacher', false).limit(1000);
   if(!unErr) (un || []).forEach(r => T.unseen[r.student_id] = (T.unseen[r.student_id] || 0) + 1);
+  await loadTemplates();
+}
+async function loadTemplates(){
+  const { data, error } = await sb.from('cabinet_task_templates').select('*').order('title');
+  T.templatesReady = !error;
+  T.templates = error ? [] : (data || []);
 }
 
 /* ================= СПИСОК УЧНІВ ================= */
@@ -128,7 +137,10 @@ function renderList(){
   app.innerHTML = `
     <div class="t-head">
       <h1>Учні <span class="muted" style="font-size:1rem;font-family:Karla">(${activeCount})</span></h1>
-      <button class="btn" id="newBtn">${T.showNewForm ? 'Скасувати' : '+ Новий учень'}</button>
+      <div class="row" style="gap:8px;">
+        <button class="btn secondary" id="libBtn">📚 Бібліотека завдань</button>
+        <button class="btn" id="newBtn">${T.showNewForm ? 'Скасувати' : '+ Новий учень'}</button>
+      </div>
     </div>
     <div id="newBox"></div>
     <div class="toolbar">
@@ -140,6 +152,7 @@ function renderList(){
        <p>${T.students.length ? '' : 'Натисніть «+ Новий учень», щоб створити перший кабінет.'}</p></div>`}`;
 
   document.getElementById('newBtn').onclick = () => { T.showNewForm = !T.showNewForm; T.lastCreated = null; renderList(); };
+  document.getElementById('libBtn').onclick = () => { history.pushState(null, '', '#library'); renderLibrary(); window.scrollTo(0, 0); };
   const search = document.getElementById('search');
   search.oninput = () => { T.search = search.value; renderListGridOnly(); };
   document.getElementById('archToggle').onchange = (e) => { T.showArchived = e.target.checked; renderList(); };
@@ -171,6 +184,246 @@ function studentCard(s){
 }
 function bindCards(){
   app.querySelectorAll('.s-card').forEach(c => c.onclick = () => openStudent(c.dataset.id, true));
+}
+
+/* ================= БІБЛІОТЕКА ЗАВДАНЬ ================= */
+const LIB_LEVELS = ['A1–A2', 'B1', 'B2'];
+function libItems(){
+  const built = (typeof GRAMMAR_TASKS !== 'undefined' ? GRAMMAR_TASKS : []).map(g => ({
+    key: 'g:' + g.id, builtin: true, id: g.id, title: g.title, desc: g.desc || '', level: g.level || '', text: g.text, url: '' }));
+  const own = T.templates.map(t => ({
+    key: 'c:' + t.id, builtin: false, id: t.id, title: t.title, desc: t.description || '', level: t.level || '', text: t.text || '', url: t.url || '' }));
+  return [...own, ...built];
+}
+function libStats(x){
+  if(!x.text) return '';
+  const p = parseTaskText(x.text);
+  if(p.error) return '⚠️ є помилки у форматі';
+  const q = p.sections.reduce((a, s) => a + s.items.length, 0);
+  return `${p.rules.length ? `${p.rules.length} ${plural(p.rules.length,'слайд','слайди','слайдів')} пояснення · ` : ''}${q} ${plural(q,'питання','питання','питань')}`;
+}
+function libPreview(x){
+  const p = parseTaskText(x.text);
+  if(p.error){ toast('У тексті шаблону є помилка у форматі'); return; }
+  openLessonReview(taskToReview({ title: x.title, description: x.desc, content: p }));
+}
+
+function renderLibrary(){
+  T.current = null;
+  const all = libItems();
+  const list = T.libLevel === 'all' ? all : T.libLevel === 'own' ? all.filter(x => !x.builtin) : all.filter(x => x.level === T.libLevel);
+  app.innerHTML = `
+    <button class="link-btn" id="libBack" style="margin-bottom:10px;">← Учні</button>
+    <div class="t-head">
+      <h1>Бібліотека завдань</h1>
+      ${T.templatesReady ? `<button class="btn" id="libNew">${T.libEdit === 'new' ? 'Скасувати' : '+ Новий шаблон'}</button>` : ''}
+    </div>
+    <p class="muted" style="margin:-6px 0 14px;">Готові теми і ваші шаблони. Видайте завдання одному учню чи всій групі в один клік — кожен отримає його у своєму кабінеті.</p>
+    ${!T.templatesReady ? `<div class="info-box" style="margin-bottom:14px;">Щоб зберігати <b>власні</b> шаблони, один раз запустіть у Supabase файл <b>supabase/task-templates.sql</b> (SQL Editor → New query → вставити → Run) і оновіть сторінку. Готові теми працюють і без цього.</div>` : ''}
+    ${T.libEdit === 'new' ? libEditHtml(null) : ''}
+    <div class="review-modes" style="margin-bottom:12px;">
+      ${[['all','Усі'], ...LIB_LEVELS.map(L => [L, L]), ...(T.templates.length ? [['own','Мої шаблони']] : [])].map(([k, t]) =>
+        `<button class="rmode-btn ${T.libLevel===k?'active':''}" data-lib-level="${k}">${t}</button>`).join('')}
+    </div>
+    <div class="lib-grid">
+      ${list.length ? list.map(libCardHtml).join('') : `<div class="empty"><div class="big">Тут поки порожньо</div><p>Додайте свій шаблон кнопкою «+ Новий шаблон».</p></div>`}
+    </div>`;
+  document.getElementById('libBack').onclick = async () => {
+    history.pushState(null, '', location.pathname);
+    T.libAssign = null; T.libEdit = null;
+    app.innerHTML = `<div class="loading">Завантаження…</div>`;
+    await loadStudents(); renderList();
+  };
+  const nb = document.getElementById('libNew');
+  if(nb) nb.onclick = () => { T.libEdit = T.libEdit === 'new' ? null : 'new'; T.libAssign = null; renderLibrary(); };
+  app.querySelectorAll('[data-lib-level]').forEach(b => b.onclick = () => { T.libLevel = b.dataset.libLevel; renderLibrary(); });
+  app.querySelectorAll('[data-lib-preview]').forEach(b => b.onclick = () => libPreview(all.find(x => x.key === b.dataset.libPreview)));
+  app.querySelectorAll('[data-lib-assign]').forEach(b => b.onclick = async () => {
+    const key = b.dataset.libAssign;
+    if(T.libAssign === key){ T.libAssign = null; renderLibrary(); return; }
+    T.libAssign = key; T.libEdit = null; T.libHas = null;
+    renderLibrary();
+    // у кого вже є завдання з такою назвою
+    const x = all.find(i => i.key === key);
+    const { data } = await sb.from('cabinet_tasks').select('student_id').eq('title', x.title);
+    T.libHas = new Set((data || []).map(r => r.student_id));
+    if(T.libAssign === key) renderLibrary();
+  });
+  app.querySelectorAll('[data-lib-edit]').forEach(b => b.onclick = () => { T.libEdit = +b.dataset.libEdit; T.libAssign = null; renderLibrary(); });
+  app.querySelectorAll('[data-lib-copy]').forEach(b => b.onclick = async () => {
+    const x = all.find(i => i.key === b.dataset.libCopy);
+    const { data, error } = await sb.from('cabinet_task_templates')
+      .insert({ title: x.title + ' (моя версія)', description: x.desc, level: x.level, text: x.text, url: x.url }).select().single();
+    if(error){ toast('Не вдалося скопіювати'); return; }
+    T.templates.push(data); T.libEdit = data.id; T.libLevel = 'own';
+    toast('Копію створено — тепер можна змінити');
+    renderLibrary();
+  });
+  app.querySelectorAll('[data-lib-del]').forEach(b => b.onclick = async () => {
+    if(!confirm('Видалити цей шаблон? Завдання, які вже видані учням, залишаться.')) return;
+    const { error } = await sb.from('cabinet_task_templates').delete().eq('id', b.dataset.libDel);
+    if(error){ toast('Не вдалося видалити'); return; }
+    T.templates = T.templates.filter(t => t.id != b.dataset.libDel);
+    renderLibrary();
+  });
+  bindLibEdit();
+  bindLibAssign(all);
+}
+
+function libCardHtml(x){
+  const editing = !x.builtin && T.libEdit === x.id;
+  if(editing) return libEditHtml(T.templates.find(t => t.id === x.id));
+  return `
+    <div class="lib-card" id="lib-${esc(x.key.replace(':','-'))}">
+      <div class="lib-head">
+        <div>
+          <div class="lib-title">${esc(x.title)}</div>
+          <div class="lib-meta">${x.builtin ? 'Готова тема' : '⭐ Мій шаблон'}${x.level ? ` · ${esc(x.level)}` : ''} · ${libStats(x)}</div>
+        </div>
+        ${x.level ? `<span class="badge planned">${esc(x.level)}</span>` : ''}
+      </div>
+      ${x.desc ? `<div class="small" style="margin-top:6px;">${esc(x.desc)}</div>` : ''}
+      <div class="lib-actions">
+        <button class="btn small" data-lib-assign="${esc(x.key)}">${T.libAssign === x.key ? 'Закрити' : 'Видати учням'}</button>
+        <button class="btn secondary small" data-lib-preview="${esc(x.key)}">Переглянути як учень</button>
+        ${x.builtin
+          ? (T.templatesReady ? `<button class="btn secondary small" data-lib-copy="${esc(x.key)}">Копіювати й змінити</button>` : '')
+          : `<button class="btn secondary small" data-lib-edit="${x.id}">Змінити</button><button class="btn danger small" data-lib-del="${x.id}">Видалити</button>`}
+      </div>
+      ${T.libAssign === x.key ? libAssignHtml(x) : ''}
+    </div>`;
+}
+
+function libAssignHtml(x){
+  const students = T.students.filter(s => s.active);
+  const has = T.libHas;
+  const levels = [...new Set(students.map(s => topicLevelFor(s.level)))].filter(Boolean);
+  return `
+    <form class="assign-box" data-assign-form="${esc(x.key)}">
+      <b>Кому видати?</b>
+      <div class="row" style="gap:6px;margin-top:8px;">
+        <button type="button" class="btn secondary small" data-pick="all">Усім</button>
+        ${levels.map(L => `<button type="button" class="btn secondary small" data-pick="${L}">Усім ${L}</button>`).join('')}
+        <button type="button" class="btn secondary small" data-pick="none">Зняти все</button>
+      </div>
+      ${has === null ? '<div class="small muted" style="margin-top:8px;">Перевіряю, у кого це завдання вже є…</div>' : ''}
+      <div class="assign-list">
+        ${students.map(s => { const already = has && has.has(s.id); return `
+          <label class="assign-item ${already ? 'has' : ''}" title="${already ? 'Це завдання вже є в учня' : ''}">
+            <input type="checkbox" name="st" value="${s.id}" data-lvl="${esc(topicLevelFor(s.level))}" data-has="${already ? 1 : 0}">
+            <span style="flex:1;">${esc(s.full_name || s.email)}${already ? ' <span class="small muted">· вже має</span>' : ''}</span>
+            ${s.level ? `<span class="badge planned" style="font-size:0.7rem;">${esc(s.level)}</span>` : ''}
+          </label>`; }).join('')}
+      </div>
+      <div class="field" style="margin-bottom:10px;"><label>Опис для учнів (необов'язково)</label>
+        <input name="desc" value="${esc(x.desc)}" placeholder="Наприклад: зроби до наступного уроку"></div>
+      <div class="row" style="align-items:center;">
+        <button class="btn" type="submit">Видати завдання</button>
+        <span class="small muted" data-count>Нікого не вибрано</span>
+      </div>
+    </form>`;
+}
+
+function bindLibAssign(all){
+  const f = app.querySelector('[data-assign-form]');
+  if(!f) return;
+  const x = all.find(i => i.key === f.dataset.assignForm);
+  const boxes = [...f.querySelectorAll('input[name=st]')];
+  const count = () => {
+    const n = boxes.filter(b => b.checked).length;
+    f.querySelector('[data-count]').textContent = n ? `Вибрано: ${n}` : 'Нікого не вибрано';
+    f.querySelector('button[type=submit]').textContent = n ? `Видати завдання (${n})` : 'Видати завдання';
+  };
+  boxes.forEach(b => b.onchange = count);
+  f.querySelectorAll('[data-pick]').forEach(b => b.onclick = () => {
+    const p = b.dataset.pick;
+    boxes.forEach(cb => { cb.checked = p === 'none' ? false : cb.dataset.has === '1' ? false : (p === 'all' || cb.dataset.lvl === p); });
+    count();
+  });
+  f.onsubmit = async (e) => {
+    e.preventDefault();
+    const ids = boxes.filter(b => b.checked).map(b => b.value);
+    if(!ids.length){ toast('Виберіть хоча б одного учня'); return; }
+    let content = null;
+    if(x.text){
+      const p = parseTaskText(x.text);
+      if(p.error){ toast('У шаблоні помилка у форматі — виправте його'); return; }
+      content = { rules: p.rules, sections: p.sections, source: x.text };
+    }
+    const desc = f.desc.value.trim();
+    const rows = ids.map(id => {
+      const r = { student_id: id, lesson_id: null, title: x.title, url: x.url || '', description: desc };
+      if(content) r.content = content;
+      return r;
+    });
+    const btn = f.querySelector('button[type=submit]'); btn.disabled = true;
+    const { error } = await sb.from('cabinet_tasks').insert(rows);
+    btn.disabled = false;
+    if(error){ console.error(error); toast('Не вдалося видати завдання'); return; }
+    toast(`Завдання «${x.title}» видано: ${ids.length} ${plural(ids.length,'учню','учням','учням')} ✓`);
+    T.libAssign = null;
+    renderLibrary();
+  };
+}
+
+function libEditHtml(t){
+  return `
+    <form class="card" id="libForm" data-id="${t ? t.id : ''}" style="margin-bottom:14px;">
+      <h3 style="margin-bottom:12px;">${t ? 'Змінити шаблон' : 'Новий шаблон'}</h3>
+      <div class="row">
+        <div class="field" style="flex:2;"><label>Назва</label><input name="title" required value="${esc(t ? t.title : '')}" placeholder="Наприклад: Past Simple — irregular verbs"></div>
+        <div class="field" style="flex:1;"><label>Рівень</label><select name="level">
+          <option value="">—</option>${LIB_LEVELS.map(L => `<option ${t && t.level === L ? 'selected' : ''}>${L}</option>`).join('')}</select></div>
+      </div>
+      <div class="field"><label>Опис (необов'язково)</label><input name="desc" value="${esc(t ? t.description : '')}"></div>
+      <div class="field"><label>Пояснення і вправи</label>
+        <textarea name="text" rows="14" spellcheck="false" style="font-family:'Space Mono',monospace;font-size:0.85rem;" placeholder="!! Заголовок пояснення&#10;! Текст пояснення&#10;&#10;# Назва вправи&#10;She ___ (go) to school. = goes">${esc(t ? t.text : '')}</textarea>
+        <div class="hint">Той самий формат, що й у завданнях: <b>!!</b> слайд, <b>!</b> текст, <b>!-</b> приклад, <b>!?</b> картка, <b>!|</b> схема; <b>#</b> вправа, <b>= відповідь</b>, <b>{варіант* | варіант}</b>, <b>?</b> відкрите питання.</div></div>
+      <div class="field"><label>Посилання на матеріал (необов'язково)</label><input name="url" type="url" value="${esc(t ? t.url : '')}" placeholder="https://…"></div>
+      <div class="row">
+        <button class="btn" type="submit">Зберегти шаблон</button>
+        <button class="btn secondary" type="button" data-lib-form-preview>Переглянути як учень</button>
+        <button class="btn secondary" type="button" data-lib-form-cancel>Скасувати</button>
+      </div>
+      <div class="form-msg" style="white-space:pre-wrap;"></div>
+    </form>`;
+}
+
+function bindLibEdit(){
+  const f = document.getElementById('libForm');
+  if(!f) return;
+  const msg = f.querySelector('.form-msg');
+  const check = () => {
+    if(!f.text.value.trim() && !f.url.value.trim()){ msg.className = 'form-msg err'; msg.textContent = 'Додайте вправи або посилання.'; return null; }
+    if(!f.text.value.trim()) return { rules: [], sections: [] };
+    const p = parseTaskText(f.text.value);
+    if(p.error){ msg.className = 'form-msg err'; msg.textContent = p.error; return null; }
+    msg.textContent = ''; return p;
+  };
+  f.querySelector('[data-lib-form-cancel]').onclick = () => { T.libEdit = null; renderLibrary(); };
+  f.querySelector('[data-lib-form-preview]').onclick = () => {
+    const p = check();
+    if(p && p.sections.length) openLessonReview(taskToReview({ title: f.title.value.trim() || 'Шаблон', description: f.desc.value.trim(), content: p }));
+  };
+  f.onsubmit = async (e) => {
+    e.preventDefault();
+    const p = check(); if(!p) return;
+    const url = f.url.value.trim();
+    if(url && !safeUrl(url)){ msg.className = 'form-msg err'; msg.textContent = 'Посилання має починатися з https://'; return; }
+    const row = { title: f.title.value.trim(), level: f.level.value, description: f.desc.value.trim(), text: f.text.value.trim(), url, updated_at: new Date().toISOString() };
+    const id = f.dataset.id;
+    const btn = f.querySelector('button[type=submit]'); btn.disabled = true;
+    const res = id
+      ? await sb.from('cabinet_task_templates').update(row).eq('id', id).select().single()
+      : await sb.from('cabinet_task_templates').insert(row).select().single();
+    btn.disabled = false;
+    if(res.error){ console.error(res.error); msg.className = 'form-msg err'; msg.textContent = 'Не вдалося зберегти.'; return; }
+    if(id) T.templates = T.templates.map(t => t.id == id ? res.data : t);
+    else T.templates.push(res.data);
+    T.libEdit = null;
+    toast(p.rules.length ? `Шаблон збережено ✓ Пояснень: ${p.rules.length}` : 'Шаблон збережено ✓');
+    renderLibrary();
+  };
 }
 
 /* ---------- Новий учень ---------- */
@@ -560,8 +813,11 @@ function tabTasks(c){
         <div class="field"><label for="tTitle">Назва</label><input id="tTitle" required></div>
       </div>
       <div class="field"><label for="tDesc">Опис (необов'язково)</label><textarea id="tDesc" rows="2" placeholder="Зроби вправи 1–4 до наступного уроку"></textarea></div>
-      <div class="field"><label for="tReady">Готова граматична тема (необов'язково)</label>
-        <select id="tReady"><option value="">— обрати тему —</option>${(typeof GRAMMAR_TASKS !== 'undefined' ? GRAMMAR_TASKS : []).map(g => `<option value="${esc(g.id)}">${esc(g.title)}</option>`).join('')}</select>
+      <div class="field"><label for="tReady">З бібліотеки завдань (необов'язково)</label>
+        <select id="tReady"><option value="">— обрати з бібліотеки —</option>
+          <optgroup label="Готові теми">${libItems().filter(x => x.builtin).map(x => `<option value="${esc(x.key)}">${esc(x.title)}${x.level ? ` (${esc(x.level)})` : ''}</option>`).join('')}</optgroup>
+          ${T.templates.length ? `<optgroup label="Мої шаблони">${libItems().filter(x => !x.builtin).map(x => `<option value="${esc(x.key)}">${esc(x.title)}${x.level ? ` (${esc(x.level)})` : ''}</option>`).join('')}</optgroup>` : ''}
+        </select>
         <div class="hint">Вставить пояснення (слайди) і вправи в поле нижче. Далі натисніть «Додати завдання».</div></div>
       <div class="field"><label for="tContent">Вправи на сайті — відповіді учня збережуться і ви їх побачите</label>
         <textarea id="tContent" rows="8" spellcheck="false" style="font-family:'Space Mono',monospace;font-size:0.85rem;" placeholder="# Choose the correct option\nI ___ coffee every morning. {drink* | drinks | drinking}"></textarea>
@@ -575,6 +831,7 @@ function tabTasks(c){
       </div>
       <div class="field"><label for="tUrl">Або / також посилання на матеріал (необов'язково)</label><input id="tUrl" type="url" placeholder="https://claude.ai/…">
         <div class="hint">Артефакт, Google Doc, відео тощо. Відповіді в зовнішніх матеріалах не зберігаються.</div></div>
+      ${T.templatesReady ? `<label class="small" style="display:flex;gap:6px;align-items:center;margin:-4px 0 12px;"><input type="checkbox" id="tSaveTpl"> Також зберегти в бібліотеку як шаблон (щоб видавати іншим учням)</label>` : ''}
       <div class="row"><button class="btn" type="submit">Додати завдання</button>
         <button class="btn secondary" type="button" id="tPreview">Переглянути як учень</button></div>
       <div class="form-msg" id="tMsg"></div>
@@ -623,13 +880,21 @@ function tabTasks(c){
     }
     T.tasks.unshift(data);
     toast(content && content.rules.length ? `Завдання додано ✓ Пояснень: ${content.rules.length}` : 'Завдання додано');
+    const saveTpl = document.getElementById('tSaveTpl');
+    if(saveTpl && saveTpl.checked){
+      const { data: tpl, error: tErr } = await sb.from('cabinet_task_templates')
+        .insert({ title: row.title, description: row.description, level: topicLevelFor(T.current.level), text: contentText, url: urlRaw }).select().single();
+      if(tErr){ console.error(tErr); toast('Завдання додано, але шаблон не збережено'); }
+      else { T.templates.push(tpl); toast('Завдання додано і збережено в бібліотеку ✓'); }
+    }
     renderStudent();
   };
   document.getElementById('tReady').onchange = (e) => {
-    const g = GRAMMAR_TASKS.find(x => x.id === e.target.value);
+    const g = libItems().find(x => x.key === e.target.value);
     if(!g) return;
     document.getElementById('tContent').value = g.text;
     document.getElementById('tDesc').value = g.desc || '';
+    if(g.url) document.getElementById('tUrl').value = g.url;
     title.value = g.title; autoTitle = false;
   };
   document.getElementById('tExample').onclick = () => {
@@ -756,6 +1021,7 @@ function taskRow(t){
 /* ---------- РЕЗУЛЬТАТИ ---------- */
 function attemptKind(a){
   if(a.task_id) return 'Завдання';
+  if(a.review_key === MISTAKES_KEY) return '🔁 Робота над помилками';
   if(a.review_key && a.review_key.startsWith('unit:')) return 'Повторення юніту';
   return 'Повторення уроку';
 }

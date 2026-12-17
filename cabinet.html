@@ -8,7 +8,7 @@
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Karla:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/cabinet.css?v=20261216b">
+<link rel="stylesheet" href="assets/cabinet.css?v=20261217a">
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 </head>
 <body>
@@ -29,9 +29,9 @@
 <script src="assets/b2-lesson-reviews.js?v=20261206c"></script>
 <script src="assets/a2-unit-reviews.js?v=20261213a"></script>
 <script src="assets/b1-unit-reviews.js?v=20261216c"></script>
-<script src="assets/review-player.js?v=20261216c"></script>
+<script src="assets/review-player.js?v=20261217a"></script>
 <script src="assets/progress.js?v=20261213a"></script>
-<script src="assets/task-results.js?v=20261216b"></script>
+<script src="assets/task-results.js?v=20261217a"></script>
 <script src="assets/topic-library.js?v=20261216a"></script>
 <script>
 const app = document.getElementById('app');
@@ -284,7 +284,16 @@ function renderTasks(c){
   const open = S.tasks.filter(t => !t.done);
   const done = S.tasks.filter(t => t.done);
   const reviewComments = S.attempts.filter(a => !a.task_id && a.teacher_comment);
+  const mistakes = openMistakes(S.attempts);
   c.innerHTML = `
+    ${mistakes.length ? `
+      <div class="card mistakes-card">
+        <div>
+          <h3 style="font-size:1.1rem;">🔁 Мої помилки: ${mistakes.length}</h3>
+          <div class="small muted">Питання, на які ти відповів неправильно. Повтори їх — правильна відповідь прибирає помилку зі списку.${mistakes.length > MISTAKES_PER_SESSION ? ` За раз — до ${MISTAKES_PER_SESSION} питань.` : ''}</div>
+        </div>
+        <button class="btn btn-review" id="mistakesBtn">Попрацювати над помилками</button>
+      </div>` : (S.attempts.some(a => a.completed) ? `<div class="info-box" style="margin-bottom:14px;">🎉 Невиправлених помилок немає — так тримати!</div>` : '')}
     ${progressSummaryHtml(S.attempts, { student: true })}
     ${reviewComments.length ? `<div class="card" style="margin-bottom:14px;"><h3 style="font-size:1.05rem;">Коментарі до повторень</h3>
       ${reviewComments.map(a => `<div class="tcomment"><b>${esc(a.title)} · ${scoreBadge(a)}</b>${esc(a.teacher_comment)}</div>`).join('')}</div>` : ''}
@@ -292,6 +301,9 @@ function renderTasks(c){
                   : `<div class="info-box">Усі завдання виконано — так тримати! 💪</div>`}
     ${done.length ? `<h3 class="section-title">Виконані (${done.length})</h3><div class="task-list">${done.map(t => taskHtml(t, true)).join('')}</div>` : ''}`;
   bindTaskChecks(c);
+  const mb = document.getElementById('mistakesBtn');
+  if(mb) mb.onclick = () => openLessonReview(mistakesToReview(mistakes), {
+    onSave: onSaveFor({ review_key: MISTAKES_KEY, title: 'Робота над помилками' }), onClose: render });
 }
 
 /* ---------- СЛОВА ---------- */
