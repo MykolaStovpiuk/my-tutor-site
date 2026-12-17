@@ -1,0 +1,457 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Present Perfect і Present Perfect Continuous — Микола Стовп'юк</title>
+<meta name="description" content="Present Perfect і Present Perfect Continuous: утворення, вживання, різниця між ними та інтерактивні вправи.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,500&family=Karla:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --paper:#FBF1E4;
+    --paper-soft:#F3E6D3;
+    --ink:#2B3630;
+    --teal:#2F6660;
+    --teal-deep:#1E4642;
+    --marigold:#E9A23B;
+    --coral:#E2603F;
+    --line: rgba(43,54,48,0.14);
+    --good:#3f8a5e;
+    --bad:#c9503a;
+  }
+  *{box-sizing:border-box;}
+  body{
+    margin:0;
+    background:var(--paper);
+    color:var(--ink);
+    font-family:'Karla', sans-serif;
+    line-height:1.6;
+    -webkit-font-smoothing:antialiased;
+  }
+  h1,h2,h3{font-family:'Fraunces', serif; margin:0; font-weight:600; letter-spacing:-0.01em;}
+  a{color:inherit;}
+  button, input{font-family:inherit;}
+  .wrap{max-width:820px; margin:0 auto; padding:0 24px;}
+  .eyebrow{
+    font-family:'Space Mono', monospace;
+    font-size:0.78rem;
+    color:var(--teal-deep);
+    display:inline-flex; align-items:center; gap:10px;
+    margin-bottom:14px;
+  }
+  .eyebrow::before{content:""; width:22px; height:1px; background:var(--coral); display:inline-block;}
+  a:focus-visible, button:focus-visible, input:focus-visible{outline:3px solid var(--teal); outline-offset:2px;}
+  @media (prefers-reduced-motion: reduce){*{animation:none !important; transition:none !important;}}
+
+  nav{
+    position:sticky; top:0; z-index:50;
+    background:rgba(251,241,228,0.9);
+    backdrop-filter:blur(6px);
+    border-bottom:1px solid var(--line);
+  }
+  nav .wrap{display:flex; align-items:center; justify-content:space-between; padding:16px 24px; max-width:900px;}
+  .brand{font-family:'Fraunces', serif; font-size:1.1rem; font-weight:600;}
+  .back-link{font-size:0.9rem; text-decoration:none; opacity:0.75;}
+  .back-link:hover{opacity:1;}
+
+  header.top{padding:44px 0 6px; text-align:center;}
+  header.top h1{font-size:clamp(1.8rem, 4vw, 2.5rem);}
+  header.top p{max-width:54ch; margin:12px auto 0; color:#4a534b;}
+
+  main{padding-bottom:70px;}
+
+
+  .result-box{max-width:460px; margin:26px auto 10px; text-align:center; background:var(--ink); color:var(--paper); border-radius:22px; padding:30px 26px;}
+  .result-box .score{font-family:'Fraunces', serif; font-size:2.8rem; color:var(--marigold);}
+  .result-box p{color:#d9d3c6; margin:6px 0 0;}
+  .result-actions{display:flex; gap:10px; justify-content:center; margin-top:22px;}
+  .btn-coral{border:none; background:var(--coral); color:var(--paper); padding:12px 22px; border-radius:100px; font-weight:700; cursor:pointer; font-size:0.9rem;}
+  .card{background:#fff; border:1px solid var(--line); border-radius:16px; padding:22px 22px; margin:18px 0;}
+  .card h2{font-size:1.35rem; margin-bottom:10px;}
+  .card p{margin:8px 0;}
+  .ftable{width:100%; border-collapse:collapse; margin:12px 0; font-size:0.95rem;}
+  .ftable th, .ftable td{padding:9px 12px; text-align:left; border-bottom:1px solid var(--line);}
+  .ftable th{font-family:'Space Mono', monospace; font-size:0.72rem; color:#5c6660; background:var(--paper-soft);}
+  .ftable tr:last-child td{border-bottom:none;}
+  .ftable .v{font-family:'Space Mono', monospace; font-weight:700; color:var(--teal-deep);}
+  .scroll{overflow-x:auto; border:1px solid var(--line); border-radius:12px;}
+  .tip{background:var(--paper-soft); border-left:4px solid var(--marigold); border-radius:10px; padding:12px 16px; margin:14px 0; font-size:0.93rem;}
+  .ex-eg{font-family:'Space Mono', monospace; font-size:0.85rem;}
+  .ex-block h2{font-size:1.35rem; margin-bottom:4px;}
+  .ex-block .ex-intro{color:#4a534b; font-size:0.92rem; margin-bottom:14px;}
+  .item{background:#fff; border:1px solid var(--line); border-radius:14px; padding:16px 18px; margin-bottom:10px;}
+  .item.done-ok{border-color:var(--good); background:#f4fbf6;}
+  .item.done-bad{border-color:var(--bad); background:#fdf5f3;}
+  .item .q{font-size:1.05rem; margin-bottom:10px;}
+  .item .q .gap{display:inline-block; min-width:44px; border-bottom:2px solid var(--ink); text-align:center; font-weight:700; color:var(--teal-deep);}
+  .opts{display:flex; gap:8px; flex-wrap:wrap;}
+  .opt{border:1.5px solid var(--line); background:#fff; padding:9px 18px; border-radius:100px; font-size:0.95rem; cursor:pointer; font-family:'Space Mono', monospace;}
+  .opt:hover:not(:disabled){border-color:var(--teal);}
+  .opt.correct{background:var(--good); color:#fff; border-color:var(--good);}
+  .opt.wrong{background:var(--bad); color:#fff; border-color:var(--bad);}
+  .opt:disabled{cursor:default;}
+  .typed{display:flex; gap:8px; flex-wrap:wrap;}
+  .typed input{flex:1; min-width:200px; border:1.5px solid var(--line); border-radius:12px; padding:10px 14px; font-size:1rem; background:#fff;}
+  .check-btn{border:none; background:var(--teal); color:var(--paper); padding:10px 20px; border-radius:100px; font-weight:700; cursor:pointer;}
+  .fb{font-size:0.9rem; margin-top:10px; min-height:1.2em;}
+  .fb.ok{color:var(--good); font-weight:700;}
+  .fb.bad{color:var(--bad); font-weight:700;}
+  .fb .why{display:block; font-weight:400; color:#4a534b; margin-top:2px;}
+  .answer-line{min-height:48px; border:1.5px dashed var(--line); border-radius:12px; padding:8px; display:flex; flex-wrap:wrap; gap:6px; margin-bottom:10px; background:var(--paper);}
+  .chips{display:flex; flex-wrap:wrap; gap:6px; margin-bottom:10px;}
+  .chip{border:1.5px solid var(--line); background:#fff; padding:7px 14px; border-radius:10px; font-size:0.95rem; cursor:pointer; font-family:'Space Mono', monospace;}
+  .chip:hover{border-color:var(--teal);}
+  .chip:disabled{cursor:default; opacity:0.7;}
+  .scorebar{position:sticky; bottom:0; background:rgba(251,241,228,0.95); border-top:1px solid var(--line); padding:10px 24px; text-align:center; font-family:'Space Mono', monospace; font-size:0.82rem; z-index:20;}
+  .scorebar b{color:var(--teal-deep);}
+  footer{text-align:center; padding:26px 24px 40px; font-size:0.85rem; color:#6b756c;}
+  @media (max-width:520px){ .card{padding:18px 16px;} .ftable th, .ftable td{padding:8px 8px; font-size:0.88rem;} }
+  .tl{position:relative; height:64px; margin:14px 0 6px; border-radius:12px; background:var(--paper); border:1px solid var(--line);}
+  .tl .axis{position:absolute; left:16px; right:16px; top:34px; height:2px; background:#b9b3a6;}
+  .tl .now{position:absolute; right:18%; top:12px; bottom:10px; width:2px; background:var(--coral);}
+  .tl .now span{position:absolute; top:-2px; left:6px; font-family:'Space Mono',monospace; font-size:0.68rem; color:var(--coral);}
+  .tl .past{position:absolute; left:18px; top:8px; font-family:'Space Mono',monospace; font-size:0.68rem; color:#6b756c;}
+  .tl .dot{position:absolute; top:28px; width:14px; height:14px; border-radius:50%; background:var(--teal);}
+  .tl .bar{position:absolute; top:29px; height:12px; border-radius:6px; background:var(--marigold);}
+  .tl .bar.go::after{content:"→"; position:absolute; right:-16px; top:-6px; font-weight:700; color:var(--marigold);}
+  .tl .lbl{position:absolute; top:44px; font-family:'Space Mono',monospace; font-size:0.66rem; color:#4a534b; white-space:nowrap;}
+  .two{display:grid; grid-template-columns:1fr 1fr; gap:12px; margin:12px 0;}
+  .two > div{border:1px solid var(--line); border-radius:12px; padding:12px 14px; background:var(--paper);}
+  .two h3{font-size:1rem; margin-bottom:6px;}
+  .two .ex-eg{display:block; margin:4px 0;}
+  .pill{display:inline-block; font-family:'Space Mono',monospace; font-size:0.72rem; padding:2px 8px; border-radius:100px; background:var(--teal); color:var(--paper); margin-right:4px;}
+  .pill.y{background:var(--marigold); color:var(--ink);}
+  .toc{display:flex; flex-wrap:wrap; gap:8px; justify-content:center; margin:18px 0 4px;}
+  .toc a{font-size:0.85rem; text-decoration:none; border:1px solid var(--line); background:#fff; border-radius:100px; padding:6px 14px;}
+  .toc a:hover{border-color:var(--teal);}
+  @media (max-width:600px){ .two{grid-template-columns:1fr;} }
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <div class="brand">Микола Стовп'юк<span style="color:var(--coral)">.</span></div>
+    <a class="back-link" href="ua.html">← На головну</a>
+  </div>
+</nav>
+
+<header class="top">
+  <div class="wrap">
+    <span class="eyebrow">have done · have been doing</span>
+    <h1>Present Perfect і Present Perfect Continuous</h1>
+    <p>Два часи, які поєднують минуле з теперішнім. Розберемо кожен окремо, а потім — чим вони відрізняються. Наприкінці є вправи.</p>
+    <div class="toc">
+      <a href="#pp">Present Perfect</a>
+      <a href="#ppc">Present Perfect Continuous</a>
+      <a href="#diff">Різниця</a>
+      <a href="#forsince">for / since</a>
+      <a href="#exercises">Вправи</a>
+    </div>
+  </div>
+</header>
+
+<main class="wrap">
+
+  <section class="card" id="pp">
+    <h2>1. Present Perfect</h2>
+    <p><b>Формула:</b> <span class="ex-eg">have / has + V3</span> (третя форма дієслова: <span class="ex-eg">worked, seen, written, been</span>).</p>
+    <div class="scroll"><table class="ftable">
+      <tr><th></th><th>I / you / we / they</th><th>he / she / it</th></tr>
+      <tr><td>+</td><td class="v">I have ('ve) finished.</td><td class="v">She has ('s) finished.</td></tr>
+      <tr><td>−</td><td class="v">I haven't finished.</td><td class="v">She hasn't finished.</td></tr>
+      <tr><td>?</td><td class="v">Have you finished?</td><td class="v">Has she finished?</td></tr>
+    </table></div>
+    <p>Головна ідея: <b>щось сталося в минулому, але важливо зараз</b> — результат, досвід або новина. Точний час не називаємо.</p>
+    <div class="tl" aria-hidden="true">
+      <span class="past">минуле</span><div class="axis"></div>
+      <div class="dot" style="left:42%"></div><span class="lbl" style="left:36%">дія (коли — неважливо)</span>
+      <div class="now"><span>зараз: результат</span></div>
+    </div>
+    <p><b>Коли вживаємо:</b></p>
+    <p><span class="pill">досвід</span> у житті до цього моменту — часто з <span class="ex-eg">ever, never, before</span><br>
+    <span class="ex-eg">Have you ever been to London? · I've never tried sushi.</span></p>
+    <p><span class="pill">результат</span> минула дія, наслідок якої видно зараз<br>
+    <span class="ex-eg">I've lost my keys. (і зараз не можу зайти додому)</span></p>
+    <p><span class="pill">новина</span> щойно / вже / ще не — з <span class="ex-eg">just, already, yet</span><br>
+    <span class="ex-eg">She's just arrived. · I've already eaten. · Have you done it yet?</span></p>
+    <p><span class="pill">скільки разів / скільки штук</span> до цього моменту<br>
+    <span class="ex-eg">I've read three books this month. · He's called me five times today.</span></p>
+    <p><span class="pill">стан</span> триває з минулого досі — з дієсловами стану<br>
+    <span class="ex-eg">I've known Anna for ten years. · We've had this car since 2019.</span></p>
+    <div class="tip"><b>Увага:</b> якщо називаємо <b>конкретний час у минулому</b> (<span class="ex-eg">yesterday, last week, in 2020, two days ago, when…</span>) — це вже <b>Past Simple</b>, а не Present Perfect.<br>
+    <span class="ex-eg">I've seen this film. ✓ · I saw it last Friday. ✓ · <s>I've seen it last Friday.</s> ✗</span></div>
+  </section>
+
+  <section class="card" id="ppc">
+    <h2>2. Present Perfect Continuous</h2>
+    <p><b>Формула:</b> <span class="ex-eg">have / has + been + V-ing</span></p>
+    <div class="scroll"><table class="ftable">
+      <tr><th></th><th>I / you / we / they</th><th>he / she / it</th></tr>
+      <tr><td>+</td><td class="v">I've been waiting.</td><td class="v">He's been waiting.</td></tr>
+      <tr><td>−</td><td class="v">I haven't been waiting.</td><td class="v">He hasn't been waiting.</td></tr>
+      <tr><td>?</td><td class="v">Have you been waiting?</td><td class="v">Has he been waiting?</td></tr>
+    </table></div>
+    <p>Головна ідея: <b>процес</b>. Дія почалася в минулому, тривала якийсь час і <b>триває досі</b> або <b>щойно закінчилася</b>. Нас цікавить <b>як довго</b>, а не результат.</p>
+    <div class="tl" aria-hidden="true">
+      <span class="past">минуле</span><div class="axis"></div>
+      <div class="bar go" style="left:30%; right:19%"></div><span class="lbl" style="left:30%">почалося… і триває досі</span>
+      <div class="now"><span>зараз</span></div>
+    </div>
+    <p><b>Коли вживаємо:</b></p>
+    <p><span class="pill y">триває досі</span> часто з <span class="ex-eg">for, since, how long, all day, recently, lately</span><br>
+    <span class="ex-eg">I've been learning English for two years. · How long have you been waiting?</span></p>
+    <p><span class="pill y">щойно закінчилось — видно сліди</span><br>
+    <span class="ex-eg">Why are you so tired? — I've been running. · It's been raining. (вулиця мокра)</span></p>
+    <div class="tip"><b>Дієслова стану</b> зазвичай не вживаються в Continuous: <span class="ex-eg">know, like, love, hate, want, need, believe, understand, own, belong, have</span> (= мати).<br>
+    Тому: <span class="ex-eg">I've known him for years. ✓</span> — а не <span class="ex-eg"><s>I've been knowing him</s> ✗</span></div>
+  </section>
+
+  <section class="card" id="diff">
+    <h2>3. Чим вони відрізняються?</h2>
+    <p>Коротко: <b>Present Perfect — про результат</b> (що зроблено, скільки), <b>Present Perfect Continuous — про процес</b> (як довго, чим займався).</p>
+    <div class="scroll"><table class="ftable">
+      <tr><th></th><th>Present Perfect</th><th>Present Perfect Continuous</th></tr>
+      <tr><td>Фокус</td><td>результат, факт</td><td>процес, тривалість</td></tr>
+      <tr><td>Питання</td><td class="v">How many? How much?</td><td class="v">How long?</td></tr>
+      <tr><td>Дія</td><td>завершена</td><td>може ще тривати</td></tr>
+      <tr><td>Дієслова стану</td><td>✓ (know, have, like…)</td><td>✗</td></tr>
+    </table></div>
+    <div class="two">
+      <div><h3>Present Perfect</h3>
+        <span class="ex-eg">I've written three emails.</span>
+        <span class="ex-eg">→ 3 листи готові</span>
+        <span class="ex-eg">She's painted the room.</span>
+        <span class="ex-eg">→ кімната пофарбована</span>
+        <span class="ex-eg">I've read your book.</span>
+        <span class="ex-eg">→ дочитав до кінця</span></div>
+      <div><h3>Present Perfect Continuous</h3>
+        <span class="ex-eg">I've been writing emails all morning.</span>
+        <span class="ex-eg">→ увесь ранок цим займаюсь</span>
+        <span class="ex-eg">She's been painting the room.</span>
+        <span class="ex-eg">→ в неї фарба на руках, можливо ще не закінчила</span>
+        <span class="ex-eg">I've been reading your book.</span>
+        <span class="ex-eg">→ читаю, ще не дочитав</span></div>
+    </div>
+    <div class="tip"><b>Підказка:</b> є число або кількість (<span class="ex-eg">three, five times, a lot of</span>) → <b>Present Perfect</b>.<br>
+    Є тривалість (<span class="ex-eg">for two hours, all day, since morning, how long</span>) і дієслово дії → <b>Present Perfect Continuous</b>.<br>
+    З <span class="ex-eg">live, work, study, teach</span> + for/since можна обидва, різниця майже непомітна: <span class="ex-eg">I've lived / I've been living here for 5 years.</span></div>
+  </section>
+
+  <section class="card" id="forsince">
+    <h2>4. for чи since?</h2>
+    <div class="two">
+      <div><h3>for + період</h3>
+        <span class="ex-eg">for two hours</span><span class="ex-eg">for three days</span><span class="ex-eg">for a long time</span><span class="ex-eg">for ages</span></div>
+      <div><h3>since + точка відліку</h3>
+        <span class="ex-eg">since 9 o'clock</span><span class="ex-eg">since Monday</span><span class="ex-eg">since 2020</span><span class="ex-eg">since I was a child</span></div>
+    </div>
+    <p class="ex-eg">I've been waiting for 20 minutes. = I've been waiting since 10:40.</p>
+  </section>
+
+  <div id="exercises"></div>
+
+  <div class="result-box" id="result" style="display:none;"></div>
+</main>
+
+<div class="scorebar" id="scorebar">Виконано: <b>0</b> з <b id="total">0</b> · Правильно: <b>0</b></div>
+
+<footer>Результати не зберігаються — можна виконувати вправи скільки завгодно разів.</footer>
+
+<script>
+/* PURE:START */
+function norm(s){
+  return String(s).toLowerCase().replace(/[\u2018\u2019`]/g, "'").replace(/[.?!]+$/,'').replace(/\s+/g,' ').trim();
+}
+function checkTyped(input, answers){
+  return answers.some(a => norm(a) === norm(input));
+}
+function shuffle(arr){
+  const a = arr.slice();
+  for(let i=a.length-1;i>0;i--){ const j = Math.floor(Math.random()*(i+1)); [a[i],a[j]] = [a[j],a[i]]; }
+  return a;
+}
+function shuffleDifferent(arr){
+  if(arr.length < 2) return arr.slice();
+  let s, tries = 0;
+  do { s = shuffle(arr); tries++; } while(s.join(' ') === arr.join(' ') && tries < 20);
+  return s;
+}
+/* PURE:END */
+
+const EXERCISES = [
+  {
+    id:'ppOrPpc', type:'choice',
+    title:'Вправа 1. Present Perfect чи Present Perfect Continuous?',
+    intro:'Обери правильний варіант. Думай: результат/кількість чи процес/тривалість?',
+    items:[
+      {q:"I ___ three emails this morning.", opts:["have written","have been writing"], a:"have written", why:'є кількість (three) → результат'},
+      {q:"I ___ emails all morning.", opts:["have written","have been writing"], a:"have been writing", why:'all morning → тривалість процесу'},
+      {q:"How long ___ English?", opts:["have you learned","have you been learning"], a:"have you been learning", why:'How long + дієслово дії → Continuous'},
+      {q:"I ___ Mark since we were kids.", opts:["have known","have been knowing"], a:"have known", why:'know — дієслово стану, Continuous не буває'},
+      {q:"Your hands are dirty! What ___?", opts:["have you done","have you been doing"], a:"have you been doing", why:'видно сліди процесу'},
+      {q:"She ___ her keys. She can't open the door.", opts:["has lost","has been losing"], a:"has lost", why:'результат зараз'},
+      {q:"It ___ all day. The streets are wet.", opts:["has rained","has been raining"], a:"has been raining", why:'all day + сліди → Continuous'},
+      {q:"How many cups of coffee ___ today?", opts:["have you drunk","have you been drinking"], a:"have you drunk", why:'How many → Present Perfect'},
+      {q:"We ___ this flat since 2021.", opts:["have had","have been having"], a:"have had", why:'have = мати — дієслово стану'},
+      {q:"Sorry I'm late! ___ long?", opts:["Have you waited","Have you been waiting"], a:"Have you been waiting", why:'тривалість очікування → Continuous'}
+    ]
+  },
+  {
+    id:'forSince', type:'choice',
+    title:'Вправа 2. for чи since?',
+    intro:'for — період, since — точка відліку.',
+    items:[
+      {q:"I've lived here ___ 2018.", opts:['for','since'], a:'since'},
+      {q:"She's been working ___ six hours.", opts:['for','since'], a:'for'},
+      {q:"We haven't seen him ___ Christmas.", opts:['for','since'], a:'since'},
+      {q:"They've been talking ___ ages.", opts:['for','since'], a:'for'},
+      {q:"He's been ill ___ last Monday.", opts:['for','since'], a:'since'},
+      {q:"I've had this phone ___ two years.", opts:['for','since'], a:'for'}
+    ]
+  },
+  {
+    id:'forms', type:'typed',
+    title:'Вправа 3. Постав дієслово в правильну форму',
+    intro:"Напиши лише форму дієслова (можна скорочено: I've, she's, hasn't).",
+    items:[
+      {q:"She ___ (just / finish) her homework.", answers:["has just finished","'s just finished","s just finished"], show:"has just finished"},
+      {q:"I ___ (wait) for the bus for 30 minutes.", answers:["have been waiting","'ve been waiting","ve been waiting"], show:"have been waiting"},
+      {q:"___ (you / ever / be) to Italy?", answers:["Have you ever been"], show:"Have you ever been"},
+      {q:"They ___ (not / decide) yet.", answers:["haven't decided","have not decided"], show:"haven't decided"},
+      {q:"He looks tired. He ___ (work) in the garden.", answers:["has been working","'s been working","s been working"], show:"has been working"}
+    ]
+  },
+  {
+    id:'order', type:'order',
+    title:'Вправа 4. Склади речення',
+    intro:'Натискай на слова, щоб скласти речення у правильному порядку.',
+    items:[
+      {words:['How','long','have','you','been','living','here'], a:'How long have you been living here?'},
+      {words:['I','have','never','seen','snow'], a:'I have never seen snow.'},
+      {words:['She','has','been','studying','since','morning'], a:'She has been studying since morning.'},
+      {words:['Have','you','finished','your','report','yet'], a:'Have you finished your report yet?'}
+    ]
+  }
+];
+
+const root = document.getElementById('exercises');
+let answered = 0, correct = 0, total = 0;
+EXERCISES.forEach(e => total += e.items.length);
+document.getElementById('total').textContent = total;
+
+function updateScore(){
+  const bar = document.getElementById('scorebar');
+  bar.innerHTML = 'Виконано: <b>'+answered+'</b> з <b>'+total+'</b> · Правильно: <b>'+correct+'</b>';
+  if(answered === total){ showResult(); }
+}
+function finish(card, ok, fb, html){
+  card.classList.add(ok ? 'done-ok' : 'done-bad');
+  fb.className = 'fb ' + (ok ? 'ok' : 'bad');
+  fb.innerHTML = html;
+  answered++; if(ok) correct++;
+  updateScore();
+}
+function whyHtml(why){ return why ? '<span class="why">'+why+'</span>' : ''; }
+
+function buildChoice(item, card, fb){
+  const q = document.createElement('div'); q.className='q';
+  q.innerHTML = item.q.replace('___','<span class="gap">&nbsp;&nbsp;&nbsp;</span>');
+  card.appendChild(q);
+  const wrap = document.createElement('div'); wrap.className='opts';
+  item.opts.forEach(o => {
+    const b = document.createElement('button'); b.className='opt'; b.textContent=o;
+    b.addEventListener('click', () => {
+      const ok = o === item.a;
+      wrap.querySelectorAll('button').forEach(x => { x.disabled = true; if(x.textContent === item.a) x.classList.add('correct'); });
+      if(!ok) b.classList.add('wrong');
+      finish(card, ok, fb, ok ? 'Правильно!' + whyHtml(item.why) : 'Правильна відповідь: ' + item.a + whyHtml(item.why));
+    });
+    wrap.appendChild(b);
+  });
+  card.appendChild(wrap);
+}
+function buildTyped(item, card, fb){
+  const q = document.createElement('div'); q.className='q'; q.textContent = item.q;
+  card.appendChild(q);
+  const row = document.createElement('div'); row.className='typed';
+  const inp = document.createElement('input'); inp.type='text'; inp.autocomplete='off'; inp.autocapitalize='off'; inp.spellcheck=false;
+  inp.setAttribute('aria-label','Твоя відповідь');
+  const btn = document.createElement('button'); btn.className='check-btn'; btn.textContent='Перевірити';
+  function go(){
+    if(!inp.value.trim() || inp.disabled) return;
+    const ok = checkTyped(inp.value, item.answers);
+    inp.disabled = true; btn.disabled = true;
+    finish(card, ok, fb, ok ? 'Правильно!' + whyHtml(item.why) : 'Правильна відповідь: ' + item.show + whyHtml(item.why));
+  }
+  btn.addEventListener('click', go);
+  inp.addEventListener('keydown', e => { if(e.key === 'Enter') go(); });
+  row.appendChild(inp); row.appendChild(btn); card.appendChild(row);
+}
+function buildOrder(item, card, fb){
+  const line = document.createElement('div'); line.className='answer-line';
+  const pool = document.createElement('div'); pool.className='chips';
+  const btn = document.createElement('button'); btn.className='check-btn'; btn.textContent='Перевірити'; btn.disabled = true;
+  const chosen = [];
+  const tokens = shuffleDifferent(item.words).map((w,i) => ({w, i, used:false}));
+  function redraw(){
+    line.innerHTML = ''; pool.innerHTML = '';
+    chosen.forEach(t => {
+      const c = document.createElement('button'); c.className='chip'; c.textContent=t.w;
+      c.addEventListener('click', () => { t.used = false; chosen.splice(chosen.indexOf(t),1); redraw(); });
+      line.appendChild(c);
+    });
+    tokens.filter(t => !t.used).forEach(t => {
+      const c = document.createElement('button'); c.className='chip'; c.textContent=t.w;
+      c.addEventListener('click', () => { t.used = true; chosen.push(t); redraw(); });
+      pool.appendChild(c);
+    });
+    btn.disabled = chosen.length !== tokens.length;
+  }
+  btn.addEventListener('click', () => {
+    const attempt = chosen.map(t => t.w).join(' ');
+    const ok = norm(attempt) === norm(item.a);
+    line.querySelectorAll('button').forEach(x => x.disabled = true);
+    btn.disabled = true;
+    finish(card, ok, fb, ok ? 'Правильно: ' + item.a : 'Правильна відповідь: ' + item.a);
+  });
+  card.appendChild(line); card.appendChild(pool); card.appendChild(btn);
+  redraw();
+}
+
+function render(){
+  root.innerHTML = ''; answered = 0; correct = 0;
+  document.getElementById('result').style.display = 'none';
+  EXERCISES.forEach(ex => {
+    const block = document.createElement('section'); block.className='ex-block';
+    block.innerHTML = '<h2></h2><p class="ex-intro"></p>';
+    block.querySelector('h2').textContent = ex.title;
+    block.querySelector('.ex-intro').textContent = ex.intro;
+    ex.items.forEach(item => {
+      const card = document.createElement('div'); card.className='item';
+      const fb = document.createElement('div'); fb.className='fb'; fb.setAttribute('aria-live','polite');
+      if(ex.type === 'choice') buildChoice(item, card, fb);
+      else if(ex.type === 'typed') buildTyped(item, card, fb);
+      else buildOrder(item, card, fb);
+      card.appendChild(fb);
+      block.appendChild(card);
+    });
+    root.appendChild(block);
+  });
+  updateScore();
+}
+
+function showResult(){
+  const r = document.getElementById('result');
+  const pct = Math.round(correct / total * 100);
+  let msg = pct === 100 ? 'Чудово, без жодної помилки!' : pct >= 80 ? 'Дуже добре! Ще трохи — і ідеально.' : pct >= 50 ? 'Непогано. Перечитай правило і спробуй ще раз.' : 'Перечитай правило вгорі і спробуй ще раз — вийде!';
+  r.innerHTML = '<div class="score">'+correct+' / '+total+'</div><p>'+msg+'</p><div class="result-actions"><button class="btn-coral" id="again">Спробувати ще раз</button></div>';
+  r.style.display = 'block';
+  document.getElementById('again').addEventListener('click', () => { render(); window.scrollTo({top:0, behavior:'smooth'}); });
+}
+
+render();
+</script>
+</body>
+</html>
