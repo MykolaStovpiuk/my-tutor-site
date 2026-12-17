@@ -56,6 +56,7 @@
 <script src="assets/progress.js?v=20261213a"></script>
 <script src="assets/task-results.js?v=20261216b"></script>
 <script src="assets/topic-library.js?v=20261216a"></script>
+<script src="assets/grammar-tasks.js?v=20261217a"></script>
 <script>
 const app = document.getElementById('app');
 const navActions = document.getElementById('navActions');
@@ -559,6 +560,9 @@ function tabTasks(c){
         <div class="field"><label for="tTitle">Назва</label><input id="tTitle" required></div>
       </div>
       <div class="field"><label for="tDesc">Опис (необов'язково)</label><textarea id="tDesc" rows="2" placeholder="Зроби вправи 1–4 до наступного уроку"></textarea></div>
+      <div class="field"><label for="tReady">Готова граматична тема (необов'язково)</label>
+        <select id="tReady"><option value="">— обрати тему —</option>${(typeof GRAMMAR_TASKS !== 'undefined' ? GRAMMAR_TASKS : []).map(g => `<option value="${esc(g.id)}">${esc(g.title)}</option>`).join('')}</select>
+        <div class="hint">Вставить пояснення (слайди) і вправи в поле нижче. Далі натисніть «Додати завдання».</div></div>
       <div class="field"><label for="tContent">Вправи на сайті — відповіді учня збережуться і ви їх побачите</label>
         <textarea id="tContent" rows="8" spellcheck="false" style="font-family:'Space Mono',monospace;font-size:0.85rem;" placeholder="# Choose the correct option\nI ___ coffee every morning. {drink* | drinks | drinking}"></textarea>
         <details style="margin-top:6px;"><summary class="small" style="cursor:pointer;">Як записувати вправи</summary>
@@ -620,6 +624,13 @@ function tabTasks(c){
     T.tasks.unshift(data);
     toast(content && content.rules.length ? `Завдання додано ✓ Пояснень: ${content.rules.length}` : 'Завдання додано');
     renderStudent();
+  };
+  document.getElementById('tReady').onchange = (e) => {
+    const g = GRAMMAR_TASKS.find(x => x.id === e.target.value);
+    if(!g) return;
+    document.getElementById('tContent').value = g.text;
+    document.getElementById('tDesc').value = g.desc || '';
+    title.value = g.title; autoTitle = false;
   };
   document.getElementById('tExample').onclick = () => {
     const ta = document.getElementById('tContent');
