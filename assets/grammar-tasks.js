@@ -428,4 +428,118 @@ moved / we / to Kyiv / two years ago = We moved to Kyiv two years ago
 ? Write 4–5 sentences about your last weekend: where you went, what you did, what you didn't do. = Last weekend I went to the park with my friends. We played football and had a picnic. I didn't do my homework!
 ? Write 3 questions to your friend about their last holiday. = Where did you go? Did you like the hotel? What did you eat?`
   },
+  {
+    id: 'past-simple-irregular-a2',
+    level: 'A1–A2',
+    title: 'Past Simple: неправильні дієслова',
+    desc: 'Найчастіші неправильні дієслова в минулому часі: картки, потім вправи.',
+    text: `!! Що таке неправильні дієслова
+! Правильні дієслова в минулому отримують **-ed** (work → worked). **Неправильні** мають власну другу форму (**V2**), яку треба запам'ятати.
+! Форма V2 однакова для всіх: *I went, she went, they went*.
+! Їх легше вчити **групами** — натисни на клітинку.
+!| | дієслова | ще дієслова
+!| однакові 😎 | put → put, cut → cut = I *put* my bag on the table. | cost → cost, let → let = The ticket *cost* 10 dollars.
+!| -ought / -aught | buy → bought, think → thought = I *bought* some bread. | bring → brought, teach → taught = She *brought* a cake.
+!| i → a | drink → drank, swim → swam = We *drank* coffee. | begin → began, sing → sang = The lesson *began* at 10.
+!| -ew | know → knew, fly → flew = I *knew* the answer. | grow → grew, draw → drew = They *flew* to Rome.
+
+!! Найважливіші — частина 1
+! Натисни на картку, щоб побачити форму минулого часу.
+!? go = went — *We went to the beach.*
+!? have = had — *I had a sandwich.*
+!? do = did — *She did her homework.*
+!? see = saw — *I saw a great film.*
+!? get = got — *He got a new job.*
+!? make = made — *Mum made pancakes.*
+!? come = came — *My friends came at 6.*
+!? say = said — *He said hello.*
+
+!! Найважливіші — частина 2
+!? eat = ate — *We ate pizza.*
+!? drink = drank — *I drank some tea.*
+!? take = took — *She took a photo.*
+!? give = gave — *He gave me a present.*
+!? write = wrote — *I wrote a letter.*
+!? read = read [red] — *I read a book.* (пишеться так само, але звучить «ред»)
+!? meet = met — *We met at the cafe.*
+!? leave = left — *They left at 9.*
+!? sleep = slept — *I slept well.*
+!? feel = felt — *She felt tired.*
+!? speak = spoke — *We spoke English.*
+!? tell = told — *He told me a story.*
+
+!! Обережно: did + V1
+! У запереченні й питанні неправильне дієслово повертається в **першу форму**: *did* уже показує минуле.
+!| | + | − / ?
+!| go | went = I *went* home. | didn't go = I *didn't go* home. *Did* you *go* home?
+!| see | saw = She *saw* Tom. | didn't see = She *didn't see* Tom. *Did* she *see* Tom?
+!| buy | bought = We *bought* milk. | didn't buy = We *didn't buy* milk. *Did* you *buy* milk?
+!? He didn't came to the party. = ✗ → He didn't **come** to the party.
+!? Did you buy a ticket? = ✓ Правильно!
+
+# Write the past form
+> Напиши другу форму (V2).
+go → ___ = went
+see → ___ = saw
+buy → ___ = bought
+eat → ___ = ate
+write → ___ = wrote
+take → ___ = took
+come → ___ = came
+give → ___ = gave
+think → ___ = thought
+meet → ___ = met
+sleep → ___ = slept
+speak → ___ = spoke
+
+# Choose the correct form
+I ___ a strange dream last night. {haved | had* | have} // have → had
+She ___ me a nice present. {gave* | gived | give} // give → gave
+We ___ to the station by bus. {goed | gone | went*} // go → went
+He ___ the answer, but he didn't say it. {knowed | knew* | know} // know → knew
+They ___ a lot of photos in Paris. {took* | taked | takes} // take → took
+I ___ my keys on the table. {putted | put* | puts} // put → put (не змінюється)
+The lesson ___ at 9 o'clock. {began* | begun | beginned} // begin → began
+My dad ___ me how to swim. {teached | taught* | thought} // teach → taught (thought — це think)
+
+# Complete the story
+> Постав дієслова в Past Simple.
+Last summer my family ___ (go) to the sea. = went
+We ___ (leave) home very early in the morning. = left
+We ___ (drive) for six hours. = drove
+When we ___ (get) there, it was very hot. = got
+We ___ (feel) very tired after the trip. = felt
+In the evening we ___ (eat) fish at a small restaurant. = ate
+I ___ (swim) in the sea every day. = swam
+At night I ___ (sleep) very well. = slept
+We ___ (have) a wonderful holiday. = had
+
+# Make it negative
+> Після didn't — перша форма.
+I saw Anna yesterday. → I ___ Anna yesterday. = didn't see | did not see
+He bought a new car. → He ___ a new car. = didn't buy | did not buy
+We ate meat. → We ___ meat. = didn't eat | did not eat
+She wrote the email. → She ___ the email. = didn't write | did not write
+
+# Make questions
+> Did + підмет + перша форма.
+you / go / to the party? → ___ to the party? = Did you go
+she / make / the cake? → ___ the cake? = Did she make
+what / you / buy? → What ___? = did you buy
+where / they / meet? → Where ___? = did they meet
+
+# Which sentence is correct?
+{I didn't went to school. | I didn't go to school.* | I not went to school.} // didn't + V1
+{Did you saw the film? | Did you see the film?* | You did see the film?} // Did + V1
+{She drank a glass of water.* | She drinked a glass of water. | She drunk a glass of water.} // drink → drank
+{We meeted at 7. | We met at 7.* | We did met at 7.} // meet → met
+
+# Put the words in the correct order
+went / we / to the cinema / last night = We went to the cinema last night
+did / what / you / eat / for breakfast = What did you eat for breakfast
+didn't / I / my homework / do = I didn't do my homework
+
+# Writing
+? Write 5 sentences about yesterday. Use at least 5 irregular verbs (got up, had, went, saw, came…). = Yesterday I got up at 7. I had coffee and went to work. In the evening I saw my friend. We ate pizza and I came home late.`
+  },
 ];
