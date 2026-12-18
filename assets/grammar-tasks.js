@@ -326,5 +326,106 @@ car / go / by / we / work / to = We go to work by car
 
 # Writing
 ? Write 5 sentences about your town. Use a/an, the and no article. Example: There's a big park in my town. The park is very old.`
-  }
+  },
+  {
+    id: 'past-simple-a2',
+    level: 'A1–A2',
+    title: 'Past Simple',
+    desc: 'Правильні й неправильні дієслова, заперечення, питання, потім вправи.',
+    text: `!! Коли вживаємо Past Simple
+! **Past Simple** — для дій, які **почалися і закінчилися в минулому**. Часто ми знаємо, *коли* це було.
+! Слова-підказки: **yesterday, last week / month / year, ago, in 2020, when I was a child**.
+!- *I **watched** a film yesterday.*
+!- *We **went** to Lviv last summer.*
+!- *She **called** me two hours ago.*
+
+!! Правильні дієслова: + ed
+! Більшість дієслів у минулому отримують закінчення **-ed**. Форма однакова для всіх: I, you, he, she, we, they. Натисни на клітинку.
+!| | приклад 1 | приклад 2
+!| + ed | work → worked = I *worked* a lot yesterday. | play → played = We *played* football.
+!| -e → + d | live → lived = They *lived* in Kyiv. | like → liked = I *liked* the film.
+!| y → ied | study → studied = She *studied* English. | try → tried = He *tried* sushi.
+!| подвоєння | stop → stopped = The bus *stopped*. | plan → planned = We *planned* a trip.
+! **y → ied** — тільки після приголосної (study → studied, але play → played). **Подвоюємо** останню літеру в коротких словах: голосна + приголосна (stop → stopped).
+
+!! Неправильні дієслова
+! Деякі дієслова мають **свою форму** (V2) — її треба запам'ятати. Натисни на картку.
+!? go = went — *I went to the shop.*
+!? have = had — *We had a great time.*
+!? see = saw — *I saw Anna yesterday.*
+!? buy = bought — *She bought a new phone.*
+!? eat = ate — *They ate pizza.*
+!? make = made — *He made a cake.*
+!? get = got — *I got up at 7.*
+!? take = took — *We took a taxi.*
+
+!! Заперечення і питання
+! У запереченні й питанні допомагає **did**, а основне дієслово повертається в **першу форму** (без -ed і без V2).
+!| | будова | приклад
+!| + | V2 / -ed = I *went* to school. | V2 / -ed = She *worked* yesterday.
+!| − | didn't + V1 = I *didn't go* to school. | didn't + V1 = She *didn't work* yesterday.
+!| ? | Did … + V1? = *Did* you *go* to school? | Did … + V1? = Where *did* she *work*?
+!- ***Did** you like the film?* — *Yes, I **did**.* / *No, I **didn't**.*
+
+!! Найчастіша помилка
+! Після **did / didn't** — тільки **перша форма** дієслова! Знайди помилку — натисни на картку.
+!? I didn't went to work. = ✗ → I didn't **go** to work.
+!? Did you saw my keys? = ✗ → Did you **see** my keys?
+!? She didn't like the soup. = ✓ Правильно!
+!? Where you went yesterday? = ✗ → Where **did** you **go** yesterday?
+
+# Regular verbs — write the past form
+> Напиши форму з -ed.
+work → ___ = worked
+live → ___ = lived
+study → ___ = studied // приголосна + y → ied
+stop → ___ = stopped // коротке слово → подвоюємо p
+play → ___ = played // голосна + y → просто + ed
+dance → ___ = danced
+
+# Irregular verbs — choose the correct form
+I ___ to the cinema last night. {goed | went* | gone} // go → went
+We ___ a great time at the party. {had* | haved | has} // have → had
+She ___ a new dress yesterday. {buyed | bought* | buys} // buy → bought
+I ___ my friend in the park. {saw* | seed | see} // see → saw
+They ___ breakfast at 8 o'clock. {eated | ate* | eat} // eat → ate
+He ___ a taxi to the airport. {taked | took* | take} // take → took
+
+# Complete the story
+> Постав дієслово в дужках у Past Simple.
+Last Saturday I ___ (get) up at 9 o'clock. = got
+I ___ (have) breakfast with my family. = had
+Then we ___ (visit) my grandparents. = visited
+My grandma ___ (cook) a delicious dinner. = cooked
+In the evening we ___ (watch) a film. = watched
+I ___ (go) to bed very late. = went
+
+# Make it negative
+> Можна писати didn't або did not.
+I went to school yesterday. → I ___ to school yesterday. = didn't go | did not go
+She liked the book. → She ___ the book. = didn't like | did not like
+We saw the film. → We ___ the film. = didn't see | did not see
+He bought a car. → He ___ a car. = didn't buy | did not buy
+
+# Questions — choose the correct option
+___ you go to the party? {Did* | Do | Was} // питання в минулому → Did
+Did she ___ the test? {passed | pass* | passes} // після did → V1
+Where ___ you last summer? {did go | did you go* | you went} // Where + did + you + V1
+What ___ you have for lunch? {did* | do | was}
+
+# Short answers
+Did you call Tom? — Yes, ___. = I did
+Did they win the match? — No, ___. = they didn't | they did not
+Did she like the present? — Yes, ___. = she did
+
+# Put the words in the correct order
+yesterday / did / what / you / do = What did you do yesterday
+didn't / I / TV / watch / last night = I didn't watch TV last night
+you / did / where / go / on holiday = Where did you go on holiday
+moved / we / to Kyiv / two years ago = We moved to Kyiv two years ago
+
+# Writing
+? Write 4–5 sentences about your last weekend: where you went, what you did, what you didn't do. = Last weekend I went to the park with my friends. We played football and had a picnic. I didn't do my homework!
+? Write 3 questions to your friend about their last holiday. = Where did you go? Did you like the hotel? What did you eat?`
+  },
 ];
