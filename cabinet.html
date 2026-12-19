@@ -8,7 +8,7 @@
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Karla:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/cabinet.css?v=20261217a">
+<link rel="stylesheet" href="assets/cabinet.css?v=20261219a">
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 </head>
 <body>
@@ -22,7 +22,7 @@
 
 <main class="wrap" id="app"><div class="loading">Завантаження…</div></main>
 
-<script src="assets/cabinet-common.js"></script>
+<script src="assets/cabinet-common.js?v=20261219a"></script>
 <script src="assets/lesson-reviews.js?v=20261213a"></script>
 <script src="assets/a1-lesson-reviews.js?v=20261202a"></script>
 <script src="assets/b1plus-lesson-reviews.js?v=20261203e"></script>
@@ -524,7 +524,9 @@ function renderProfile(c){
         <button class="btn" type="submit" id="pwBtn">Змінити пароль</button>
         <div class="form-msg" id="pwMsg"></div>
       </form>
-    </div>`;
+    </div>
+    ${telegramReady(S.me) ? `<div style="max-width:520px;margin-top:14px;">${telegramBoxHtml(S.me)}</div>` : ''}`;
+  bindTelegram(c, S.me, render);
   document.getElementById('pwForm').onsubmit = async (e) => {
     e.preventDefault();
     const p1 = document.getElementById('pw1').value, p2 = document.getElementById('pw2').value;

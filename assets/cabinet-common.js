@@ -382,3 +382,59 @@ function runGap(container, queue, allWords, onDone){
 function boxDots(box){
   return `<div class="box-dots" title="Рівень ${box} з ${MAX_BOX}">${Array.from({length: MAX_BOX+1}).map((_,i) => `<span class="box-dot ${i<=box?'filled':''}"></span>`).join('')}</div>`;
 }
+
+/* ================= TELEGRAM-СПОВІЩЕННЯ =================
+   Показується, лише коли в базі вже запущено telegram-setup.sql
+   (у профілі є поле telegram_chat_id). */
+function telegramReady(me){ return !!me && Object.prototype.hasOwnProperty.call(me, 'telegram_chat_id'); }
+function telegramBoxHtml(me, opts = {}){
+  if(!telegramReady(me)) return '';
+  const on = !!me.telegram_chat_id;
+  const what = opts.teacher
+    ? 'Бот напише, коли учень виконає завдання чи повторення.'
+    : 'Бот напише, коли викладач дасть нове завдання чи залишить коментар, і нагадає про слова на повторення.';
+  return `
+    <div class="tg-box ${on ? 'on' : ''}" id="tgBox">
+      <div class="tg-text">
+        <b>🔔 Сповіщення в Telegram${on ? ' — підключено ✓' : ''}</b>
+        <div class="small muted">${what}</div>
+        <div class="tg-link" hidden></div>
+      </div>
+      ${on
+        ? `<button class="btn secondary small" type="button" data-tg-off>Вимкнути</button>`
+        : `<button class="btn small" type="button" data-tg-on>Підключити Telegram</button>`}
+    </div>`;
+}
+function bindTelegram(container, me, rerender){
+  const box = container.querySelector('#tgBox');
+  if(!box) return;
+  const onBtn = box.querySelector('[data-tg-on]');
+  if(onBtn) onBtn.onclick = async () => {
+    onBtn.disabled = true;
+    const { data, error } = await sb.rpc('telegram_new_link_code');
+    onBtn.disabled = false;
+    if(error || !data){ console.error(error); toast('Не вдалося підключити. Спробуйте пізніше.'); return; }
+    if(!data.bot){ toast('Бот ще не налаштований викладачем'); return; }
+    const url = `https://t.me/${data.bot}?start=${data.code}`;
+    const link = box.querySelector('.tg-link');
+    link.hidden = false;
+    link.innerHTML = `<a class="btn btn-review small" href="${url}" target="_blank" rel="noopener">Відкрити бота і натиснути «Start» ↗</a>
+      <div class="small muted" style="margin-top:6px;">Після цього поверніться сюди і <a href="#" data-tg-check>оновіть статус</a>.</div>`;
+    onBtn.hidden = true;
+    link.querySelector('[data-tg-check]').onclick = async (e) => {
+      e.preventDefault();
+      const { data: p } = await sb.from('profiles').select('telegram_chat_id').eq('id', me.id).single();
+      if(p && p.telegram_chat_id){ me.telegram_chat_id = p.telegram_chat_id; toast('Telegram підключено ✓'); rerender(); }
+      else toast('Ще не підключено — відкрийте бота і натисніть «Start»');
+    };
+  };
+  const offBtn = box.querySelector('[data-tg-off]');
+  if(offBtn) offBtn.onclick = async () => {
+    if(!confirm('Вимкнути сповіщення в Telegram?')) return;
+    const { error } = await sb.rpc('telegram_unlink');
+    if(error){ toast('Не вдалося вимкнути'); return; }
+    me.telegram_chat_id = null;
+    toast('Сповіщення вимкнено');
+    rerender();
+  };
+}
