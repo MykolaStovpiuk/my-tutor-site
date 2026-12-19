@@ -432,3 +432,12 @@ button.cp-cell:hover{background:var(--teal-soft); color:var(--teal-deep);}
 .sch-kinds{display:flex; gap:14px; flex-wrap:wrap; margin-bottom:10px; font-size:0.92rem;}
 .sch-kinds label{display:flex; gap:6px; align-items:center; cursor:pointer;}
 @media (max-width:560px){ .sch-row{grid-template-columns:1fr auto;} .sch-info{grid-column:1 / -1; order:3;} }
+
+/* Голосові відповіді */
+.rv-voice{display:flex; gap:8px; align-items:center; flex-wrap:wrap; margin:10px 0 0 30px;}
+.rv-voice audio{height:36px; max-width:100%;}
+.rv-rec-time{font-family:'Space Mono', monospace; color:var(--bad); font-weight:700;}
+.rv-rec-time::before{content:'● '; animation:recBlink 1s infinite;}
+@keyframes recBlink{50%{opacity:.2;}}
+.ans-open audio{width:100%; max-width:360px; height:36px;}
+@media (max-width:560px){ .rv-voice{margin-left:0;} }

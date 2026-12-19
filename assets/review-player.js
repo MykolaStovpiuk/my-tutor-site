@@ -6,7 +6,8 @@
    один раз за спробу: коли все виконано або коли учень закрив вікно,
    відповівши хоча б на одне питання. result = { answers, score,
    total, open_count, completed }.
-   Типи питань: 'choice', 'gap' і 'open' (відкрите — перевіряє викладач).
+   Типи питань: 'choice', 'gap', 'open' (відкрите — перевіряє викладач)
+   і 'voice' (голосова відповідь; opts.uploadVoice(blob) → шлях у сховищі).
 ================================================================== */
 function rvMark(s){
   return esc(s).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\*(.+?)\*/g, '<i>$1</i>');
@@ -15,7 +16,7 @@ function rvNorm(s){
   return String(s).toLowerCase().replace(/[’‘`]/g, "'").replace(/[.,!?;:]/g, '').trim().replace(/\s+/g, ' ');
 }
 function rvTotal(review){
-  return review.sections.reduce((a, s) => a + s.items.filter(it => it.type !== 'open').length, 0);
+  return review.sections.reduce((a, s) => a + s.items.filter(it => it.type !== 'open' && it.type !== 'voice').length, 0);
 }
 function rvCount(review){
   return review.sections.reduce((a, s) => a + s.items.length, 0);
@@ -96,6 +97,20 @@ function openLessonReview(review, opts = {}){
         <div class="rv-item" data-item="${id}">
           <div class="rv-q"><span class="rv-n">${n}</span><span>${qHtml(it.q, id)}</span></div>
           <div class="rv-opts">${it.options.map((o, i) => `<button class="rv-opt" data-i="${i}">${esc(o)}</button>`).join('')}</div>
+          <div class="rv-explain" hidden></div>
+        </div>`;
+    }
+    if(it.type === 'voice'){
+      return `
+        <div class="rv-item" data-item="${id}">
+          <div class="rv-q"><span class="rv-n">${n}</span><span>🎙 ${rvMark(it.q)}</span></div>
+          <div class="rv-voice">
+            <button class="btn small" type="button" data-rec>🎙 Записати відповідь</button>
+            <span class="rv-rec-time" hidden>0:00</span>
+            <audio controls hidden></audio>
+            <button class="btn small btn-review" type="button" data-send hidden>Надіслати</button>
+            <button class="link-btn small" type="button" data-redo hidden>Перезаписати</button>
+          </div>
           <div class="rv-explain" hidden></div>
         </div>`;
     }
@@ -304,6 +319,7 @@ function openLessonReview(review, opts = {}){
   function bindItem(el){
     const it = itemById(el.dataset.item);
     if(it.type === 'open'){ bindOpen(el, it); return; }
+    if(it.type === 'voice'){ bindVoice(el, it); return; }
     if(it.type === 'choice'){
       el.querySelectorAll('.rv-opt').forEach(b => b.onclick = () => {
         if(answered[el.dataset.item]) return;
@@ -349,6 +365,66 @@ function openLessonReview(review, opts = {}){
       el.classList.add('sent');
       const ex = el.querySelector('.rv-explain');
       ex.innerHTML = '<b class="rv-good">Надіслано ✓</b> Цю відповідь перевірить викладач.' + (it.sample ? ` Приклад: ${rvMark(it.sample)}` : '');
+      ex.hidden = false;
+      updateScore();
+    };
+  }
+
+  function bindVoice(el, it){
+    const box = el.querySelector('.rv-voice');
+    const recBtn = box.querySelector('[data-rec]'), sendBtn = box.querySelector('[data-send]'), redoBtn = box.querySelector('[data-redo]');
+    const audio = box.querySelector('audio'), timer = box.querySelector('.rv-rec-time');
+    const ex = el.querySelector('.rv-explain');
+    let rec = null, chunks = [], blob = null, t0 = 0, tick = null, stream = null;
+    const stopStream = () => { if(stream){ stream.getTracks().forEach(t => t.stop()); stream = null; } };
+    if(!navigator.mediaDevices || !window.MediaRecorder){
+      recBtn.disabled = true;
+      ex.innerHTML = 'Цей браузер не вміє записувати звук. Відкрий сторінку в Chrome або Safari, або відповідай голосом у Telegram-боті.';
+      ex.hidden = false; return;
+    }
+    recBtn.onclick = async () => {
+      if(answered[el.dataset.item]) return;
+      if(rec && rec.state === 'recording'){ rec.stop(); return; }
+      try{ stream = await navigator.mediaDevices.getUserMedia({ audio: true }); }
+      catch(e){ ex.innerHTML = 'Немає доступу до мікрофона. Дозволь мікрофон у налаштуваннях браузера.'; ex.hidden = false; return; }
+      const mime = ['audio/webm;codecs=opus', 'audio/mp4', 'audio/ogg;codecs=opus', ''].find(m => !m || MediaRecorder.isTypeSupported(m));
+      rec = new MediaRecorder(stream, mime ? { mimeType: mime } : undefined);
+      chunks = [];
+      rec.ondataavailable = e => { if(e.data.size) chunks.push(e.data); };
+      rec.onstop = () => {
+        clearInterval(tick); stopStream();
+        blob = new Blob(chunks, { type: rec.mimeType || 'audio/webm' });
+        audio.src = URL.createObjectURL(blob); audio.hidden = false;
+        recBtn.textContent = '🎙 Записати відповідь'; recBtn.hidden = true; timer.hidden = true;
+        sendBtn.hidden = false; redoBtn.hidden = false;
+      };
+      rec.start();
+      t0 = Date.now(); timer.hidden = false; timer.textContent = '0:00';
+      tick = setInterval(() => { const s = Math.floor((Date.now() - t0) / 1000); timer.textContent = `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`; if(s >= 300) rec.stop(); }, 500);
+      recBtn.textContent = '⏹ Зупинити';
+      ex.hidden = true;
+    };
+    redoBtn.onclick = () => { blob = null; audio.hidden = true; audio.removeAttribute('src'); sendBtn.hidden = true; redoBtn.hidden = true; recBtn.hidden = false; };
+    sendBtn.onclick = async () => {
+      if(!blob || answered[el.dataset.item]) return;
+      sendBtn.disabled = true; redoBtn.hidden = true; sendBtn.textContent = 'Надсилаю…';
+      let path = '';
+      try{
+        if(opts.uploadVoice) path = await opts.uploadVoice(blob);
+        else path = 'preview';
+      }catch(e){
+        console.error(e);
+        sendBtn.disabled = false; sendBtn.textContent = 'Надіслати'; redoBtn.hidden = false;
+        ex.innerHTML = 'Не вдалося надіслати запис. Перевір інтернет і спробуй ще раз.'; ex.hidden = false; return;
+      }
+      const id = el.dataset.item;
+      const [si] = id.split('-').map(Number);
+      answered[id] = true;
+      record[id] = { n: +el.querySelector('.rv-n').textContent, section: review.sections[si].title || '',
+                     type: 'voice', q: it.q, given: path, expected: it.sample || '', ok: null };
+      sendBtn.hidden = true;
+      el.classList.add('sent');
+      ex.innerHTML = '<b class="rv-good">Надіслано ✓</b> Викладач послухає твою відповідь.' + (opts.uploadVoice ? '' : ' <span class="muted">(попередній перегляд — запис нікуди не зберігається)</span>');
       ex.hidden = false;
       updateScore();
     };

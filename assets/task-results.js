@@ -11,6 +11,7 @@
      I ___ tea. {drink* | drinks | drinking}       — вибір, * = правильна
      tomorrow / call / I / will / you = I will call you tomorrow
      ? Write 3 sentences about your weekend.       — відкрите питання
+     @ Tell me about your last holiday.           — голосова відповідь (запис на сайті або в Telegram-боті)
      … // пояснення                       — показується після відповіді
    Пояснення перед вправами (необов'язково):
      !! Заголовок правила                 — новий блок пояснення
@@ -46,7 +47,10 @@ I ___ coffee every morning. {drink* | drinks | drinking} // I → drink без -
 tomorrow / call / I / you / will = I will call you tomorrow
 
 # Writing
-? Write 3 sentences about your last weekend.`;
+? Write 3 sentences about your last weekend.
+
+# Speaking
+@ Tell me about your plans for the weekend.`;
 
 /* Текст → { sections:[...] } або { error } */
 function parseTaskText(text){
@@ -109,6 +113,12 @@ function parseTaskText(text){
     const ei = line.indexOf(' //');
     if(ei >= 0){ body = line.slice(0, ei).trim(); explain = line.slice(ei + 3).trim(); }
 
+    if(body.startsWith('@')){
+      const q = body.replace(/^@\s*/, '');
+      if(!q){ errors.push(`Рядок ${ln}: після @ напишіть питання для голосової відповіді.`); return; }
+      ensure().items.push({ type: 'voice', q });
+      return;
+    }
     if(body.startsWith('?')){
       const q = body.replace(/^\?\s*/, '');
       const si = q.indexOf(' = ');
@@ -184,6 +194,10 @@ function answerLineHtml(r){
   const cls = r.ok === true ? 'ok' : r.ok === false ? 'bad' : 'open';
   if(r.type === 'open'){
     return `<div class="ans-q">${rvMark(r.q)}</div><div class="ans-open">${given}</div>`;
+  }
+  if(r.type === 'voice'){
+    return `<div class="ans-q">🎙 ${rvMark(r.q)}</div><div class="ans-open">${r.given && r.given !== 'preview'
+      ? `<audio controls preload="none" data-voice="${esc(r.given)}"></audio>` : '<i class="muted">без запису</i>'}</div>`;
   }
   const parts = rvMark(r.q).split('___');
   const q = parts.length > 1
@@ -352,4 +366,26 @@ function mistakesToReview(list){
     rules: [],
     sections: [...bySource.entries()].map(([title, items]) => ({ title, items }))
   };
+}
+
+
+/* ==================================================================
+   ГОЛОСОВІ ВІДПОВІДІ: завантаження і програвання
+================================================================== */
+const VOICE_BUCKET = 'voice-answers';
+async function uploadVoiceAnswer(userId, blob){
+  const ext = /mp4|aac|m4a/.test(blob.type) ? 'm4a' : /ogg/.test(blob.type) ? 'ogg' : 'webm';
+  const path = `${userId}/${Date.now()}-${Math.random().toString(36).slice(2, 8)}.${ext}`;
+  const { error } = await sb.storage.from(VOICE_BUCKET).upload(path, blob, { contentType: blob.type || 'audio/webm' });
+  if(error) throw error;
+  return path;
+}
+/* Підставляє тимчасові посилання на записи в усі <audio data-voice> */
+async function hydrateVoice(container){
+  const els = [...(container || document).querySelectorAll('audio[data-voice]:not([src])')];
+  for(const a of els){
+    const { data, error } = await sb.storage.from(VOICE_BUCKET).createSignedUrl(a.dataset.voice, 3600);
+    if(!error && data) a.src = data.signedUrl;
+    else a.outerHTML = '<span class="small muted">запис недоступний</span>';
+  }
 }

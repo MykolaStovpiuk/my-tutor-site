@@ -150,8 +150,8 @@ async function teacherDay(ds: string) {
 }
 
 /* ---------------- Кнопки ---------------- */
-const BTN = { sched: '📅 Мій розклад', move: '🔁 Перенести урок', cab: '📚 Кабінет', today: '📅 Сьогодні', tomorrow: '📅 Завтра', reqs: '📨 Запити' };
-const studentKb = { keyboard: [[{ text: BTN.sched }, { text: BTN.move }], [{ text: BTN.cab }]], resize_keyboard: true, is_persistent: true };
+const BTN = { sched: '📅 Мій розклад', move: '🔁 Перенести урок', cab: '📚 Кабінет', speak: '🎙 Speaking', today: '📅 Сьогодні', tomorrow: '📅 Завтра', reqs: '📨 Запити' };
+const studentKb = { keyboard: [[{ text: BTN.sched }, { text: BTN.move }], [{ text: BTN.speak }, { text: BTN.cab }]], resize_keyboard: true, is_persistent: true };
 const teacherKb = { keyboard: [[{ text: BTN.today }, { text: BTN.tomorrow }], [{ text: BTN.reqs }]], resize_keyboard: true, is_persistent: true };
 const scheduleBtn = { text: 'Перенести урок у кабінеті', url: SITE + 'cabinet.html#schedule' };
 
@@ -185,8 +185,87 @@ async function teacherChats(): Promise<number[]> {
 }
 
 /* ---------------- Повідомлення від Telegram ---------------- */
+/* ---------------- Голосові відповіді ---------------- */
+function voiceItems(task: Any) {
+  const out: Any[] = [];
+  let n = 0;
+  for (const sec of (task?.content?.sections || [])) for (const it of (sec.items || [])) {
+    n++;
+    if (it.type === 'voice') out.push({ n, section: sec.title || '', q: it.q });
+  }
+  return { items: out, total: n };
+}
+const stripMd = (s: string) => String(s || '').replace(/\*\*(.+?)\*\*/g, '$1').replace(/\*(.+?)\*/g, '$1');
+async function askVoice(chatId: number, task: Any, step: number) {
+  const { items } = voiceItems(task);
+  const it = items[step];
+  await send(chatId, `🎙 <b>${esc(task.title)}</b> · питання ${step + 1} з ${items.length}\n\n<b>${esc(stripMd(it.q))}</b>\n\nВідповідай <b>голосовим повідомленням</b> (затисни мікрофон).\n/skip — пропустити питання, /cancel — вийти`);
+}
+async function startVoice(chatId: number, profileId: string, taskId: number) {
+  const { data: task } = await sb.from('cabinet_tasks').select('*').eq('id', taskId).single();
+  if (!task || task.student_id !== profileId) { await send(chatId, 'Завдання не знайдено.'); return; }
+  const { items } = voiceItems(task);
+  if (!items.length) { await send(chatId, 'У цьому завданні немає голосових питань.'); return; }
+  await sb.from('bot_sessions').upsert({ chat_id: chatId, profile_id: profileId, task_id: taskId, step: 0, answers: [], updated_at: new Date().toISOString() });
+  await askVoice(chatId, task, 0);
+}
+async function finishVoice(chatId: number, sess: Any, task: Any) {
+  const { items, total } = voiceItems(task);
+  const answers = sess.answers || [];
+  await sb.from('bot_sessions').delete().eq('chat_id', chatId);
+  if (!answers.length) { await send(chatId, 'Гаразд, завершили без відповідей. Повернутися можна кнопкою «🎙 Speaking».', null, studentKb); return; }
+  const completed = total === items.length && answers.length === items.length;
+  await sb.from('cabinet_attempts').insert({ student_id: sess.profile_id, task_id: task.id, title: task.title, answers,
+    score: 0, total: 0, open_count: answers.length, completed });
+  if (completed && !task.done) await sb.from('cabinet_tasks').update({ done: true, done_at: new Date().toISOString() }).eq('id', task.id);
+  if (!completed) {   // повне завдання сповіщає викладача саме (тригер), неповне — повідомляємо тут
+    const p = await profile(sess.profile_id);
+    for (const chat of await teacherChats())
+      await send(chat, `🎙 <b>${esc(p?.full_name || 'Учень')}</b> надіслав(ла) голосові відповіді (${answers.length}) до «${esc(task.title)}»`,
+        { text: 'Послухати', url: SITE + 'teacher.html#' + sess.profile_id });
+  }
+  await send(chatId, `Дякую! 🎉 ${answers.length} ${plural(answers.length, 'голосову відповідь', 'голосові відповіді', 'голосових відповідей')} надіслано викладачу.${total > items.length ? '\nІнші вправи цього завдання — у кабінеті на сайті.' : ''}`, null, studentKb);
+}
+async function onVoiceMessage(chatId: number, msg: Any, sess: Any) {
+  const { data: task } = await sb.from('cabinet_tasks').select('*').eq('id', sess.task_id).single();
+  if (!task) { await sb.from('bot_sessions').delete().eq('chat_id', chatId); return; }
+  const { items } = voiceItems(task);
+  const it = items[sess.step];
+  if (!it) { await finishVoice(chatId, sess, task); return; }
+  const media = msg.voice || msg.audio || msg.video_note;
+  const f = await tg('getFile', { file_id: media.file_id });
+  if (!f.ok) { await send(chatId, 'Не вдалося отримати запис 😕 Спробуй надіслати ще раз.'); return; }
+  const bin = await fetch(`https://api.telegram.org/file/bot${TOKEN}/${f.result.file_path}`).then((r) => r.arrayBuffer());
+  const ext = msg.video_note ? 'mp4' : (String(f.result.file_path).split('.').pop() || 'ogg');
+  const type = msg.video_note ? 'video/mp4' : (media.mime_type || 'audio/ogg');
+  const path = `${sess.profile_id}/tg-${task.id}-${Date.now()}-${sess.step + 1}.${ext}`;
+  const { error } = await sb.storage.from('voice-answers').upload(path, new Uint8Array(bin), { contentType: type });
+  if (error) { console.error(error); await send(chatId, 'Не вдалося зберегти запис 😕 Спробуй ще раз.'); return; }
+  const answers = [...(sess.answers || []), { n: it.n, section: it.section, type: 'voice', q: it.q, given: path, expected: '', ok: null }];
+  await nextVoice(chatId, { ...sess, answers }, task, `✅ Записано.`);
+}
+async function nextVoice(chatId: number, sess: Any, task: Any, note: string) {
+  const { items } = voiceItems(task);
+  const step = sess.step + 1;
+  if (step >= items.length) { await finishVoice(chatId, sess, task); return; }
+  await sb.from('bot_sessions').update({ step, answers: sess.answers, updated_at: new Date().toISOString() }).eq('chat_id', chatId);
+  if (note) await send(chatId, note);
+  await askVoice(chatId, task, step);
+}
+async function openVoiceTask(profileId: string) {
+  const { data } = await sb.from('cabinet_tasks').select('*').eq('student_id', profileId).eq('done', false).order('created_at', { ascending: false });
+  return (data || []).find((t: Any) => voiceItems(t).items.length) || null;
+}
+
 async function onCallback(cq: Any) {
   const chatId = cq.message?.chat?.id;
+  const vt = String(cq.data || '').match(/^vt:(\d+)$/);
+  if (vt && chatId) {
+    await tg('answerCallbackQuery', { callback_query_id: cq.id });
+    const { data: me } = await sb.from('profiles').select('id').eq('telegram_chat_id', chatId).limit(1);
+    if (me && me[0]) await startVoice(chatId, me[0].id, Number(vt[1]));
+    return;
+  }
   const m = String(cq.data || '').match(/^rq:(\d+):([adcp])$/);
   if (!m || !chatId) { await tg('answerCallbackQuery', { callback_query_id: cq.id }); return; }
   if (!(await isTeacherChat(chatId))) { await tg('answerCallbackQuery', { callback_query_id: cq.id, text: 'Лише для викладача' }); return; }
@@ -242,6 +321,23 @@ async function onTelegram(update: any) {
   // кнопки
   const { data: me } = await sb.from('profiles').select('id, role, full_name').eq('telegram_chat_id', chatId).limit(1);
   const user = me && me[0];
+  // голосова сесія
+  const { data: sess } = await sb.from('bot_sessions').select('*').eq('chat_id', chatId).maybeSingle();
+  if (user && (msg.voice || msg.audio || msg.video_note)) {
+    if (sess) await onVoiceMessage(chatId, msg, sess);
+    else await send(chatId, 'Щоб відповісти голосом на завдання, натисни «🎙 Speaking» 👇', null, studentKb);
+    return;
+  }
+  if (user && sess && (text === '/skip' || text === '/cancel')) {
+    const { data: task } = await sb.from('cabinet_tasks').select('*').eq('id', sess.task_id).single();
+    if (!task || text === '/cancel') { await finishVoice(chatId, sess, task || { id: sess.task_id, title: '' }); return; }
+    await nextVoice(chatId, sess, task, '⏭ Пропущено.');
+    return;
+  }
+  if (user && sess && !Object.values(BTN).includes(text)) {
+    await send(chatId, 'Чекаю на <b>голосове повідомлення</b> 🎙 (затисни мікрофон унизу).\n/skip — пропустити питання, /cancel — вийти');
+    return;
+  }
   if (!user) {
     await send(chatId, 'Спершу підключи бота: кабінет на сайті → <b>Профіль</b> → <b>Підключити Telegram</b>.', cabinetBtn);
     return;
@@ -264,7 +360,76 @@ async function onTelegram(update: any) {
     return;
   }
   if (text === BTN.cab) { await send(chatId, 'Твій кабінет 👇', cabinetBtn); return; }
+  if (text === BTN.speak || text === '/speaking') {
+    const t = await openVoiceTask(user.id);
+    if (!t) { await send(chatId, 'Зараз немає завдань з голосовими відповідями 🙂 Коли викладач їх дасть — я напишу.', null, studentKb); return; }
+    await startVoice(chatId, user.id, t.id);
+    return;
+  }
   await send(chatId, 'Оберіть кнопку внизу 👇', null, studentKb);
+}
+
+/* ---------------- Тижневий підсумок ---------------- */
+async function weekContext(today: string) {
+  const from = addDays(today, -6);
+  const crm = await crmData(from, today).catch(() => ({ students: {} as Record<string, Any>, lessons: [] as Any[] }));
+  const lessons = genLessons(crm.students, crm.lessons, from, today);
+  return { from, today, crm, lessons };
+}
+function openMistakesCount(attempts: Any[]) {
+  const latest = new Map<string, boolean>();
+  attempts.slice().sort((a, b) => String(a.created_at).localeCompare(String(b.created_at))).forEach((a) =>
+    (a.answers || []).forEach((r: Any) => {
+      if (r.ok !== true && r.ok !== false) return;
+      if (!r.q || !r.expected) return;
+      latest.set(String(r.q).trim() + '|' + String(r.expected).trim().toLowerCase(), r.ok);
+    }));
+  return [...latest.values()].filter((v) => v === false).length;
+}
+async function weekStats(pid: string, week: Any) {
+  const fromTs = week.from + 'T00:00:00+02:00';
+  const [{ data: att }, { count: newWords }, { count: mastered }] = await Promise.all([
+    sb.from('cabinet_attempts').select('created_at, completed, score, total, answers, task_id').eq('student_id', pid),
+    sb.from('cabinet_words').select('id', { count: 'exact', head: true }).eq('student_id', pid).gte('added', week.from),
+    sb.from('cabinet_words').select('id', { count: 'exact', head: true }).eq('student_id', pid).gte('box', 5),
+  ]);
+  const all = att || [];
+  const wk = all.filter((a: Any) => a.created_at >= fromTs && a.completed);
+  const scored = wk.filter((a: Any) => a.total);
+  const avg = scored.length ? Math.round(scored.reduce((x: number, a: Any) => x + a.score / a.total, 0) / scored.length * 100) : null;
+  const voice = wk.reduce((x: number, a: Any) => x + (a.answers || []).filter((r: Any) => r.type === 'voice').length, 0);
+  const sids = Object.entries(week.crm.students).filter(([, s]: Any) => s.profileId === pid).map(([id]) => id);
+  const lessons = week.lessons.filter((l: Any) => sids.includes(l.studentId) && l.status === 'done').length;
+  return { id: pid, done: wk.length, avg, voice, newWords: newWords || 0, mastered: mastered || 0, lessons, mistakes: openMistakesCount(all) };
+}
+function weekRange(week: Any) {
+  const [, m1, d1] = week.from.split('-').map(Number), [, m2, d2] = week.today.split('-').map(Number);
+  return m1 === m2 ? `${d1}–${d2} ${MGEN[m2 - 1]}` : `${d1} ${MGEN[m1 - 1]} – ${d2} ${MGEN[m2 - 1]}`;
+}
+function weekText(name: string, st: Any, week: Any, nextParts: string[]) {
+  const fn = firstName(name);
+  const lines: string[] = [];
+  if (st.lessons) lines.push(`✔️ Уроків: <b>${st.lessons}</b>`);
+  if (st.done) lines.push(`📝 Виконано завдань і повторень: <b>${st.done}</b>${st.avg != null ? ` · середній результат <b>${st.avg}%</b>` : ''}`);
+  if (st.voice) lines.push(`🎙 Голосових відповідей: <b>${st.voice}</b>`);
+  if (st.newWords) lines.push(`📚 Нових слів: <b>${st.newWords}</b>`);
+  if (st.mastered) lines.push(`🏆 Вивчено слів усього: <b>${st.mastered}</b>`);
+  if (st.mistakes) lines.push(`🔁 Невиправлених помилок: <b>${st.mistakes}</b> — розбери їх у «Моїх помилках»`);
+  const cheer = st.done >= 3 || (st.avg != null && st.avg >= 85) ? 'Чудовий тиждень! 🎉'
+    : st.done ? 'Гарна робота — так тримати 💪' : 'Цього тижня без практики між уроками. Почнімо наступний з 10 хвилин? 💪';
+  let t = `🗓 <b>${fn ? esc(fn) + ', т' : 'Т'}вій тиждень (${weekRange(week)})</b>\n\n${lines.length ? lines.join('\n') + '\n\n' : ''}${cheer}`;
+  if (nextParts.length) t += `\n\n<b>Що далі:</b>\n${nextParts.join('\n')}`;
+  return t;
+}
+function teacherWeekText(rows: Any[], week: Any) {
+  const lessons = week.lessons.filter((l: Any) => l.status === 'done').length;
+  const active = rows.filter((r) => r.done || r.voice).sort((a, b) => b.done - a.done);
+  const idle = rows.filter((r) => !r.done && !r.voice);
+  let t = `🗓 <b>Підсумок тижня (${weekRange(week)})</b>\n\n✔️ Проведено уроків: <b>${lessons}</b>\n👩‍🎓 Практикувались між уроками: <b>${active.length}</b> з ${rows.length}\n`;
+  if (active.length) t += `\n<b>Активні:</b>\n` + active.map((r) =>
+    `• ${esc(r.name || '?')} — ${r.done} ${plural(r.done, 'робота', 'роботи', 'робіт')}${r.avg != null ? `, ${r.avg}%` : ''}${r.voice ? `, 🎙${r.voice}` : ''}${r.mistakes ? `, помилок: ${r.mistakes}` : ''}`).join('\n') + '\n';
+  if (idle.length) t += `\n<b>Без практики:</b> ${idle.map((r) => esc(firstName(r.name) || '?')).join(', ')}`;
+  return t;
 }
 
 /* ---------------- Події з бази ---------------- */
@@ -278,13 +443,20 @@ async function onEvent(ev: any) {
       await tg('setMyCommands', { commands: [
         { command: 'schedule', description: 'Мій розклад' },
         { command: 'move', description: 'Перенести урок' },
+        { command: 'speaking', description: 'Голосове завдання' },
         { command: 'stop', description: 'Вимкнути сповіщення' }] });
       return;
     }
     case 'task_new': {
       const p = await profile(ev.student_id);
       if (!p?.telegram_chat_id || !p.active) return;
-      await send(p.telegram_chat_id, `📝 <b>Нове завдання</b> від викладача:\n«${esc(ev.title)}»`, cabinetBtn);
+      let voice = false;
+      if (ev.task_id) {
+        const { data: t } = await sb.from('cabinet_tasks').select('content').eq('id', ev.task_id).single();
+        voice = voiceItems(t).items.length > 0;
+      }
+      await send(p.telegram_chat_id, `📝 <b>Нове завдання</b> від викладача:\n«${esc(ev.title)}»${voice ? '\n\n🎙 Тут є питання для голосової відповіді — можна відповісти прямо в цьому чаті.' : ''}`, null,
+        { inline_keyboard: [[cabinetBtn], ...(voice ? [[{ text: '🎙 Відповісти голосом тут', callback_data: `vt:${ev.task_id}` }]] : [])] });
       return;
     }
     case 'comment': {
@@ -348,6 +520,10 @@ async function onEvent(ev: any) {
       await send(p.telegram_chat_id, text, null, studentKb);
       return;
     }
+    case 'weekly': {   // ручний тест: select tg_notify('{"type":"weekly"}')
+      await onEvent({ type: 'daily', force_weekly: true });
+      return;
+    }
     case 'daily': {
       const { data: students } = await sb.from('profiles').select('id, full_name, telegram_chat_id')
         .eq('role', 'student').eq('active', true).not('telegram_chat_id', 'is', null);
@@ -356,6 +532,9 @@ async function onEvent(ev: any) {
       const tLessons = genLessons(crm.students, crm.lessons, tomorrow, tomorrow)
         .filter((l) => l.status === 'planned');
       const tomorrowOf = (pid: string) => tLessons.filter((l) => crm.students[l.studentId]?.profileId === pid);
+      const sunday = isoWd(today) === 7 || ev.force_weekly;
+      const week = sunday ? await weekContext(today) : null;
+      const weekRows: Any[] = [];
       for (const s of students || []) {
         const [{ count: words }, { count: tasks }] = await Promise.all([
           sb.from('cabinet_words').select('id', { count: 'exact', head: true }).eq('student_id', s.id).lte('due', today),
@@ -366,14 +545,28 @@ async function onEvent(ev: any) {
         if (tl.length) parts.push(`📅 Завтра урок о ${tl.map((l) => l.time).join(' і ')}`);
         if (words) parts.push(`📚 ${words} ${plural(words, 'слово', 'слова', 'слів')} на повторення`);
         if (tasks) parts.push(`📝 ${tasks} ${plural(tasks, 'невиконане завдання', 'невиконані завдання', 'невиконаних завдань')}`);
+        if (week) {   // неділя — тижневий підсумок замість звичайного нагадування
+          const st = await weekStats(s.id, week);
+          weekRows.push({ name: s.full_name, ...st });
+          await send(s.telegram_chat_id, weekText(s.full_name, st, week, parts), cabinetBtn);
+          continue;
+        }
         if (!parts.length) continue;
         const onlyLesson = !words && !tasks;
         await send(s.telegram_chat_id, onlyLesson
           ? `Привіт${firstName(s.full_name) ? ', ' + esc(firstName(s.full_name)) : ''}! 👋\n\n${parts.join('\n')}\n\nЯкщо не зможеш — перенеси урок у кабінеті.`
           : `Привіт${firstName(s.full_name) ? ', ' + esc(firstName(s.full_name)) : ''}! 👋 Що на тебе чекає:\n\n${parts.join('\n')}\n\n10 хвилин — і готово 💪`, cabinetBtn);
       }
-      // викладачу — план на завтра
+      // викладачу — тижневий підсумок (у неділю) і план на завтра
       const tChats = await teacherChats();
+      if (tChats.length && week) {
+        // учні без Telegram теж потрапляють у підсумок викладача
+        const { data: all } = await sb.from('profiles').select('id, full_name').eq('role', 'student').eq('active', true);
+        const have = new Set(weekRows.map((r) => r.id));
+        for (const p of all || []) if (!have.has(p.id)) weekRows.push({ name: p.full_name, ...(await weekStats(p.id, week)) });
+        const txt = teacherWeekText(weekRows, week);
+        for (const chat of tChats) await send(chat, txt, { text: 'Кабінети учнів', url: SITE + 'teacher.html' });
+      }
       if (tChats.length) {
         const plan = await teacherDay(tomorrow);
         for (const chat of tChats) await send(chat, plan, null, teacherKb);
