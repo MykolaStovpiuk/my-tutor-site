@@ -410,3 +410,25 @@ button.cp-cell:hover{background:var(--teal-soft); color:var(--teal-deep);}
 .tg-box.on{background:var(--good-soft); border-color:var(--good);}
 .tg-text{flex:1; min-width:220px;}
 .tg-link{margin-top:10px;}
+
+/* Розклад учня */
+.sch-h{font-size:1rem; margin:0 0 8px;}
+.sch-slots{display:flex; gap:8px; flex-wrap:wrap;}
+.sch-slot{background:var(--teal-soft); color:var(--teal-deep); border-radius:100px; padding:5px 12px; font-size:0.92rem;}
+.sch-list{display:flex; flex-direction:column; gap:6px;}
+.sch-row{display:grid; grid-template-columns:150px 1fr auto; gap:8px 12px; align-items:center; background:#fff; border:1px solid var(--line); border-radius:12px; padding:10px 12px;}
+.sch-row.today{border-color:var(--teal); box-shadow:0 0 0 1px var(--teal) inset;}
+.sch-row.off{opacity:.75; background:var(--paper);}
+.sch-row.off .sch-when{text-decoration:line-through;}
+.sch-when{display:flex; flex-direction:column; line-height:1.25;}
+.sch-when span{font-family:'Space Mono', monospace; font-size:0.9rem; color:var(--teal-deep);}
+.sch-info{display:flex; gap:6px; flex-wrap:wrap; align-items:center; font-size:0.9rem;}
+.sch-tag{font-size:0.75rem; background:var(--paper-soft); border-radius:100px; padding:2px 8px;}
+.sch-tag.today{background:var(--teal); color:#fff;}
+.sch-state{font-size:0.85rem;}
+.sch-state.moved{color:#a86a10;} .sch-state.cancelled{color:var(--bad);} .sch-state.done{color:var(--good);} .sch-state.pending{color:var(--teal-deep); font-weight:600;}
+.sch-act{display:flex; gap:6px; align-items:center; justify-content:flex-end; flex-wrap:wrap;}
+.sch-form{grid-column:1 / -1; background:var(--paper); border-radius:10px; padding:12px; margin-top:4px;}
+.sch-kinds{display:flex; gap:14px; flex-wrap:wrap; margin-bottom:10px; font-size:0.92rem;}
+.sch-kinds label{display:flex; gap:6px; align-items:center; cursor:pointer;}
+@media (max-width:560px){ .sch-row{grid-template-columns:1fr auto;} .sch-info{grid-column:1 / -1; order:3;} }

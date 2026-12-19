@@ -227,6 +227,9 @@ table.halves{width:100%;border-collapse:collapse;font-size:14px}
   nav.tabs button{padding:10px 10px}
 }
 @media (prefers-reduced-motion:no-preference){.lesson,.btn{transition:background .15s,border-color .15s}}
+.rq-card{margin:0 0 14px;border-color:var(--warn)}
+.rq{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap;border-top:1px solid var(--line);padding-top:10px}
+.rq-btns{display:flex;gap:6px;flex-wrap:wrap}
 </style>
 </head>
 <body>
@@ -239,7 +242,7 @@ table.halves{width:100%;border-collapse:collapse;font-size:14px}
 <div class="wrap" id="app"><p class="sub">Завантаження…</p></div>
 <div id="toast" class="toast" hidden></div>
 
-<script src="assets/cabinet-common.js"></script>
+<script src="assets/cabinet-common.js?v=20261219a"></script>
 <script>
 (function(){
 const CUR={UAH:'₴',USD:'$',EUR:'€',PLN:'zł',GBP:'£'};
@@ -268,6 +271,7 @@ function mainCur(){const s=Object.values(state.students)[0];return s?.currency||
 
 const state={students:{},lessons:{},payments:{}};
 let profiles=[];           // кабінети учнів на сайті (для звʼязку)
+let requests=[];           // запити учнів на перенесення (schedule-sync.sql)
 let ready=false;
 const now=new Date();
 const startMonth=(now.getFullYear()<2026||(now.getFullYear()===2026&&now.getMonth()<10))?{y:2026,m:10}:{y:now.getFullYear(),m:now.getMonth()};
@@ -285,6 +289,7 @@ async function loadAll(){
   const toObj=rows=>Object.fromEntries(rows.map(r=>[r.id,r.data]));
   state.students=toObj(st);state.lessons=toObj(le);state.payments=toObj(pa);
   profiles=pr.data||[];
+  {const {data,error}=await sb.from('lesson_requests').select('*').eq('status','pending').order('created_at');requests=error?[]:(data||[])}
   ready=true;render();
 }
 async function put(col,id,data){
@@ -407,6 +412,7 @@ function render(){
     <span class="chip c-moved">Перенесено ${c.moved}</span><span class="chip c-cancelled">Скасовано ${c.cancelled}</span>
     ${c.cancelled_paid?`<span class="chip c-cancelled_paid">Скасовано з оплатою ${c.cancelled_paid}</span>`:''}
     ${c.overdue?`<span class="chip c-overdue">Не відмічено ${c.overdue}</span>`:''}</div>
+  ${renderRequests()}
   <nav class="tabs" role="tablist">
     ${[['week','Тиждень'],['tpl','Розклад'],['lessons','Усі уроки'],['summary','Зведення'],['pay','Оплата'],['students','Студенти']].map(([k,t])=>`<button role="tab" data-act="tab" data-id="${k}" aria-selected="${ui.tab===k}">${t}</button>`).join('')}</nav>`;
   h+=ui.tab==='week'?renderWeek(wl,today):ui.tab==='tpl'?renderTemplate(today):ui.tab==='lessons'?renderLessons(list,today):ui.tab==='summary'?renderSummary(list):ui.tab==='pay'?renderPay(list):renderStudents();
@@ -414,6 +420,18 @@ function render(){
   if(ui.tab==='lessons'&&!ui.scrolled){const t=document.getElementById('today-anchor');if(t){ui.scrolled=true;const y=t.getBoundingClientRect().top+scrollY-70;scrollTo(0,y)}}
 }
 
+function renderRequests(){
+  if(!requests.length)return '';
+  const when=(d,t)=>`${WD[isoWd(d)-1]}, ${fmtD(d)}, ${esc(t)}`;
+  return `<section class="card rq-card"><h2 style="margin:0 0 8px;font-size:1.05rem">📨 Запити учнів (${requests.length})</h2>
+    ${requests.map(r=>{const st=state.students[r.crm_student_id];return `<div class="rq">
+      <div><b>${esc(st?st.name:'Учень')}</b> ${r.kind==='move'?`просить перенести <s>${when(r.lesson_date,r.lesson_time)}</s> → <b>${when(r.new_date,r.new_time)}</b>`:`не зможе прийти: <b>${when(r.lesson_date,r.lesson_time)}</b>`}
+        ${r.note?`<div class="note">💬 ${esc(r.note)}</div>`:''}</div>
+      <div class="rq-btns">${r.kind==='move'
+        ?`<button class="btn sm" data-act="rq" data-id="${r.id}" data-d="approve">✅ Перенести</button>`
+        :`<button class="btn sm" data-act="rq" data-id="${r.id}" data-d="cancel">Скасувати</button><button class="btn sm" data-act="rq" data-id="${r.id}" data-d="cancel_paid">З оплатою</button>`}
+        <button class="btn sm warn" data-act="rq" data-id="${r.id}" data-d="decline">Відхилити</button></div></div>`}).join('')}</section>`;
+}
 function studentOptions(sel,withAll){
   const ss=Object.entries(state.students).sort((a,b)=>a[1].name.localeCompare(b[1].name,'uk'));
   return (withAll?`<option value="">Усі студенти</option>`:'')+ss.map(([id,s])=>`<option value="${esc(id)}" ${sel===id?'selected':''}>${esc(s.name)}${openPause(s)?' (пауза)':''}</option>`).join('');
@@ -737,6 +755,10 @@ document.addEventListener('click',async e=>{
     case 'wsel':ui.sel=ui.sel===id?null:id;ui.open=null;render();break;
     case 'tab':ui.tab=id;ui.open=null;render();break;
     case 'close':ui.open=null;ui.confirm=null;render();break;
+    case 'rq':{el.disabled=true;const {data,error}=await sb.rpc('apply_lesson_request',{p_id:Number(id),p_decision:el.dataset.d});
+      if(error){toast('Не вдалося: '+error.message);el.disabled=false;break}
+      toast(!data.ok?(data.reason==='lesson_changed'?'Урок уже змінено — запит закрито':'Запит уже вирішено'):({moved:'Урок перенесено',cancelled:'Урок скасовано',cancelled_paid:'Скасовано з оплатою',declined:'Запит відхилено'}[data.decision]||'Готово'));
+      await loadAll();break}
     case 'done':el.disabled=true;await setStatus(l,'done');break;
     case 'cancel':ui.open=null;await setStatus(l,'cancelled');break;
     case 'cancel-paid':ui.open=null;await setStatus(l,'cancelled_paid');break;

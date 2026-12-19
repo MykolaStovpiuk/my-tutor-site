@@ -8,7 +8,7 @@
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Karla:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/cabinet.css?v=20261219a">
+<link rel="stylesheet" href="assets/cabinet.css?v=20261219b">
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 </head>
 <body>
@@ -32,6 +32,7 @@
 <script src="assets/review-player.js?v=20261217a"></script>
 <script src="assets/progress.js?v=20261213a"></script>
 <script src="assets/task-results.js?v=20261217a"></script>
+<script src="assets/my-schedule.js?v=20261219a"></script>
 <script src="assets/topic-library.js?v=20261216a"></script>
 <script>
 const app = document.getElementById('app');
@@ -39,6 +40,7 @@ const navActions = document.getElementById('navActions');
 
 const S = {
   me: null, lessons: [], tasks: [], words: [], attempts: [], openAnswers: null,
+  sched: null, schUi: { open: null, reload: null },
   topicLevel: null, topicOpen: null,
   tab: 'lessons', wordsSub: 'review', reviewMode: 'cards',
   practice: null,          // { lessonId, title } — практика слів конкретного уроку
@@ -68,9 +70,15 @@ async function start(){
     app.innerHTML = `<div class="error-box">Не вдалося завантажити дані. Онови сторінку або спробуй пізніше.</div>`;
     return;
   }
+  if(location.hash === '#schedule' && S.sched) S.tab = 'schedule';
+  S.schUi.reload = async () => { await loadSchedule(); const y = window.scrollY; render(); window.scrollTo(0, y); };
   render();
 }
 
+async function loadSchedule(){
+  const { data, error } = await sb.rpc('my_schedule');
+  S.sched = error ? null : data;   // null — розклад ще не підключено
+}
 async function loadData(){
   const id = S.me.id;
   const [lessons, tasks, words] = await Promise.all([
@@ -79,6 +87,7 @@ async function loadData(){
     fetchAll(() => sb.from('cabinet_words').select('*').eq('student_id', id).order('due'))
   ]);
   S.lessons = lessons; S.tasks = tasks; S.words = words;
+  await loadSchedule();
   try{
     S.attempts = await fetchAll(() => sb.from('cabinet_attempts').select('*').eq('student_id', id).order('created_at', { ascending: false }));
   }catch(e){ console.warn('cabinet_attempts:', e); S.attempts = []; }
@@ -136,6 +145,7 @@ function render(){
       <button class="tab-btn ${S.tab==='lessons'?'active':''}" data-tab="lessons">Уроки</button>
       <button class="tab-btn ${S.tab==='tasks'?'active':''}" data-tab="tasks">Завдання${openTasks ? `<span class="count">${openTasks}</span>` : ''}</button>
       <button class="tab-btn ${S.tab==='words'?'active':''}" data-tab="words">Слова${due ? `<span class="count">${due}</span>` : ''}</button>
+      ${S.sched ? `<button class="tab-btn ${S.tab==='schedule'?'active':''}" data-tab="schedule">Розклад</button>` : ''}
       <button class="tab-btn ${S.tab==='profile'?'active':''}" data-tab="profile">Профіль</button>
     </div>
     <div id="tabContent"></div>`;
@@ -149,6 +159,7 @@ function render(){
   if(S.tab === 'lessons') renderLessons(c);
   else if(S.tab === 'tasks') renderTasks(c);
   else if(S.tab === 'words') renderWords(c);
+  else if(S.tab === 'schedule' && S.sched) renderMySchedule(c, S.sched, S.schUi, () => { const y = window.scrollY; render(); window.scrollTo(0, y); });
   else renderProfile(c);
 }
 
