@@ -16,7 +16,7 @@ function rvNorm(s){
   return String(s).toLowerCase().replace(/[’‘`]/g, "'").replace(/[.,!?;:]/g, '').trim().replace(/\s+/g, ' ');
 }
 function rvTotal(review){
-  return review.sections.reduce((a, s) => a + s.items.filter(it => it.type !== 'open' && it.type !== 'voice').length, 0);
+  return review.sections.reduce((a, s) => a + s.items.filter(it => it.type !== 'open' && it.type !== 'voice' && it.type !== 'translate').length, 0);
 }
 function rvCount(review){
   return review.sections.reduce((a, s) => a + s.items.length, 0);
@@ -63,7 +63,10 @@ function openLessonReview(review, opts = {}){
       if(r) answers.push(r);
     }));
     try{
-      opts.onSave({ answers, score: correct, total, open_count: openCount, completed });
+      // бали рахуємо з відповідей: переклад, що збігся з варіантом викладача, теж зараховується
+      const sc = answers.filter(r => r.ok === true).length;
+      const tt = answers.filter(r => r.ok === true || r.ok === false).length;
+      opts.onSave({ answers, score: sc, total: Math.max(tt, total), open_count: answers.filter(r => r.ok !== true && r.ok !== false).length || openCount, completed });
     }catch(e){ console.error(e); }
   }
 
@@ -97,6 +100,17 @@ function openLessonReview(review, opts = {}){
         <div class="rv-item" data-item="${id}">
           <div class="rv-q"><span class="rv-n">${n}</span><span>${qHtml(it.q, id)}</span></div>
           <div class="rv-opts">${it.options.map((o, i) => `<button class="rv-opt" data-i="${i}">${esc(o)}</button>`).join('')}</div>
+          <div class="rv-explain" hidden></div>
+        </div>`;
+    }
+    if(it.type === 'translate'){
+      return `
+        <div class="rv-item" data-item="${id}">
+          <div class="rv-q"><span class="rv-n">${n}</span><span>🔤 <b>${rvMark(it.q)}</b></span></div>
+          <form class="rv-open">
+            <textarea rows="2" aria-label="Переклад" placeholder="Твій переклад…"></textarea>
+            <button class="btn small" type="submit">Перевірити</button>
+          </form>
           <div class="rv-explain" hidden></div>
         </div>`;
     }
@@ -320,6 +334,7 @@ function openLessonReview(review, opts = {}){
     const it = itemById(el.dataset.item);
     if(it.type === 'open'){ bindOpen(el, it); return; }
     if(it.type === 'voice'){ bindVoice(el, it); return; }
+    if(it.type === 'translate'){ bindTranslate(el, it); return; }
     if(it.type === 'choice'){
       el.querySelectorAll('.rv-opt').forEach(b => b.onclick = () => {
         if(answered[el.dataset.item]) return;
@@ -365,6 +380,31 @@ function openLessonReview(review, opts = {}){
       el.classList.add('sent');
       const ex = el.querySelector('.rv-explain');
       ex.innerHTML = '<b class="rv-good">Надіслано ✓</b> Цю відповідь перевірить викладач.' + (it.sample ? ` Приклад: ${rvMark(it.sample)}` : '');
+      ex.hidden = false;
+      updateScore();
+    };
+  }
+
+  function bindTranslate(el, it){
+    const form = el.querySelector('form');
+    const ta = form.querySelector('textarea');
+    form.onsubmit = (e) => {
+      e.preventDefault();
+      if(answered[el.dataset.item]) return;
+      const val = ta.value.trim();
+      if(!val){ ta.focus(); return; }
+      ta.disabled = true; form.querySelector('button').disabled = true;
+      const id = el.dataset.item;
+      const [si] = id.split('-').map(Number);
+      const acc = it.answer || [];
+      const ok = acc.some(a => rvNorm(a) === rvNorm(val)) ? true : null;   // не збіглося — вирішує викладач
+      answered[id] = true;
+      record[id] = { n: +el.querySelector('.rv-n').textContent, section: review.sections[si].title || '',
+                     type: 'translate', q: it.q, given: val, expected: acc[0] || '', accept: acc.slice(), ok };
+      el.classList.add(ok ? 'correct' : 'sent');
+      const ex = el.querySelector('.rv-explain');
+      ex.innerHTML = ok ? '<b class="rv-good">Правильно! ✓</b>'
+        : `<b class="rv-good">Записано ✓</b> Викладач перевірить твій переклад.${acc.length ? ` Варіант викладача: <b>${esc(acc[0])}</b>` : ''}`;
       ex.hidden = false;
       updateScore();
     };

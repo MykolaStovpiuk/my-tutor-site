@@ -52,9 +52,9 @@
 <script src="assets/b2-lesson-reviews.js?v=20261206c"></script>
 <script src="assets/a2-unit-reviews.js?v=20261213a"></script>
 <script src="assets/b1-unit-reviews.js?v=20261216c"></script>
-<script src="assets/review-player.js?v=20261219b"></script>
+<script src="assets/review-player.js?v=20261224a"></script>
 <script src="assets/progress.js?v=20261213a"></script>
-<script src="assets/task-results.js?v=20261219b"></script>
+<script src="assets/task-results.js?v=20261224a"></script>
 <script src="assets/topic-library.js?v=20261216a"></script>
 <script src="assets/grammar-tasks.js?v=20261218b"></script>
 <script>
@@ -380,7 +380,7 @@ function libEditHtml(t){
       <div class="field"><label>Опис (необов'язково)</label><input name="desc" value="${esc(t ? t.description : '')}"></div>
       <div class="field"><label>Пояснення і вправи</label>
         <textarea name="text" rows="14" spellcheck="false" style="font-family:'Space Mono',monospace;font-size:0.85rem;" placeholder="!! Заголовок пояснення&#10;! Текст пояснення&#10;&#10;# Назва вправи&#10;She ___ (go) to school. = goes">${esc(t ? t.text : '')}</textarea>
-        <div class="hint">Той самий формат, що й у завданнях: <b>!!</b> слайд, <b>!</b> текст, <b>!-</b> приклад, <b>!?</b> картка, <b>!|</b> схема; <b>#</b> вправа, <b>= відповідь</b>, <b>{варіант* | варіант}</b>, <b>?</b> відкрите питання.</div></div>
+        <div class="hint">Той самий формат, що й у завданнях: <b>!!</b> слайд, <b>!</b> текст, <b>!-</b> приклад, <b>!?</b> картка, <b>!|</b> схема; <b>#</b> вправа, <b>= відповідь</b>, <b>{варіант* | варіант}</b>, <b>?</b> відкрите питання, <b>~ фраза = переклад</b>, <b>@</b> голосова відповідь.</div></div>
       <div class="field"><label>Посилання на матеріал (необов'язково)</label><input name="url" type="url" value="${esc(t ? t.url : '')}" placeholder="https://…"></div>
       <div class="row">
         <button class="btn" type="submit">Зберегти шаблон</button>
@@ -824,7 +824,7 @@ function tabTasks(c){
       <div class="field"><label for="tContent">Вправи на сайті — відповіді учня збережуться і ви їх побачите</label>
         <textarea id="tContent" rows="8" spellcheck="false" style="font-family:'Space Mono',monospace;font-size:0.85rem;" placeholder="# Choose the correct option\nI ___ coffee every morning. {drink* | drinks | drinking}"></textarea>
         <details style="margin-top:6px;"><summary class="small" style="cursor:pointer;">Як записувати вправи</summary>
-          <div class="hint">Один рядок — одне питання. <b>#</b> — назва вправи, <b>&gt;</b> — підказка до вправи, <b>= відповідь</b> (кілька правильних через <b>|</b>), <b>{варіант* | варіант}</b> — вибір, * позначає правильний, <b>?</b> на початку — відкрите питання (перевіряєте ви), <b>//</b> — пояснення після відповіді. Приклад:</div>
+          <div class="hint">Один рядок — одне питання. <b>#</b> — назва вправи, <b>&gt;</b> — підказка до вправи, <b>= відповідь</b> (кілька правильних через <b>|</b>), <b>{варіант* | варіант}</b> — вибір, * позначає правильний, <b>?</b> на початку — відкрите питання (перевіряєте ви), <b>~ фраза = переклад</b> — переклад (збіг з вашим варіантом зараховується сам, інше перевіряєте ви), <b>@</b> — голосова відповідь, <b>//</b> — пояснення після відповіді. Приклад:</div>
           <div class="fmt-help">${esc(TASK_FORMAT_HELP)}</div>
           <div class="hint" style="margin-top:8px;"><b>Пояснення перед вправами</b> (необов'язково, пишіть на початку): <b>!!</b> — заголовок правила, <b>!</b> — текст пояснення (<b>**жирний**</b>, <i>*курсив*</i>), <b>!-</b> — приклад, <b>!?</b> лицева = зворотна — картка «натисни й дізнайся», <b>!|</b> — рядок схеми-таблиці (перший — заголовки; клітинка «слово = приклад»). Кожен <b>!!</b> — окремий слайд: учень гортає пояснення, потім переходить до вправ. Приклад:</div>
           <div class="fmt-help">${esc(TASK_RULES_HELP)}</div>

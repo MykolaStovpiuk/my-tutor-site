@@ -12,6 +12,9 @@
      tomorrow / call / I / will / you = I will call you tomorrow
      ? Write 3 sentences about your weekend.       — відкрите питання
      @ Tell me about your last holiday.           — голосова відповідь (запис на сайті або в Telegram-боті)
+     ~ Я вже був у Лондоні. = I have already been to London. | I've already been to London.
+                                                  — переклад: збіг з варіантом зараховується сам,
+                                                    інше перевіряє викладач (варіанти після = необовʼязкові)
      … // пояснення                       — показується після відповіді
    Пояснення перед вправами (необов'язково):
      !! Заголовок правила                 — новий блок пояснення
@@ -48,6 +51,9 @@ tomorrow / call / I / you / will = I will call you tomorrow
 
 # Writing
 ? Write 3 sentences about your last weekend.
+
+# Translate into English
+~ Я вже був у Лондоні. = I have already been to London. | I've already been to London.
 
 # Speaking
 @ Tell me about your plans for the weekend.`;
@@ -113,6 +119,15 @@ function parseTaskText(text){
     const ei = line.indexOf(' //');
     if(ei >= 0){ body = line.slice(0, ei).trim(); explain = line.slice(ei + 3).trim(); }
 
+    if(body.startsWith('~')){
+      const t = body.replace(/^~\s*/, '');
+      const i = t.indexOf(' = ');
+      const q = (i >= 0 ? t.slice(0, i) : t).trim();
+      if(!q){ errors.push(`Рядок ${ln}: після ~ напишіть фразу для перекладу.`); return; }
+      const answer = i >= 0 ? t.slice(i + 3).split('|').map(a => a.trim()).filter(Boolean) : [];
+      ensure().items.push({ type: 'translate', q, answer });
+      return;
+    }
     if(body.startsWith('@')){
       const q = body.replace(/^@\s*/, '');
       if(!q){ errors.push(`Рядок ${ln}: після @ напишіть питання для голосової відповіді.`); return; }
@@ -195,6 +210,9 @@ function answerLineHtml(r){
   if(r.type === 'open'){
     return `<div class="ans-q">${rvMark(r.q)}</div><div class="ans-open">${given}</div>`;
   }
+  if(r.type === 'translate'){
+    return `<div class="ans-q">🔤 <b>${rvMark(r.q)}</b></div><div class="ans-open">${given}</div>`;
+  }
   if(r.type === 'voice'){
     return `<div class="ans-q">🎙 ${rvMark(r.q)}</div><div class="ans-open">${r.given && r.given !== 'preview'
       ? `<audio controls preload="none" data-voice="${esc(r.given)}"></audio>` : '<i class="muted">без запису</i>'}</div>`;
@@ -217,7 +235,7 @@ function attemptDetailHtml(a, opts = {}){
     const mark = r.ok === true ? '✓' : r.ok === false ? '✗' : '?';
     const cls = r.ok === true ? 'ok' : r.ok === false ? 'bad' : 'open';
     const expected = r.ok !== true && r.expected
-      ? `<div class="ans-exp">${r.type === 'open' ? 'Приклад' : 'Правильно'}: <b>${esc(r.expected)}</b></div>` : '';
+      ? `<div class="ans-exp">${r.type === 'open' ? 'Приклад' : r.type === 'translate' ? 'Варіант викладача' : 'Правильно'}: <b>${esc(r.expected)}</b></div>` : '';
     const btns = editable ? `
       <div class="ans-btns">
         ${r.ok !== true ? `<button class="mini-btn ok" data-mark="${i}:1" title="Зарахувати">✓</button>` : ''}

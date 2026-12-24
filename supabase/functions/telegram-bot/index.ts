@@ -150,7 +150,7 @@ async function teacherDay(ds: string) {
 }
 
 /* ---------------- Кнопки ---------------- */
-const BTN = { sched: '📅 Мій розклад', move: '🔁 Перенести урок', cab: '📚 Кабінет', speak: '🎙 Speaking', today: '📅 Сьогодні', tomorrow: '📅 Завтра', reqs: '📨 Запити' };
+const BTN = { sched: '📅 Мій розклад', move: '🔁 Перенести урок', cab: '📚 Кабінет', speak: '✍️ Завдання в чаті', today: '📅 Сьогодні', tomorrow: '📅 Завтра', reqs: '📨 Запити' };
 const studentKb = { keyboard: [[{ text: BTN.sched }, { text: BTN.move }], [{ text: BTN.speak }, { text: BTN.cab }]], resize_keyboard: true, is_persistent: true };
 const teacherKb = { keyboard: [[{ text: BTN.today }, { text: BTN.tomorrow }], [{ text: BTN.reqs }]], resize_keyboard: true, is_persistent: true };
 const scheduleBtn = { text: 'Перенести урок у кабінеті', url: SITE + 'cabinet.html#schedule' };
@@ -186,26 +186,36 @@ async function teacherChats(): Promise<number[]> {
 
 /* ---------------- Повідомлення від Telegram ---------------- */
 /* ---------------- Голосові відповіді ---------------- */
+// Питання, на які можна відповісти в чаті: голосом (@), перекладом (~) або текстом (?)
+const CHAT_TYPES = ['voice', 'translate', 'open'];
 function voiceItems(task: Any) {
   const out: Any[] = [];
   let n = 0;
   for (const sec of (task?.content?.sections || [])) for (const it of (sec.items || [])) {
     n++;
-    if (it.type === 'voice') out.push({ n, section: sec.title || '', q: it.q });
+    if (CHAT_TYPES.includes(it.type)) out.push({ n, section: sec.title || '', q: it.q, type: it.type, answer: it.answer || [], sample: it.sample || '' });
   }
   return { items: out, total: n };
 }
+const norm = (x: string) => String(x || '').toLowerCase().replace(/[’‘`]/g, "'").replace(/[.,!?;:]/g, '').trim().replace(/\s+/g, ' ');
 const stripMd = (s: string) => String(s || '').replace(/\*\*(.+?)\*\*/g, '$1').replace(/\*(.+?)\*/g, '$1');
 async function askVoice(chatId: number, task: Any, step: number) {
   const { items } = voiceItems(task);
   const it = items[step];
-  await send(chatId, `🎙 <b>${esc(task.title)}</b> · питання ${step + 1} з ${items.length}\n\n<b>${esc(stripMd(it.q))}</b>\n\nВідповідай <b>голосовим повідомленням</b> (затисни мікрофон).\n/skip — пропустити питання, /cancel — вийти`);
+  const head = `<b>${esc(task.title)}</b> · ${step + 1} з ${items.length}`;
+  const tail = `\n/skip — пропустити, /cancel — вийти`;
+  if (it.type === 'translate')
+    await send(chatId, `🔤 ${head}\n\nПереклади:\n<b>${esc(stripMd(it.q))}</b>\n\nНапиши переклад <b>повідомленням</b>.${tail}`);
+  else if (it.type === 'open')
+    await send(chatId, `✍️ ${head}\n\n<b>${esc(stripMd(it.q))}</b>\n\nНапиши відповідь <b>повідомленням</b>.${tail}`);
+  else
+    await send(chatId, `🎙 ${head}\n\n<b>${esc(stripMd(it.q))}</b>\n\nВідповідай <b>голосовим повідомленням</b> (затисни мікрофон).${tail}`);
 }
 async function startVoice(chatId: number, profileId: string, taskId: number) {
   const { data: task } = await sb.from('cabinet_tasks').select('*').eq('id', taskId).single();
   if (!task || task.student_id !== profileId) { await send(chatId, 'Завдання не знайдено.'); return; }
   const { items } = voiceItems(task);
-  if (!items.length) { await send(chatId, 'У цьому завданні немає голосових питань.'); return; }
+  if (!items.length) { await send(chatId, 'Це завдання виконується на сайті 🙂', cabinetBtn); return; }
   await sb.from('bot_sessions').upsert({ chat_id: chatId, profile_id: profileId, task_id: taskId, step: 0, answers: [], updated_at: new Date().toISOString() });
   await askVoice(chatId, task, 0);
 }
@@ -213,18 +223,20 @@ async function finishVoice(chatId: number, sess: Any, task: Any) {
   const { items, total } = voiceItems(task);
   const answers = sess.answers || [];
   await sb.from('bot_sessions').delete().eq('chat_id', chatId);
-  if (!answers.length) { await send(chatId, 'Гаразд, завершили без відповідей. Повернутися можна кнопкою «🎙 Speaking».', null, studentKb); return; }
+  if (!answers.length) { await send(chatId, `Гаразд, завершили без відповідей. Повернутися можна кнопкою «${BTN.speak}».`, null, studentKb); return; }
   const completed = total === items.length && answers.length === items.length;
+  const score = answers.filter((r: Any) => r.ok === true).length;
+  const open = answers.filter((r: Any) => r.ok !== true && r.ok !== false).length;
   await sb.from('cabinet_attempts').insert({ student_id: sess.profile_id, task_id: task.id, title: task.title, answers,
-    score: 0, total: 0, open_count: answers.length, completed });
+    score, total: score, open_count: open, completed });
   if (completed && !task.done) await sb.from('cabinet_tasks').update({ done: true, done_at: new Date().toISOString() }).eq('id', task.id);
   if (!completed) {   // повне завдання сповіщає викладача саме (тригер), неповне — повідомляємо тут
     const p = await profile(sess.profile_id);
     for (const chat of await teacherChats())
-      await send(chat, `🎙 <b>${esc(p?.full_name || 'Учень')}</b> надіслав(ла) голосові відповіді (${answers.length}) до «${esc(task.title)}»`,
-        { text: 'Послухати', url: SITE + 'teacher.html#' + sess.profile_id });
+      await send(chat, `✍️ <b>${esc(p?.full_name || 'Учень')}</b> надіслав(ла) відповіді (${answers.length}) до «${esc(task.title)}»`,
+        { text: 'Переглянути', url: SITE + 'teacher.html#' + sess.profile_id });
   }
-  await send(chatId, `Дякую! 🎉 ${answers.length} ${plural(answers.length, 'голосову відповідь', 'голосові відповіді', 'голосових відповідей')} надіслано викладачу.${total > items.length ? '\nІнші вправи цього завдання — у кабінеті на сайті.' : ''}`, null, studentKb);
+  await send(chatId, `Дякую! 🎉 ${answers.length} ${plural(answers.length, 'відповідь', 'відповіді', 'відповідей')} надіслано викладачу.${score ? `\nОдразу правильно: ${score} ✅` : ''}${open ? `\nЩе ${open} перевірить викладач — я напишу, коли буде коментар.` : ''}${total > items.length ? '\nІнші вправи цього завдання — у кабінеті на сайті.' : ''}`, null, studentKb);
 }
 async function onVoiceMessage(chatId: number, msg: Any, sess: Any) {
   const { data: task } = await sb.from('cabinet_tasks').select('*').eq('id', sess.task_id).single();
@@ -232,6 +244,7 @@ async function onVoiceMessage(chatId: number, msg: Any, sess: Any) {
   const { items } = voiceItems(task);
   const it = items[sess.step];
   if (!it) { await finishVoice(chatId, sess, task); return; }
+  if (it.type !== 'voice') { await send(chatId, 'Тут потрібна відповідь <b>текстом</b> ✍️ Напиши її повідомленням.\n/skip — пропустити, /cancel — вийти'); return; }
   const media = msg.voice || msg.audio || msg.video_note;
   const f = await tg('getFile', { file_id: media.file_id });
   if (!f.ok) { await send(chatId, 'Не вдалося отримати запис 😕 Спробуй надіслати ще раз.'); return; }
@@ -243,6 +256,25 @@ async function onVoiceMessage(chatId: number, msg: Any, sess: Any) {
   if (error) { console.error(error); await send(chatId, 'Не вдалося зберегти запис 😕 Спробуй ще раз.'); return; }
   const answers = [...(sess.answers || []), { n: it.n, section: it.section, type: 'voice', q: it.q, given: path, expected: '', ok: null }];
   await nextVoice(chatId, { ...sess, answers }, task, `✅ Записано.`);
+}
+async function onTextAnswer(chatId: number, text: string, sess: Any) {
+  const { data: task } = await sb.from('cabinet_tasks').select('*').eq('id', sess.task_id).single();
+  if (!task) { await sb.from('bot_sessions').delete().eq('chat_id', chatId); return; }
+  const { items } = voiceItems(task);
+  const it = items[sess.step];
+  if (!it) { await finishVoice(chatId, sess, task); return; }
+  if (it.type === 'voice') {
+    await send(chatId, 'Це питання — для <b>голосової</b> відповіді 🎙 Затисни мікрофон унизу.\n/skip — пропустити, /cancel — вийти');
+    return;
+  }
+  let ok: boolean | null = null, note = '✅ Записано.';
+  if (it.type === 'translate') {
+    ok = it.answer.some((a: string) => norm(a) === norm(text)) ? true : null;
+    note = ok ? '✅ Правильно!' : `📨 Записано — викладач перевірить.${it.answer[0] ? `\nВаріант викладача: <b>${esc(it.answer[0])}</b>` : ''}`;
+  }
+  const answers = [...(sess.answers || []), { n: it.n, section: it.section, type: it.type, q: it.q, given: text.slice(0, 2000),
+    expected: it.type === 'translate' ? (it.answer[0] || '') : (it.sample || ''), ...(it.type === 'translate' ? { accept: it.answer } : {}), ok }];
+  await nextVoice(chatId, { ...sess, answers }, task, note);
 }
 async function nextVoice(chatId: number, sess: Any, task: Any, note: string) {
   const { items } = voiceItems(task);
@@ -325,7 +357,7 @@ async function onTelegram(update: any) {
   const { data: sess } = await sb.from('bot_sessions').select('*').eq('chat_id', chatId).maybeSingle();
   if (user && (msg.voice || msg.audio || msg.video_note)) {
     if (sess) await onVoiceMessage(chatId, msg, sess);
-    else await send(chatId, 'Щоб відповісти голосом на завдання, натисни «🎙 Speaking» 👇', null, studentKb);
+    else await send(chatId, `Щоб відповісти на завдання, натисни «${BTN.speak}» 👇`, null, studentKb);
     return;
   }
   if (user && sess && (text === '/skip' || text === '/cancel')) {
@@ -334,8 +366,8 @@ async function onTelegram(update: any) {
     await nextVoice(chatId, sess, task, '⏭ Пропущено.');
     return;
   }
-  if (user && sess && !Object.values(BTN).includes(text)) {
-    await send(chatId, 'Чекаю на <b>голосове повідомлення</b> 🎙 (затисни мікрофон унизу).\n/skip — пропустити питання, /cancel — вийти');
+  if (user && sess && text && !text.startsWith('/') && !Object.values(BTN).includes(text)) {
+    await onTextAnswer(chatId, text, sess);
     return;
   }
   if (!user) {
@@ -362,7 +394,7 @@ async function onTelegram(update: any) {
   if (text === BTN.cab) { await send(chatId, 'Твій кабінет 👇', cabinetBtn); return; }
   if (text === BTN.speak || text === '/speaking') {
     const t = await openVoiceTask(user.id);
-    if (!t) { await send(chatId, 'Зараз немає завдань з голосовими відповідями 🙂 Коли викладач їх дасть — я напишу.', null, studentKb); return; }
+    if (!t) { await send(chatId, 'Зараз немає завдань, на які можна відповісти в чаті 🙂 Коли викладач їх дасть — я напишу.', null, studentKb); return; }
     await startVoice(chatId, user.id, t.id);
     return;
   }
@@ -443,7 +475,7 @@ async function onEvent(ev: any) {
       await tg('setMyCommands', { commands: [
         { command: 'schedule', description: 'Мій розклад' },
         { command: 'move', description: 'Перенести урок' },
-        { command: 'speaking', description: 'Голосове завдання' },
+        { command: 'speaking', description: 'Відповісти на завдання в чаті' },
         { command: 'stop', description: 'Вимкнути сповіщення' }] });
       return;
     }
@@ -455,8 +487,8 @@ async function onEvent(ev: any) {
         const { data: t } = await sb.from('cabinet_tasks').select('content').eq('id', ev.task_id).single();
         voice = voiceItems(t).items.length > 0;
       }
-      await send(p.telegram_chat_id, `📝 <b>Нове завдання</b> від викладача:\n«${esc(ev.title)}»${voice ? '\n\n🎙 Тут є питання для голосової відповіді — можна відповісти прямо в цьому чаті.' : ''}`, null,
-        { inline_keyboard: [[cabinetBtn], ...(voice ? [[{ text: '🎙 Відповісти голосом тут', callback_data: `vt:${ev.task_id}` }]] : [])] });
+      await send(p.telegram_chat_id, `📝 <b>Нове завдання</b> від викладача:\n«${esc(ev.title)}»${voice ? '\n\n✍️ На нього можна відповісти прямо в цьому чаті.' : ''}`, null,
+        { inline_keyboard: [[cabinetBtn], ...(voice ? [[{ text: '✍️ Відповісти тут', callback_data: `vt:${ev.task_id}` }]] : [])] });
       return;
     }
     case 'comment': {
