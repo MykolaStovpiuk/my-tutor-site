@@ -12,6 +12,8 @@
      tomorrow / call / I / will / you = I will call you tomorrow
      ? Write 3 sentences about your weekend.       — відкрите питання
      @ Tell me about your last holiday.           — голосова відповідь (запис на сайті або в Telegram-боті)
+     @ Скажи англійською: Я вже був у Лондоні. = I've already been to London.
+                                                  — після « = » варіант викладача: учень бачить його після запису
      ~ Я вже був у Лондоні. = I have already been to London. | I've already been to London.
                                                   — переклад: збіг з варіантом зараховується сам,
                                                     інше перевіряє викладач (варіанти після = необовʼязкові)
@@ -129,9 +131,11 @@ function parseTaskText(text){
       return;
     }
     if(body.startsWith('@')){
-      const q = body.replace(/^@\s*/, '');
+      const t = body.replace(/^@\s*/, '');
+      const i = t.indexOf(' = ');
+      const q = (i >= 0 ? t.slice(0, i) : t).trim();
       if(!q){ errors.push(`Рядок ${ln}: після @ напишіть питання для голосової відповіді.`); return; }
-      ensure().items.push({ type: 'voice', q });
+      ensure().items.push({ type: 'voice', q, sample: i >= 0 ? t.slice(i + 3).trim() : '' });
       return;
     }
     if(body.startsWith('?')){
@@ -235,7 +239,7 @@ function attemptDetailHtml(a, opts = {}){
     const mark = r.ok === true ? '✓' : r.ok === false ? '✗' : '?';
     const cls = r.ok === true ? 'ok' : r.ok === false ? 'bad' : 'open';
     const expected = r.ok !== true && r.expected
-      ? `<div class="ans-exp">${r.type === 'open' ? 'Приклад' : r.type === 'translate' ? 'Варіант викладача' : 'Правильно'}: <b>${esc(r.expected)}</b></div>` : '';
+      ? `<div class="ans-exp">${r.type === 'open' ? 'Приклад' : (r.type === 'translate' || r.type === 'voice') ? 'Варіант викладача' : 'Правильно'}: <b>${esc(r.expected)}</b></div>` : '';
     const btns = editable ? `
       <div class="ans-btns">
         ${r.ok !== true ? `<button class="mini-btn ok" data-mark="${i}:1" title="Зарахувати">✓</button>` : ''}

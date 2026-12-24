@@ -254,8 +254,8 @@ async function onVoiceMessage(chatId: number, msg: Any, sess: Any) {
   const path = `${sess.profile_id}/tg-${task.id}-${Date.now()}-${sess.step + 1}.${ext}`;
   const { error } = await sb.storage.from('voice-answers').upload(path, new Uint8Array(bin), { contentType: type });
   if (error) { console.error(error); await send(chatId, 'Не вдалося зберегти запис 😕 Спробуй ще раз.'); return; }
-  const answers = [...(sess.answers || []), { n: it.n, section: it.section, type: 'voice', q: it.q, given: path, expected: '', ok: null }];
-  await nextVoice(chatId, { ...sess, answers }, task, `✅ Записано.`);
+  const answers = [...(sess.answers || []), { n: it.n, section: it.section, type: 'voice', q: it.q, given: path, expected: it.sample || '', ok: null }];
+  await nextVoice(chatId, { ...sess, answers }, task, `✅ Записано.${it.sample ? `\nВаріант викладача: <b>${esc(it.sample)}</b>` : ''}`);
 }
 async function onTextAnswer(chatId: number, text: string, sess: Any) {
   const { data: task } = await sb.from('cabinet_tasks').select('*').eq('id', sess.task_id).single();

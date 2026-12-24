@@ -464,7 +464,7 @@ function openLessonReview(review, opts = {}){
                      type: 'voice', q: it.q, given: path, expected: it.sample || '', ok: null };
       sendBtn.hidden = true;
       el.classList.add('sent');
-      ex.innerHTML = '<b class="rv-good">Надіслано ✓</b> Викладач послухає твою відповідь.' + (opts.uploadVoice ? '' : ' <span class="muted">(попередній перегляд — запис нікуди не зберігається)</span>');
+      ex.innerHTML = '<b class="rv-good">Надіслано ✓</b> Викладач послухає твою відповідь.' + (it.sample ? ` Варіант викладача: <b>${esc(it.sample)}</b>` : '') + (opts.uploadVoice ? '' : ' <span class="muted">(попередній перегляд — запис нікуди не зберігається)</span>');
       ex.hidden = false;
       updateScore();
     };
