@@ -50,8 +50,9 @@ function courseProgress(lessons, level){
 /* Рівні для показу: рівень учня першим, далі рівні, з яких є пройдені уроки */
 function progressLevels(lessons, studentLevel){
   const lv = [];
-  const own = prLevelOf(studentLevel);
-  if(own) lv.push(own);
+  // у полі «Рівень» може бути кілька рівнів: «A1, A2» — усі показуються як активні
+  for(const m of String(studentLevel || '').toUpperCase().matchAll(/(?:^|[^A-Z0-9])([ABC][12]\+?)(?![0-9])/g))
+    if(!lv.includes(m[1])) lv.push(m[1]);
   lessons.filter(l => l.status === 'done').forEach(l => {
     const p = prParseTitle(l.title, studentLevel);
     if(p && !lv.includes(p.level)) lv.push(p.level);
