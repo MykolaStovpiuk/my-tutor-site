@@ -542,4 +542,93 @@ didn't / I / my homework / do = I didn't do my homework
 # Writing
 ? Write 5 sentences about yesterday. Use at least 5 irregular verbs (got up, had, went, saw, came…). = Yesterday I got up at 7. I had coffee and went to work. In the evening I saw my friend. We ate pizza and I came home late.`
   },
+  {
+    id: 'used-to-b1',
+    level: 'B1',
+    title: 'Used to',
+    desc: 'Звички і стани в минулому, яких уже немає: пояснення, потім вправи, переклад і голосові відповіді.',
+    text: `!! Що означає used to
+! **used to + V1** — про **звички** або **стани в минулому**, яких **зараз уже немає**. Українською часто: *раніше…, колись…, бувало…*
+!- *I **used to play** football every weekend.* (раніше грав, тепер — ні)
+!- *She **used to have** long hair.* (а тепер коротке)
+!- *We **used to live** in Kharkiv.* (тепер живемо в іншому місті)
+! Форма **used to** однакова для всіх осіб: *I / he / they used to*.
+
+!! + / − / ?
+! У запереченні й питанні є **did**, тому пишемо **use to** — без **d**!
+!| | будова | приклад
+!| + | used to + V1 = I *used to watch* cartoons every morning. | used to + V1 = He *used to smoke*.
+!| − | didn't use to + V1 = I *didn't use to like* coffee. | never used to + V1 = She *never used to* eat vegetables.
+!| ? | Did … use to + V1? = *Did* you *use to* play the piano? | Where did … use to? = Where *did* you *use to* live?
+!- ***Did** you **use to** go to summer camp?* — *Yes, I **did**.* / *No, I **didn't**.*
+
+!! used to чи Past Simple?
+! **used to** — повторювані дії та довгі стани в минулому. **Past Simple** — одна дія або коли сказано, **скільки разів** / **коли саме**.
+!| | used to | Past Simple
+!| дія | звичка = I *used to go* to the gym three times a week. | один раз = I *went* to the gym yesterday.
+!| скільки | не кажемо = We *used to visit* Grandma in summer. | кажемо = We *visited* Grandma five times last year.
+! Якщо звичка є і зараз — **usually** + Present Simple: *I **usually** get up at 7.* (а не *I use to…*)
+!? I used to go to Paris last year. = ✗ один раз, конкретний час → I **went** to Paris last year.
+!? Did you used to play chess? = ✗ після did — без d → Did you **use to** play chess?
+!? I use to drink tea every morning. = ✗ теперішня звичка → I **usually** drink tea every morning.
+!? My dad used to work in a bank. = ✓ Правильно: колись працював, тепер ні
+
+!! Не плутай: be / get used to
+! **be used to + -ing / іменник** = *бути звиклим до чогось*. **get used to** = *звикати*. Це інший вираз, не про минулі звички!
+!? I used to get up early. = раніше я рано вставав (а тепер ні)
+!? I'm used to getting up early. = я звик рано вставати (мені це не важко)
+!? I'm getting used to my new job. = я звикаю до нової роботи
+
+# Choose the correct option
+> Звичка / стан у минулому → used to. Одна дія, конкретний час або кількість разів → Past Simple.
+When I was a child, I ___ sweets every day. {used to eat* | use to eat | was used to eat} // звичка в дитинстві → used to + V1
+I ___ my old school friend last Saturday. {used to meet | met*} // один раз, last Saturday → Past Simple
+My grandparents ___ in a small village, but now they live in Kyiv. {used to live* | use to live | are used to live} // стан у минулому, тепер інакше
+We ___ to Spain three times. {used to go | went*} // кількість разів → Past Simple
+She ___ glasses, but now she wears contact lenses. {used to wear* | uses to wear | is used to wear} // раніше — так, тепер — ні
+He ___ his leg in 2015. {used to break | broke*} // одна подія, конкретний рік
+
+# Complete with used to + verb
+> Використай used to і дієслово в дужках.
+I ___ (be) afraid of dogs, but now I love them. = used to be
+My brother ___ (have) a motorbike. = used to have
+We ___ (watch) cartoons every Saturday morning. = used to watch
+This café ___ (be) a bookshop. = used to be
+My mum ___ (read) me stories before bed. = used to read
+They ___ (go) camping every summer. = used to go
+
+# Negatives and questions
+> Пам'ятай: didn't use to / Did … use to — без d.
+I liked school. (−) → I ___ school. = didn't use to like | did not use to like | never used to like
+She ate meat. (−) → She ___ meat. = didn't use to eat | did not use to eat | never used to eat
+you / play / any sport? → ___ any sport? = Did you use to play
+where / you / live? → Where ___? = did you use to live
+your dad / work / at night? → ___ at night? = Did your dad use to work
+Did you use to have a pet? — Yes, ___. = I did
+
+# Which sentence is correct?
+{I didn't used to like fish. | I didn't use to like fish.* | I not used to like fish.} // didn't + use to (без d)
+{Did she use to dance?* | Did she used to dance? | Used she to dance?} // Did + use to
+{I use to get up at 6 every day. | I usually get up at 6 every day.* | I'm use to get up at 6.} // зараз → usually
+{We used to go to the sea every summer.* | We used to go to the sea last summer. | We were used to go to the sea.} // звичка, багато разів
+
+# Put the words in the correct order
+used / I / to / long hair / have = I used to have long hair
+didn't / we / use / to / a car / have = We didn't use to have a car
+did / you / use / to / where / work = Where did you use to work
+
+# Translate into English
+> Використай used to.
+~ Раніше я жив у Львові. = I used to live in Lviv.
+~ Колись вона багато читала. = She used to read a lot.
+~ Ми раніше не їли фастфуд. = We didn't use to eat fast food. | We did not use to eat fast food. | We never used to eat fast food.
+~ Ти раніше займався спортом? = Did you use to do sport? | Did you use to do sports? | Did you use to play sport? | Did you use to play sports?
+
+# Speaking — record your answers
+@ What did you use to do when you were a child? Tell me about 3 things. = When I was a child, I used to play outside every day. I used to watch cartoons in the morning, and I used to collect stickers.
+@ How is your life different now from 10 years ago? Use used to and didn't use to. = Ten years ago I used to live with my parents. I didn't use to cook, but now I cook every day.
+
+# Writing
+? Write 4–5 sentences about your town or school in the past: what was there, what people used to do, what has changed. = There used to be a small cinema in the centre. People used to meet there on Fridays. Now it's a supermarket.`
+  },
 ];
