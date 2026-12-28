@@ -631,4 +631,165 @@ did / you / use / to / where / work = Where did you use to work
 # Writing
 ? Write 4–5 sentences about your town or school in the past: what was there, what people used to do, what has changed. = There used to be a small cinema in the centre. People used to meet there on Fridays. Now it's a supermarket.`
   },
+  {
+    id: 'past-perfect-b1',
+    level: 'B1',
+    title: 'Past Perfect',
+    desc: 'Минуле в минулому: had + V3. Пояснення, потім вправи, переклад і голосова відповідь.',
+    text: `!! Що таке Past Perfect
+! **Past Perfect** — «минуле в минулому». Ми вже розповідаємо про минуле і хочемо показати, що одна дія сталася **ще раніше**, до іншої дії або до певного моменту.
+! Формула: **had + V3** (третя форма: *finished, gone, seen, written*).
+!- *When I arrived at the station, the train **had** already **left**.* (спочатку поїзд поїхав, потім я прийшов)
+!- *She was tired because she **had worked** all night.*
+!- *By 10 o'clock we **had finished** the test.* (до 10-ї вже закінчили)
+
+!! + / − / ?
+! **had** однакове для всіх: I, you, he, she, we, they. Скорочено: **'d** (I'd, she'd).
+!| | будова | приклад
+!| + | had + V3 = I *had seen* this film before. | 'd + V3 = They*'d left* by 8 o'clock.
+!| − | hadn't + V3 = She *hadn't finished* her work. | never … before = I *had never been* abroad before.
+!| ? | Had … + V3? = *Had* you *met* him before? | Why had …? = Why *had* she *cried*?
+!- ***Had** they **eaten**?* — *Yes, they **had**.* / *No, they **hadn't**.*
+
+!! Слова-підказки
+! Часто з Past Perfect: **already, just, never … before, by the time, by (+ час), when, after, before, because**. Натисни на картку.
+!? already = *When we got there, the show **had already started**.*
+!? just = *She **had just left** when I called.*
+!? never … before = *I **had never seen** snow before that winter.*
+!? by the time = *By the time the police came, the thief **had run** away.*
+!? by + час = *By 2020 he **had visited** 30 countries.*
+!? because = *I was hungry because I **hadn't eaten** all day.*
+
+!! Обережно: 'd
+! **'d** може бути **had** або **would**. Дивись, що після нього: **V3** → had, **V1** → would.
+!? I'd finished. = had — після 'd стоїть V3 (finished)
+!? I'd like a coffee. = would — після 'd стоїть V1 (like)
+!? She'd never seen it. = had — seen = V3
+!? We'd go if we could. = would — go = V1
+
+# Write the third form (V3)
+go → ___ = gone
+see → ___ = seen
+write → ___ = written
+eat → ___ = eaten
+leave → ___ = left
+forget → ___ = forgotten
+buy → ___ = bought
+take → ___ = taken
+
+# Complete with the Past Perfect
+> had + V3. Можна скорочено: 'd.
+When I got home, my sister ___ (cook) dinner. = had cooked | 'd cooked
+I couldn't pay because I ___ (lose) my wallet. = had lost | 'd lost
+By the time we arrived, the concert ___ (start). = had started
+He was nervous because he ___ (never / fly) before. = had never flown | 'd never flown
+She ___ (just / finish) the report when the boss called. = had just finished | 'd just finished
+They ___ (already / sell) all the tickets. = had already sold | 'd already sold
+
+# Negatives and questions
+I had seen the film. (−) → I ___ the film. = hadn't seen | had not seen
+They had booked a table. (−) → They ___ a table. = hadn't booked | had not booked
+you / meet / Tom / before? → ___ Tom before? = Had you met
+she / finish / her work? → ___ her work? = Had she finished
+Had you been to Italy before? — No, ___. = I hadn't | I had not
+
+# Choose the correct option
+When I woke up, it ___ snowing. {had stopped* | has stopped | had stop} // had + V3
+I didn't recognise him because he ___ a lot. {had changed* | has changed | changed already} // спочатку змінився, потім я не впізнав
+By the end of the day, we ___ 20 km. {walked | had walked* | have walked} // by + момент у минулому
+I'd like a glass of water, please. Here 'd means ___. {would* | had} // після 'd стоїть like (V1) → would
+{She had never been to London before.* | She had never went to London before. | She has never been to London before 2015.} // had + V3 (been)
+
+# Put the words in the correct order
+had / the film / started / already = The film had already started
+never / I / had / sushi / tried / before = I had never tried sushi before
+had / you / your homework / finished = Had you finished your homework
+
+# Translate into English
+> Використай Past Perfect.
+~ Коли я прийшов, вони вже пішли. = When I came, they had already left. | When I arrived, they had already left. | When I came they had already gone. | When I arrived, they had already gone.
+~ Я ніколи раніше не бачив моря. = I had never seen the sea before.
+~ Вона була втомлена, бо не спала всю ніч. = She was tired because she hadn't slept all night. | She was tired because she had not slept all night.
+
+# Speaking — record your answer
+@ Tell me about a day when everything went wrong. What had happened before? Use the Past Perfect at least twice. = Last Monday I was late for work because I had forgotten to set my alarm. When I got to the office, the meeting had already started.
+
+# Writing
+? Finish the sentences: 1) When I got home yesterday, … 2) I was so happy because … 3) By the age of 10, I … = When I got home yesterday, my family had already had dinner. I was so happy because I had passed my exam. By the age of 10, I had learned to swim.`
+  },
+  {
+    id: 'past-perfect-past-simple-b1',
+    level: 'B1',
+    title: 'Past Perfect чи Past Simple?',
+    desc: 'Яка дія сталася раніше? Порівняння двох часів, потім вправи, переклад і голосова відповідь.',
+    text: `!! Дві дії в минулому
+! Коли розповідаємо про минуле, **Past Simple** — основна історія. **Past Perfect** — те, що сталося **ще раніше**.
+!| | час | форма
+!| ⏪ раніше | Past Perfect = The train *had left* … | had + V3 = I *had forgotten* my keys …
+!| ⏩ пізніше | Past Simple = … when I *got* to the station. | V2 / -ed = … so I *couldn't* get in.
+! **Порівняй** — зміна часу змінює зміст! Натисни на картку.
+!? When I arrived, the film started. = Я прийшов → і тоді фільм почався (я встиг!)
+!? When I arrived, the film had started. = Фільм почався ще до мого приходу (я запізнився)
+
+!! Коли Past Perfect НЕ потрібен
+! Якщо дії йдуть **по черзі, у тому порядку, як сталися** — тільки Past Simple.
+!- *I **got up**, **had** a shower and **left** the house.* (1 → 2 → 3)
+! З **after / before** порядок і так зрозумілий, тому часто можна обидва варіанти:
+!- *After I **finished** / **had finished** work, I went home.*
+! Але з **when** вибір часу змінює зміст. А після **by the time** у головному реченні майже завжди Past Perfect: *By the time she arrived, we **had eaten**.*
+!| | Past Simple | Past Perfect
+!| when | дія одразу після = When he called, I *left*. (подзвонив → я пішов) | дія раніше = When he called, I *had left*. (я вже пішов)
+
+!! Знайди помилку
+!? I had got up at 7, had breakfast and went to work. = ✗ дії по черзі → I **got** up at 7, **had** breakfast and went to work.
+!? When we arrived, the party already finished. = ✗ вечірка закінчилась раніше → the party **had already finished**.
+!? She was sad because she had lost her phone. = ✓ Правильно: спочатку загубила → потім сумна
+!? By the time I found the keys, the taxi left. = ✗ by the time → the taxi **had left**.
+
+# Past Simple or Past Perfect?
+> Яка дія сталася раніше? Раніша → Past Perfect.
+When I got to the airport, my plane ___. {had already left* | has already left} // літак полетів раніше, ніж я приїхав
+I ___ the door, turned on the light and sat down. {opened* | had opened} // дії по черзі → Past Simple
+She didn't come to the party because she ___ ill. {fell | had fallen*} // спочатку захворіла → потім не прийшла
+When the phone rang, I ___ it immediately. {answered* | had answered} // задзвонив → одразу відповів
+By the time we got home, the kids ___ asleep. {fell | had fallen*} // by the time → Past Perfect
+I ___ him at once because I had seen his photo. {recognised* | had recognised} // пізніша дія → Past Simple
+We ___ the house before the storm started. {had left* | have left} // спочатку пішли, потім буря
+He told me he ___ the film twice. {had seen* | has seen} // розповідь про минуле → had + V3
+
+# Which happened first?
+> Обери дію, яка сталася раніше.
+When we got to the cinema, the film had started. {We got to the cinema. | The film started.*} // had started → раніше
+I had finished my homework when Mum came home. {I finished my homework.* | Mum came home.}
+When I called her, she left. {I called her.* | She left.} // Past Simple + when → спочатку дзвінок, потім вона пішла
+She cried because she had lost her dog. {She cried. | She lost her dog.*}
+
+# Join the sentences
+> Зроби одне речення. Ранішу дію постав у Past Perfect.
+I finished work. Then I went to the gym. → After I ___ work, I went to the gym. = had finished
+The guests left. Then we arrived. → When we arrived, the guests ___. = had left | had already left
+I saved money for a year. Then I bought a car. → I bought a car after I ___ money for a year. = had saved
+She read the book. Then she saw the film. → She saw the film after she ___ the book. = had read
+The match started. Then I turned on the TV. → When I turned on the TV, the match ___. = had started | had already started
+
+# Complete the story
+> Постав дієслова в Past Simple або Past Perfect.
+Last Friday I ___ (arrive) at the office at 9. = arrived
+But the meeting ___ (already / start) at 8:30! = had already started
+I ___ (forget) about the new time. = had forgotten
+My boss ___ (look) at me angrily. = looked
+I ___ (feel) terrible all day. = felt
+
+# Translate into English
+~ Коли ми приїхали на вокзал, поїзд уже поїхав. = When we arrived at the station, the train had already left. | When we got to the station, the train had already left. | When we came to the station, the train had already left.
+~ Я встав, поснідав і пішов на роботу. = I got up, had breakfast and went to work. | I got up, had breakfast and left for work.
+~ Він був щасливий, бо склав іспит. = He was happy because he had passed the exam. | He was happy because he had passed his exam.
+
+# Speaking — record your answers
+@ Tell me about a time you were late for something. What had already happened when you arrived? = Once I was late for my friend's birthday. When I arrived, everyone had already eaten the cake and the party had almost finished.
+@ What had you done before you started learning English with me? = Before I started learning with you, I had studied English at school and I had tried some apps.
+
+# Writing
+? Write a short story (5–6 sentences) that starts: "When I woke up that morning, I realised that…" Use both Past Simple and Past Perfect. = When I woke up that morning, I realised that I had overslept. My alarm hadn't rung. I jumped out of bed and ran to the bus stop, but the bus had already left.`
+  },
 ];
