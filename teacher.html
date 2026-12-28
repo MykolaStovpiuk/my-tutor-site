@@ -1024,6 +1024,7 @@ function taskRow(t){
 function attemptKind(a){
   if(a.task_id) return 'Завдання';
   if(a.review_key === MISTAKES_KEY) return '🔁 Робота над помилками';
+  if(a.review_key === 'random') return '🎲 Випадкове питання (бот)';
   if(a.review_key && a.review_key.startsWith('unit:')) return 'Повторення юніту';
   return 'Повторення уроку';
 }

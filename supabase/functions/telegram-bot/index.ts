@@ -150,8 +150,9 @@ async function teacherDay(ds: string) {
 }
 
 /* ---------------- Кнопки ---------------- */
-const BTN = { sched: '📅 Мій розклад', move: '🔁 Перенести урок', cab: '📚 Кабінет', speak: '✍️ Завдання в чаті', today: '📅 Сьогодні', tomorrow: '📅 Завтра', reqs: '📨 Запити' };
-const studentKb = { keyboard: [[{ text: BTN.sched }, { text: BTN.move }], [{ text: BTN.speak }, { text: BTN.cab }]], resize_keyboard: true, is_persistent: true };
+const BTN = { sched: '📅 Мій розклад', move: '🔁 Перенести урок', cab: '🏠 Кабінет', speak: '✍️ Завдання в чаті', rand: '🎲 Питання', words: '📚 Слова', today: '📅 Сьогодні', tomorrow: '📅 Завтра', reqs: '📨 Запити' };
+const OLD_BTN_CAB = '📚 Кабінет';   // стара назва кнопки — у когось ще може бути стара клавіатура
+const studentKb = { keyboard: [[{ text: BTN.sched }, { text: BTN.move }], [{ text: BTN.speak }, { text: BTN.rand }], [{ text: BTN.words }, { text: BTN.cab }]], resize_keyboard: true, is_persistent: true };
 const teacherKb = { keyboard: [[{ text: BTN.today }, { text: BTN.tomorrow }], [{ text: BTN.reqs }]], resize_keyboard: true, is_persistent: true };
 const scheduleBtn = { text: 'Перенести урок у кабінеті', url: SITE + 'cabinet.html#schedule' };
 
@@ -216,7 +217,7 @@ async function startVoice(chatId: number, profileId: string, taskId: number) {
   if (!task || task.student_id !== profileId) { await send(chatId, 'Завдання не знайдено.'); return; }
   const { items } = voiceItems(task);
   if (!items.length) { await send(chatId, 'Це завдання виконується на сайті 🙂', cabinetBtn); return; }
-  await sb.from('bot_sessions').upsert({ chat_id: chatId, profile_id: profileId, task_id: taskId, step: 0, answers: [], updated_at: new Date().toISOString() });
+  await sb.from('bot_sessions').upsert({ chat_id: chatId, profile_id: profileId, task_id: taskId, kind: 'task', extra: null, step: 0, answers: [], updated_at: new Date().toISOString() });
   await askVoice(chatId, task, 0);
 }
 async function finishVoice(chatId: number, sess: Any, task: Any) {
@@ -238,6 +239,19 @@ async function finishVoice(chatId: number, sess: Any, task: Any) {
   }
   await send(chatId, `Дякую! 🎉 ${answers.length} ${plural(answers.length, 'відповідь', 'відповіді', 'відповідей')} надіслано викладачу.${score ? `\nОдразу правильно: ${score} ✅` : ''}${open ? `\nЩе ${open} перевірить викладач — я напишу, коли буде коментар.` : ''}${total > items.length ? '\nІнші вправи цього завдання — у кабінеті на сайті.' : ''}`, null, studentKb);
 }
+// Завантажує голосове з Telegram у сховище voice-answers. Повертає шлях або null.
+async function saveVoiceFile(chatId: number, msg: Any, profileId: string, tag: string): Promise<string | null> {
+  const media = msg.voice || msg.audio || msg.video_note;
+  const f = await tg('getFile', { file_id: media.file_id });
+  if (!f.ok) { await send(chatId, 'Не вдалося отримати запис 😕 Спробуй надіслати ще раз.'); return null; }
+  const bin = await fetch(`https://api.telegram.org/file/bot${TOKEN}/${f.result.file_path}`).then((r) => r.arrayBuffer());
+  const ext = msg.video_note ? 'mp4' : (String(f.result.file_path).split('.').pop() || 'ogg');
+  const type = msg.video_note ? 'video/mp4' : (media.mime_type || 'audio/ogg');
+  const path = `${profileId}/tg-${tag}-${Date.now()}.${ext}`;
+  const { error } = await sb.storage.from('voice-answers').upload(path, new Uint8Array(bin), { contentType: type });
+  if (error) { console.error(error); await send(chatId, 'Не вдалося зберегти запис 😕 Спробуй ще раз.'); return null; }
+  return path;
+}
 async function onVoiceMessage(chatId: number, msg: Any, sess: Any) {
   const { data: task } = await sb.from('cabinet_tasks').select('*').eq('id', sess.task_id).single();
   if (!task) { await sb.from('bot_sessions').delete().eq('chat_id', chatId); return; }
@@ -245,15 +259,8 @@ async function onVoiceMessage(chatId: number, msg: Any, sess: Any) {
   const it = items[sess.step];
   if (!it) { await finishVoice(chatId, sess, task); return; }
   if (it.type !== 'voice') { await send(chatId, 'Тут потрібна відповідь <b>текстом</b> ✍️ Напиши її повідомленням.\n/skip — пропустити, /cancel — вийти'); return; }
-  const media = msg.voice || msg.audio || msg.video_note;
-  const f = await tg('getFile', { file_id: media.file_id });
-  if (!f.ok) { await send(chatId, 'Не вдалося отримати запис 😕 Спробуй надіслати ще раз.'); return; }
-  const bin = await fetch(`https://api.telegram.org/file/bot${TOKEN}/${f.result.file_path}`).then((r) => r.arrayBuffer());
-  const ext = msg.video_note ? 'mp4' : (String(f.result.file_path).split('.').pop() || 'ogg');
-  const type = msg.video_note ? 'video/mp4' : (media.mime_type || 'audio/ogg');
-  const path = `${sess.profile_id}/tg-${task.id}-${Date.now()}-${sess.step + 1}.${ext}`;
-  const { error } = await sb.storage.from('voice-answers').upload(path, new Uint8Array(bin), { contentType: type });
-  if (error) { console.error(error); await send(chatId, 'Не вдалося зберегти запис 😕 Спробуй ще раз.'); return; }
+  const path = await saveVoiceFile(chatId, msg, sess.profile_id, `${task.id}-${sess.step + 1}`);
+  if (!path) return;
   const answers = [...(sess.answers || []), { n: it.n, section: it.section, type: 'voice', q: it.q, given: path, expected: it.sample || '', ok: null }];
   await nextVoice(chatId, { ...sess, answers }, task, `✅ Записано.${it.sample ? `\nВаріант викладача: <b>${esc(it.sample)}</b>` : ''}`);
 }
@@ -289,8 +296,315 @@ async function openVoiceTask(profileId: string) {
   return (data || []).find((t: Any) => voiceItems(t).items.length) || null;
 }
 
+/* ---------------- 🎲 Випадкові питання ---------------- */
+// Загальні питання для розмови на різні теми, за рівнями.
+const RANDOM_QUESTIONS: Record<string, string[]> = {
+  A2: [
+    'What do you usually do on Saturday mornings?',
+    'Describe your bedroom. What do you like about it?',
+    'What did you have for breakfast today?',
+    'Tell me about your best friend. How did you meet?',
+    'What is your favourite season? Why?',
+    'What do you do in the evenings after work or school?',
+    'Describe your hometown. What can tourists do there?',
+    'What was the last film you watched? Did you like it?',
+    'What is your favourite food? Can you cook it?',
+    'Tell me about your last holiday. Where did you go?',
+    'What do you like doing when the weather is bad?',
+    'Who is the most interesting person in your family? Why?',
+    'What do you usually buy at the supermarket?',
+    'How do you get to work or school? How long does it take?',
+    'What did you do last weekend?',
+    'What are you going to do next weekend?',
+    'Do you have a pet? Would you like one? Why?',
+    'What is your favourite place in your city? Why?',
+    'What sports do you like watching or playing?',
+    'What did you want to be when you were a child?',
+    'Describe a typical day in your life.',
+    'What music do you like? Who is your favourite singer?',
+    'What do you usually do on your birthday?',
+    'What is the best present you have ever got?',
+    'What clothes do you like wearing at the weekend?',
+    'What apps do you use every day? Why?',
+    'What do you like and don\'t like about your job or studies?',
+    'Describe your favourite café or restaurant.',
+    'What do you do to relax?',
+    'What was your favourite subject at school? Why?',
+    'Which country would you like to visit? Why?',
+    'What is the weather like today? What do you like doing in this weather?',
+    'What can you cook well? How do you make it?',
+    'What was the last thing that made you laugh?',
+    'What do you usually do in the morning before work or school?',
+  ],
+  B1: [
+    'What is something you have always wanted to learn? Why haven\'t you started yet?',
+    'Describe a person who has had a big influence on your life.',
+    'What would you do if you had a whole free month?',
+    'Tell me about a time when something went wrong on a trip.',
+    'Do you prefer living in a city or in the countryside? Why?',
+    'What is the best piece of advice you have ever received?',
+    'How has your life changed in the last five years?',
+    'What do you think makes a good friend?',
+    'Describe a book, film or series that you would recommend. Why?',
+    'What are the advantages and disadvantages of working from home?',
+    'What is a habit you would like to change? How could you do it?',
+    'Tell me about a memorable meal you have had.',
+    'If you could live in any period of history, which would you choose?',
+    'How do you usually make important decisions?',
+    'What is something people often misunderstand about you?',
+    'Describe your perfect weekend from morning to night.',
+    'What do you spend too much money on? What do you save money for?',
+    'How important is social media in your life? Could you live without it?',
+    'Tell me about a time you were really proud of yourself.',
+    'What skills will be most important in the future? Why?',
+    'What would you change about your city if you were the mayor?',
+    'Do you think it is better to have many friends or a few close friends?',
+    'Tell me about a tradition in your family or your country.',
+    'What is the most difficult thing about learning English for you?',
+    'Describe a place where you feel completely relaxed.',
+    'Have you ever tried an extreme or unusual activity? Would you like to?',
+    'What kind of news do you follow? How do you check if it is true?',
+    'What job would you never want to do? Why?',
+    'Tell me about a time when you had to be brave.',
+    'What makes a good teacher, in your opinion?',
+    'How do you deal with stress?',
+    'What will your life be like in ten years, do you think?',
+    'Which invention has changed our lives the most?',
+    'Tell me about a time you got lost or missed something important.',
+    'What is something you used to love but don\'t enjoy any more?',
+  ],
+  B2: [
+    'Is it ever acceptable to tell a lie? Give examples.',
+    'What do you think is the biggest challenge for your generation?',
+    'How has technology changed the way people build relationships?',
+    'Talk about a decision you made that turned out better than you expected.',
+    'Should schools teach practical life skills instead of some traditional subjects?',
+    'What does success mean to you? Has your idea of it changed over time?',
+    'Is it better to be a specialist or to know a little about many things?',
+    'How do you think remote work will change cities in the future?',
+    'Describe a situation where you had to adapt quickly to change.',
+    'Do you think people are becoming more or less tolerant? Why?',
+    'What role should governments play in protecting the environment?',
+    'If you could master any skill overnight, what would it be and how would you use it?',
+    'Is talent or hard work more important for achieving great things?',
+    'What is a common piece of advice that you disagree with? Why?',
+    'How do the media influence what people think is important?',
+    'Talk about a book, film or person that changed your opinion about something.',
+    'Should people be allowed to work as long as they want, or should there be strict limits?',
+    'What are the pros and cons of artificial intelligence in everyday life?',
+    'How would you describe your country to someone who has never been there?',
+    'What do you think makes a team work well together?',
+    'Is it possible to be completely happy? What would it take for you?',
+    'How do you think education will look in twenty years?',
+    'Talk about a time you disagreed with someone. How did you handle it?',
+    'Should famous people be role models? Why or why not?',
+    'What is something you wish you had known when you were younger?',
+    'How important is it to keep traditions alive in a modern world?',
+    'Would you rather have more money or more free time? Justify your choice.',
+    'What are the hidden costs of fast fashion or cheap products?',
+    'Is travelling abroad still important now that we can see everything online?',
+    'Describe a moment when you stepped out of your comfort zone.',
+    'Do you think social media makes people more or less lonely?',
+    'What would an ideal working week look like for you, and why?',
+    'How do you decide whether information you read online is reliable?',
+    'What is the most valuable lesson you have learnt from a failure?',
+    'If you could change one thing about the world, what would it be?',
+  ],
+};
+function randomBank(level: string | null | undefined): string[] {
+  const l = String(level || '').toUpperCase().replace(/\s/g, '');
+  if (l.startsWith('A')) return RANDOM_QUESTIONS.A2;
+  if (l.startsWith('B2') || l.startsWith('C')) return RANDOM_QUESTIONS.B2;
+  return RANDOM_QUESTIONS.B1;
+}
+const pick = <T>(a: T[]) => a[Math.floor(Math.random() * a.length)];
+function shuffle<T>(a: T[]): T[] {
+  const b = a.slice();
+  for (let i = b.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [b[i], b[j]] = [b[j], b[i]]; }
+  return b;
+}
+const randomKb = { inline_keyboard: [[{ text: '🔄 Інше питання', callback_data: 'rnd:new' }, { text: '✖️ Не зараз', callback_data: 'rnd:x' }]] };
+
+async function askRandom(chatId: number, profileId: string, level: string | null | undefined, prevQ?: string) {
+  const bank = randomBank(level);
+  let q = pick(bank);
+  for (let i = 0; i < 5 && q === prevQ; i++) q = pick(bank);
+  await sb.from('bot_sessions').upsert({ chat_id: chatId, profile_id: profileId, task_id: null, kind: 'random', extra: { q },
+    step: 0, answers: [], updated_at: new Date().toISOString() });
+  await send(chatId, `🎲 <b>Випадкове питання</b>\n\n<b>${esc(q)}</b>\n\nВідповідай <b>голосовим повідомленням</b> 🎙 (30–60 секунд).`, null, randomKb);
+}
+
+async function onRandomVoice(chatId: number, msg: Any, sess: Any) {
+  const q = String(sess.extra?.q || '');
+  const path = await saveVoiceFile(chatId, msg, sess.profile_id, 'random');
+  if (!path) return;
+  await sb.from('bot_sessions').delete().eq('chat_id', chatId);
+  // completed = true → тригер сам повідомить викладача
+  const { error } = await sb.from('cabinet_attempts').insert({
+    student_id: sess.profile_id, task_id: null, review_key: 'random', title: '🎲 Випадкове питання',
+    answers: [{ n: 1, section: 'Speaking', type: 'voice', q, given: path, expected: '', ok: null }],
+    score: 0, total: 0, open_count: 1, completed: true,
+  });
+  if (error) console.error(error);
+  await send(chatId, '✅ Записано! Викладач послухає і залишить коментар.', null,
+    { inline_keyboard: [[{ text: '🎲 Ще питання', callback_data: 'rnd:new' }]] });
+}
+
+async function onRandomCallback(cq: Any, chatId: number) {
+  await tg('answerCallbackQuery', { callback_query_id: cq.id });
+  const { data: me } = await sb.from('profiles').select('id, level').eq('telegram_chat_id', chatId).limit(1);
+  const user = me && me[0];
+  if (!user) return;
+  const { data: sess } = await sb.from('bot_sessions').select('*').eq('chat_id', chatId).maybeSingle();
+  if (sess && sess.kind !== 'random') { await send(chatId, 'Спершу заверши завдання в чаті або напиши /cancel 🙂'); return; }
+  if (cq.data === 'rnd:x') {
+    if (sess) await sb.from('bot_sessions').delete().eq('chat_id', chatId);
+    await tg('editMessageReplyMarkup', { chat_id: chatId, message_id: cq.message.message_id, reply_markup: { inline_keyboard: [] } });
+    await send(chatId, 'Добре, іншим разом 🙂', null, studentKb);
+    return;
+  }
+  // rnd:new — прибираємо кнопки зі старого питання і даємо нове
+  await tg('editMessageReplyMarkup', { chat_id: chatId, message_id: cq.message.message_id, reply_markup: { inline_keyboard: [] } });
+  await askRandom(chatId, user.id, user.level, sess?.extra?.q);
+}
+
+/* ---------------- 📚 Повторення слів (ті самі інтервали, що й на сайті) ---------------- */
+const WORD_INTERVALS = [1, 2, 4, 7, 14, 30];
+const WORD_MAX_BOX = WORD_INTERVALS.length - 1;
+const short = (s: string, n = 40) => (s.length > n ? s.slice(0, n - 1) + '…' : s);
+
+async function wordOptions(profileId: string, w: Any): Promise<{ id: number; ua: string }[]> {
+  const seen = new Set([norm(w.ua)]);
+  const out: { id: number; ua: string }[] = [];
+  const take = (rows: Any[] | null) => {
+    for (const r of shuffle(rows || [])) {
+      if (out.length >= 3) break;
+      const k = norm(r.ua);
+      if (!k || seen.has(k)) continue;
+      seen.add(k);
+      out.push({ id: r.id, ua: r.ua });
+    }
+  };
+  const { data: mine } = await sb.from('cabinet_words').select('id, ua').eq('student_id', profileId).neq('id', w.id).limit(300);
+  take(mine);
+  if (out.length < 3) {   // мало своїх слів — добираємо варіанти зі слів інших учнів
+    const { data: other } = await sb.from('cabinet_words').select('id, ua').neq('student_id', profileId).order('id', { ascending: false }).limit(150);
+    take(other);
+  }
+  return shuffle([{ id: w.id, ua: w.ua }, ...out]);
+}
+
+async function nextWord(chatId: number, profileId: string) {
+  const today = kyivToday();
+  const { data: due, count } = await sb.from('cabinet_words').select('id, en, ua, example', { count: 'exact' })
+    .eq('student_id', profileId).lte('due', today).order('due').limit(30);
+  if (!due || !due.length) {
+    const { data: nx } = await sb.from('cabinet_words').select('due').eq('student_id', profileId).gt('due', today).order('due').limit(1);
+    const next = nx && nx[0] ? `\nНаступні слова — <b>${fmtDay(nx[0].due)}</b>.` : '';
+    await send(chatId, `🎉 На сьогодні всі слова повторено!${next}\n\nДодати свої слова: напиши <code>word = переклад</code>`, null, studentKb);
+    return;
+  }
+  const w = pick(due);
+  const opts = await wordOptions(profileId, w);
+  const rows: Any[] = [];
+  for (let i = 0; i < opts.length; i += 2)
+    rows.push(opts.slice(i, i + 2).map((o) => ({ text: short(o.ua), callback_data: `wd:${w.id}:${o.id}` })));
+  rows.push([{ text: '⏹ Досить на сьогодні', callback_data: 'wd:stop' }]);
+  await send(chatId, `📚 <b>${esc(w.en)}</b>\n\nОбери переклад 👇  <i>(на сьогодні: ${count ?? due.length})</i>`, null, { inline_keyboard: rows });
+}
+
+async function onWordCallback(cq: Any, chatId: number) {
+  const { data: me } = await sb.from('profiles').select('id').eq('telegram_chat_id', chatId).limit(1);
+  const user = me && me[0];
+  if (!user) { await tg('answerCallbackQuery', { callback_query_id: cq.id }); return; }
+  const data = String(cq.data);
+  if (data === 'wd:go') { await tg('answerCallbackQuery', { callback_query_id: cq.id }); await nextWord(chatId, user.id); return; }
+  if (data === 'wd:stop') {
+    await tg('answerCallbackQuery', { callback_query_id: cq.id });
+    await tg('editMessageReplyMarkup', { chat_id: chatId, message_id: cq.message.message_id, reply_markup: { inline_keyboard: [] } });
+    const { count } = await sb.from('cabinet_words').select('id', { count: 'exact', head: true }).eq('student_id', user.id).lte('due', kyivToday());
+    await send(chatId, `Добре, продовжимо пізніше 👋${count ? `\nЗалишилось на сьогодні: ${count}` : ''}`, null, studentKb);
+    return;
+  }
+  const m = data.match(/^wd:(\d+):(\d+)$/);
+  if (!m) { await tg('answerCallbackQuery', { callback_query_id: cq.id }); return; }
+  const wordId = Number(m[1]), chosenId = Number(m[2]);
+  const { data: w } = await sb.from('cabinet_words').select('*').eq('id', wordId).eq('student_id', user.id).maybeSingle();
+  const today = kyivToday();
+  if (!w) { await tg('answerCallbackQuery', { callback_query_id: cq.id, text: 'Слово не знайдено' }); return; }
+  if (w.due > today) { await tg('answerCallbackQuery', { callback_query_id: cq.id, text: 'Це слово вже повторено ✓' }); return; }
+  let chosenUa = w.ua;
+  if (chosenId !== wordId) {
+    const { data: c } = await sb.from('cabinet_words').select('ua').eq('id', chosenId).maybeSingle();
+    chosenUa = c?.ua ?? '';
+  }
+  const correct = chosenId === wordId || norm(chosenUa) === norm(w.ua);
+  const box = correct ? Math.min((w.box || 0) + 1, WORD_MAX_BOX) : 0;
+  const due = correct ? addDays(today, WORD_INTERVALS[box]) : addDays(today, 1);
+  await sb.from('cabinet_words').update({ box, due }).eq('id', w.id);
+  await tg('answerCallbackQuery', { callback_query_id: cq.id, text: correct ? '✅ Правильно!' : '❌ Не зовсім' });
+  const ex = w.example ? `\n<i>${esc(w.example)}</i>` : '';
+  await tg('editMessageText', { chat_id: chatId, message_id: cq.message.message_id, parse_mode: 'HTML',
+    text: correct
+      ? `✅ <b>${esc(w.en)}</b> — ${esc(w.ua)}${ex}`
+      : `❌ <b>${esc(w.en)}</b> — <b>${esc(w.ua)}</b>\n<s>${esc(chosenUa)}</s>${ex}\nПовторимо завтра.` });
+  await nextWord(chatId, user.id);
+}
+
+/* ---------------- ➕ Учень додає свої слова ---------------- */
+const ADD_WORDS_HELP = 'Щоб додати слова, напиши їх так (можна кілька рядків одразу):\n\n<code>get over = пережити\nbreathtaking = захопливий</code>\n\nВони з\'являться в кабінеті й у повторенні 📚';
+
+// «word = переклад», «word — переклад», «word - переклад» (дефіс — лише з пробілами, щоб не ламати well-known)
+function parseWordLines(text: string): { en: string; ua: string }[] {
+  const out: { en: string; ua: string }[] = [];
+  for (const raw of text.split('\n')) {
+    const line = raw.trim().replace(/^(?:[-•*]|\d+[.)])\s+/, '');
+    const m = line.match(/^(.+?)\s*=\s*(.+)$/) || line.match(/^(.+?)\s+[—–-]\s+(.+)$/);
+    if (!m) continue;
+    const en = m[1].trim().slice(0, 100);
+    const ua = m[2].trim().slice(0, 150);
+    if (en && ua) out.push({ en, ua });
+  }
+  return out;
+}
+
+async function addWords(chatId: number, profileId: string, pairs: { en: string; ua: string }[]) {
+  const { data: have } = await sb.from('cabinet_words').select('en').eq('student_id', profileId).limit(5000);
+  const known = new Set((have || []).map((r: Any) => norm(r.en)));
+  const today = kyivToday();
+  const fresh: { en: string; ua: string }[] = [], dup: string[] = [];
+  for (const p of pairs) {
+    const k = norm(p.en);
+    if (known.has(k)) { dup.push(p.en); continue; }
+    known.add(k);
+    fresh.push(p);
+  }
+  if (fresh.length) {
+    const { error } = await sb.from('cabinet_words').insert(fresh.map((p) => ({
+      student_id: profileId, en: p.en, ua: p.ua, example: '', added_by: 'student', due: today, added: today })));
+    if (error) { console.error(error); await send(chatId, 'Не вдалося зберегти слова 😕 Спробуй ще раз.'); return; }
+  }
+  let t = fresh.length
+    ? `➕ Додано ${fresh.length} ${plural(fresh.length, 'слово', 'слова', 'слів')}:\n` + fresh.map((p) => `• <b>${esc(p.en)}</b> — ${esc(p.ua)}`).join('\n')
+    : 'Нових слів немає.';
+  if (dup.length) t += `\n\nУже є у твоєму списку: ${dup.map(esc).join(', ')}`;
+  await send(chatId, t, null, fresh.length ? { inline_keyboard: [[{ text: '📚 Повторити зараз', callback_data: 'wd:go' }]] } : studentKb);
+}
+
+/* ---------------- Нагадування і розсилка ---------------- */
+function remindKb(words: boolean) {
+  return { inline_keyboard: [[cabinetBtn], ...(words ? [[{ text: '📚 Повторити слова тут', callback_data: 'wd:go' }]] : [])] };
+}
+const ANNOUNCE_TEXT = '🆕 <b>У боті нові кнопки!</b>\n\n' +
+  '🎲 <b>Питання</b> — випадкове питання на різні теми. Відповідай голосом, а я передам запис викладачу.\n' +
+  '📚 <b>Слова</b> — повторюй свої слова прямо тут: обирай правильний переклад.\n' +
+  '➕ <b>Свої слова</b> — просто напиши <code>word = переклад</code> (можна кілька рядків).\n\n' +
+  'Кнопки — внизу 👇';
+
 async function onCallback(cq: Any) {
   const chatId = cq.message?.chat?.id;
+  if (chatId && String(cq.data || '').startsWith('wd:')) { await onWordCallback(cq, chatId); return; }
+  if (chatId && String(cq.data || '').startsWith('rnd:')) { await onRandomCallback(cq, chatId); return; }
   const vt = String(cq.data || '').match(/^vt:(\d+)$/);
   if (vt && chatId) {
     await tg('answerCallbackQuery', { callback_query_id: cq.id });
@@ -341,7 +655,7 @@ async function onTelegram(update: any) {
     const isTeacher = who?.role === 'teacher';
     await send(chatId, isTeacher
       ? `Готово${firstName(p?.full_name ?? '') ? ', ' + esc(firstName(p?.full_name ?? '')) : ''}! ✅\n\nСюди приходитимуть сповіщення, коли учні виконують завдання, і запити на перенесення уроків — з кнопками «Перенести / Відхилити».\n\nКнопки внизу: розклад на сьогодні й завтра, запити.\n/stop — вимкнути сповіщення.`
-      : `Готово${firstName(p?.full_name ?? '') ? ', ' + esc(firstName(p?.full_name ?? '')) : ''}! ✅\n\nЯ писатиму, коли:\n📝 викладач дасть нове завдання\n💬 залишить коментар до твоєї роботи\n🔁 урок перенесено або скасовано\n📚 будуть слова на повторення (щодня о 18:00)\n\nКнопки внизу: твій розклад і перенесення уроку.\n/stop — вимкнути сповіщення.`,
+      : `Готово${firstName(p?.full_name ?? '') ? ', ' + esc(firstName(p?.full_name ?? '')) : ''}! ✅\n\nЯ писатиму, коли:\n📝 викладач дасть нове завдання\n💬 залишить коментар до твоєї роботи\n🔁 урок перенесено або скасовано\n📚 будуть слова на повторення (щодня о 18:00)\n\nКнопки внизу:\n📅 розклад і перенесення уроку\n✍️ завдання від викладача прямо в чаті\n🎲 випадкове питання — відповідай голосом\n📚 повторення слів\n\nДодати свої слова: напиши <code>word = переклад</code>\n/stop — вимкнути сповіщення.`,
       null, isTeacher ? teacherKb : studentKb);
     return;
   }
@@ -351,23 +665,31 @@ async function onTelegram(update: any) {
     return;
   }
   // кнопки
-  const { data: me } = await sb.from('profiles').select('id, role, full_name').eq('telegram_chat_id', chatId).limit(1);
+  const { data: me } = await sb.from('profiles').select('id, role, full_name, level').eq('telegram_chat_id', chatId).limit(1);
   const user = me && me[0];
   // голосова сесія
   const { data: sess } = await sb.from('bot_sessions').select('*').eq('chat_id', chatId).maybeSingle();
+  const randomSess = sess && sess.kind === 'random' ? sess : null;
+  const taskSess = sess && sess.kind !== 'random' ? sess : null;
   if (user && (msg.voice || msg.audio || msg.video_note)) {
-    if (sess) await onVoiceMessage(chatId, msg, sess);
-    else await send(chatId, `Щоб відповісти на завдання, натисни «${BTN.speak}» 👇`, null, studentKb);
+    if (randomSess) await onRandomVoice(chatId, msg, randomSess);
+    else if (taskSess) await onVoiceMessage(chatId, msg, taskSess);
+    else await send(chatId, `Щоб відповісти на завдання, натисни «${BTN.speak}». Хочеш просто поговорити — натисни «${BTN.rand}» 👇`, null, studentKb);
     return;
   }
-  if (user && sess && (text === '/skip' || text === '/cancel')) {
+  if (user && randomSess && (text === '/skip' || text === '/cancel')) {
+    if (text === '/skip') await askRandom(chatId, user.id, user.level, randomSess.extra?.q);
+    else { await sb.from('bot_sessions').delete().eq('chat_id', chatId); await send(chatId, 'Добре, іншим разом 🙂', null, studentKb); }
+    return;
+  }
+  if (user && taskSess && (text === '/skip' || text === '/cancel')) {
     const { data: task } = await sb.from('cabinet_tasks').select('*').eq('id', sess.task_id).single();
     if (!task || text === '/cancel') { await finishVoice(chatId, sess, task || { id: sess.task_id, title: '' }); return; }
     await nextVoice(chatId, sess, task, '⏭ Пропущено.');
     return;
   }
-  if (user && sess && text && !text.startsWith('/') && !Object.values(BTN).includes(text)) {
-    await onTextAnswer(chatId, text, sess);
+  if (user && taskSess && text && !text.startsWith('/') && !Object.values(BTN).includes(text) && text !== OLD_BTN_CAB) {
+    await onTextAnswer(chatId, text, taskSess);
     return;
   }
   if (!user) {
@@ -391,14 +713,26 @@ async function onTelegram(update: any) {
     await send(chatId, `Щоб перенести урок, відкрий кабінет → вкладка <b>«Розклад»</b> → кнопка <b>«Перенести»</b> біля уроку.\nПеренести можна не пізніше ніж за 1 годину до початку — викладач підтвердить запит, і я тобі напишу.`, scheduleBtn);
     return;
   }
-  if (text === BTN.cab) { await send(chatId, 'Твій кабінет 👇', cabinetBtn); return; }
+  if (text === BTN.cab || text === OLD_BTN_CAB) { await send(chatId, 'Твій кабінет 👇', cabinetBtn); return; }
+  if (text === BTN.words || text === '/words') { await nextWord(chatId, user.id); return; }
+  if (text === '/add') { await send(chatId, ADD_WORDS_HELP, null, studentKb); return; }
+  if (text === BTN.rand || text === '/random') {
+    if (taskSess) { await send(chatId, 'Спершу заверши завдання в чаті або напиши /cancel 🙂'); return; }
+    await askRandom(chatId, user.id, user.level);
+    return;
+  }
   if (text === BTN.speak || text === '/speaking') {
     const t = await openVoiceTask(user.id);
     if (!t) { await send(chatId, 'Зараз немає завдань, на які можна відповісти в чаті 🙂 Коли викладач їх дасть — я напишу.', null, studentKb); return; }
     await startVoice(chatId, user.id, t.id);
     return;
   }
-  await send(chatId, 'Оберіть кнопку внизу 👇', null, studentKb);
+  if (text && !text.startsWith('/')) {
+    const pairs = parseWordLines(text);
+    if (pairs.length) { await addWords(chatId, user.id, pairs); return; }
+    if (randomSess) { await send(chatId, 'На це питання відповідай <b>голосовим повідомленням</b> 🎙\n/skip — інше питання, /cancel — вийти'); return; }
+  }
+  await send(chatId, `Обери кнопку внизу 👇\n\nЩоб додати свої слова, напиши їх так:\n<code>get over = пережити</code>`, null, studentKb);
 }
 
 /* ---------------- Тижневий підсумок ---------------- */
@@ -476,6 +810,9 @@ async function onEvent(ev: any) {
         { command: 'schedule', description: 'Мій розклад' },
         { command: 'move', description: 'Перенести урок' },
         { command: 'speaking', description: 'Відповісти на завдання в чаті' },
+        { command: 'random', description: 'Випадкове питання для speaking' },
+        { command: 'words', description: 'Повторити слова' },
+        { command: 'add', description: 'Як додати свої слова' },
         { command: 'stop', description: 'Вимкнути сповіщення' }] });
       return;
     }
@@ -552,6 +889,12 @@ async function onEvent(ev: any) {
       await send(p.telegram_chat_id, text, null, studentKb);
       return;
     }
+    case 'announce': {   // select tg_notify('{"type":"announce"}') — розсилка про нові кнопки
+      const { data: st } = await sb.from('profiles').select('telegram_chat_id')
+        .eq('role', 'student').eq('active', true).not('telegram_chat_id', 'is', null);
+      for (const s of st || []) await send(s.telegram_chat_id, ANNOUNCE_TEXT, null, studentKb);
+      return;
+    }
     case 'weekly': {   // ручний тест: select tg_notify('{"type":"weekly"}')
       await onEvent({ type: 'daily', force_weekly: true });
       return;
@@ -580,14 +923,14 @@ async function onEvent(ev: any) {
         if (week) {   // неділя — тижневий підсумок замість звичайного нагадування
           const st = await weekStats(s.id, week);
           weekRows.push({ name: s.full_name, ...st });
-          await send(s.telegram_chat_id, weekText(s.full_name, st, week, parts), cabinetBtn);
+          await send(s.telegram_chat_id, weekText(s.full_name, st, week, parts), null, remindKb(!!words));
           continue;
         }
         if (!parts.length) continue;
         const onlyLesson = !words && !tasks;
         await send(s.telegram_chat_id, onlyLesson
           ? `Привіт${firstName(s.full_name) ? ', ' + esc(firstName(s.full_name)) : ''}! 👋\n\n${parts.join('\n')}\n\nЯкщо не зможеш — перенеси урок у кабінеті.`
-          : `Привіт${firstName(s.full_name) ? ', ' + esc(firstName(s.full_name)) : ''}! 👋 Що на тебе чекає:\n\n${parts.join('\n')}\n\n10 хвилин — і готово 💪`, cabinetBtn);
+          : `Привіт${firstName(s.full_name) ? ', ' + esc(firstName(s.full_name)) : ''}! 👋 Що на тебе чекає:\n\n${parts.join('\n')}\n\n10 хвилин — і готово 💪`, null, remindKb(!!words));
       }
       // викладачу — тижневий підсумок (у неділю) і план на завтра
       const tChats = await teacherChats();
