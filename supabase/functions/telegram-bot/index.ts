@@ -185,6 +185,128 @@ async function teacherChats(): Promise<number[]> {
   return (data || []).map((r: { telegram_chat_id: number }) => r.telegram_chat_id);
 }
 
+/* ---------------- 📝 Розшифровка голосових + помилки (Groq) ---------------- */
+const GROQ_KEY = Deno.env.get('GROQ_API_KEY') ?? '';
+const GROQ_STT_MODEL = Deno.env.get('GROQ_STT_MODEL') || 'whisper-large-v3';
+const GROQ_TEXT_MODEL = Deno.env.get('GROQ_TEXT_MODEL') || 'openai/gpt-oss-120b';
+
+async function groqTranscribe(path: string): Promise<string | null> {
+  const { data: blob, error } = await sb.storage.from('voice-answers').download(path);
+  if (error || !blob) { console.error('download', path, error); return null; }
+  const fd = new FormData();
+  fd.append('file', blob, path.split('/').pop() || 'voice.ogg');
+  fd.append('model', GROQ_STT_MODEL);
+  fd.append('language', 'en');
+  fd.append('temperature', '0');
+  fd.append('response_format', 'json');
+  // підказка, щоб модель не «виправляла» помилки учня
+  fd.append('prompt', 'Umm, so... I go there yesterday and, uh, we was very happy. Transcribe exactly as spoken, with mistakes.');
+  const r = await fetch('https://api.groq.com/openai/v1/audio/transcriptions', {
+    method: 'POST', headers: { Authorization: `Bearer ${GROQ_KEY}` }, body: fd });
+  if (!r.ok) { console.error('groq stt', r.status, await r.text()); return null; }
+  const j = await r.json();
+  return String(j.text || '').trim();
+}
+
+type AiFeedback = { mistakes: { wrong: string; right: string; note: string }[]; better: string; comment: string };
+
+async function groqFeedback(level: string, items: { n: number; q: string; transcript: string }[]): Promise<Record<number, AiFeedback>> {
+  const system =
+    `You help an English teacher check students' spoken answers. Student level: ${level || 'unknown'}.\n` +
+    'You get each question and an automatic transcript of the student\'s spoken answer.\n' +
+    'Find real language mistakes: grammar, tenses, word choice, word order, prepositions, articles, collocations.\n' +
+    'Ignore filler words (um, uh), self-corrections, punctuation, capital letters and obvious transcription noise. ' +
+    'Do not change correct but simple language. Max 5 most important mistakes per answer.\n' +
+    '"note" — in Ukrainian, very short (max 8 words). ' +
+    '"better" — the whole answer in English with minimal corrections. ' +
+    '"comment" — one short sentence in Ukrainian for the teacher: does it answer the question, fluency, vocabulary range.\n' +
+    'If the transcript is empty or not English, return no mistakes and say so in comment.\n' +
+    'Return only JSON: {"items":[{"n":1,"mistakes":[{"wrong":"","right":"","note":""}],"better":"","comment":""}]}';
+  const user = items.map((i) => `#${i.n}\nQuestion: ${i.q}\nTranscript: ${i.transcript || '(empty)'}`).join('\n\n');
+  const r = await fetch('https://api.groq.com/openai/v1/chat/completions', {
+    method: 'POST',
+    headers: { Authorization: `Bearer ${GROQ_KEY}`, 'Content-Type': 'application/json' },
+    body: JSON.stringify({ model: GROQ_TEXT_MODEL, temperature: 0.2, max_completion_tokens: 4000,
+      response_format: { type: 'json_object' },
+      messages: [{ role: 'system', content: system }, { role: 'user', content: user }] }),
+  });
+  if (!r.ok) { console.error('groq text', r.status, await r.text()); return {}; }
+  const j = await r.json();
+  const out: Record<number, AiFeedback> = {};
+  try {
+    const parsed = JSON.parse(j.choices?.[0]?.message?.content || '{}');
+    for (const it of parsed.items || []) {
+      out[Number(it.n)] = {
+        mistakes: (it.mistakes || []).filter((m: Any) => m && m.wrong && m.right)
+          .map((m: Any) => ({ wrong: String(m.wrong), right: String(m.right), note: String(m.note || '') })).slice(0, 5),
+        better: String(it.better || ''),
+        comment: String(it.comment || ''),
+      };
+    }
+  } catch (e) { console.error('groq json', e); }
+  return out;
+}
+
+function chunkMessages(parts: string[], limit = 3800): string[] {
+  const out: string[] = [];
+  let cur = '';
+  for (const p of parts) {
+    if (cur && (cur + '\n\n' + p).length > limit) { out.push(cur); cur = ''; }
+    cur = cur ? cur + '\n\n' + p : p;
+  }
+  if (cur) out.push(cur);
+  return out;
+}
+
+async function transcribeAttempt(attemptId: number, notify = true) {
+  if (!GROQ_KEY) return;
+  const { data: a } = await sb.from('cabinet_attempts').select('*').eq('id', attemptId).maybeSingle();
+  if (!a) return;
+  const answers: Any[] = Array.isArray(a.answers) ? a.answers : [];
+  const todo = answers.map((r, i) => ({ r, i }))
+    .filter(({ r }) => r.type === 'voice' && r.given && r.given !== 'preview' && r.transcript == null);
+  if (!todo.length) return;
+
+  for (const t of todo) t.r.transcript = (await groqTranscribe(t.r.given)) ?? '';
+  const { data: p } = await sb.from('profiles').select('full_name, level').eq('id', a.student_id).maybeSingle();
+  const items = todo.filter((t) => t.r.transcript).map((t) => ({ n: t.i + 1, q: String(t.r.q || ''), transcript: t.r.transcript }));
+  const fb = items.length ? await groqFeedback(p?.level || '', items) : {};
+  for (const t of todo) if (fb[t.i + 1]) t.r.ai = fb[t.i + 1];
+
+  // перечитуємо й оновлюємо лише голосові відповіді (раптом викладач щось уже змінив)
+  const { data: fresh } = await sb.from('cabinet_attempts').select('answers').eq('id', attemptId).maybeSingle();
+  const merged: Any[] = Array.isArray(fresh?.answers) ? fresh.answers : answers;
+  for (const t of todo) if (merged[t.i]) { merged[t.i].transcript = t.r.transcript; if (t.r.ai) merged[t.i].ai = t.r.ai; }
+  await sb.from('cabinet_attempts').update({ answers: merged }).eq('id', attemptId);
+
+  if (!notify) return;
+  const chats = await teacherChats();
+  if (!chats.length) return;
+  const parts = todo.map(({ r, i }) => {
+    let s = `❓ <b>${i + 1}.</b> ${esc(r.q)}\n🗣 ${r.transcript ? '«' + esc(r.transcript) + '»' : '<i>не вдалося розпізнати</i>'}`;
+    const ai: AiFeedback | undefined = r.ai;
+    if (ai?.mistakes.length) s += '\n' + ai.mistakes.map((m) => `✏️ <s>${esc(m.wrong)}</s> → <b>${esc(m.right)}</b>${m.note ? ' — ' + esc(m.note) : ''}`).join('\n');
+    else if (ai) s += '\n✅ помилок не знайдено';
+    if (ai?.comment) s += `\n💡 <i>${esc(ai.comment)}</i>`;
+    return s;
+  });
+  const head = `📝 <b>${esc(p?.full_name || 'Учень')}</b> · «${esc(a.title)}» — розшифровка\n<i>(автоматично, варто перевірити)</i>`;
+  const msgs = chunkMessages([head, ...parts]);
+  for (const chat of chats) {
+    for (let k = 0; k < msgs.length; k++) {
+      await send(chat, msgs[k], k === msgs.length - 1 ? { text: 'Переглянути відповіді', url: SITE + 'teacher.html#' + a.student_id } : undefined);
+    }
+  }
+}
+
+// Довга робота: відповідаємо одразу, а розшифровуємо у фоні
+function runInBackground(p: Promise<unknown>) {
+  const er = (globalThis as Any).EdgeRuntime;
+  const safe = p.catch((e) => console.error('background', e));
+  if (er?.waitUntil) er.waitUntil(safe);
+  return er?.waitUntil ? Promise.resolve() : safe;
+}
+
 /* ---------------- Повідомлення від Telegram ---------------- */
 /* ---------------- Голосові відповіді ---------------- */
 // Питання, на які можна відповісти в чаті: голосом (@), перекладом (~) або текстом (?)
@@ -844,6 +966,11 @@ async function onEvent(ev: any) {
       if (ev.total) text += `\n${mark} ${ev.score}/${ev.total} · ${pct}%`;
       if (ev.open_count) text += `\n✍️ ${ev.open_count} ${plural(ev.open_count, 'відкрита відповідь чекає', 'відкриті відповіді чекають', 'відкритих відповідей чекають')} перевірки`;
       for (const chat of chats) await send(chat, text, { text: 'Переглянути відповіді', url: SITE + 'teacher.html#' + ev.student_id });
+      if (GROQ_KEY && ev.id) await runInBackground(transcribeAttempt(Number(ev.id)));
+      return;
+    }
+    case 'transcribe': {   // ручний запуск: select tg_notify('{"type":"transcribe","id":123}')
+      if (GROQ_KEY && ev.id) await runInBackground(transcribeAttempt(Number(ev.id)));
       return;
     }
     case 'lesson_request': {

@@ -208,7 +208,24 @@ function scoreBadge(a){
 }
 
 /* Питання з підставленою відповіддю учня замість ___ */
-function answerLineHtml(r){
+/* Автоматична розшифровка голосової відповіді + помилки (лише для викладача) */
+function voiceAiHtml(r){
+  if(r.transcript == null) return '';
+  let h = `<div class="ans-exp">🗣 ${r.transcript ? '«' + esc(r.transcript) + '»' : '<i class="muted">не вдалося розпізнати</i>'}</div>`;
+  const ai = r.ai;
+  if(ai){
+    if(ai.mistakes && ai.mistakes.length){
+      h += ai.mistakes.map(m => `<div class="ans-exp">✏️ <s>${esc(m.wrong)}</s> → <b>${esc(m.right)}</b>${m.note ? ' <span class="muted">— ' + esc(m.note) + '</span>' : ''}</div>`).join('');
+      if(ai.better) h += `<div class="ans-exp">Краще: <b>${esc(ai.better)}</b></div>`;
+    } else {
+      h += `<div class="ans-exp">✅ помилок не знайдено</div>`;
+    }
+    if(ai.comment) h += `<div class="ans-exp muted">💡 ${esc(ai.comment)}</div>`;
+  }
+  return h + `<div class="muted small">розшифровано автоматично — варто перевірити</div>`;
+}
+
+function answerLineHtml(r, opts = {}){
   const given = r.given ? esc(r.given) : '<i class="muted">без відповіді</i>';
   const cls = r.ok === true ? 'ok' : r.ok === false ? 'bad' : 'open';
   if(r.type === 'open'){
@@ -219,7 +236,7 @@ function answerLineHtml(r){
   }
   if(r.type === 'voice'){
     return `<div class="ans-q">🎙 ${rvMark(r.q)}</div><div class="ans-open">${r.given && r.given !== 'preview'
-      ? `<audio controls preload="none" data-voice="${esc(r.given)}"></audio>` : '<i class="muted">без запису</i>'}</div>`;
+      ? `<audio controls preload="none" data-voice="${esc(r.given)}"></audio>` : '<i class="muted">без запису</i>'}</div>${opts.teacher ? voiceAiHtml(r) : ''}`;
   }
   const parts = rvMark(r.q).split('___');
   const q = parts.length > 1
@@ -248,7 +265,7 @@ function attemptDetailHtml(a, opts = {}){
     return `${head}
       <div class="ans-row ${cls}">
         <span class="ans-mark">${mark}</span>
-        <div class="ans-body"><span class="rv-n">${r.n || i + 1}</span>${answerLineHtml(r)}${expected}</div>
+        <div class="ans-body"><span class="rv-n">${r.n || i + 1}</span>${answerLineHtml(r, { teacher: editable })}${expected}</div>
         ${btns}
       </div>`;
   }).join('');
