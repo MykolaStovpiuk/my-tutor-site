@@ -194,7 +194,12 @@ async function groqTranscribe(path: string): Promise<string | null> {
   const { data: blob, error } = await sb.storage.from('voice-answers').download(path);
   if (error || !blob) { console.error('download', path, error); return null; }
   const fd = new FormData();
-  fd.append('file', blob, path.split('/').pop() || 'voice.ogg');
+  // Telegram дає .oga/.opus — для Groq це має бути .ogg (формат той самий)
+  let fname = path.split('/').pop() || 'voice.ogg';
+  fname = fname.replace(/\.(oga|opus)$/i, '.ogg');
+  if (!/\.(flac|mp3|mp4|mpeg|mpga|m4a|ogg|wav|webm)$/i.test(fname)) fname += '.ogg';
+  const type = /\.ogg$/i.test(fname) ? 'audio/ogg' : (blob.type || 'application/octet-stream');
+  fd.append('file', new File([blob], fname, { type }));
   fd.append('model', GROQ_STT_MODEL);
   fd.append('language', 'en');
   fd.append('temperature', '0');
@@ -264,7 +269,7 @@ async function transcribeAttempt(attemptId: number, notify = true) {
   if (!a) return;
   const answers: Any[] = Array.isArray(a.answers) ? a.answers : [];
   const todo = answers.map((r, i) => ({ r, i }))
-    .filter(({ r }) => r.type === 'voice' && r.given && r.given !== 'preview' && r.transcript == null);
+    .filter(({ r }) => r.type === 'voice' && r.given && r.given !== 'preview' && !r.transcript);
   if (!todo.length) return;
 
   for (const t of todo) t.r.transcript = (await groqTranscribe(t.r.given)) ?? '';
@@ -367,7 +372,8 @@ async function saveVoiceFile(chatId: number, msg: Any, profileId: string, tag: s
   const f = await tg('getFile', { file_id: media.file_id });
   if (!f.ok) { await send(chatId, 'Не вдалося отримати запис 😕 Спробуй надіслати ще раз.'); return null; }
   const bin = await fetch(`https://api.telegram.org/file/bot${TOKEN}/${f.result.file_path}`).then((r) => r.arrayBuffer());
-  const ext = msg.video_note ? 'mp4' : (String(f.result.file_path).split('.').pop() || 'ogg');
+  let ext = msg.video_note ? 'mp4' : (String(f.result.file_path).split('.').pop() || 'ogg');
+  if (/^(oga|opus)$/i.test(ext)) ext = 'ogg';
   const type = msg.video_note ? 'video/mp4' : (media.mime_type || 'audio/ogg');
   const path = `${profileId}/tg-${tag}-${Date.now()}.${ext}`;
   const { error } = await sb.storage.from('voice-answers').upload(path, new Uint8Array(bin), { contentType: type });
