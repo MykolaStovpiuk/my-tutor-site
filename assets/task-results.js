@@ -209,7 +209,7 @@ function scoreBadge(a){
 
 /* Питання з підставленою відповіддю учня замість ___ */
 /* Автоматична розшифровка голосової відповіді + помилки (лише для викладача) */
-function voiceAiHtml(r){
+function voiceAiHtml(r, i){
   if(r.transcript == null) return '';
   let h = `<div class="ans-exp">🗣 ${r.transcript ? '«' + esc(r.transcript) + '»' : '<i class="muted">не вдалося розпізнати</i>'}</div>`;
   const ai = r.ai;
@@ -222,7 +222,22 @@ function voiceAiHtml(r){
     }
     if(ai.comment) h += `<div class="ans-exp muted">💡 ${esc(ai.comment)}</div>`;
   }
-  return h + `<div class="muted small">розшифровано автоматично — варто перевірити</div>`;
+  const btn = ai ? ` <button class="mini-btn" type="button" data-ai-comment="${i}" style="margin-left:6px;">📋 Вставити в коментар</button>` : '';
+  return h + `<div class="muted small" style="margin-top:4px;">розшифровано автоматично — варто перевірити${btn}</div>`;
+}
+
+/* Текст для коментаря учню з автоматичних підказок */
+function aiCommentText(r, n, withQuestion){
+  const ai = r.ai || {};
+  const lines = [];
+  if(withQuestion) lines.push(`${n}. ${r.q}`);
+  if(ai.mistakes && ai.mistakes.length){
+    ai.mistakes.forEach(m => lines.push(`✏️ ${m.wrong} → ${m.right}${m.note ? ' (' + m.note + ')' : ''}`));
+    if(ai.better) lines.push(`Краще: ${ai.better}`);
+  } else {
+    lines.push('✅ Граматичних помилок не знайшов — молодець!');
+  }
+  return lines.join('\n');
 }
 
 function answerLineHtml(r, opts = {}){
@@ -236,7 +251,7 @@ function answerLineHtml(r, opts = {}){
   }
   if(r.type === 'voice'){
     return `<div class="ans-q">🎙 ${rvMark(r.q)}</div><div class="ans-open">${r.given && r.given !== 'preview'
-      ? `<audio controls preload="none" data-voice="${esc(r.given)}"></audio>` : '<i class="muted">без запису</i>'}</div>${opts.teacher ? voiceAiHtml(r) : ''}`;
+      ? `<audio controls preload="none" data-voice="${esc(r.given)}"></audio>` : '<i class="muted">без запису</i>'}</div>${opts.teacher ? voiceAiHtml(r, opts.i) : ''}`;
   }
   const parts = rvMark(r.q).split('___');
   const q = parts.length > 1
@@ -265,7 +280,7 @@ function attemptDetailHtml(a, opts = {}){
     return `${head}
       <div class="ans-row ${cls}">
         <span class="ans-mark">${mark}</span>
-        <div class="ans-body"><span class="rv-n">${r.n || i + 1}</span>${answerLineHtml(r, { teacher: editable })}${expected}</div>
+        <div class="ans-body"><span class="rv-n">${r.n || i + 1}</span>${answerLineHtml(r, { teacher: editable, i })}${expected}</div>
         ${btns}
       </div>`;
   }).join('');

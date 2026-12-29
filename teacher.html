@@ -54,7 +54,7 @@
 <script src="assets/b1-unit-reviews.js?v=20261216c"></script>
 <script src="assets/review-player.js?v=20261224b"></script>
 <script src="assets/progress.js?v=20261225a"></script>
-<script src="assets/task-results.js?v=20261229a"></script>
+<script src="assets/task-results.js?v=20261229b"></script>
 <script src="assets/topic-library.js?v=20261216a"></script>
 <script src="assets/grammar-tasks.js?v=20261228a"></script>
 <script>
@@ -1122,6 +1122,19 @@ function bindAttempts(c){
     const y = window.scrollY;
     renderStudent();
     window.scrollTo(0, y);
+  });
+  c.querySelectorAll('[data-ai-comment]').forEach(b => b.onclick = () => {
+    const a = T.attempts.find(x => x.id === T.openAttempt);
+    if(!a) return;
+    const i = Number(b.dataset.aiComment);
+    const voiceCount = (a.answers || []).filter(r => r.type === 'voice').length;
+    const text = aiCommentText(a.answers[i], a.answers[i].n || i + 1, voiceCount > 1);
+    const ta = document.querySelector(`[data-att-comment="${a.id}"] textarea`);
+    if(!ta) return;
+    ta.value = ta.value.trim() ? ta.value.trim() + '\n\n' + text : text;
+    ta.focus();
+    ta.setSelectionRange(ta.value.length, ta.value.length);
+    b.textContent = '✓ Вставлено';
   });
   c.querySelectorAll('[data-att-comment]').forEach(f => f.onsubmit = async (e) => {
     e.preventDefault();
