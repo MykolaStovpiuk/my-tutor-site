@@ -884,4 +884,111 @@ weren't / at home / we / yesterday = We weren't at home yesterday
 # Writing
 ? Describe your town now and 10 years ago (4–5 sentences). Use there is / there are / there was / there were. = Now there is a big shopping centre in my town. Ten years ago there was a small market there. There were not many cafés, but now there are a lot.`
   },
+  {
+    id: 'reported-speech-b1',
+    level: 'B1',
+    title: 'Reported Speech',
+    desc: 'Непряма мова: зсув часів, say / tell, питання і прохання. Потім вправи, переклад і голосові відповіді.',
+    text: `!! Що таке Reported Speech
+! **Пряма мова** — точні слова людини: *"I'm tired," Anna said.* **Непряма мова** — ми **переказуємо**, що хтось сказав: *Anna said (that) she **was** tired.*
+! Якщо дієслово **said / told** у минулому, час у переказі зазвичай робить **крок назад** у минуле. Слово **that** можна пропустити.
+!- *"I **live** in Kyiv."* → *He said he **lived** in Kyiv.*
+!- *"I **am** working."* → *She said she **was** working.*
+
+!! Крок назад: таблиця часів
+! Натисни на клітинку, щоб побачити приклад.
+!| | пряма мова | непряма мова
+!| Present Simple | like = "I like it." | liked = He said he *liked* it.
+!| Present Continuous | am reading = "I'm reading." | was reading = She said she *was reading*.
+!| Present Perfect | have finished = "I've finished." | had finished = He said he *had finished*.
+!| Past Simple | saw = "I saw it." | had seen = She said she *had seen* it.
+!| will | will call = "I'll call you." | would call = He said he *would call* me.
+!| can | can swim = "I can swim." | could swim = She said she *could swim*.
+! Не забувай змінювати **займенники**: *"I love **my** job." → She said **she** loved **her** job.*
+
+!! Слова часу і місця теж змінюються
+!? today = that day — *"I'm busy today." → He said he was busy that day.*
+!? tomorrow = the next day / the following day
+!? yesterday = the day before / the previous day
+!? now = then / at that moment
+!? here = there
+!? this = that — *"I like this song." → She said she liked that song.*
+!? next week = the following week
+!? last week = the week before
+
+!! say чи tell?
+! **tell** — завжди з **кому**: *told **me**, told **Anna***. **say** — без людини, або **say to** someone.
+!| | ✓ правильно | ✗ неправильно
+!| say | said = He *said* (that) he was ill. | said me = He said me he was ill. — після said не ставимо me
+!| tell | told me = He *told me* (that) he was ill. | told that = He told that he was ill. — після told потрібна людина
+
+!! Питання і прохання
+! **Питання** → звичайний порядок слів (як у ствердженні), без do/did і без знака питання.
+!- Так/ні: *"Are you OK?"* → *She asked **if** I **was** OK.* (if / whether)
+!- Wh-: *"Where do you live?"* → *He asked where I **lived**.* (не *where did I live*)
+! **Прохання і накази** → **asked / told + someone + (not) to + V1**.
+!- *"Please help me."* → *She **asked me to help** her.*
+!- *"Don't be late!"* → *The teacher **told us not to be** late.*
+!? He asked where did I work. = ✗ порядок слів → He asked where I worked.
+!? She asked me if I was hungry. = ✓ Правильно!
+!? Mum told me don't touch it. = ✗ → Mum told me not to touch it.
+
+# Choose the correct option
+"I'm tired." → She said she ___ tired. {is | was* | has been} // am → was
+"I'll help you." → He said he ___ me. {will help | would help* | helps} // will → would
+"I've lost my keys." → She said she ___ her keys. {has lost | had lost* | lost} // have lost → had lost
+"We can come." → They said they ___ come. {could* | can | would can} // can → could
+He ___ me that he was busy. {said | told* | asked} // told + кому
+She ___ that she didn't like coffee. {said* | told | asked} // said без людини
+"Do you speak English?" → He asked ___. {if I spoke English* | do I speak English | did I speak English} // так/ні → if + звичайний порядок
+"Don't open the window." → She told me ___ the window. {not to open* | don't open | to not opening} // told + me + not to + V1
+
+# Report the sentences
+> Почни з He said / She said. that можна не писати.
+"I live in London." → He said he ___ in London. = lived
+"I'm watching TV." → She said she ___ TV. = was watching
+"I have never been to Spain." → He said he ___ to Spain. = had never been
+"I bought a new car." → She said she ___ a new car. = had bought | bought
+"I will be late." → He said he ___ late. = would be
+"I can't find my phone." → She said she ___ her phone. = couldn't find | could not find
+
+# Time and place words
+"I'm busy today." → He said he was busy ___. = that day
+"I'll call you tomorrow." → She said she would call me ___. = the next day | the following day
+"I saw him yesterday." → He said he had seen him ___. = the day before | the previous day
+"I live here." → She said she lived ___. = there
+"I'm leaving now." → He said he was leaving ___. = then | at that moment
+
+# Report the questions
+> Звичайний порядок слів, без do / did.
+"Where do you work?" → She asked me where I ___. = worked
+"Are you married?" → He asked me ___ married. = if I was | whether I was
+"What time is it?" → She asked what time ___. = it was
+"Have you finished?" → The teacher asked ___ finished. = if I had | whether I had | if we had | whether we had
+"Why are you crying?" → Mum asked me why I ___. = was crying
+
+# Report the requests and orders
+"Please close the door." → She asked me ___ the door. = to close
+"Don't be late." → The boss told us ___ late. = not to be
+"Sit down, please." → The teacher asked us ___ down. = to sit
+"Don't touch my phone!" → He told me ___ his phone. = not to touch
+
+# Put the words in the correct order
+he / said / was / tired / he = He said he was tired
+asked / me / she / I / where / lived = She asked me where I lived
+told / us / not / to / he / be / late = He told us not to be late
+
+# Translate into English
+~ Вона сказала, що втомилася. = She said she was tired. | She said that she was tired.
+~ Він сказав мені, що подзвонить завтра. = He told me he would call the next day. | He told me that he would call the next day. | He told me he would call me the next day. | He told me he would call the following day.
+~ Вчитель запитав, чи я зробив домашнє завдання. = The teacher asked if I had done my homework. | The teacher asked whether I had done my homework. | The teacher asked me if I had done my homework.
+~ Мама попросила мене не запізнюватися. = Mum asked me not to be late. | My mum asked me not to be late. | Mom asked me not to be late.
+
+# Speaking — record your answers
+@ Think of a conversation you had this week. What did the other person say to you? Use said, told and asked. = Yesterday my friend told me that she had a new job. She said she was very happy. She asked me if I wanted to celebrate with her.
+@ Remember your last lesson. What did your teacher ask you and tell you to do? = My teacher asked me how my week was. He told me to do the exercises in the cabinet and he asked me not to forget the new words.
+
+# Writing
+? Report this dialogue in 4–5 sentences. Tom: "I'm moving to Canada next month." Kate: "Why are you moving?" Tom: "I've found a great job there." Kate: "Don't forget to write to me!" = Tom said he was moving to Canada the following month. Kate asked him why he was moving. Tom said he had found a great job there. Kate told him not to forget to write to her.`
+  },
 ];
