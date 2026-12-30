@@ -792,4 +792,96 @@ I ___ (feel) terrible all day. = felt
 # Writing
 ? Write a short story (5–6 sentences) that starts: "When I woke up that morning, I realised that…" Use both Past Simple and Past Perfect. = When I woke up that morning, I realised that I had overslept. My alarm hadn't rung. I jumped out of bed and ran to the bus stop, but the bus had already left.`
   },
+  {
+    id: 'to-be-present-past-a2',
+    level: 'A1–A2',
+    title: 'To be: Present і Past (A2, розширене)',
+    desc: 'am/is/are – was/were, there is / there was, I was born, питання з where/when/how. Потім вправи, переклад і голосові відповіді.',
+    text: `!! Повторимо схему
+! **to be** = бути, знаходитися. Present (зараз) — **am / is / are**, Past (минуле) — **was / were**. Натисни на клітинку.
+!| | Present 🕒 | Past ⏪
+!| I | am = I *am* 25 now. | was = I *was* at home yesterday.
+!| he / she / it | is = It *is* sunny today. | was = It *was* rainy last week.
+!| you / we / they | are = We *are* in Kyiv. | were = We *were* in Odesa last summer.
+! Заперечення: **isn't, aren't, wasn't, weren't**, але **I'm not** (не *amn't*). Питання: to be стоїть **першим** — ***Were** you tired?*
+
+!! Питання зі словами where, when, how…
+! Схема: **питальне слово + to be + підмет**. Натисни на картку.
+!? Where ___ you yesterday? = were — Where were you yesterday?
+!? How ___ your weekend? = was — How was your weekend? (weekend = it)
+!? Why ___ they late? = were — Why were they late?
+!? What ___ your name? = is — What is your name?
+!? How old ___ your kids? = are — How old are your kids?
+!? Who ___ your first teacher? = was — Who was your first teacher?
+
+!! There is / there was
+! **There is / are** — щось **є** (зараз). **There was / were** — щось **було** (у минулому). Форму обираємо за **першим** іменником після неї.
+!| | одне | багато
+!| зараз 🕒 | there is = There *is* a park near my house. | there are = There *are* two cafés in our street.
+!| минуле ⏪ | there was = There *was* a cinema here. | there were = There *were* many people at the party.
+!- ***Was there** a TV in the hotel room?* — *Yes, **there was**.* / *No, **there wasn't**.*
+
+!! I was born + корисні вирази
+! Народився — **I was born** (завжди Past!). Не кажемо *I am born* чи *I born*.
+!? Я народився у 1995 році. = I *was* born in 1995.
+!? Де ти народився? = Where *were* you born?
+!? Мені 30 років. = I *am* 30. (не *I have 30*)
+!? Мені було холодно. = I *was* cold.
+!? Ти був правий. = You *were* right.
+
+# Choose the correct form
+Where ___ you born? {was | were* | are} // you → were; born → завжди минуле
+My grandparents ___ born in a small village. {was | were* | are} // grandparents = they → were
+How ___ the concert last night? {is | was* | were} // concert = it + last night → was
+There ___ a lot of snow last winter. {was* | were | is} // snow — незлічуване → was
+There ___ two bedrooms in my flat. {is | are* | was} // two bedrooms + зараз → are
+I ___ cold, can you close the window? {am* | was | have} // зараз, «мені холодно» → I am cold
+
+# Complete with am, is, are, was or were
+I ___ born in Lviv in 1998. = was
+How ___ your holiday? Did you like it? = was
+My children ___ at school now. = are
+There ___ many people at the market yesterday. = were
+Why ___ you angry with me yesterday? = were
+The museum ___ open every day except Monday. = is
+
+# There is / are / was / were
+> Обери форму за часом і за першим іменником.
+There ___ a big supermarket near my home. = is
+There ___ no buses at night when I was a student. = were
+There ___ a problem with my phone yesterday. = was
+There ___ some apples in the fridge — take one! = are
+
+# Make questions
+> Питальне слово + to be + підмет.
+you / where / last night? → ___ last night? = Where were you
+the weather / how / yesterday? → ___ yesterday? = How was the weather
+your brother / how old? → ___? = How old is your brother
+they / why / late? → ___ late? = Why were they
+there / a TV / in your room? (past) → ___ in your room? = Was there a TV
+
+# Find the correct sentence
+{I am born in 2000. | I was born in 2000.* | I born in 2000.} // народився → was born
+{I have 20 years. | I am 20 years old.* | I was 20 years now.} // вік → to be
+{There was many cars. | There were many cars.* | There is many cars.} // cars — багато → were
+{She wasn't at work yesterday.* | She weren't at work yesterday. | She not was at work yesterday.} // she → wasn't
+
+# Put the words in the correct order
+born / where / you / were = Where were you born
+was / there / a / cinema / here = There was a cinema here
+weren't / at home / we / yesterday = We weren't at home yesterday
+
+# Translate into English
+~ Де ти був учора ввечері? = Where were you yesterday evening? | Where were you last night?
+~ Я народився в Києві. = I was born in Kyiv.
+~ Раніше тут був парк. = There was a park here. | There used to be a park here.
+~ Мені 25 років. = I am 25. | I'm 25. | I am 25 years old. | I'm 25 years old.
+
+# Speaking — record your answers
+@ Where and when were you born? Where are you now? = I was born in Vinnytsia in 1995. Now I am in Kyiv, I am at home.
+@ How was your last weekend? Where were you and who were you with? = My last weekend was great. I was at my parents' house with my sister. The weather was cold but sunny.
+
+# Writing
+? Describe your town now and 10 years ago (4–5 sentences). Use there is / there are / there was / there were. = Now there is a big shopping centre in my town. Ten years ago there was a small market there. There were not many cafés, but now there are a lot.`
+  },
 ];
