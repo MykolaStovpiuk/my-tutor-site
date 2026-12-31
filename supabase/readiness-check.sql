@@ -5,12 +5,18 @@
 --  Спочатку йдуть учні, яким щось треба налаштувати.
 -- =====================================================================
 
-with crm as (          -- активні учні в CRM (без дати завершення або вона ще не настала)
+with crm_all as (      -- усі учні в CRM; ended = у картці стоїть дата завершення, яка вже минула
   select id as crm_id,
          data->>'name' as crm_name,
-         nullif(data->>'profileId', '') as profile_id
+         nullif(data->>'profileId', '') as profile_id,
+         nullif(data->>'end', '') as end_date,
+         coalesce(data->>'end', '') <> '' and data->>'end' < to_char(current_date, 'YYYY-MM-DD') as ended
   from public.crm_students
-  where coalesce(data->>'end', '') = '' or data->>'end' >= to_char(current_date, 'YYYY-MM-DD')
+),
+crm as (               -- активні + завершені, але прив'язані до активного кабінету (можливо, дату забули прибрати)
+  select * from crm_all c
+  where not c.ended
+     or exists (select 1 from public.profiles pp where pp.id::text = c.profile_id and pp.role = 'student' and pp.active)
 ),
 p as (                 -- кабінети учнів
   select id, full_name, email, level, telegram_chat_id
@@ -29,7 +35,7 @@ t as (                 -- відкриті завдання
   select student_id, count(*) as n from public.cabinet_tasks group by student_id
 ),
 j as (
-  select c.crm_id, c.crm_name, c.profile_id as crm_profile,
+  select c.crm_id, c.crm_name, c.profile_id as crm_profile, coalesce(c.ended, false) as ended, c.end_date,
          p.id as pid, p.full_name, p.email, p.level, p.telegram_chat_id,
          coalesce(w.n, 0) as words, coalesce(w.due_now, 0) as words_due,
          coalesce(l.n, 0) as lessons, coalesce(l.done, 0) as lessons_done,
@@ -45,6 +51,7 @@ select
   case when pid is null then '❌' else '✅' end as "Кабінет",
   case
     when crm_id is null then '— немає в CRM'
+    when ended then '⛔ завершено ' || end_date
     when crm_profile is null then '❌ не прив''язаний'
     when pid is null then '⚠️ кабінет не знайдено'
     else '✅'
@@ -55,6 +62,7 @@ select
   lessons_done || ' / ' || lessons as "Уроків пройдено / всього",
   tasks as "Завдань",
   coalesce(nullif(concat_ws('; ',
+    case when ended then 'у CRM стоїть дата завершення ' || end_date || ' — прибрати, якщо учень продовжує' end,
     case when crm_id is not null and crm_profile is null then 'створити кабінет або прив''язати існуючий у CRM' end,
     case when crm_id is not null and crm_profile is not null and pid is null then 'перевірити прив''язку в CRM (кабінет видалено або вимкнено)' end,
     case when crm_id is null and pid is not null then 'прив''язати кабінет до учня в CRM (інакше немає розкладу в боті)' end,
@@ -65,5 +73,5 @@ select
   email as "Email кабінету"
 from j
 order by
-  (pid is null or crm_id is null or crm_profile is null or coalesce(level, '') = '' or words = 0) desc,
+  (ended or pid is null or crm_id is null or crm_profile is null or coalesce(level, '') = '' or words = 0) desc,
   "Учень";
