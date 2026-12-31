@@ -312,6 +312,43 @@ function runInBackground(p: Promise<unknown>) {
   return er?.waitUntil ? Promise.resolve() : safe;
 }
 
+/* ---------------- ⏰ Нагадування про урок за годину ---------------- */
+function kyivNowMinutes(): { date: string; min: number } {
+  const p = new Intl.DateTimeFormat('en-GB', { timeZone: 'Europe/Kyiv', hour: '2-digit', minute: '2-digit', hour12: false })
+    .formatToParts(new Date());
+  const h = Number(p.find((x) => x.type === 'hour')?.value || 0) % 24;
+  const m = Number(p.find((x) => x.type === 'minute')?.value || 0);
+  return { date: kyivToday(), min: h * 60 + m };
+}
+const REMIND_BEFORE_MIN = 60;
+
+async function remindLessons() {
+  const now = kyivNowMinutes();
+  const tomorrow = addDays(now.date, 1);
+  const { students, lessons } = await crmData(now.date, tomorrow);
+  const list = genLessons(students, lessons, now.date, tomorrow);
+  for (const l of list) {
+    if (l.status && l.status !== 'planned') continue;
+    if (!l.time) continue;
+    const [h, m] = String(l.time).split(':').map(Number);
+    const left = (l.date === now.date ? 0 : 1440) + h * 60 + m - now.min;
+    if (left <= 0 || left > REMIND_BEFORE_MIN) continue;
+    const s = students[l.studentId];
+    if (!s?.profileId) continue;
+    const p = await profile(s.profileId);
+    if (!p?.telegram_chat_id || p.active === false) continue;
+    // запам'ятовуємо, щоб не надіслати двічі (якщо урок перенесуть — ключ зміниться)
+    const { error } = await sb.from('bot_reminders_sent').insert({ id: `${l.id}|${l.date}|${l.time}` });
+    if (error) continue;   // уже надсилали
+    const when = l.date === now.date ? `сьогодні о <b>${esc(l.time)}</b>` : `завтра о <b>${esc(l.time)}</b>`;
+    const mins = left >= 55 ? 'через годину' : `через ${left} хв`;
+    const link = String(s.lessonLink || '').trim();
+    await send(p.telegram_chat_id,
+      `⏰ Нагадування: урок ${when} — ${mins}.\nПідготуй навушники й зайди трохи раніше 😉`,
+      /^https?:\/\//.test(link) ? { text: '▶️ Відкрити урок', url: link } : null);
+  }
+}
+
 /* ---------------- Повідомлення від Telegram ---------------- */
 /* ---------------- Голосові відповіді ---------------- */
 // Питання, на які можна відповісти в чаті: голосом (@), перекладом (~) або текстом (?)
@@ -598,6 +635,16 @@ async function onRandomCallback(cq: Any, chatId: number) {
 
 /* ---------------- 📚 Повторення слів (ті самі інтервали, що й на сайті) ---------------- */
 const WORD_INTERVALS = [1, 2, 4, 7, 14, 30];
+const DAILY_WORDS = 20;   // денна порція слів у боті
+
+async function reviewedToday(profileId: string): Promise<{ words: number; extra: number }> {
+  const { data } = await sb.from('bot_daily').select('words, extra').eq('profile_id', profileId).eq('day', kyivToday()).maybeSingle();
+  return { words: data?.words ?? 0, extra: data?.extra ?? 0 };
+}
+async function bumpDaily(profileId: string, field: 'words' | 'extra', by: number) {
+  const cur = await reviewedToday(profileId);
+  await sb.from('bot_daily').upsert({ profile_id: profileId, day: kyivToday(), ...cur, [field]: cur[field] + by });
+}
 const WORD_MAX_BOX = WORD_INTERVALS.length - 1;
 const short = (s: string, n = 40) => (s.length > n ? s.slice(0, n - 1) + '…' : s);
 
@@ -632,13 +679,20 @@ async function nextWord(chatId: number, profileId: string) {
     await send(chatId, `🎉 На сьогодні всі слова повторено!${next}\n\nДодати свої слова: напиши <code>word = переклад</code>`, null, studentKb);
     return;
   }
+  const done = await reviewedToday(profileId);
+  const limit = DAILY_WORDS + done.extra;
+  if (done.words >= limit) {
+    await send(chatId, `✅ На сьогодні досить — ти повторив(ла) ${done.words} ${plural(done.words, 'слово', 'слова', 'слів')}! 💪\nРешта почекає до завтра.`,
+      null, { inline_keyboard: [[{ text: '➕ Ще 10 слів', callback_data: 'wd:more' }]] });
+    return;
+  }
   const w = pick(due);
   const opts = await wordOptions(profileId, w);
   const rows: Any[] = [];
   for (let i = 0; i < opts.length; i += 2)
     rows.push(opts.slice(i, i + 2).map((o) => ({ text: short(o.ua), callback_data: `wd:${w.id}:${o.id}` })));
   rows.push([{ text: '⏹ Досить на сьогодні', callback_data: 'wd:stop' }]);
-  await send(chatId, `📚 <b>${esc(w.en)}</b>\n\nОбери переклад 👇  <i>(на сьогодні: ${count ?? due.length})</i>`, null, { inline_keyboard: rows });
+  await send(chatId, `📚 <b>${esc(w.en)}</b>\n\nОбери переклад 👇  <i>(залишилось на сьогодні: ${Math.min(count ?? due.length, limit - done.words)})</i>`, null, { inline_keyboard: rows });
 }
 
 async function onWordCallback(cq: Any, chatId: number) {
@@ -647,11 +701,20 @@ async function onWordCallback(cq: Any, chatId: number) {
   if (!user) { await tg('answerCallbackQuery', { callback_query_id: cq.id }); return; }
   const data = String(cq.data);
   if (data === 'wd:go') { await tg('answerCallbackQuery', { callback_query_id: cq.id }); await nextWord(chatId, user.id); return; }
+  if (data === 'wd:more') {
+    await tg('answerCallbackQuery', { callback_query_id: cq.id });
+    await tg('editMessageReplyMarkup', { chat_id: chatId, message_id: cq.message.message_id, reply_markup: { inline_keyboard: [] } });
+    await bumpDaily(user.id, 'extra', 10);
+    await nextWord(chatId, user.id);
+    return;
+  }
   if (data === 'wd:stop') {
     await tg('answerCallbackQuery', { callback_query_id: cq.id });
     await tg('editMessageReplyMarkup', { chat_id: chatId, message_id: cq.message.message_id, reply_markup: { inline_keyboard: [] } });
     const { count } = await sb.from('cabinet_words').select('id', { count: 'exact', head: true }).eq('student_id', user.id).lte('due', kyivToday());
-    await send(chatId, `Добре, продовжимо пізніше 👋${count ? `\nЗалишилось на сьогодні: ${count}` : ''}`, null, studentKb);
+    const done = await reviewedToday(user.id);
+    const left = Math.min(count || 0, Math.max(0, DAILY_WORDS + done.extra - done.words));
+    await send(chatId, `Добре, продовжимо пізніше 👋${left ? `\nЗалишилось на сьогодні: ${left}` : ''}`, null, studentKb);
     return;
   }
   const m = data.match(/^wd:(\d+):(\d+)$/);
@@ -670,6 +733,7 @@ async function onWordCallback(cq: Any, chatId: number) {
   const box = correct ? Math.min((w.box || 0) + 1, WORD_MAX_BOX) : 0;
   const due = correct ? addDays(today, WORD_INTERVALS[box]) : addDays(today, 1);
   await sb.from('cabinet_words').update({ box, due }).eq('id', w.id);
+  await bumpDaily(user.id, 'words', 1);
   await tg('answerCallbackQuery', { callback_query_id: cq.id, text: correct ? '✅ Правильно!' : '❌ Не зовсім' });
   const ex = w.example ? `\n<i>${esc(w.example)}</i>` : '';
   await tg('editMessageText', { chat_id: chatId, message_id: cq.message.message_id, parse_mode: 'HTML',
@@ -1032,6 +1096,10 @@ async function onEvent(ev: any) {
       await onEvent({ type: 'daily', force_weekly: true });
       return;
     }
+    case 'lesson_remind': {   // кожні 5 хвилин (pg_cron)
+      await remindLessons();
+      return;
+    }
     case 'daily': {
       const { data: students } = await sb.from('profiles').select('id, full_name, telegram_chat_id')
         .eq('role', 'student').eq('active', true).not('telegram_chat_id', 'is', null);
@@ -1051,7 +1119,8 @@ async function onEvent(ev: any) {
         const parts: string[] = [];
         const tl = tomorrowOf(s.id);
         if (tl.length) parts.push(`📅 Завтра урок о ${tl.map((l) => l.time).join(' і ')}`);
-        if (words) parts.push(`📚 ${words} ${plural(words, 'слово', 'слова', 'слів')} на повторення`);
+        const wShow = Math.min(words || 0, DAILY_WORDS);
+        if (wShow) parts.push(`📚 ${wShow} ${plural(wShow, 'слово', 'слова', 'слів')} на повторення`);
         if (tasks) parts.push(`📝 ${tasks} ${plural(tasks, 'невиконане завдання', 'невиконані завдання', 'невиконаних завдань')}`);
         if (week) {   // неділя — тижневий підсумок замість звичайного нагадування
           const st = await weekStats(s.id, week);
