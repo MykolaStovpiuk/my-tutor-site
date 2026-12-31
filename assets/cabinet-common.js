@@ -379,6 +379,90 @@ function runGap(container, queue, allWords, onDone){
   show();
 }
 
+/* ================= «ДРАБИНА» =================
+   Що краще слово вивчене, то складніше завдання:
+   рівень 0–1 → вибрати переклад; 2–3 → вставити в речення; 4–5 → написати своє речення (перевіряє AI). */
+const BOT_FUNCTION_URL = SUPABASE_URL + '/functions/v1/TELEGRAM_BOT_TOKEN';
+function ladderStep(w){
+  const box = w.box || 0;
+  if(box >= 4) return 'write';
+  if(box >= 2 && makeGap(w)) return 'gap';
+  return 'quiz';
+}
+const LADDER_LABEL = { quiz: '📚 переклад', gap: '🧩 встав у речення', write: '✍️ своє речення' };
+
+function runLadder(container, queue, allWords, onDone){
+  let idx = 0;
+  const next = () => { idx++; show(); };
+  function show(forceStep){
+    if(idx >= queue.length){ onDone(queue.length); return; }
+    const w = queue[idx];
+    let step = forceStep || ladderStep(w);
+    if(step === 'gap' && !makeGap(w)) step = 'quiz';
+    container.innerHTML = `
+      <div class="progress-text">Слово ${idx+1} із ${queue.length} · ${LADDER_LABEL[step]}</div>
+      <div id="ladderEx"></div>`;
+    const ex = container.querySelector('#ladderEx');
+    if(step === 'write'){ writeSentenceStep(ex, w, next, () => show('gap')); return; }
+    (step === 'gap' ? runGap : runQuiz)(ex, [w], allWords, next);
+    ex.querySelectorAll('.progress-text').forEach(e => e.remove());
+  }
+  show();
+}
+
+function writeSentenceStep(ex, w, onNext, onEasier){
+  ex.innerHTML = `
+    <div class="quiz-wrap">
+      <div class="quiz-word">${esc(w.en)}</div>
+      <div class="gap-hint">${esc(w.ua)}</div>
+      <p class="small muted" style="text-align:center;margin:10px 0 8px;">Напиши своє речення з цим словом ✍️</p>
+      <div class="field" style="margin-bottom:10px;"><textarea id="sentIn" rows="2" maxlength="300" placeholder="Твоє речення англійською…"></textarea></div>
+      <div class="review-actions" id="sentActions">
+        <button class="hard-btn" id="easierBtn">Інше завдання</button>
+        <button class="easy-btn" id="checkBtn">Перевірити</button>
+      </div>
+      <div id="sentRes"></div>
+    </div>`;
+  const input = ex.querySelector('#sentIn'), res = ex.querySelector('#sentRes');
+  const checkBtn = ex.querySelector('#checkBtn'), easierBtn = ex.querySelector('#easierBtn');
+  input.focus();
+  easierBtn.onclick = onEasier;
+  const check = async () => {
+    const sentence = input.value.trim();
+    if(sentence.length < 3){ input.focus(); return; }
+    checkBtn.disabled = easierBtn.disabled = input.disabled = true;
+    checkBtn.textContent = 'Перевіряю…';
+    let r = null;
+    try{
+      const { data: { session } } = await sb.auth.getSession();
+      const resp = await fetch(BOT_FUNCTION_URL + '?action=check_sentence', {
+        method: 'POST',
+        headers: { 'Content-Type': 'application/json', apikey: SUPABASE_ANON_KEY, Authorization: 'Bearer ' + (session?.access_token || '') },
+        body: JSON.stringify({ word_id: w.id, sentence })
+      });
+      if(resp.ok) r = await resp.json();
+    }catch(e){ console.error(e); }
+    if(!r || r.error){
+      res.innerHTML = `<div class="info-box" style="margin-top:10px;">Не вдалося перевірити речення 😕 Спробуй інше завдання з цим словом.</div>`;
+      checkBtn.style.display = 'none';
+      easierBtn.disabled = false;
+      return;
+    }
+    w.box = r.box; w.due = r.due;
+    const fixed = r.corrected && normEn(r.corrected) !== normEn(sentence) ? `<div class="ans-exp">✏️ <i>${esc(r.corrected)}</i></div>` : '';
+    res.innerHTML = `
+      <div class="info-box" style="margin-top:10px;">
+        <div><b>${r.ok ? '✅' : '❌'}</b> ${esc(r.feedback)}</div>${fixed}
+        ${r.ok ? '' : (w.example ? `<div class="ans-exp muted">Приклад: <i>${esc(w.example)}</i></div>` : '')}
+      </div>
+      <div class="review-actions"><button class="easy-btn" id="nextBtn">Далі</button></div>`;
+    ex.querySelector('#sentActions').style.display = 'none';
+    const nb = ex.querySelector('#nextBtn'); nb.focus(); nb.onclick = onNext;
+  };
+  checkBtn.onclick = check;
+  input.addEventListener('keydown', e => { if(e.key === 'Enter' && !e.shiftKey){ e.preventDefault(); check(); } });
+}
+
 function boxDots(box){
   return `<div class="box-dots" title="Рівень ${box} з ${MAX_BOX}">${Array.from({length: MAX_BOX+1}).map((_,i) => `<span class="box-dot ${i<=box?'filled':''}"></span>`).join('')}</div>`;
 }

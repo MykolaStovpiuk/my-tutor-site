@@ -669,9 +669,65 @@ async function wordOptions(profileId: string, w: Any): Promise<{ id: number; ua:
   return shuffle([{ id: w.id, ua: w.ua }, ...out]);
 }
 
-async function nextWord(chatId: number, profileId: string) {
+/* «Драбина»: що далі слово вивчене, то складніше завдання
+   box 0–1 → вибрати переклад; box 2–3 → вставити слово в речення; box 4–5 → написати своє речення (AI перевіряє) */
+function mainEn(en: string) { return String(en).replace(/\([^)]*\)/g, ' ').split(/[\/,;]/)[0].trim().replace(/\s+/g, ' '); }
+function normEn(s: string) {
+  return String(s).toLowerCase().replace(/[’`]/g, "'").replace(/[.,!?;:]/g, '').trim().replace(/\s+/g, ' ').replace(/^(a|an|the|to) /, '');
+}
+function makeGap(w: Any): { before: string; answer: string; after: string } | null {
+  if (!w.example) return null;
+  const target = mainEn(w.en);
+  if (!target) return null;
+  const re = new RegExp('(^|[^A-Za-z])(' + target.replace(/[.*+?^${}()|[\]\\]/g, '\\$&') + ')(?![A-Za-z])', 'i');
+  const m = String(w.example).match(re);
+  if (!m || m.index === undefined) return null;
+  const start = m.index + m[1].length;
+  return { before: w.example.slice(0, start), answer: m[2], after: w.example.slice(start + m[2].length) };
+}
+type Step = 'quiz' | 'gap' | 'write';
+function ladderStep(w: Any): Step {
+  const box = w.box || 0;
+  if (box >= 4 && GROQ_KEY) return 'write';
+  if (box >= 2 && makeGap(w)) return 'gap';
+  return 'quiz';
+}
+function gradeBox(w: Any, correct: boolean, today: string, step: Step) {
+  // за невдале речення не скидаємо слово до нуля — лише на рівень «встав у речення»
+  const box = correct ? Math.min((w.box || 0) + 1, WORD_MAX_BOX) : (step === 'write' ? 2 : 0);
+  const due = correct ? addDays(today, WORD_INTERVALS[box]) : addDays(today, 1);
+  return { box, due };
+}
+
+// Англійські варіанти для пропуску: спершу слова з того ж уроку, схожі за довжиною
+async function gapOptions(profileId: string, w: Any, answer: string): Promise<{ id: number; text: string }[]> {
+  const { data: rows } = await sb.from('cabinet_words').select('id, en, lesson_id').eq('student_id', profileId).neq('id', w.id).limit(400);
+  const wc = (s: string) => mainEn(s).split(' ').length;
+  const target = wc(w.en);
+  const all = shuffle(rows || []);
+  const near = all.filter((x: Any) => w.lesson_id && x.lesson_id === w.lesson_id);
+  const far = all.filter((x: Any) => !near.includes(x));
+  const byLen = (a: Any[]) => a.slice().sort((x, y) => Math.abs(wc(x.en) - target) - Math.abs(wc(y.en) - target));
+  const seen = new Set([normEn(answer)]);
+  const out: { id: number; text: string }[] = [];
+  for (const x of [...byLen(near), ...byLen(far)]) {
+    if (out.length >= 3) break;
+    const t = mainEn(x.en);
+    if (!t || seen.has(normEn(t))) continue;
+    seen.add(normEn(t));
+    out.push({ id: x.id, text: t });
+  }
+  return shuffle([{ id: w.id, text: answer }, ...out]);
+}
+
+async function clearWordSession(chatId: number) {
+  await sb.from('bot_sessions').delete().eq('chat_id', chatId).eq('kind', 'word');
+}
+
+async function nextWord(chatId: number, profileId: string, force?: { id: number; step: Step }) {
+  await clearWordSession(chatId);
   const today = kyivToday();
-  const { data: due, count } = await sb.from('cabinet_words').select('id, en, ua, example', { count: 'exact' })
+  const { data: due, count } = await sb.from('cabinet_words').select('id, en, ua, example, box, lesson_id', { count: 'exact' })
     .eq('student_id', profileId).lte('due', today).order('due').limit(30);
   if (!due || !due.length) {
     const { data: nx } = await sb.from('cabinet_words').select('due').eq('student_id', profileId).gt('due', today).order('due').limit(1);
@@ -686,13 +742,38 @@ async function nextWord(chatId: number, profileId: string) {
       null, { inline_keyboard: [[{ text: '➕ Ще 10 слів', callback_data: 'wd:more' }]] });
     return;
   }
-  const w = pick(due);
+  const left = Math.min(count ?? due.length, limit - done.words);
+  const tail = `<i>(залишилось на сьогодні: ${left})</i>`;
+  const w = (force && due.find((x: Any) => x.id === force.id)) || pick(due);
+  let step: Step = force && force.id === w.id ? force.step : ladderStep(w);
+  if (step === 'gap' && !makeGap(w)) step = 'quiz';
+  const stop = [{ text: '⏹ Досить на сьогодні', callback_data: 'wd:stop' }];
+
+  if (step === 'write') {
+    await sb.from('bot_sessions').upsert({ chat_id: chatId, profile_id: profileId, task_id: null, kind: 'word', extra: { word_id: w.id },
+      step: 0, answers: [], updated_at: new Date().toISOString() });
+    await send(chatId,
+      `✍️ Напиши <b>своє речення</b> зі словом\n\n<b>${esc(w.en)}</b> — ${esc(w.ua)}\n\nПросто надішли його повідомленням 👇  ${tail}`,
+      null, { inline_keyboard: [[{ text: '⏭ Інше завдання', callback_data: `wd:easy:${w.id}` }], stop] });
+    return;
+  }
+  if (step === 'gap') {
+    const g = makeGap(w)!;
+    const opts = await gapOptions(profileId, w, g.answer);
+    const rows: Any[] = [];
+    for (let i = 0; i < opts.length; i += 2)
+      rows.push(opts.slice(i, i + 2).map((o) => ({ text: short(o.text), callback_data: `wg:${w.id}:${o.id}` })));
+    rows.push(stop);
+    await send(chatId, `🧩 Встав слово в речення:\n\n<b>${esc(g.before)}_____${esc(g.after)}</b>\n\n<i>${esc(w.ua)}</i>  ${tail}`,
+      null, { inline_keyboard: rows });
+    return;
+  }
   const opts = await wordOptions(profileId, w);
   const rows: Any[] = [];
   for (let i = 0; i < opts.length; i += 2)
     rows.push(opts.slice(i, i + 2).map((o) => ({ text: short(o.ua), callback_data: `wd:${w.id}:${o.id}` })));
-  rows.push([{ text: '⏹ Досить на сьогодні', callback_data: 'wd:stop' }]);
-  await send(chatId, `📚 <b>${esc(w.en)}</b>\n\nОбери переклад 👇  <i>(залишилось на сьогодні: ${Math.min(count ?? due.length, limit - done.words)})</i>`, null, { inline_keyboard: rows });
+  rows.push(stop);
+  await send(chatId, `📚 <b>${esc(w.en)}</b>\n\nОбери переклад 👇  ${tail}`, null, { inline_keyboard: rows });
 }
 
 async function onWordCallback(cq: Any, chatId: number) {
@@ -700,47 +781,124 @@ async function onWordCallback(cq: Any, chatId: number) {
   const user = me && me[0];
   if (!user) { await tg('answerCallbackQuery', { callback_query_id: cq.id }); return; }
   const data = String(cq.data);
+  const hideButtons = () => tg('editMessageReplyMarkup', { chat_id: chatId, message_id: cq.message.message_id, reply_markup: { inline_keyboard: [] } });
   if (data === 'wd:go') { await tg('answerCallbackQuery', { callback_query_id: cq.id }); await nextWord(chatId, user.id); return; }
   if (data === 'wd:more') {
     await tg('answerCallbackQuery', { callback_query_id: cq.id });
-    await tg('editMessageReplyMarkup', { chat_id: chatId, message_id: cq.message.message_id, reply_markup: { inline_keyboard: [] } });
+    await hideButtons();
     await bumpDaily(user.id, 'extra', 10);
     await nextWord(chatId, user.id);
     return;
   }
   if (data === 'wd:stop') {
     await tg('answerCallbackQuery', { callback_query_id: cq.id });
-    await tg('editMessageReplyMarkup', { chat_id: chatId, message_id: cq.message.message_id, reply_markup: { inline_keyboard: [] } });
+    await hideButtons();
+    await clearWordSession(chatId);
     const { count } = await sb.from('cabinet_words').select('id', { count: 'exact', head: true }).eq('student_id', user.id).lte('due', kyivToday());
     const done = await reviewedToday(user.id);
     const left = Math.min(count || 0, Math.max(0, DAILY_WORDS + done.extra - done.words));
     await send(chatId, `Добре, продовжимо пізніше 👋${left ? `\nЗалишилось на сьогодні: ${left}` : ''}`, null, studentKb);
     return;
   }
-  const m = data.match(/^wd:(\d+):(\d+)$/);
+  const easy = data.match(/^wd:easy:(\d+)$/);
+  if (easy) {   // замість речення — легше завдання з тим самим словом
+    await tg('answerCallbackQuery', { callback_query_id: cq.id });
+    await hideButtons();
+    await nextWord(chatId, user.id, { id: Number(easy[1]), step: 'gap' });
+    return;
+  }
+  const m = data.match(/^(wd|wg):(\d+):(\d+)$/);
   if (!m) { await tg('answerCallbackQuery', { callback_query_id: cq.id }); return; }
-  const wordId = Number(m[1]), chosenId = Number(m[2]);
+  const isGap = m[1] === 'wg';
+  const wordId = Number(m[2]), chosenId = Number(m[3]);
   const { data: w } = await sb.from('cabinet_words').select('*').eq('id', wordId).eq('student_id', user.id).maybeSingle();
   const today = kyivToday();
   if (!w) { await tg('answerCallbackQuery', { callback_query_id: cq.id, text: 'Слово не знайдено' }); return; }
   if (w.due > today) { await tg('answerCallbackQuery', { callback_query_id: cq.id, text: 'Це слово вже повторено ✓' }); return; }
-  let chosenUa = w.ua;
+  let chosen = isGap ? mainEn(w.en) : w.ua;
   if (chosenId !== wordId) {
-    const { data: c } = await sb.from('cabinet_words').select('ua').eq('id', chosenId).maybeSingle();
-    chosenUa = c?.ua ?? '';
+    const { data: c } = await sb.from('cabinet_words').select('en, ua').eq('id', chosenId).maybeSingle();
+    chosen = isGap ? mainEn(c?.en ?? '') : (c?.ua ?? '');
   }
-  const correct = chosenId === wordId || norm(chosenUa) === norm(w.ua);
-  const box = correct ? Math.min((w.box || 0) + 1, WORD_MAX_BOX) : 0;
-  const due = correct ? addDays(today, WORD_INTERVALS[box]) : addDays(today, 1);
+  const correct = chosenId === wordId || (isGap ? normEn(chosen) === normEn(mainEn(w.en)) : norm(chosen) === norm(w.ua));
+  const { box, due } = gradeBox(w, correct, today, isGap ? 'gap' : 'quiz');
   await sb.from('cabinet_words').update({ box, due }).eq('id', w.id);
   await bumpDaily(user.id, 'words', 1);
   await tg('answerCallbackQuery', { callback_query_id: cq.id, text: correct ? '✅ Правильно!' : '❌ Не зовсім' });
-  const ex = w.example ? `\n<i>${esc(w.example)}</i>` : '';
-  await tg('editMessageText', { chat_id: chatId, message_id: cq.message.message_id, parse_mode: 'HTML',
-    text: correct
+  let text: string;
+  if (isGap) {
+    const g = makeGap(w);
+    const full = g ? `${esc(g.before)}<b>${esc(g.answer)}</b>${esc(g.after)}` : esc(w.example);
+    text = correct
+      ? `✅ ${full}\n<i>${esc(w.en)} — ${esc(w.ua)}</i>`
+      : `❌ ${full}\n<s>${esc(chosen)}</s>\n<i>${esc(w.en)} — ${esc(w.ua)}</i>\nПовторимо завтра.`;
+  } else {
+    const ex = w.example ? `\n<i>${esc(w.example)}</i>` : '';
+    text = correct
       ? `✅ <b>${esc(w.en)}</b> — ${esc(w.ua)}${ex}`
-      : `❌ <b>${esc(w.en)}</b> — <b>${esc(w.ua)}</b>\n<s>${esc(chosenUa)}</s>${ex}\nПовторимо завтра.` });
+      : `❌ <b>${esc(w.en)}</b> — <b>${esc(w.ua)}</b>\n<s>${esc(chosen)}</s>${ex}\nПовторимо завтра.`;
+  }
+  await tg('editMessageText', { chat_id: chatId, message_id: cq.message.message_id, parse_mode: 'HTML', text });
   await nextWord(chatId, user.id);
+}
+
+/* ✍️ Своє речення зі словом — перевірка AI (спільна для бота й сайту) */
+type SentenceCheck = { ok: boolean; feedback: string; corrected: string };
+async function checkSentence(w: Any, sentence: string, level: string): Promise<SentenceCheck | null> {
+  if (!GROQ_KEY) return null;
+  const system =
+    `You check a sentence written by an English learner (level ${level || 'unknown'}) who must use a given word or phrase.\n` +
+    'Decide "ok": true if the target word/phrase (any correct grammatical form) is used with the right meaning and the sentence is ' +
+    'understandable, even with small grammar mistakes elsewhere. false if the word is missing, used with a wrong meaning, or the sentence makes no sense.\n' +
+    '"feedback": 1–2 short sentences in Ukrainian for the student: praise if good, otherwise explain the problem; mention other mistakes briefly.\n' +
+    '"corrected": the student\'s sentence with minimal corrections (same as original if no mistakes).\n' +
+    'Return only JSON: {"ok":true,"feedback":"","corrected":""}';
+  const user = `Target: ${w.en} (meaning: ${w.ua})\nStudent's sentence: ${sentence}`;
+  try {
+    const r = await fetch('https://api.groq.com/openai/v1/chat/completions', {
+      method: 'POST',
+      headers: { Authorization: `Bearer ${GROQ_KEY}`, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ model: GROQ_TEXT_MODEL, temperature: 0.1, max_completion_tokens: 1500,
+        response_format: { type: 'json_object' },
+        messages: [{ role: 'system', content: system }, { role: 'user', content: user }] }),
+    });
+    if (!r.ok) { console.error('groq sentence', r.status, await r.text()); return null; }
+    const j = await r.json();
+    const p = JSON.parse(j.choices?.[0]?.message?.content || '{}');
+    return { ok: !!p.ok, feedback: String(p.feedback || ''), corrected: String(p.corrected || '') };
+  } catch (e) { console.error('groq sentence', e); return null; }
+}
+
+// Перевіряє речення, оновлює слово і зберігає речення для викладача
+async function gradeSentence(profileId: string, w: Any, sentence: string, source: 'bot' | 'site') {
+  const { data: p } = await sb.from('profiles').select('level').eq('id', profileId).maybeSingle();
+  const res = await checkSentence(w, sentence, p?.level || '');
+  if (!res) return null;
+  const { box, due } = gradeBox(w, res.ok, kyivToday(), 'write');
+  await sb.from('cabinet_words').update({ box, due }).eq('id', w.id);
+  const { error } = await sb.from('word_sentences').insert({ student_id: profileId, word_id: w.id, en: w.en, ua: w.ua,
+    sentence, ok: res.ok, feedback: res.feedback, corrected: res.corrected, source });
+  if (error) console.error('word_sentences', error);
+  return { ...res, box, due };
+}
+
+async function onWordSentence(chatId: number, text: string, sess: Any) {
+  const wordId = Number(sess.extra?.word_id);
+  const { data: w } = await sb.from('cabinet_words').select('*').eq('id', wordId).eq('student_id', sess.profile_id).maybeSingle();
+  await clearWordSession(chatId);
+  if (!w) { await nextWord(chatId, sess.profile_id); return; }
+  if (text.length > 300) { await send(chatId, 'Задовге речення 🙂 Спробуй коротше (до 300 символів).'); return; }
+  await tg('sendChatAction', { chat_id: chatId, action: 'typing' });
+  const res = await gradeSentence(sess.profile_id, w, text, 'bot');
+  if (!res) {   // AI недоступний — даємо легше завдання з тим самим словом
+    await send(chatId, 'Не вдалося перевірити речення 😕 Давай інакше:');
+    await nextWord(chatId, sess.profile_id, { id: w.id, step: 'gap' });
+    return;
+  }
+  await bumpDaily(sess.profile_id, 'words', 1);
+  const fixed = res.corrected && normEn(res.corrected) !== normEn(text) ? `\n✏️ <i>${esc(res.corrected)}</i>` : '';
+  await send(chatId, `${res.ok ? '✅' : '❌'} ${esc(res.feedback)}${fixed}${res.ok ? '' : `\n\n<b>${esc(w.en)}</b> — ${esc(w.ua)}${w.example ? `\n<i>${esc(w.example)}</i>` : ''}`}`);
+  await nextWord(chatId, sess.profile_id);
 }
 
 /* ---------------- ➕ Учень додає свої слова ---------------- */
@@ -795,7 +953,7 @@ const ANNOUNCE_TEXT = '🆕 <b>У боті нові кнопки!</b>\n\n' +
 
 async function onCallback(cq: Any) {
   const chatId = cq.message?.chat?.id;
-  if (chatId && String(cq.data || '').startsWith('wd:')) { await onWordCallback(cq, chatId); return; }
+  if (chatId && /^(wd|wg):/.test(String(cq.data || ''))) { await onWordCallback(cq, chatId); return; }
   if (chatId && String(cq.data || '').startsWith('rnd:')) { await onRandomCallback(cq, chatId); return; }
   const vt = String(cq.data || '').match(/^vt:(\d+)$/);
   if (vt && chatId) {
@@ -862,8 +1020,10 @@ async function onTelegram(update: any) {
   // голосова сесія
   const { data: sess } = await sb.from('bot_sessions').select('*').eq('chat_id', chatId).maybeSingle();
   const randomSess = sess && sess.kind === 'random' ? sess : null;
-  const taskSess = sess && sess.kind !== 'random' ? sess : null;
+  const wordSess = sess && sess.kind === 'word' ? sess : null;
+  const taskSess = sess && sess.kind !== 'random' && sess.kind !== 'word' ? sess : null;
   if (user && (msg.voice || msg.audio || msg.video_note)) {
+    if (wordSess) { await send(chatId, 'Тут потрібно <b>написати</b> речення текстом ✍️'); return; }
     if (randomSess) await onRandomVoice(chatId, msg, randomSess);
     else if (taskSess) await onVoiceMessage(chatId, msg, taskSess);
     else await send(chatId, `Щоб відповісти на завдання, натисни «${BTN.speak}». Хочеш просто поговорити — натисни «${BTN.rand}» 👇`, null, studentKb);
@@ -882,6 +1042,15 @@ async function onTelegram(update: any) {
   }
   if (user && taskSess && text && !text.startsWith('/') && !Object.values(BTN).includes(text) && text !== OLD_BTN_CAB) {
     await onTextAnswer(chatId, text, taskSess);
+    return;
+  }
+  if (user && wordSess && text && !text.startsWith('/') && !Object.values(BTN).includes(text) && text !== OLD_BTN_CAB) {
+    await onWordSentence(chatId, text, wordSess);
+    return;
+  }
+  if (user && wordSess && text === '/cancel') {
+    await clearWordSession(chatId);
+    await send(chatId, 'Добре, продовжимо пізніше 👋', null, studentKb);
     return;
   }
   if (!user) {
@@ -1153,8 +1322,33 @@ async function onEvent(ev: any) {
   }
 }
 
+const CORS = { 'Access-Control-Allow-Origin': '*', 'Access-Control-Allow-Headers': 'authorization, apikey, content-type, x-client-info',
+  'Access-Control-Allow-Methods': 'POST, OPTIONS' };
+const json = (o: unknown, status = 200) => new Response(JSON.stringify(o), { status, headers: { ...CORS, 'Content-Type': 'application/json' } });
+
+// Сайт (кабінет учня) надсилає речення на перевірку. Учня визначаємо за його токеном входу.
+async function siteCheckSentence(req: Request, body: Any) {
+  const jwt = (req.headers.get('authorization') || '').replace(/^Bearer\s+/i, '');
+  const { data: au } = await sb.auth.getUser(jwt);
+  const uid = au?.user?.id;
+  if (!uid) return json({ error: 'auth' }, 401);
+  const sentence = String(body.sentence || '').trim();
+  if (sentence.length < 3 || sentence.length > 300) return json({ error: 'length' }, 400);
+  const { data: w } = await sb.from('cabinet_words').select('*').eq('id', Number(body.word_id)).eq('student_id', uid).maybeSingle();
+  if (!w) return json({ error: 'word' }, 404);
+  const res = await gradeSentence(uid, w, sentence, 'site');
+  if (!res) return json({ error: 'ai' }, 503);
+  return json(res);
+}
+
 Deno.serve(async (req) => {
+  if (req.method === 'OPTIONS') return new Response('ok', { headers: CORS });
   if (req.method !== 'POST') return new Response('ok');
+  if (new URL(req.url).searchParams.get('action') === 'check_sentence') {
+    const b = await req.json().catch(() => null);
+    if (!b) return json({ error: 'bad json' }, 400);
+    try { return await siteCheckSentence(req, b); } catch (e) { console.error(e); return json({ error: 'server' }, 500); }
+  }
   if (!TOKEN) return new Response('TELEGRAM_BOT_TOKEN is not set', { status: 500 });
   let c: Cfg;
   try { c = await cfg(); } catch (e) { return new Response(String(e), { status: 500 }); }

@@ -22,7 +22,7 @@
 
 <main class="wrap" id="app"><div class="loading">Завантаження…</div></main>
 
-<script src="assets/cabinet-common.js?v=20261219a"></script>
+<script src="assets/cabinet-common.js?v=20261231a"></script>
 <script src="assets/lesson-reviews.js?v=20261213a"></script>
 <script src="assets/a1-lesson-reviews.js?v=20261202a"></script>
 <script src="assets/b1plus-lesson-reviews.js?v=20261203e"></script>
@@ -42,7 +42,7 @@ const S = {
   me: null, lessons: [], tasks: [], words: [], attempts: [], openAnswers: null,
   sched: null, schUi: { open: null, reload: null },
   topicLevel: null, topicOpen: null,
-  tab: 'lessons', wordsSub: 'review', reviewMode: 'cards',
+  tab: 'lessons', wordsSub: 'review', reviewMode: 'ladder',
   practice: null,          // { lessonId, title } — практика слів конкретного уроку
   listFilter: 'all'
 };
@@ -362,7 +362,7 @@ function renderReview(area){
   }
   area.innerHTML = `${label}
     <div class="review-modes">
-      ${[['cards','Картки'],['quiz','Тест'],['gap','Встав у речення'],['match','Знайти пару'],['type','Написати переклад'],['spell','Написати англійською']].map(([m,t]) =>
+      ${[['ladder','🪜 Авто'],['cards','Картки'],['quiz','Тест'],['gap','Встав у речення'],['match','Знайти пару'],['type','Написати переклад'],['spell','Написати англійською']].map(([m,t]) =>
         `<button class="rmode-btn ${S.reviewMode===m?'active':''}" data-mode="${m}">${t}</button>`).join('')}
     </div>
     <div id="exercise"></div>`;
@@ -370,7 +370,8 @@ function renderReview(area){
   area.querySelectorAll('.rmode-btn').forEach(b => b.onclick = () => { S.reviewMode = b.dataset.mode; renderReview(area); });
   const ex = document.getElementById('exercise');
   const finish = (n) => doneScreen(ex, n, () => { S.practice = null; render(); });
-  if(S.reviewMode === 'cards') runCards(ex, queue, finish);
+  if(S.reviewMode === 'ladder') runLadder(ex, queue, S.words, finish);
+  else if(S.reviewMode === 'cards') runCards(ex, queue, finish);
   else if(S.reviewMode === 'quiz') runQuiz(ex, queue, S.words, finish);
   else if(S.reviewMode === 'type') runTyping(ex, queue, finish);
   else if(S.reviewMode === 'gap') runGap(ex, queue, S.words, finish);
