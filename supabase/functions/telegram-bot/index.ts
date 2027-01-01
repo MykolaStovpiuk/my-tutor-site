@@ -525,13 +525,14 @@ async function onTestCallback(cq: Any, chatId: number) {
 /* ---------------- Повідомлення від Telegram ---------------- */
 /* ---------------- Голосові відповіді ---------------- */
 // Питання, на які можна відповісти в чаті: голосом (@), перекладом (~) або текстом (?)
-const CHAT_TYPES = ['voice', 'translate', 'open'];
+const CHAT_TYPES = ['voice', 'translate', 'open', 'choice', 'gap'];
 function voiceItems(task: Any) {
   const out: Any[] = [];
   let n = 0;
   for (const sec of (task?.content?.sections || [])) for (const it of (sec.items || [])) {
     n++;
-    if (CHAT_TYPES.includes(it.type)) out.push({ n, section: sec.title || '', q: it.q, type: it.type, answer: it.answer || [], sample: it.sample || '' });
+    if (CHAT_TYPES.includes(it.type)) out.push({ n, section: sec.title || '', intro: sec.intro || '', q: it.q, type: it.type,
+      answer: it.answer ?? [], options: it.options || [], explain: it.explain || '', sample: it.sample || '' });
   }
   return { items: out, total: n };
 }
@@ -540,9 +541,20 @@ const stripMd = (s: string) => String(s || '').replace(/\*\*(.+?)\*\*/g, '$1').r
 async function askVoice(chatId: number, task: Any, step: number) {
   const { items } = voiceItems(task);
   const it = items[step];
-  const head = `<b>${esc(task.title)}</b> · ${step + 1} з ${items.length}`;
+  const prev = items[step - 1];
+  const secHead = it.section && (!prev || prev.section !== it.section)
+    ? `📌 <b>${esc(it.section)}</b>${it.intro ? `\n<i>${mdToHtml(it.intro)}</i>` : ''}\n\n` : '';
+  const head = `${secHead}<b>${esc(task.title)}</b> · ${step + 1} з ${items.length}`;
   const tail = `\n/skip — пропустити, /cancel — вийти`;
-  if (it.type === 'translate')
+  if (it.type === 'choice') {
+    const long = it.options.some((o: string) => o.length > 18);
+    const btns = it.options.map((o: string, k: number) => ({ text: short(o, 60), callback_data: `vc:${task.id}:${step}:${k}` }));
+    const rows: Any[] = [];
+    for (let k = 0; k < btns.length; k += long ? 1 : 2) rows.push(btns.slice(k, k + (long ? 1 : 2)));
+    await send(chatId, `🔘 ${head}\n\n${mdToHtml(it.q)}\n\nОбери варіант 👇${tail}`, null, { inline_keyboard: rows });
+  } else if (it.type === 'gap')
+    await send(chatId, `🧩 ${head}\n\n${mdToHtml(it.q)}\n\nНапиши відповідь <b>повідомленням</b>.${tail}`);
+  else if (it.type === 'translate')
     await send(chatId, `🔤 ${head}\n\nПереклади:\n<b>${esc(stripMd(it.q))}</b>\n\nНапиши переклад <b>повідомленням</b>.${tail}`);
   else if (it.type === 'open')
     await send(chatId, `✍️ ${head}\n\n<b>${esc(stripMd(it.q))}</b>\n\nНапиши відповідь <b>повідомленням</b>.${tail}`);
@@ -555,6 +567,12 @@ async function startVoice(chatId: number, profileId: string, taskId: number) {
   const { items } = voiceItems(task);
   if (!items.length) { await send(chatId, 'Це завдання виконується на сайті 🙂', cabinetBtn); return; }
   await sb.from('bot_sessions').upsert({ chat_id: chatId, profile_id: profileId, task_id: taskId, kind: 'task', extra: null, step: 0, answers: [], updated_at: new Date().toISOString() });
+  const rules: Any[] = task.content?.rules || [];
+  if (rules.length) {
+    const txt = rules.map((r: Any) => `📘 <b>${esc(r.title || 'Правило')}</b>${r.text ? `\n${mdToHtml(r.text)}` : ''}` +
+      (r.examples?.length ? '\n' + r.examples.map((e: string) => `• ${mdToHtml(e)}`).join('\n') : '')).join('\n\n');
+    await send(chatId, `<b>${esc(task.title)}</b>\nСпершу коротко про правило 👇\n\n${txt}`.slice(0, 4000));
+  }
   await askVoice(chatId, task, 0);
 }
 async function finishVoice(chatId: number, sess: Any, task: Any) {
@@ -564,9 +582,10 @@ async function finishVoice(chatId: number, sess: Any, task: Any) {
   if (!answers.length) { await send(chatId, `Гаразд, завершили без відповідей. Повернутися можна кнопкою «${BTN.speak}».`, null, studentKb); return; }
   const completed = total === items.length && answers.length === items.length;
   const score = answers.filter((r: Any) => r.ok === true).length;
+  const graded = answers.filter((r: Any) => r.ok === true || r.ok === false).length;
   const open = answers.filter((r: Any) => r.ok !== true && r.ok !== false).length;
   await sb.from('cabinet_attempts').insert({ student_id: sess.profile_id, task_id: task.id, title: task.title, answers,
-    score, total: score, open_count: open, completed });
+    score, total: graded || score, open_count: open, completed });
   if (completed && !task.done) await sb.from('cabinet_tasks').update({ done: true, done_at: new Date().toISOString() }).eq('id', task.id);
   if (!completed) {   // повне завдання сповіщає викладача саме (тригер), неповне — повідомляємо тут
     const p = await profile(sess.profile_id);
@@ -574,7 +593,7 @@ async function finishVoice(chatId: number, sess: Any, task: Any) {
       await send(chat, `✍️ <b>${esc(p?.full_name || 'Учень')}</b> надіслав(ла) відповіді (${answers.length}) до «${esc(task.title)}»`,
         { text: 'Переглянути', url: SITE + 'teacher.html#' + sess.profile_id });
   }
-  await send(chatId, `Дякую! 🎉 ${answers.length} ${plural(answers.length, 'відповідь', 'відповіді', 'відповідей')} надіслано викладачу.${score ? `\nОдразу правильно: ${score} ✅` : ''}${open ? `\nЩе ${open} перевірить викладач — я напишу, коли буде коментар.` : ''}${total > items.length ? '\nІнші вправи цього завдання — у кабінеті на сайті.' : ''}`, null, studentKb);
+  await send(chatId, `Дякую! 🎉 ${answers.length} ${plural(answers.length, 'відповідь', 'відповіді', 'відповідей')} надіслано викладачу.${graded ? `\nПравильно: ${score} з ${graded} ✅` : ''}${open ? `\nЩе ${open} перевірить викладач — я напишу, коли буде коментар.` : ''}${total > items.length ? '\nІнші вправи цього завдання — у кабінеті на сайті.' : ''}`, null, studentKb);
 }
 // Завантажує голосове з Telegram у сховище voice-answers. Повертає шлях або null.
 async function saveVoiceFile(chatId: number, msg: Any, profileId: string, tag: string): Promise<string | null> {
@@ -612,7 +631,18 @@ async function onTextAnswer(chatId: number, text: string, sess: Any) {
     await send(chatId, 'Це питання — для <b>голосової</b> відповіді 🎙 Затисни мікрофон унизу.\n/skip — пропустити, /cancel — вийти');
     return;
   }
+  if (it.type === 'choice') { await send(chatId, 'Обери варіант кнопкою під питанням 👆'); return; }
   let ok: boolean | null = null, note = '✅ Записано.';
+  if (it.type === 'gap') {
+    const acc: string[] = Array.isArray(it.answer) ? it.answer : [String(it.answer)];
+    ok = acc.some((a) => norm(a) === norm(text));
+    const ex = it.explain ? `\n💡 ${mdToHtml(it.explain)}` : '';
+    note = ok ? `✅ Правильно!${ex}` : `❌ <s>${esc(text)}</s> → <b>${esc(acc[0] || '')}</b>${ex}`;
+    const answers = [...(sess.answers || []), { n: it.n, section: it.section, type: 'gap', q: it.q, given: text.slice(0, 500),
+      expected: acc[0] || '', accept: acc, ok, explain: it.explain || '' }];
+    await nextVoice(chatId, { ...sess, answers }, task, note);
+    return;
+  }
   if (it.type === 'translate') {
     ok = it.answer.some((a: string) => norm(a) === norm(text)) ? true : null;
     note = ok ? '✅ Правильно!' : `📨 Записано — викладач перевірить.${it.answer[0] ? `\nВаріант викладача: <b>${esc(it.answer[0])}</b>` : ''}`;
@@ -620,6 +650,23 @@ async function onTextAnswer(chatId: number, text: string, sess: Any) {
   const answers = [...(sess.answers || []), { n: it.n, section: it.section, type: it.type, q: it.q, given: text.slice(0, 2000),
     expected: it.type === 'translate' ? (it.answer[0] || '') : (it.sample || ''), ...(it.type === 'translate' ? { accept: it.answer } : {}), ok }];
   await nextVoice(chatId, { ...sess, answers }, task, note);
+}
+async function onChoiceAnswer(cq: Any, chatId: number, taskId: number, step: number, k: number) {
+  await tg('answerCallbackQuery', { callback_query_id: cq.id });
+  const { data: sess } = await sb.from('bot_sessions').select('*').eq('chat_id', chatId).maybeSingle();
+  if (!sess || sess.kind !== 'task' || sess.task_id !== taskId || sess.step !== step) return;   // стара кнопка
+  const { data: task } = await sb.from('cabinet_tasks').select('*').eq('id', taskId).single();
+  if (!task) return;
+  const it = voiceItems(task).items[step];
+  if (!it || it.type !== 'choice') return;
+  const given = it.options[k] ?? '', right = it.options[it.answer] ?? '';
+  const ok = k === it.answer;
+  const ex = it.explain ? `\n💡 ${mdToHtml(it.explain)}` : '';
+  await tg('editMessageText', { chat_id: chatId, message_id: cq.message.message_id, parse_mode: 'HTML',
+    text: `🔘 <b>${esc(task.title)}</b> · ${step + 1}\n\n${mdToHtml(it.q)}\n\n${ok ? '✅ Правильно!' : `❌ <s>${esc(given)}</s> → <b>${esc(right)}</b>`}${ex}` });
+  const answers = [...(sess.answers || []), { n: it.n, section: it.section, type: 'choice', q: it.q, given, expected: right,
+    options: it.options.slice(), ok, explain: it.explain || '' }];
+  await nextVoice(chatId, { ...sess, answers }, task, '');
 }
 async function nextVoice(chatId: number, sess: Any, task: Any, note: string) {
   const { items } = voiceItems(task);
@@ -1130,6 +1177,8 @@ async function onCallback(cq: Any) {
   if (chatId && /^(wd|wg):/.test(String(cq.data || ''))) { await onWordCallback(cq, chatId); return; }
   if (chatId && /^(tu|tq):|^tm$/.test(String(cq.data || ''))) { await onTestCallback(cq, chatId); return; }
   if (chatId && String(cq.data || '').startsWith('rnd:')) { await onRandomCallback(cq, chatId); return; }
+  const vc = String(cq.data || '').match(/^vc:(\d+):(\d+):(\d+)$/);
+  if (vc && chatId) { await onChoiceAnswer(cq, chatId, Number(vc[1]), Number(vc[2]), Number(vc[3])); return; }
   const vt = String(cq.data || '').match(/^vt:(\d+)$/);
   if (vt && chatId) {
     await tg('answerCallbackQuery', { callback_query_id: cq.id });
@@ -1226,7 +1275,9 @@ async function onTelegram(update: any) {
   if (user && taskSess && (text === '/skip' || text === '/cancel')) {
     const { data: task } = await sb.from('cabinet_tasks').select('*').eq('id', sess.task_id).single();
     if (!task || text === '/cancel') { await finishVoice(chatId, sess, task || { id: sess.task_id, title: '' }); return; }
-    await nextVoice(chatId, sess, task, '⏭ Пропущено.');
+    const cur = voiceItems(task).items[sess.step];
+    const right = cur?.type === 'choice' ? cur.options[cur.answer] : cur?.type === 'gap' ? (Array.isArray(cur.answer) ? cur.answer[0] : cur.answer) : '';
+    await nextVoice(chatId, sess, task, `⏭ Пропущено.${right ? ` Правильна відповідь: <b>${esc(right)}</b>` : ''}`);
     return;
   }
   if (user && taskSess && text && !text.startsWith('/') && !Object.values(BTN).includes(text) && text !== OLD_BTN_CAB) {
