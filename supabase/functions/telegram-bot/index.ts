@@ -569,9 +569,13 @@ async function startVoice(chatId: number, profileId: string, taskId: number) {
   await sb.from('bot_sessions').upsert({ chat_id: chatId, profile_id: profileId, task_id: taskId, kind: 'task', extra: null, step: 0, answers: [], updated_at: new Date().toISOString() });
   const rules: Any[] = task.content?.rules || [];
   if (rules.length) {
-    const txt = rules.map((r: Any) => `📘 <b>${esc(r.title || 'Правило')}</b>${r.text ? `\n${mdToHtml(r.text)}` : ''}` +
-      (r.examples?.length ? '\n' + r.examples.map((e: string) => `• ${mdToHtml(e)}`).join('\n') : '')).join('\n\n');
-    await send(chatId, `<b>${esc(task.title)}</b>\nСпершу коротко про правило 👇\n\n${txt}`.slice(0, 4000));
+    // речення-підказки для інтерактиву на сайті («натисни на клітинку…») у чаті не потрібні
+    const noSiteHints = (t: string) => String(t || '').split(/(?<=[.!?])\s+/)
+      .filter((x) => !/натисн|клікн|клітин|перегорн|наведи|свайп/i.test(x)).join(' ');
+    const parts = rules.map((r: Any) => `📘 <b>${esc(r.title || 'Правило')}</b>${r.text ? `\n${mdToHtml(noSiteHints(r.text))}` : ''}` +
+      (r.examples?.length ? '\n' + r.examples.map((e: string) => `• ${mdToHtml(e)}`).join('\n') : ''));
+    const msgs = chunkMessages([`<b>${esc(task.title)}</b>\nСпершу коротко про правило 👇`, ...parts]);
+    for (const m of msgs) await send(chatId, m);
   }
   await askVoice(chatId, task, 0);
 }
