@@ -150,9 +150,9 @@ async function teacherDay(ds: string) {
 }
 
 /* ---------------- Кнопки ---------------- */
-const BTN = { sched: '📅 Мій розклад', move: '🔁 Перенести урок', cab: '🏠 Кабінет', speak: '✍️ Завдання в чаті', rand: '🎲 Питання', words: '📚 Слова', today: '📅 Сьогодні', tomorrow: '📅 Завтра', reqs: '📨 Запити' };
+const BTN = { sched: '📅 Мій розклад', move: '🔁 Перенести урок', cab: '🏠 Кабінет', speak: '✍️ Завдання в чаті', rand: '🎲 Питання', words: '📚 Слова', test: '📝 Тест', today: '📅 Сьогодні', tomorrow: '📅 Завтра', reqs: '📨 Запити' };
 const OLD_BTN_CAB = '📚 Кабінет';   // стара назва кнопки — у когось ще може бути стара клавіатура
-const studentKb = { keyboard: [[{ text: BTN.sched }, { text: BTN.move }], [{ text: BTN.speak }, { text: BTN.rand }], [{ text: BTN.words }, { text: BTN.cab }]], resize_keyboard: true, is_persistent: true };
+const studentKb = { keyboard: [[{ text: BTN.sched }, { text: BTN.move }], [{ text: BTN.speak }, { text: BTN.rand }], [{ text: BTN.words }, { text: BTN.test }], [{ text: BTN.cab }]], resize_keyboard: true, is_persistent: true };
 const teacherKb = { keyboard: [[{ text: BTN.today }, { text: BTN.tomorrow }], [{ text: BTN.reqs }]], resize_keyboard: true, is_persistent: true };
 const scheduleBtn = { text: 'Перенести урок у кабінеті', url: SITE + 'cabinet.html#schedule' };
 
@@ -347,6 +347,179 @@ async function remindLessons() {
       `⏰ Нагадування: урок ${when} — ${mins}.\nПідготуй навушники й зайди трохи раніше 😉`,
       /^https?:\/\//.test(link) ? { text: '▶️ Відкрити урок', url: link } : null);
   }
+}
+
+/* ---------------- 📝 Тест по юніту (10 випадкових питань з повторення юніту на сайті) ---------------- */
+const REVIEW_FILES = ['lesson-reviews.js', 'a1-lesson-reviews.js', 'b1plus-lesson-reviews.js', 'b2-lesson-reviews.js',
+  'a2-unit-reviews.js', 'b1-unit-reviews.js', 'b1plus-unit-reviews.js'];
+const TEST_SIZE = 10;
+let reviewsCache: { at: number; list: Any[]; findLessonReview: (t: string, lv: string) => Any } | null = null;
+
+// Вправи беремо прямо з файлів сайту — нічого не треба дублювати
+async function loadReviews() {
+  if (reviewsCache && Date.now() - reviewsCache.at < 3600_000) return reviewsCache;
+  const srcs = await Promise.all(REVIEW_FILES.map((f) =>
+    fetch(SITE + 'assets/' + f + '?t=' + Date.now()).then((r) => (r.ok ? r.text() : '')).catch(() => '')));
+  const body = srcs.join('\n;\n') + '\n;return { list: LESSON_REVIEWS, findLessonReview };';
+  const res = new Function('window', 'document', body)({}, undefined);
+  reviewsCache = { at: Date.now(), list: res.list, findLessonReview: res.findLessonReview };
+  return reviewsCache;
+}
+function mdToHtml(s: string) {
+  return esc(String(s || '')).replace(/\*\*(.+?)\*\*/g, '<b>$1</b>').replace(/\*(.+?)\*/g, '<i>$1</i>');
+}
+function testNorm(s: string) {
+  return String(s).toLowerCase().replace(/[’‘`]/g, "'").replace(/[.,!?;:]/g, '').trim().replace(/\s+/g, ' ');
+}
+
+// Юніт = повторення юніту (R1…R8) або, якщо його немає (напр. B2), — уроки nA–nD разом
+function unitReview(R: { list: Any[] }, level: string, n: number): Any | null {
+  const r = R.list.find((x: Any) => x.level === level && x.lesson === 'R' + n);
+  if (r) return r;
+  const parts = R.list.filter((x: Any) => x.level === level && new RegExp('^' + n + '[A-E]$').test(x.lesson));
+  if (!parts.length) return null;
+  return { level, lesson: 'R' + n, title: `${level} · Unit ${n} Review`,
+    sections: parts.flatMap((p: Any) => p.sections.map((s: Any) => ({ ...s, title: `${p.lesson} · ${s.title || ''}` }))) };
+}
+
+async function availableUnits(profileId: string, level: string) {
+  const R = await loadReviews();
+  const { data: ls } = await sb.from('cabinet_lessons').select('title').eq('student_id', profileId).eq('status', 'done');
+  const units = new Map<string, { level: string; n: number }>();
+  for (const l of ls || []) {
+    const r = R.findLessonReview(l.title, level);
+    const m = r && String(r.lesson).match(/^(\d{1,2})D$/i);
+    if (!m) continue;
+    const n = Number(m[1]);
+    if (unitReview(R, r.level, n)) units.set(r.level + ':' + n, { level: r.level, n });
+  }
+  return [...units.values()].sort((a, b) => a.level.localeCompare(b.level) || a.n - b.n);
+}
+
+async function testMenu(chatId: number, profileId: string, level: string) {
+  let units: { level: string; n: number }[] = [];
+  try { units = await availableUnits(profileId, level); } catch (e) { console.error('reviews', e); }
+  if (!units.length) {
+    await send(chatId, '📝 Тести по юнітах з\'являться, коли ти пройдеш останній урок юніту (наприклад, <b>1D</b>) 🙂', null, studentKb);
+    return;
+  }
+  const { data: att } = await sb.from('cabinet_attempts').select('review_key, score, total')
+    .eq('student_id', profileId).like('review_key', 'unit:%').order('created_at', { ascending: false }).limit(200);
+  const best = new Map<string, string>();
+  for (const a of att || []) {
+    const k = String(a.review_key);
+    const cur = best.get(k);
+    const pct = a.total ? a.score / a.total : 0;
+    if (!cur || pct > Number(cur.split('|')[0])) best.set(k, `${pct}|${a.score}/${a.total}`);
+  }
+  const btns = units.map((u) => {
+    const b = best.get(`unit:${u.level}R${u.n}`);
+    return { text: `${u.level} · Unit ${u.n}${b ? ' · ' + b.split('|')[1] : ''}`, callback_data: `tu:${u.level}:${u.n}` };
+  });
+  const rows: Any[] = [];
+  for (let i = 0; i < btns.length; i += 2) rows.push(btns.slice(i, i + 2));
+  await send(chatId, `📝 <b>Тест по юніту</b>\n\nОбери юніт — буде ${TEST_SIZE} випадкових питань з лексики й граматики (≈5 хвилин).`, null, { inline_keyboard: rows });
+}
+
+async function startTest(chatId: number, profileId: string, level: string, n: number) {
+  const R = await loadReviews();
+  const r = unitReview(R, level, n);
+  if (!r) { await send(chatId, 'Не знайшов цей юніт 😕'); return; }
+  const all: Any[] = [];
+  for (const s of r.sections) for (const it of s.items || [])
+    if (it.type === 'choice' || it.type === 'gap') all.push({ ...it, section: s.title || '' });
+  const items = shuffle(all).slice(0, TEST_SIZE);
+  if (!items.length) { await send(chatId, 'У цьому юніті поки немає вправ 😕'); return; }
+  const extra = { key: `unit:${level}R${n}`, title: r.title, items, i: 0, answers: [] as Any[] };
+  await sb.from('bot_sessions').upsert({ chat_id: chatId, profile_id: profileId, task_id: null, kind: 'test', extra,
+    step: 0, answers: [], updated_at: new Date().toISOString() });
+  await send(chatId, `📝 <b>${esc(r.title)}</b>\n${items.length} питань. /skip — пропустити питання, /cancel — вийти.`);
+  await askTest(chatId, extra);
+}
+
+async function askTest(chatId: number, x: Any) {
+  const it = x.items[x.i];
+  const head = `📝 <b>${x.i + 1}/${x.items.length}</b>\n\n${mdToHtml(it.q)}`;
+  if (it.type === 'choice') {
+    const long = it.options.some((o: string) => o.length > 18);
+    const btns = it.options.map((o: string, k: number) => ({ text: short(o, 60), callback_data: `tq:${x.i}:${k}` }));
+    const rows: Any[] = [];
+    for (let k = 0; k < btns.length; k += long ? 1 : 2) rows.push(btns.slice(k, k + (long ? 1 : 2)));
+    await send(chatId, head, null, { inline_keyboard: rows });
+  } else {
+    await send(chatId, `${head}${it.hint ? `\n<i>(${esc(it.hint)})</i>` : ''}\n\nНапиши відповідь повідомленням 👇`);
+  }
+}
+
+// Записує відповідь (у форматі сайту — щоб працювала «Робота над помилками») і йде далі
+async function answerTest(chatId: number, sess: Any, given: string, msgIdToEdit?: number) {
+  const x = sess.extra;
+  const it = x.items[x.i];
+  let ok: boolean, shown: string;
+  if (it.type === 'choice') { shown = it.options[it.answer]; ok = given !== '' && testNorm(given) === testNorm(shown); }
+  else { shown = it.answer[0]; ok = given !== '' && it.answer.map(testNorm).includes(testNorm(given)); }
+  const rec: Any = { n: x.i + 1, section: it.section, type: it.type, q: it.q, given, expected: shown, ok, explain: it.explain || '' };
+  if (it.type === 'choice') rec.options = it.options.slice();
+  else rec.accept = it.answer.slice();
+  x.answers.push(rec);
+  x.i++;
+  await sb.from('bot_sessions').update({ extra: x, updated_at: new Date().toISOString() }).eq('chat_id', chatId);
+
+  const verdict = ok ? '✅ Правильно!' : `❌ ${given ? `<s>${esc(given)}</s> → ` : ''}<b>${esc(shown)}</b>`;
+  const explain = it.explain ? `\n💡 ${mdToHtml(it.explain)}` : '';
+  if (msgIdToEdit) {
+    await tg('editMessageText', { chat_id: chatId, message_id: msgIdToEdit, parse_mode: 'HTML',
+      text: `📝 <b>${x.i}/${x.items.length}</b>\n\n${mdToHtml(it.q)}\n\n${verdict}${explain}` });
+  } else {
+    await send(chatId, `${verdict}${explain}`);
+  }
+  if (x.i < x.items.length) { await askTest(chatId, x); return; }
+  await finishTest(chatId, sess.profile_id, x);
+}
+
+async function finishTest(chatId: number, profileId: string, x: Any) {
+  await sb.from('bot_sessions').delete().eq('chat_id', chatId);
+  const score = x.answers.filter((a: Any) => a.ok).length, total = x.answers.length;
+  // completed = true → тригер сам повідомить викладача
+  const { error } = await sb.from('cabinet_attempts').insert({ student_id: profileId, task_id: null, review_key: x.key,
+    title: `${x.title} (тест у боті)`, answers: x.answers, score, total, open_count: 0, completed: true });
+  if (error) console.error(error);
+  const pct = total ? score / total : 0;
+  const mood = pct >= 0.9 ? '🏆 Чудово!' : pct >= 0.7 ? '💪 Добре!' : pct >= 0.5 ? '🙂 Непогано, але є над чим попрацювати.' : '📖 Варто ще раз повторити правила юніту.';
+  const wrong = x.answers.filter((a: Any) => !a.ok);
+  const list = wrong.length
+    ? '\n\n<b>Помилки:</b>\n' + wrong.map((a: Any) => `• ${mdToHtml(a.q)} → <b>${esc(a.expected)}</b>`).join('\n') +
+      '\n\nЦі питання з\'являться в «Роботі над помилками» в кабінеті.'
+    : '';
+  const [lv, rn] = String(x.key).replace('unit:', '').split('R');
+  await send(chatId, `🏁 <b>${score} з ${total}</b> — ${mood}${list}`, null, { inline_keyboard: [
+    [{ text: '🔁 Ще раз (інші питання)', callback_data: `tu:${lv}:${rn}` }],
+    [{ text: '📝 Інший юніт', callback_data: 'tm' }, cabinetBtn]] });
+}
+
+async function onTestCallback(cq: Any, chatId: number) {
+  await tg('answerCallbackQuery', { callback_query_id: cq.id });
+  const { data: me } = await sb.from('profiles').select('id, level').eq('telegram_chat_id', chatId).limit(1);
+  const user = me && me[0];
+  if (!user) return;
+  const data = String(cq.data);
+  if (data === 'tm') { await testMenu(chatId, user.id, user.level); return; }
+  const u = data.match(/^tu:([^:]+):(\d+)$/);
+  if (u) {
+    const { data: sess } = await sb.from('bot_sessions').select('kind').eq('chat_id', chatId).maybeSingle();
+    if (sess && sess.kind !== 'test' && sess.kind !== 'random' && sess.kind !== 'word') {
+      await send(chatId, 'Спершу заверши завдання в чаті або напиши /cancel 🙂'); return;
+    }
+    await tg('editMessageReplyMarkup', { chat_id: chatId, message_id: cq.message.message_id, reply_markup: { inline_keyboard: [] } });
+    await startTest(chatId, user.id, u[1], Number(u[2]));
+    return;
+  }
+  const q = data.match(/^tq:(\d+):(\d+)$/);
+  if (!q) return;
+  const { data: sess } = await sb.from('bot_sessions').select('*').eq('chat_id', chatId).maybeSingle();
+  if (!sess || sess.kind !== 'test' || sess.extra?.i !== Number(q[1])) return;   // стара кнопка
+  const it = sess.extra.items[sess.extra.i];
+  await answerTest(chatId, sess, String(it.options?.[Number(q[2])] ?? ''), cq.message.message_id);
 }
 
 /* ---------------- Повідомлення від Telegram ---------------- */
@@ -948,12 +1121,14 @@ function remindKb(words: boolean) {
 const ANNOUNCE_TEXT = '🆕 <b>У боті нові кнопки!</b>\n\n' +
   '🎲 <b>Питання</b> — випадкове питання на різні теми. Відповідай голосом, а я передам запис викладачу.\n' +
   '📚 <b>Слова</b> — повторюй свої слова прямо тут: обирай правильний переклад.\n' +
+  '📝 <b>Тест</b> — 10 питань з лексики й граматики пройденого юніту.\n' +
   '➕ <b>Свої слова</b> — просто напиши <code>word = переклад</code> (можна кілька рядків).\n\n' +
   'Кнопки — внизу 👇';
 
 async function onCallback(cq: Any) {
   const chatId = cq.message?.chat?.id;
   if (chatId && /^(wd|wg):/.test(String(cq.data || ''))) { await onWordCallback(cq, chatId); return; }
+  if (chatId && /^(tu|tq):|^tm$/.test(String(cq.data || ''))) { await onTestCallback(cq, chatId); return; }
   if (chatId && String(cq.data || '').startsWith('rnd:')) { await onRandomCallback(cq, chatId); return; }
   const vt = String(cq.data || '').match(/^vt:(\d+)$/);
   if (vt && chatId) {
@@ -1005,7 +1180,7 @@ async function onTelegram(update: any) {
     const isTeacher = who?.role === 'teacher';
     await send(chatId, isTeacher
       ? `Готово${firstName(p?.full_name ?? '') ? ', ' + esc(firstName(p?.full_name ?? '')) : ''}! ✅\n\nСюди приходитимуть сповіщення, коли учні виконують завдання, і запити на перенесення уроків — з кнопками «Перенести / Відхилити».\n\nКнопки внизу: розклад на сьогодні й завтра, запити.\n/stop — вимкнути сповіщення.`
-      : `Готово${firstName(p?.full_name ?? '') ? ', ' + esc(firstName(p?.full_name ?? '')) : ''}! ✅\n\nЯ писатиму, коли:\n📝 викладач дасть нове завдання\n💬 залишить коментар до твоєї роботи\n🔁 урок перенесено або скасовано\n📚 будуть слова на повторення (щодня о 18:00)\n\nКнопки внизу:\n📅 розклад і перенесення уроку\n✍️ завдання від викладача прямо в чаті\n🎲 випадкове питання — відповідай голосом\n📚 повторення слів\n\nДодати свої слова: напиши <code>word = переклад</code>\n/stop — вимкнути сповіщення.`,
+      : `Готово${firstName(p?.full_name ?? '') ? ', ' + esc(firstName(p?.full_name ?? '')) : ''}! ✅\n\nЯ писатиму, коли:\n📝 викладач дасть нове завдання\n💬 залишить коментар до твоєї роботи\n🔁 урок перенесено або скасовано\n📚 будуть слова на повторення (щодня о 18:00)\n\nКнопки внизу:\n📅 розклад і перенесення уроку\n✍️ завдання від викладача прямо в чаті\n🎲 випадкове питання — відповідай голосом\n📚 повторення слів\n📝 тест по юніту\n\nДодати свої слова: напиши <code>word = переклад</code>\n/stop — вимкнути сповіщення.`,
       null, isTeacher ? teacherKb : studentKb);
     return;
   }
@@ -1021,7 +1196,21 @@ async function onTelegram(update: any) {
   const { data: sess } = await sb.from('bot_sessions').select('*').eq('chat_id', chatId).maybeSingle();
   const randomSess = sess && sess.kind === 'random' ? sess : null;
   const wordSess = sess && sess.kind === 'word' ? sess : null;
-  const taskSess = sess && sess.kind !== 'random' && sess.kind !== 'word' ? sess : null;
+  const testSess = sess && sess.kind === 'test' ? sess : null;
+  const taskSess = sess && !['random', 'word', 'test'].includes(sess.kind) ? sess : null;
+  if (user && testSess && (msg.voice || msg.audio || msg.video_note)) { await send(chatId, 'У тесті відповідай кнопками або текстом ✍️'); return; }
+  if (user && testSess && text === '/skip') { await answerTest(chatId, testSess, ''); return; }
+  if (user && testSess && text === '/cancel') {
+    await sb.from('bot_sessions').delete().eq('chat_id', chatId);
+    await send(chatId, 'Тест зупинено. Повернешся, коли буде час 🙂', null, studentKb);
+    return;
+  }
+  if (user && testSess && text && !text.startsWith('/') && !Object.values(BTN).includes(text) && text !== OLD_BTN_CAB) {
+    const cur = testSess.extra?.items?.[testSess.extra?.i];
+    if (cur && cur.type === 'gap') await answerTest(chatId, testSess, text.trim());
+    else await send(chatId, 'Обери варіант кнопкою під питанням 👆');
+    return;
+  }
   if (user && (msg.voice || msg.audio || msg.video_note)) {
     if (wordSess) { await send(chatId, 'Тут потрібно <b>написати</b> речення текстом ✍️'); return; }
     if (randomSess) await onRandomVoice(chatId, msg, randomSess);
@@ -1077,6 +1266,11 @@ async function onTelegram(update: any) {
   if (text === BTN.cab || text === OLD_BTN_CAB) { await send(chatId, 'Твій кабінет 👇', cabinetBtn); return; }
   if (text === BTN.words || text === '/words') { await nextWord(chatId, user.id); return; }
   if (text === '/add') { await send(chatId, ADD_WORDS_HELP, null, studentKb); return; }
+  if (text === BTN.test || text === '/test') {
+    if (taskSess) { await send(chatId, 'Спершу заверши завдання в чаті або напиши /cancel 🙂'); return; }
+    await testMenu(chatId, user.id, user.level);
+    return;
+  }
   if (text === BTN.rand || text === '/random') {
     if (taskSess) { await send(chatId, 'Спершу заверши завдання в чаті або напиши /cancel 🙂'); return; }
     await askRandom(chatId, user.id, user.level);
@@ -1173,6 +1367,7 @@ async function onEvent(ev: any) {
         { command: 'speaking', description: 'Відповісти на завдання в чаті' },
         { command: 'random', description: 'Випадкове питання для speaking' },
         { command: 'words', description: 'Повторити слова' },
+        { command: 'test', description: 'Тест по юніту' },
         { command: 'add', description: 'Як додати свої слова' },
         { command: 'stop', description: 'Вимкнути сповіщення' }] });
       return;
