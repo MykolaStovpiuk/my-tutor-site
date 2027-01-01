@@ -526,7 +526,7 @@ async function onTestCallback(cq: Any, chatId: number) {
 const SAY_ROUND = 5;
 const sayKb = (extra: Any[] = []) => ({ inline_keyboard: [...extra, [{ text: '⏭ Далі', callback_data: 'sy:skip' }, { text: '⏹ Досить', callback_data: 'sy:stop' }]] });
 
-async function sttTelegramVoice(msg: Any): Promise<string | null> {
+async function sttTelegramVoice(msg: Any, hint = ''): Promise<string | null> {
   const media = msg.voice || msg.audio || msg.video_note;
   const f = await tg('getFile', { file_id: media.file_id });
   if (!f.ok) return null;
@@ -537,6 +537,7 @@ async function sttTelegramVoice(msg: Any): Promise<string | null> {
   fd.append('language', 'en');
   fd.append('temperature', '0');
   fd.append('response_format', 'json');
+  if (hint) fd.append('prompt', hint);
   const r = await fetch('https://api.groq.com/openai/v1/audio/transcriptions', {
     method: 'POST', headers: { Authorization: `Bearer ${GROQ_KEY}` }, body: fd });
   if (!r.ok) { console.error('groq say', r.status, await r.text()); return null; }
@@ -581,9 +582,17 @@ async function onSayVoice(chatId: number, msg: Any, sess: Any) {
   const { data: w } = await sb.from('cabinet_words').select('en').eq('id', x.ids[x.i]).maybeSingle();
   const target = normEn(mainEn(w?.en || ''));
   await tg('sendChatAction', { chat_id: chatId, action: 'typing' });
-  const heard = await sttTelegramVoice(msg);
+  // підказка: слова, які можуть прозвучати (ціль + інші слова учня), щоб модель не «вигадувала» фрази
+  const { data: others } = await sb.from('cabinet_words').select('en').in('id', x.ids);
+  const hint = 'Single English words or short phrases: ' + shuffle((others || []).map((o: Any) => mainEn(o.en))).join(', ') + '.';
+  const heard = await sttTelegramVoice(msg, hint);
   if (heard === null) { await send(chatId, 'Не вдалося розпізнати запис 😕 Спробуй ще раз.'); return; }
   const h = normEn(heard);
+  // типові «галюцинації» на тихому/короткому записі — просимо повторити, спробу не рахуємо
+  if (!h || /^(thank you|thanks|thank you for watching|you|bye|okay|ok)$/.test(h)) {
+    await send(chatId, '🙉 Не розчув. Запиши трохи довше й голосніше — скажи слово чітко, можна двічі.', null, sayKb());
+    return;
+  }
   const hit = !!target && (h === target || (' ' + h + ' ').includes(' ' + target + ' '));
   if (hit) {
     x.ok++;
