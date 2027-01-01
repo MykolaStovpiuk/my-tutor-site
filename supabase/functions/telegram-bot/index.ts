@@ -150,9 +150,9 @@ async function teacherDay(ds: string) {
 }
 
 /* ---------------- Кнопки ---------------- */
-const BTN = { sched: '📅 Мій розклад', move: '🔁 Перенести урок', cab: '🏠 Кабінет', speak: '✍️ Завдання в чаті', rand: '🎲 Питання', words: '📚 Слова', test: '📝 Тест', today: '📅 Сьогодні', tomorrow: '📅 Завтра', reqs: '📨 Запити' };
+const BTN = { sched: '📅 Мій розклад', move: '🔁 Перенести урок', cab: '🏠 Кабінет', speak: '✍️ Завдання в чаті', rand: '🎲 Питання', words: '📚 Слова', test: '📝 Тест', chat: '💬 Розмова', today: '📅 Сьогодні', tomorrow: '📅 Завтра', reqs: '📨 Запити' };
 const OLD_BTN_CAB = '📚 Кабінет';   // стара назва кнопки — у когось ще може бути стара клавіатура
-const studentKb = { keyboard: [[{ text: BTN.sched }, { text: BTN.move }], [{ text: BTN.speak }, { text: BTN.rand }], [{ text: BTN.words }, { text: BTN.test }], [{ text: BTN.cab }]], resize_keyboard: true, is_persistent: true };
+const studentKb = { keyboard: [[{ text: BTN.sched }, { text: BTN.move }], [{ text: BTN.speak }, { text: BTN.rand }], [{ text: BTN.words }, { text: BTN.test }], [{ text: BTN.chat }, { text: BTN.cab }]], resize_keyboard: true, is_persistent: true };
 const teacherKb = { keyboard: [[{ text: BTN.today }, { text: BTN.tomorrow }], [{ text: BTN.reqs }]], resize_keyboard: true, is_persistent: true };
 const scheduleBtn = { text: 'Перенести урок у кабінеті', url: SITE + 'cabinet.html#schedule' };
 
@@ -621,6 +621,169 @@ async function onSayCallback(cq: Any, chatId: number) {
     return;
   }
   if (data === 'sy:skip') await nextSay(chatId, sess, sess.extra);
+}
+
+/* ---------------- 💬 AI-співрозмовник ---------------- */
+const CHAT_TURNS = 8;   // скільки реплік учня в одній розмові
+const CHAT_TOPICS: { key: string; label: string; en: string }[] = [
+  { key: 'daily', label: '☕ Повсякденне життя', en: 'daily life and routines' },
+  { key: 'travel', label: '✈️ Подорожі', en: 'travel and holidays' },
+  { key: 'food', label: '🍝 Їжа', en: 'food, cooking and restaurants' },
+  { key: 'work', label: '💼 Робота й навчання', en: 'work, studies and career' },
+  { key: 'films', label: '🎬 Фільми й музика', en: 'films, series, books and music' },
+  { key: 'plans', label: '🌟 Плани й мрії', en: 'plans, goals and dreams' },
+];
+const chatEndKb = { inline_keyboard: [[{ text: '⏹ Завершити розмову', callback_data: 'ch:end' }]] };
+
+async function groqChat(messages: Any[], jsonMode = false, maxTokens = 800): Promise<string | null> {
+  try {
+    const r = await fetch('https://api.groq.com/openai/v1/chat/completions', {
+      method: 'POST',
+      headers: { Authorization: `Bearer ${GROQ_KEY}`, 'Content-Type': 'application/json' },
+      body: JSON.stringify({ model: GROQ_TEXT_MODEL, temperature: jsonMode ? 0.2 : 0.7, max_completion_tokens: maxTokens,
+        ...(jsonMode ? { response_format: { type: 'json_object' } } : {}), messages }),
+    });
+    if (!r.ok) { console.error('groq chat', r.status, await r.text()); return null; }
+    const j = await r.json();
+    return String(j.choices?.[0]?.message?.content || '').trim();
+  } catch (e) { console.error('groq chat', e); return null; }
+}
+
+function chatSystem(level: string, topic: string) {
+  return `You are a friendly English conversation partner for a Ukrainian learner (level ${level || 'B1'}). Topic: ${topic}.\n` +
+    'Rules: reply ONLY in English; 1–3 short sentences, then ONE simple follow-up question to keep the conversation going. ' +
+    `Use vocabulary and grammar suitable for level ${level || 'B1'} (for A1–A2: very simple words, present/past simple). ` +
+    'Be warm and curious, share a little about "yourself" sometimes. Do not list corrections during the conversation; ' +
+    'if the student makes a mistake, you may naturally repeat the correct form in your reply. ' +
+    'If the student writes in Ukrainian, answer in simple English and encourage them to try in English. No emojis overload (max 1).';
+}
+
+async function chatMenu(chatId: number) {
+  if (!GROQ_KEY) { await send(chatId, 'Розмова з AI зараз недоступна 😕'); return; }
+  const rows: Any[] = [];
+  for (let i = 0; i < CHAT_TOPICS.length; i += 2)
+    rows.push(CHAT_TOPICS.slice(i, i + 2).map((t) => ({ text: t.label, callback_data: `ch:t:${t.key}` })));
+  rows.push([{ text: '🎲 Будь-яка тема', callback_data: 'ch:t:any' }, { text: '✍️ Своя тема', callback_data: 'ch:own' }]);
+  await send(chatId, `💬 <b>Розмова англійською</b>\n\nПоговори з AI на обрану тему: ${CHAT_TURNS} твоїх реплік, текстом або голосовими 🎙. ` +
+    'У кінці — твої помилки і корисні фрази. Викладач теж побачить розмову.\n\nОбери тему 👇', null, { inline_keyboard: rows });
+}
+
+async function startChat(chatId: number, profileId: string, level: string, topic: string) {
+  await tg('sendChatAction', { chat_id: chatId, action: 'typing' });
+  const history = [{ role: 'user', content: `(Start the conversation about: ${topic}. Greet me briefly and ask your first question.)` }];
+  const first = await groqChat([{ role: 'system', content: chatSystem(level, topic) }, ...history]);
+  if (!first) { await send(chatId, 'Не вдалося почати розмову 😕 Спробуй трохи пізніше.'); return; }
+  const extra = { topic, level, n: 0, history: [{ role: 'assistant', content: first }] };
+  await sb.from('bot_sessions').upsert({ chat_id: chatId, profile_id: profileId, task_id: null, kind: 'chat', extra,
+    step: 0, answers: [], updated_at: new Date().toISOString() });
+  await send(chatId, `💬 <i>Тема: ${esc(topic)}</i>\n\n${esc(first)}`, null, chatEndKb);
+}
+
+async function onChatMessage(chatId: number, sess: Any, text: string) {
+  const x = sess.extra;
+  x.history.push({ role: 'user', content: text.slice(0, 1000) });
+  x.n++;
+  if (x.n >= CHAT_TURNS) { await finishChat(chatId, sess.profile_id, x); return; }
+  await tg('sendChatAction', { chat_id: chatId, action: 'typing' });
+  const reply = await groqChat([{ role: 'system', content: chatSystem(x.level, x.topic) }, ...x.history.slice(-16)]);
+  if (!reply) { x.history.pop(); x.n--; await send(chatId, 'Не вдалося відповісти 😕 Спробуй надіслати ще раз.'); return; }
+  x.history.push({ role: 'assistant', content: reply });
+  await sb.from('bot_sessions').update({ extra: x, updated_at: new Date().toISOString() }).eq('chat_id', chatId);
+  const left = CHAT_TURNS - x.n;
+  await send(chatId, `${esc(reply)}${left <= 2 ? `\n\n<i>(ще ${left} ${plural(left, 'репліка', 'репліки', 'реплік')})</i>` : ''}`, null, chatEndKb);
+}
+
+async function onChatVoice(chatId: number, msg: Any, sess: Any) {
+  await tg('sendChatAction', { chat_id: chatId, action: 'typing' });
+  const heard = await sttTelegramVoice(msg);
+  if (!heard) { await send(chatId, 'Не вдалося розпізнати запис 😕 Спробуй ще раз або напиши текстом.'); return; }
+  await send(chatId, `🗣 <i>${esc(heard)}</i>`);
+  await onChatMessage(chatId, sess, heard);
+}
+
+async function finishChat(chatId: number, profileId: string, x: Any) {
+  await sb.from('bot_sessions').delete().eq('chat_id', chatId);
+  const studentLines = x.history.filter((m: Any) => m.role === 'user').map((m: Any) => m.content);
+  if (!studentLines.length) { await send(chatId, 'Розмову завершено 👋', null, studentKb); return; }
+  await tg('sendChatAction', { chat_id: chatId, action: 'typing' });
+  const dialog = x.history.map((m: Any) => `${m.role === 'user' ? 'Student' : 'Partner'}: ${m.content}`).join('\n');
+  const raw = await groqChat([{ role: 'system', content:
+    `You are an English teacher. Student level: ${x.level || 'B1'}. Analyse ONLY the student's lines in this conversation.\n` +
+    'Return JSON: {"mistakes":[{"wrong":"","right":"","note":""}],"phrases":[{"en":"","ua":""}],"comment":""}\n' +
+    '- mistakes: up to 5 most important real mistakes (grammar, word choice); note in Ukrainian, max 8 words.\n' +
+    '- phrases: 3–5 useful natural English phrases on this topic the student could use next time (from the partner\'s lines or better versions of what the student tried to say), with Ukrainian translation.\n' +
+    '- comment: 1–2 sentences in Ukrainian, encouraging, about fluency and vocabulary.' },
+  { role: 'user', content: dialog }], true, 1500);
+  let sum: Any = {};
+  try { sum = JSON.parse(raw || '{}'); } catch { sum = {}; }
+  const mistakes = (sum.mistakes || []).filter((m: Any) => m?.wrong && m?.right).slice(0, 5);
+  const phrases = (sum.phrases || []).filter((p: Any) => p?.en && p?.ua).slice(0, 5);
+
+  // зберігаємо розмову в кабінеті (викладач отримає сповіщення)
+  let prevAi = '';
+  const answers: Any[] = [];
+  for (const m of x.history) {
+    if (m.role === 'assistant') { prevAi = m.content; continue; }
+    answers.push({ n: answers.length + 1, section: 'Розмова: ' + x.topic, type: 'open', q: prevAi, given: m.content, expected: '', ok: null });
+  }
+  if (answers.length) answers[answers.length - 1].ai = { mistakes, better: '', comment: String(sum.comment || '') };
+  const { error } = await sb.from('cabinet_attempts').insert({ student_id: profileId, task_id: null, review_key: 'chat',
+    title: `💬 Розмова: ${x.topic}`, answers, score: 0, total: 0, open_count: 0, completed: true });
+  if (error) console.error(error);
+
+  let t = `🏁 <b>Розмову завершено!</b> Твоїх реплік: ${studentLines.length}`;
+  if (sum.comment) t += `\n\n💡 ${esc(sum.comment)}`;
+  t += mistakes.length
+    ? '\n\n<b>Над чим попрацювати:</b>\n' + mistakes.map((m: Any) => `✏️ <s>${esc(m.wrong)}</s> → <b>${esc(m.right)}</b>${m.note ? ' — ' + esc(m.note) : ''}`).join('\n')
+    : '\n\n✅ Серйозних помилок не знайшов — молодець!';
+  if (phrases.length) t += '\n\n<b>Корисні фрази:</b>\n' + phrases.map((p: Any) => `• <b>${esc(p.en)}</b> — ${esc(p.ua)}`).join('\n');
+  const kb: Any[] = [];
+  if (phrases.length) {
+    await sb.from('bot_sessions').upsert({ chat_id: chatId, profile_id: profileId, task_id: null, kind: 'chatdone',
+      extra: { phrases }, step: 0, answers: [], updated_at: new Date().toISOString() });
+    kb.push([{ text: '➕ Додати фрази в мої слова', callback_data: 'ch:add' }]);
+  }
+  kb.push([{ text: '💬 Ще розмова', callback_data: 'ch:menu' }]);
+  await send(chatId, t.slice(0, 4000), null, { inline_keyboard: kb });
+}
+
+async function onChatCallback(cq: Any, chatId: number) {
+  await tg('answerCallbackQuery', { callback_query_id: cq.id });
+  const { data: me } = await sb.from('profiles').select('id, level').eq('telegram_chat_id', chatId).limit(1);
+  const user = me && me[0];
+  if (!user) return;
+  const data = String(cq.data);
+  const hide = () => tg('editMessageReplyMarkup', { chat_id: chatId, message_id: cq.message.message_id, reply_markup: { inline_keyboard: [] } });
+  const { data: sess } = await sb.from('bot_sessions').select('*').eq('chat_id', chatId).maybeSingle();
+  const busy = sess && !['random', 'word', 'test', 'say', 'chat', 'chatdone', 'chatown'].includes(sess.kind);
+  if (data === 'ch:menu') { await hide(); if (busy) { await send(chatId, 'Спершу заверши завдання в чаті або напиши /cancel 🙂'); return; } await chatMenu(chatId); return; }
+  if (data === 'ch:own') {
+    await hide();
+    if (busy) { await send(chatId, 'Спершу заверши завдання в чаті або напиши /cancel 🙂'); return; }
+    await sb.from('bot_sessions').upsert({ chat_id: chatId, profile_id: user.id, task_id: null, kind: 'chatown', extra: null,
+      step: 0, answers: [], updated_at: new Date().toISOString() });
+    await send(chatId, '✍️ Напиши тему для розмови одним повідомленням (українською або англійською).');
+    return;
+  }
+  const t = data.match(/^ch:t:(\w+)$/);
+  if (t) {
+    await hide();
+    if (busy) { await send(chatId, 'Спершу заверши завдання в чаті або напиши /cancel 🙂'); return; }
+    const topic = t[1] === 'any' ? pick(CHAT_TOPICS).en : (CHAT_TOPICS.find((x) => x.key === t[1])?.en || 'anything');
+    await startChat(chatId, user.id, user.level, topic);
+    return;
+  }
+  if (data === 'ch:end') {
+    await hide();
+    if (sess?.kind === 'chat') await finishChat(chatId, user.id, sess.extra);
+    return;
+  }
+  if (data === 'ch:add') {
+    await hide();
+    if (sess?.kind !== 'chatdone') return;
+    await sb.from('bot_sessions').delete().eq('chat_id', chatId);
+    await addWords(chatId, user.id, (sess.extra?.phrases || []).map((p: Any) => ({ en: String(p.en).slice(0, 100), ua: String(p.ua).slice(0, 150) })));
+  }
 }
 
 /* ---------------- Повідомлення від Telegram ---------------- */
@@ -1274,6 +1437,7 @@ function remindKb(words: boolean) {
 const ANNOUNCE_TEXT = '🆕 <b>У боті нові кнопки!</b>\n\n' +
   '🎲 <b>Питання</b> — випадкове питання на різні теми. Відповідай голосом, а я передам запис викладачу.\n' +
   '📚 <b>Слова</b> — повторюй свої слова прямо тут: обирай правильний переклад.\n' +
+  '💬 <b>Розмова</b> — поговори англійською з AI на будь-яку тему, текстом або голосом.\n' +
   '📝 <b>Тест</b> — 10 питань з лексики й граматики пройденого юніту.\n' +
   '➕ <b>Свої слова</b> — просто напиши <code>word = переклад</code> (можна кілька рядків).\n\n' +
   'Кнопки — внизу 👇';
@@ -1283,6 +1447,7 @@ async function onCallback(cq: Any) {
   if (chatId && /^(wd|wg):/.test(String(cq.data || ''))) { await onWordCallback(cq, chatId); return; }
   if (chatId && /^(tu|tq):|^tm$/.test(String(cq.data || ''))) { await onTestCallback(cq, chatId); return; }
   if (chatId && /^sy:/.test(String(cq.data || ''))) { await onSayCallback(cq, chatId); return; }
+  if (chatId && /^ch:/.test(String(cq.data || ''))) { await onChatCallback(cq, chatId); return; }
   if (chatId && String(cq.data || '').startsWith('rnd:')) { await onRandomCallback(cq, chatId); return; }
   const vc = String(cq.data || '').match(/^vc:(\d+):(\d+):(\d+)$/);
   if (vc && chatId) { await onChoiceAnswer(cq, chatId, Number(vc[1]), Number(vc[2]), Number(vc[3])); return; }
@@ -1336,7 +1501,7 @@ async function onTelegram(update: any) {
     const isTeacher = who?.role === 'teacher';
     await send(chatId, isTeacher
       ? `Готово${firstName(p?.full_name ?? '') ? ', ' + esc(firstName(p?.full_name ?? '')) : ''}! ✅\n\nСюди приходитимуть сповіщення, коли учні виконують завдання, і запити на перенесення уроків — з кнопками «Перенести / Відхилити».\n\nКнопки внизу: розклад на сьогодні й завтра, запити.\n/stop — вимкнути сповіщення.`
-      : `Готово${firstName(p?.full_name ?? '') ? ', ' + esc(firstName(p?.full_name ?? '')) : ''}! ✅\n\nЯ писатиму, коли:\n📝 викладач дасть нове завдання\n💬 залишить коментар до твоєї роботи\n🔁 урок перенесено або скасовано\n📚 будуть слова на повторення (щодня о 18:00)\n\nКнопки внизу:\n📅 розклад і перенесення уроку\n✍️ завдання від викладача прямо в чаті\n🎲 випадкове питання — відповідай голосом\n📚 повторення слів\n📝 тест по юніту\n\nДодати свої слова: напиши <code>word = переклад</code>\n/stop — вимкнути сповіщення.`,
+      : `Готово${firstName(p?.full_name ?? '') ? ', ' + esc(firstName(p?.full_name ?? '')) : ''}! ✅\n\nЯ писатиму, коли:\n📝 викладач дасть нове завдання\n💬 залишить коментар до твоєї роботи\n🔁 урок перенесено або скасовано\n📚 будуть слова на повторення (щодня о 18:00)\n\nКнопки внизу:\n📅 розклад і перенесення уроку\n✍️ завдання від викладача прямо в чаті\n🎲 випадкове питання — відповідай голосом\n📚 повторення слів\n📝 тест по юніту\n💬 розмова англійською з AI\n\nДодати свої слова: напиши <code>word = переклад</code>\n/stop — вимкнути сповіщення.`,
       null, isTeacher ? teacherKb : studentKb);
     return;
   }
@@ -1354,7 +1519,14 @@ async function onTelegram(update: any) {
   const wordSess = sess && sess.kind === 'word' ? sess : null;
   const testSess = sess && sess.kind === 'test' ? sess : null;
   const saySess = sess && sess.kind === 'say' ? sess : null;
-  const taskSess = sess && !['random', 'word', 'test', 'say'].includes(sess.kind) ? sess : null;
+  const chatSess = sess && sess.kind === 'chat' ? sess : null;
+  const chatOwn = sess && sess.kind === 'chatown' ? sess : null;
+  const taskSess = sess && !['random', 'word', 'test', 'say', 'chat', 'chatdone', 'chatown'].includes(sess.kind) ? sess : null;
+  const isFree = (t: string) => !!t && !t.startsWith('/') && !Object.values(BTN).includes(t) && t !== OLD_BTN_CAB;
+  if (user && chatOwn && isFree(text)) { await startChat(chatId, user.id, user.level, text.slice(0, 200)); return; }
+  if (user && chatSess && (msg.voice || msg.audio || msg.video_note)) { await onChatVoice(chatId, msg, chatSess); return; }
+  if (user && chatSess && isFree(text)) { await onChatMessage(chatId, chatSess, text); return; }
+  if (user && chatSess && text === '/cancel') { await finishChat(chatId, user.id, chatSess.extra); return; }
   if (user && saySess && (msg.voice || msg.audio || msg.video_note)) { await onSayVoice(chatId, msg, saySess); return; }
   if (user && saySess && text === '/cancel') { await sb.from('bot_sessions').delete().eq('chat_id', chatId); await send(chatId, 'Добре 👍', null, studentKb); return; }
   if (user && saySess && text && !text.startsWith('/') && !Object.values(BTN).includes(text) && text !== OLD_BTN_CAB) {
@@ -1430,6 +1602,11 @@ async function onTelegram(update: any) {
   if (text === BTN.cab || text === OLD_BTN_CAB) { await send(chatId, 'Твій кабінет 👇', cabinetBtn); return; }
   if (text === BTN.words || text === '/words') { await nextWord(chatId, user.id); return; }
   if (text === '/add') { await send(chatId, ADD_WORDS_HELP, null, studentKb); return; }
+  if (text === BTN.chat || text === '/chat') {
+    if (taskSess) { await send(chatId, 'Спершу заверши завдання в чаті або напиши /cancel 🙂'); return; }
+    await chatMenu(chatId);
+    return;
+  }
   if (text === '/say') {
     if (taskSess) { await send(chatId, 'Спершу заверши завдання в чаті або напиши /cancel 🙂'); return; }
     await startSay(chatId, user.id);
@@ -1538,6 +1715,7 @@ async function onEvent(ev: any) {
         { command: 'words', description: 'Повторити слова' },
         { command: 'test', description: 'Тест по юніту' },
         { command: 'say', description: 'Потренувати вимову слів' },
+        { command: 'chat', description: 'Розмова англійською з AI' },
         { command: 'add', description: 'Як додати свої слова' },
         { command: 'stop', description: 'Вимкнути сповіщення' }] });
       return;
