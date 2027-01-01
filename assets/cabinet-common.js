@@ -143,8 +143,8 @@ function runCards(container, queue, onDone){
       <div class="progress-text">Слово ${idx+1} із ${queue.length}</div>
       <div class="flip-card" id="flipCard" role="button" tabindex="0" aria-label="Перевернути картку">
         <div class="flip-inner">
-          <div class="flip-face flip-front"><div class="word">${esc(w.en)}</div><div class="hint">натисни, щоб перевірити</div></div>
-          <div class="flip-face flip-back"><div class="word">${esc(w.ua)}</div>${w.example ? `<div class="example">${esc(w.example)}</div>` : ''}</div>
+          <div class="flip-face flip-front"><div class="word">${esc(w.en)} ${sayBtn(w.en)}</div><div class="hint">натисни, щоб перевірити</div></div>
+          <div class="flip-face flip-back"><div class="word">${esc(w.ua)}</div>${w.example ? `<div class="example">${esc(w.example)} ${sayBtn(w.example)}</div>` : ''}</div>
         </div>
       </div>
       <div class="review-actions">
@@ -172,7 +172,7 @@ function runQuiz(container, queue, allWords, onDone){
     container.innerHTML = `
       <div class="quiz-wrap">
         <div class="progress-text">Питання ${idx+1} із ${queue.length}</div>
-        <div class="quiz-word">${esc(w.en)}</div>
+        <div class="quiz-word">${esc(w.en)} ${sayBtn(w.en)}</div>
         <div class="quiz-options">${options.map((o,i) => `<button class="quiz-option" data-i="${i}">${esc(o)}</button>`).join('')}</div>
       </div>`;
     container.querySelectorAll('.quiz-option').forEach(btn => {
@@ -199,7 +199,7 @@ function runTyping(container, queue, onDone){
     container.innerHTML = `
       <div class="type-wrap">
         <div class="progress-text">Слово ${idx+1} із ${queue.length}</div>
-        <div class="type-word">${esc(w.en)}</div>
+        <div class="type-word">${esc(w.en)} ${sayBtn(w.en)}</div>
         <input type="text" class="type-input" id="typeInput" placeholder="Переклад українською" autocomplete="off" autocapitalize="off">
         <div class="type-feedback" id="typeFeedback"></div>
         <button class="btn" id="typeSubmit">Перевірити</button>
@@ -327,7 +327,7 @@ function runSpell(container, queue, onDone){
       input.disabled = submit.disabled = hintBtn.disabled = true;
       fb.className = 'type-feedback ' + (correct ? 'correct' : 'wrong');
       fb.innerHTML = (correct ? 'Правильно!' : `Правильна відповідь: <b>${esc(w.en)}</b>`) +
-        (w.example ? `<div class="small muted" style="margin-top:6px;"><i>${esc(w.example)}</i></div>` : '');
+        (w.example ? `<div class="small muted" style="margin-top:6px;"><i>${esc(w.example)}</i> ${sayBtn(w.example)}</div>` : '');
       // з підказкою слово зараховуємо, але не підвищуємо рівень
       await gradeWord(w, correct && hinted === 0);
       setTimeout(() => { idx++; show(); }, correct ? 1400 : 2600);
@@ -371,6 +371,7 @@ function runGap(container, queue, allWords, onDone){
         btn.classList.add(correct ? 'correct' : 'wrong');
         if(!correct) container.querySelectorAll('.quiz-option').forEach(b => { if(normEn(options[b.dataset.i]) === normEn(gap.answer)) b.classList.add('correct'); });
         document.getElementById('gapBlank').textContent = gap.answer;
+        speak(w.example);
         await gradeWord(w, correct);
         setTimeout(() => { idx++; show(); }, correct ? 1000 : 2000);
       };
@@ -413,7 +414,7 @@ function runLadder(container, queue, allWords, onDone){
 function writeSentenceStep(ex, w, onNext, onEasier){
   ex.innerHTML = `
     <div class="quiz-wrap">
-      <div class="quiz-word">${esc(w.en)}</div>
+      <div class="quiz-word">${esc(w.en)} ${sayBtn(w.en)}</div>
       <div class="gap-hint">${esc(w.ua)}</div>
       <p class="small muted" style="text-align:center;margin:10px 0 8px;">Напиши своє речення з цим словом ✍️</p>
       <div class="field" style="margin-bottom:10px;"><textarea id="sentIn" rows="2" maxlength="300" placeholder="Твоє речення англійською…"></textarea></div>
@@ -462,6 +463,42 @@ function writeSentenceStep(ex, w, onNext, onEasier){
   checkBtn.onclick = check;
   input.addEventListener('keydown', e => { if(e.key === 'Enter' && !e.shiftKey){ e.preventDefault(); check(); } });
 }
+
+/* ================= 🔊 ВИМОВА =================
+   Голос браузера (британська англійська, якщо є). Кнопка: sayBtn('word'). */
+const CAN_SPEAK = typeof window !== 'undefined' && 'speechSynthesis' in window && typeof SpeechSynthesisUtterance !== 'undefined';
+let _voice = null;
+function pickVoice(){
+  if(!CAN_SPEAK) return null;
+  const vs = speechSynthesis.getVoices();
+  const en = vs.filter(v => /^en[-_]/i.test(v.lang));
+  _voice = en.find(v => /en[-_]GB/i.test(v.lang) && /google|natural|online/i.test(v.name))
+        || en.find(v => /en[-_]GB/i.test(v.lang))
+        || en.find(v => /en[-_]US/i.test(v.lang)) || en[0] || null;
+  return _voice;
+}
+if(CAN_SPEAK){ pickVoice(); speechSynthesis.onvoiceschanged = pickVoice; }
+function speak(text){
+  if(!CAN_SPEAK || !text) return;
+  const clean = String(text).replace(/\([^)]*\)/g, ' ').replace(/\bsb\b/g, 'somebody').replace(/\bsth\b/g, 'something').replace(/\s+/g, ' ').trim();
+  speechSynthesis.cancel();
+  const u = new SpeechSynthesisUtterance(clean);
+  const v = _voice || pickVoice();
+  if(v){ u.voice = v; u.lang = v.lang; } else u.lang = 'en-GB';
+  u.rate = 0.9;
+  speechSynthesis.speak(u);
+}
+function sayBtn(text, extraClass){
+  if(!CAN_SPEAK || !text) return '';
+  return `<button type="button" class="say-btn${extraClass ? ' ' + extraClass : ''}" data-say="${esc(text)}" title="Послухати" aria-label="Послухати вимову">🔊</button>`;
+}
+// один обробник на всю сторінку; capture — щоб натискання не перевертало картку
+if(typeof document !== 'undefined') document.addEventListener('click', (e) => {
+  const b = e.target.closest && e.target.closest('[data-say]');
+  if(!b) return;
+  e.preventDefault(); e.stopPropagation();
+  speak(b.dataset.say);
+}, true);
 
 function boxDots(box){
   return `<div class="box-dots" title="Рівень ${box} з ${MAX_BOX}">${Array.from({length: MAX_BOX+1}).map((_,i) => `<span class="box-dot ${i<=box?'filled':''}"></span>`).join('')}</div>`;

@@ -522,6 +522,107 @@ async function onTestCallback(cq: Any, chatId: number) {
   await answerTest(chatId, sess, String(it.options?.[Number(q[2])] ?? ''), cq.message.message_id);
 }
 
+/* ---------------- 🎤 Вимова: учень вимовляє слово, розшифровка перевіряє ---------------- */
+const SAY_ROUND = 5;
+const sayKb = (extra: Any[] = []) => ({ inline_keyboard: [...extra, [{ text: '⏭ Далі', callback_data: 'sy:skip' }, { text: '⏹ Досить', callback_data: 'sy:stop' }]] });
+
+async function sttTelegramVoice(msg: Any): Promise<string | null> {
+  const media = msg.voice || msg.audio || msg.video_note;
+  const f = await tg('getFile', { file_id: media.file_id });
+  if (!f.ok) return null;
+  const bin = await fetch(`https://api.telegram.org/file/bot${TOKEN}/${f.result.file_path}`).then((r) => r.arrayBuffer());
+  const fd = new FormData();
+  fd.append('file', new File([bin], msg.video_note ? 'say.mp4' : 'say.ogg', { type: msg.video_note ? 'video/mp4' : 'audio/ogg' }));
+  fd.append('model', GROQ_STT_MODEL);
+  fd.append('language', 'en');
+  fd.append('temperature', '0');
+  fd.append('response_format', 'json');
+  const r = await fetch('https://api.groq.com/openai/v1/audio/transcriptions', {
+    method: 'POST', headers: { Authorization: `Bearer ${GROQ_KEY}` }, body: fd });
+  if (!r.ok) { console.error('groq say', r.status, await r.text()); return null; }
+  return String((await r.json()).text || '').trim();
+}
+
+async function startSay(chatId: number, profileId: string) {
+  if (!GROQ_KEY) { await send(chatId, 'Тренування вимови зараз недоступне 😕'); return; }
+  const { data: rows } = await sb.from('cabinet_words').select('id, en, box').eq('student_id', profileId).limit(500);
+  const pool = (rows || []).filter((w: Any) => mainEn(w.en));
+  if (!pool.length) { await send(chatId, 'Поки немає слів для тренування 🙂', null, studentKb); return; }
+  // спершу слова, які учень уже трохи знає
+  const known = shuffle(pool.filter((w: Any) => (w.box || 0) >= 1));
+  const ids = [...known, ...shuffle(pool.filter((w: Any) => !(w.box >= 1)))].slice(0, SAY_ROUND).map((w: Any) => w.id);
+  const extra = { ids, i: 0, tries: 0, ok: 0 };
+  await sb.from('bot_sessions').upsert({ chat_id: chatId, profile_id: profileId, task_id: null, kind: 'say', extra,
+    step: 0, answers: [], updated_at: new Date().toISOString() });
+  await send(chatId, '🎤 <b>Вимова</b>\nЯ покажу слово — скажи його голосовим повідомленням. Я перевірю, чи воно звучить зрозуміло 🙂\n<i>Послухати правильну вимову можна в кабінеті — кнопка 🔊 біля слова.</i>');
+  await askSay(chatId, extra);
+}
+
+async function askSay(chatId: number, x: Any) {
+  const { data: w } = await sb.from('cabinet_words').select('en, ua').eq('id', x.ids[x.i]).maybeSingle();
+  await send(chatId, `🎤 <b>${x.i + 1}/${x.ids.length}</b>\n\nСкажи: <b>${esc(mainEn(w?.en || ''))}</b>\n<i>${esc(w?.ua || '')}</i>`, null, sayKb());
+}
+
+async function nextSay(chatId: number, sess: Any, x: Any) {
+  x.i++; x.tries = 0;
+  if (x.i >= x.ids.length) {
+    await sb.from('bot_sessions').delete().eq('chat_id', chatId);
+    const mood = x.ok === x.ids.length ? '🏆 Чудово!' : x.ok >= x.ids.length / 2 ? '👏 Добре!' : '💪 Тренуємося далі!';
+    await send(chatId, `🏁 Чітко вимовлено: <b>${x.ok} з ${x.ids.length}</b> — ${mood}`, null,
+      { inline_keyboard: [[{ text: '🎤 Ще 5 слів', callback_data: 'sy:go' }, { text: '📚 Повторити слова', callback_data: 'wd:go' }]] });
+    return;
+  }
+  await sb.from('bot_sessions').update({ extra: x, updated_at: new Date().toISOString() }).eq('chat_id', chatId);
+  await askSay(chatId, x);
+}
+
+async function onSayVoice(chatId: number, msg: Any, sess: Any) {
+  const x = sess.extra;
+  const { data: w } = await sb.from('cabinet_words').select('en').eq('id', x.ids[x.i]).maybeSingle();
+  const target = normEn(mainEn(w?.en || ''));
+  await tg('sendChatAction', { chat_id: chatId, action: 'typing' });
+  const heard = await sttTelegramVoice(msg);
+  if (heard === null) { await send(chatId, 'Не вдалося розпізнати запис 😕 Спробуй ще раз.'); return; }
+  const h = normEn(heard);
+  const hit = !!target && (h === target || (' ' + h + ' ').includes(' ' + target + ' '));
+  if (hit) {
+    x.ok++;
+    await send(chatId, `✅ Чітко! Я почув «${esc(heard)}»`);
+    await nextSay(chatId, sess, x);
+    return;
+  }
+  x.tries++;
+  if (x.tries < 2) {
+    await sb.from('bot_sessions').update({ extra: x, updated_at: new Date().toISOString() }).eq('chat_id', chatId);
+    await send(chatId, `🤔 Я почув: «${esc(heard || '…')}». Спробуй ще раз — повільніше й чіткіше.`, null, sayKb());
+    return;
+  }
+  await send(chatId, `Я почув «${esc(heard || '…')}». Нічого страшного — послухай вимову в кабінеті (🔊) і повернемося до цього слова пізніше.`);
+  await nextSay(chatId, sess, x);
+}
+
+async function onSayCallback(cq: Any, chatId: number) {
+  await tg('answerCallbackQuery', { callback_query_id: cq.id });
+  const { data: me } = await sb.from('profiles').select('id').eq('telegram_chat_id', chatId).limit(1);
+  const user = me && me[0];
+  if (!user) return;
+  await tg('editMessageReplyMarkup', { chat_id: chatId, message_id: cq.message.message_id, reply_markup: { inline_keyboard: [] } });
+  const data = String(cq.data);
+  const { data: sess } = await sb.from('bot_sessions').select('*').eq('chat_id', chatId).maybeSingle();
+  if (data === 'sy:go') {
+    if (sess && !['say', 'random', 'word', 'test'].includes(sess.kind)) { await send(chatId, 'Спершу заверши завдання в чаті або напиши /cancel 🙂'); return; }
+    await startSay(chatId, user.id);
+    return;
+  }
+  if (!sess || sess.kind !== 'say') return;
+  if (data === 'sy:stop') {
+    await sb.from('bot_sessions').delete().eq('chat_id', chatId);
+    await send(chatId, `Добре! Чітко вимовлено: ${sess.extra.ok} 👍`, null, studentKb);
+    return;
+  }
+  if (data === 'sy:skip') await nextSay(chatId, sess, sess.extra);
+}
+
 /* ---------------- Повідомлення від Telegram ---------------- */
 /* ---------------- Голосові відповіді ---------------- */
 // Питання, на які можна відповісти в чаті: голосом (@), перекладом (~) або текстом (?)
@@ -956,14 +1057,15 @@ async function nextWord(chatId: number, profileId: string, force?: { id: number;
   if (!due || !due.length) {
     const { data: nx } = await sb.from('cabinet_words').select('due').eq('student_id', profileId).gt('due', today).order('due').limit(1);
     const next = nx && nx[0] ? `\nНаступні слова — <b>${fmtDay(nx[0].due)}</b>.` : '';
-    await send(chatId, `🎉 На сьогодні всі слова повторено!${next}\n\nДодати свої слова: напиши <code>word = переклад</code>`, null, studentKb);
+    await send(chatId, `🎉 На сьогодні всі слова повторено!${next}\n\nДодати свої слова: напиши <code>word = переклад</code>`, null,
+      { inline_keyboard: [[{ text: '🎤 Потренувати вимову', callback_data: 'sy:go' }]] });
     return;
   }
   const done = await reviewedToday(profileId);
   const limit = DAILY_WORDS + done.extra;
   if (done.words >= limit) {
     await send(chatId, `✅ На сьогодні досить — ти повторив(ла) ${done.words} ${plural(done.words, 'слово', 'слова', 'слів')}! 💪\nРешта почекає до завтра.`,
-      null, { inline_keyboard: [[{ text: '➕ Ще 10 слів', callback_data: 'wd:more' }]] });
+      null, { inline_keyboard: [[{ text: '➕ Ще 10 слів', callback_data: 'wd:more' }, { text: '🎤 Вимова', callback_data: 'sy:go' }]] });
     return;
   }
   const left = Math.min(count ?? due.length, limit - done.words);
@@ -1180,6 +1282,7 @@ async function onCallback(cq: Any) {
   const chatId = cq.message?.chat?.id;
   if (chatId && /^(wd|wg):/.test(String(cq.data || ''))) { await onWordCallback(cq, chatId); return; }
   if (chatId && /^(tu|tq):|^tm$/.test(String(cq.data || ''))) { await onTestCallback(cq, chatId); return; }
+  if (chatId && /^sy:/.test(String(cq.data || ''))) { await onSayCallback(cq, chatId); return; }
   if (chatId && String(cq.data || '').startsWith('rnd:')) { await onRandomCallback(cq, chatId); return; }
   const vc = String(cq.data || '').match(/^vc:(\d+):(\d+):(\d+)$/);
   if (vc && chatId) { await onChoiceAnswer(cq, chatId, Number(vc[1]), Number(vc[2]), Number(vc[3])); return; }
@@ -1250,7 +1353,13 @@ async function onTelegram(update: any) {
   const randomSess = sess && sess.kind === 'random' ? sess : null;
   const wordSess = sess && sess.kind === 'word' ? sess : null;
   const testSess = sess && sess.kind === 'test' ? sess : null;
-  const taskSess = sess && !['random', 'word', 'test'].includes(sess.kind) ? sess : null;
+  const saySess = sess && sess.kind === 'say' ? sess : null;
+  const taskSess = sess && !['random', 'word', 'test', 'say'].includes(sess.kind) ? sess : null;
+  if (user && saySess && (msg.voice || msg.audio || msg.video_note)) { await onSayVoice(chatId, msg, saySess); return; }
+  if (user && saySess && text === '/cancel') { await sb.from('bot_sessions').delete().eq('chat_id', chatId); await send(chatId, 'Добре 👍', null, studentKb); return; }
+  if (user && saySess && text && !text.startsWith('/') && !Object.values(BTN).includes(text) && text !== OLD_BTN_CAB) {
+    await send(chatId, 'Тут потрібно <b>сказати</b> слово голосовим 🎙'); return;
+  }
   if (user && testSess && (msg.voice || msg.audio || msg.video_note)) { await send(chatId, 'У тесті відповідай кнопками або текстом ✍️'); return; }
   if (user && testSess && text === '/skip') { await answerTest(chatId, testSess, ''); return; }
   if (user && testSess && text === '/cancel') {
@@ -1321,6 +1430,11 @@ async function onTelegram(update: any) {
   if (text === BTN.cab || text === OLD_BTN_CAB) { await send(chatId, 'Твій кабінет 👇', cabinetBtn); return; }
   if (text === BTN.words || text === '/words') { await nextWord(chatId, user.id); return; }
   if (text === '/add') { await send(chatId, ADD_WORDS_HELP, null, studentKb); return; }
+  if (text === '/say') {
+    if (taskSess) { await send(chatId, 'Спершу заверши завдання в чаті або напиши /cancel 🙂'); return; }
+    await startSay(chatId, user.id);
+    return;
+  }
   if (text === BTN.test || text === '/test') {
     if (taskSess) { await send(chatId, 'Спершу заверши завдання в чаті або напиши /cancel 🙂'); return; }
     await testMenu(chatId, user.id, user.level);
@@ -1423,6 +1537,7 @@ async function onEvent(ev: any) {
         { command: 'random', description: 'Випадкове питання для speaking' },
         { command: 'words', description: 'Повторити слова' },
         { command: 'test', description: 'Тест по юніту' },
+        { command: 'say', description: 'Потренувати вимову слів' },
         { command: 'add', description: 'Як додати свої слова' },
         { command: 'stop', description: 'Вимкнути сповіщення' }] });
       return;

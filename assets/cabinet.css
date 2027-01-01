@@ -441,3 +441,16 @@ button.cp-cell:hover{background:var(--teal-soft); color:var(--teal-deep);}
 @keyframes recBlink{50%{opacity:.2;}}
 .ans-open audio{width:100%; max-width:360px; height:36px;}
 @media (max-width:560px){ .rv-voice{margin-left:0;} }
+
+/* 🔊 кнопка вимови */
+.say-btn{
+  display:inline-flex; align-items:center; justify-content:center;
+  width:30px; height:30px; padding:0; margin-left:4px; vertical-align:middle;
+  border:1px solid var(--line, #e5dccd); border-radius:50%;
+  background:var(--card, #fff); cursor:pointer; font-size:15px; line-height:1;
+  transition:transform .1s, background .15s;
+}
+.say-btn:hover{ background:var(--accent-soft, #f3ead9); }
+.say-btn:active{ transform:scale(.92); }
+.small .say-btn, .example .say-btn, td .small .say-btn{ width:24px; height:24px; font-size:12px; }
+.quiz-word .say-btn, .type-word .say-btn, .flip-front .word .say-btn{ width:36px; height:36px; font-size:17px; }

@@ -8,7 +8,7 @@
 <meta name="robots" content="noindex">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600&family=Karla:wght@400;500;600;700&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="assets/cabinet.css?v=20261219c">
+<link rel="stylesheet" href="assets/cabinet.css?v=20270101s">
 <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
 </head>
 <body>
@@ -22,7 +22,7 @@
 
 <main class="wrap" id="app"><div class="loading">Завантаження…</div></main>
 
-<script src="assets/cabinet-common.js?v=20261231a"></script>
+<script src="assets/cabinet-common.js?v=20270101s"></script>
 <script src="assets/lesson-reviews.js?v=20261213a"></script>
 <script src="assets/a1-lesson-reviews.js?v=20261202a"></script>
 <script src="assets/b1plus-lesson-reviews.js?v=20261203e"></script>
@@ -408,7 +408,7 @@ function renderWordList(area){
       <thead><tr><th>Слово</th><th>Переклад</th><th>Рівень</th><th>Повторити</th><th></th></tr></thead>
       <tbody>${list.map(w => `
         <tr>
-          <td><b>${esc(w.en)}</b>${w.example ? `<div class="small muted"><i>${esc(w.example)}</i></div>` : ''}</td>
+          <td><b>${esc(w.en)}</b> ${sayBtn(w.en)}${w.example ? `<div class="small muted"><i>${esc(w.example)}</i> ${sayBtn(w.example)}</div>` : ''}</td>
           <td>${esc(w.ua)}</td>
           <td>${boxDots(w.box)}</td>
           <td class="small" style="white-space:nowrap;">${w.due <= todayStr() ? '<span class="badge open">сьогодні</span>' : esc(w.due.split('-').reverse().join('.'))}</td>
@@ -450,7 +450,7 @@ function renderTopics(area){
         <div class="topic-words">
           ${open.words.map(w => `
             <div class="topic-word ${have.has(w.en.toLowerCase()) ? 'have' : ''}">
-              <div><b>${esc(w.en)}</b> — ${esc(w.ua)}${have.has(w.en.toLowerCase()) ? ' <span class="small" style="color:var(--good)">✓</span>' : ''}</div>
+              <div><b>${esc(w.en)}</b> ${sayBtn(w.en)} — ${esc(w.ua)}${have.has(w.en.toLowerCase()) ? ' <span class="small" style="color:var(--good)">✓</span>' : ''}</div>
               ${w.example ? `<div class="small muted"><i>${esc(w.example)}</i></div>` : ''}
             </div>`).join('')}
         </div>
