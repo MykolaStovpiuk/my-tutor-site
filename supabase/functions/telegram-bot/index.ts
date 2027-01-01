@@ -953,6 +953,15 @@ async function nextVoice(chatId: number, sess: Any, task: Any, note: string) {
   if (note) await send(chatId, note);
   await askVoice(chatId, task, step);
 }
+async function openChatTasks(profileId: string) {
+  const { data } = await sb.from('cabinet_tasks').select('*').eq('student_id', profileId).eq('done', false).order('created_at', { ascending: false });
+  return (data || []).filter((t: Any) => voiceItems(t).items.length);
+}
+// Значок за вмістом завдання: 🎙 лише голосові, ✍️ змішані / граматика
+function taskIcon(t: Any) {
+  const types = new Set(voiceItems(t).items.map((i: Any) => i.type));
+  return types.size === 1 && types.has('voice') ? '🎙' : '✍️';
+}
 async function openVoiceTask(profileId: string) {
   const { data } = await sb.from('cabinet_tasks').select('*').eq('student_id', profileId).eq('done', false).order('created_at', { ascending: false });
   return (data || []).find((t: Any) => voiceItems(t).items.length) || null;
@@ -1631,10 +1640,13 @@ async function onTelegram(update: any) {
     await askRandom(chatId, user.id, user.level);
     return;
   }
-  if (text === BTN.speak || text === '/speaking') {
-    const t = await openVoiceTask(user.id);
-    if (!t) { await send(chatId, 'Зараз немає завдань, на які можна відповісти в чаті 🙂 Коли викладач їх дасть — я напишу.', null, studentKb); return; }
-    await startVoice(chatId, user.id, t.id);
+  if (text === BTN.speak || text === '/speaking' || text === '/tasks') {
+    const list = await openChatTasks(user.id);
+    if (!list.length) { await send(chatId, 'Зараз немає невиконаних завдань 🙂 Коли викладач їх дасть — я напишу.', null, studentKb); return; }
+    if (list.length === 1) { await startVoice(chatId, user.id, list[0].id); return; }
+    const rows = list.slice(0, 10).map((t: Any) => [{ text: short(`${taskIcon(t)} ${t.title}`, 60), callback_data: `vt:${t.id}` }]);
+    await send(chatId, `📝 У тебе ${list.length} ${plural(list.length, 'невиконане завдання', 'невиконані завдання', 'невиконаних завдань')}. Яке робимо?`,
+      null, { inline_keyboard: rows });
     return;
   }
   if (text && !text.startsWith('/')) {
@@ -1719,7 +1731,7 @@ async function onEvent(ev: any) {
       await tg('setMyCommands', { commands: [
         { command: 'schedule', description: 'Мій розклад' },
         { command: 'move', description: 'Перенести урок' },
-        { command: 'speaking', description: 'Відповісти на завдання в чаті' },
+        { command: 'tasks', description: 'Завдання від викладача' },
         { command: 'random', description: 'Випадкове питання для speaking' },
         { command: 'words', description: 'Повторити слова' },
         { command: 'test', description: 'Тест по юніту' },
