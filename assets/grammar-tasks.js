@@ -991,4 +991,116 @@ told / us / not / to / he / be / late = He told us not to be late
 # Writing
 ? Report this dialogue in 4–5 sentences. Tom: "I'm moving to Canada next month." Kate: "Why are you moving?" Tom: "I've found a great job there." Kate: "Don't forget to write to me!" = Tom said he was moving to Canada the following month. Kate asked him why he was moving. Tom said he had found a great job there. Kate told him not to forget to write to her.`
   },
+  {
+    id: 'present-continuous-a2',
+    level: 'A1–A2',
+    title: 'Present Continuous',
+    desc: 'Що відбувається зараз: am / is / are + -ing, правопис -ing, порівняння з Present Simple. Потім вправи, переклад і голосові відповіді.',
+    text: `!! Коли вживаємо Present Continuous
+! **Present Continuous** — дія відбувається **зараз**, у цей момент, або **в цей період** (сьогодні, цього тижня).
+! Слова-підказки: **now, right now, at the moment, today, this week, Look! Listen!**
+!- *I**'m reading** a book now.*
+!- *Look! It**'s raining**.*
+!- *She**'s working** from home this week.* (тимчасово)
+!- *We**'re meeting** Anna tomorrow.* (домовленість на майбутнє)
+
+!! Як утворюємо: am / is / are + -ing
+! Натисни на клітинку, щоб побачити приклад.
+!| | + | − | ?
+!| I | am = I*'m working* now. | am not = I*'m not working* today. | Am I? = *Am I* talking too fast?
+!| he / she / it | is = She*'s cooking* dinner. | isn't = He *isn't listening*. | Is…? = *Is* it *raining*?
+!| you / we / they | are = They*'re playing* football. | aren't = We *aren't watching* TV. | Are…? = What *are* you *doing*?
+!- ***Are** you **working**?* — *Yes, I **am**.* / *No, I**'m not**.*
+
+!! Правопис -ing
+!| | приклад 1 | приклад 2
+!| + ing | read → reading = I'm *reading* a book. | play → playing = They're *playing* chess.
+!| -e → -ing | make → making = She's *making* a cake. | write → writing = I'm *writing* an email.
+!| подвоєння | swim → swimming = He's *swimming* in the pool. | sit → sitting = We're *sitting* in a café.
+!| ie → ying | lie → lying = The cat is *lying* on the sofa. | die → dying = My plant is *dying*!
+! **Подвоюємо** останню літеру в коротких словах: голосна + приголосна (run → running, stop → stopping).
+! **y** не змінюється: *study → studying, play → playing*.
+
+!! Present Simple чи Present Continuous?
+! **Present Simple** — звички, регулярно, завжди. **Present Continuous** — зараз, у цей період.
+!| | Present Simple | Present Continuous
+!| коли | зазвичай, завжди = I *work* in an office. | зараз, тимчасово = I*'m working* from home this week.
+!| підказки | usually, every day, often = She *drinks* tea every morning. | now, at the moment, today = She*'s drinking* coffee now.
+!| питання | What do you do? = — I'm a teacher. (професія) | What are you doing? = — I'm cooking. (зараз)
+
+!! Дієслова стану
+! Деякі дієслова **зазвичай не вживаються** з -ing, навіть якщо йдеться про «зараз»: **like, love, hate, want, need, know, understand, believe, remember, have** (= мати).
+!? I'm wanting a coffee now. = ✗ → I **want** a coffee now.
+!? Do you understand me? = ✓ Правильно!
+!? She's knowing the answer. = ✗ → She **knows** the answer.
+!? I'm having lunch now. = ✓ Правильно: have lunch = обідати — це дія, тут можна -ing
+
+# Write the -ing form
+work → ___ = working
+make → ___ = making
+swim → ___ = swimming
+study → ___ = studying
+write → ___ = writing
+run → ___ = running
+lie → ___ = lying
+watch → ___ = watching
+
+# Complete with am, is or are
+I ___ waiting for the bus. = am | 'm
+My parents ___ travelling in Italy this month. = are
+Listen! The baby ___ crying. = is
+We ___ not going out tonight. = are
+___ you listening to me? = Are
+It ___ snowing outside. = is
+
+# Complete with the Present Continuous
+> am / is / are + -ing. Можна скорочено: I'm, she's, aren't.
+Look! The children ___ (play) in the garden. = are playing | 're playing
+Be quiet! I ___ (talk) on the phone. = am talking | 'm talking
+Tom ___ (not / work) today, he's ill. = isn't working | is not working | 's not working
+What ___ (you / do) right now? = are you doing
+She ___ (learn) to drive this month. = is learning | 's learning
+We ___ (have) dinner at the moment. = are having | 're having
+
+# Present Simple or Present Continuous?
+I usually ___ to work by bus. {go* | am going} // usually → звичка → Present Simple
+Today I ___ to work by taxi. {go | am going*} // today, незвично → Present Continuous
+Look! Your phone ___. {rings | is ringing*} // Look! → зараз
+She ___ three languages. {speaks* | is speaking} // факт про неї, а не зараз
+Shh! Dad ___. {sleeps | is sleeping*} // Shh! → зараз
+I ___ this song. It's great! {love* | am loving} // love — дієслово стану
+What ___ you usually ___ at the weekend? {do … do* | are … doing} // usually → Present Simple
+Why ___ you ___ a coat? It's hot today! {do … wear | are … wearing*} // зараз на тобі пальто
+
+# Make questions and short answers
+you / watch / TV? → ___ TV? = Are you watching
+she / cook / dinner? → ___ dinner? = Is she cooking
+they / play / tennis? → ___ tennis? = Are they playing
+Is it raining? — No, ___. = it isn't | it's not | it is not
+Are you working today? — Yes, ___. = I am
+
+# Which sentence is correct?
+{She is play the piano. | She is playing the piano.* | She playing the piano.} // is + -ing
+{I'm knowing the answer. | I know the answer.* | I knowing the answer.} // know — дієслово стану
+{They are swiming in the sea. | They are swimming in the sea.* | They swimming in the sea.} // swim → swimming
+{Are you liking this film? | Do you like this film?* | You like this film?} // like — дієслово стану; питання з do
+
+# Put the words in the correct order
+is / she / now / reading = She is reading now
+you / what / doing / are = What are you doing
+aren't / we / TV / watching = We aren't watching TV
+
+# Translate into English
+~ Що ти зараз робиш? = What are you doing now? | What are you doing right now? | What are you doing at the moment?
+~ Я зараз не працюю, я відпочиваю. = I'm not working now, I'm resting. | I am not working now, I am resting. | I'm not working now, I'm relaxing. | I'm not working at the moment, I'm resting.
+~ Подивись! Йде сніг. = Look! It's snowing. | Look! It is snowing.
+~ Вона цього тижня живе в готелі. = She's living in a hotel this week. | She is living in a hotel this week. | She's staying in a hotel this week. | She is staying in a hotel this week.
+
+# Speaking — record your answers
+@ What are you doing right now? What are the people around you doing? = Right now I'm sitting at home and I'm doing my English homework. My wife is cooking dinner and my son is playing a game.
+@ Look out of the window and describe what is happening. = It's raining a bit. A man is walking his dog and two children are going to school. Some cars are waiting at the traffic lights.
+
+# Writing
+? Write 5 sentences about what you usually do on Saturdays and what you are doing this Saturday. Use both Present Simple and Present Continuous. = On Saturdays I usually get up late and go to the market. But this Saturday I'm visiting my parents. We're having lunch together.`
+  },
 ];
