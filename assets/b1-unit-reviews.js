@@ -63,12 +63,12 @@ LESSON_REVIEWS.push(
           "type": "choice",
           "q": "Як англійською: **надійний**?",
           "options": [
-            "holiday experiences",
-            "reliable",
-            "food and eating out",
-            "full-time"
+            "manager",
+            "cheerful",
+            "full-time",
+            "reliable"
           ],
-          "answer": 1,
+          "answer": 3,
           "explain": "**reliable** — *If I ask Chloe to do the job, she will do it well. She's very reliable.*"
         },
         {
@@ -147,12 +147,12 @@ LESSON_REVIEWS.push(
           "type": "choice",
           "q": "Як англійською: **підтримувати зв'язок з**?",
           "options": [
-            "stay in touch with",
             "Safe journey home",
+            "stay in touch with",
             "unhealthy",
-            "the weather"
+            "Is this your first time"
           ],
-          "answer": 0,
+          "answer": 1,
           "explain": "**stay in touch with** — *I like to stay in touch with my parents by video call.*"
         },
         {
@@ -171,12 +171,12 @@ LESSON_REVIEWS.push(
           "type": "choice",
           "q": "Як англійською: **керівник**?",
           "options": [
+            "manager",
             "run",
             "cheerful",
-            "manager",
-            "holiday experiences"
+            "kindness"
           ],
-          "answer": 2,
+          "answer": 0,
           "explain": "**manager** — *I have a really good manager.*"
         }
       ]
